@@ -1,0 +1,14 @@
+project:
+  type: book
+  output-dir: docs
+book:
+  title: "Teoria Política II"
+  author: Davi Athaydes Leite
+  chapters:
+    - index.qmd
+    - part: Capítulos
+      chapters:
+        - notes/02_aula1.qmd
+format:
+  html:
+    toc: true
