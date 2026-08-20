@@ -1,0 +1,192 @@
+# Fichamento
+
+**Referência:** CONDORCET, Marquis de (1974). *Mathématique et société*. Collection Savoir. Paris: Hermann (cap. VI, parte II – *La théorie mathématique des élections*).
+**Tradução:** Ulysses Ferraz (IESP-UERJ)
+**Disciplina:** Teoria Política II — Prof. Fabiano Santos (IESP-UERJ, 2023.2)
+
+---
+
+## Síntese abrangente
+
+O texto constitui a exposição central de Condorcet sobre a **teoria matemática das eleições**, formulada como resposta ao problema político de como instituir um "bom método de eleição" capaz de aproximar o resultado eleitoral do verdadeiro julgamento da maioria. Condorcet parte de uma constatação normativa — a eleição deveria expressar um *julgamento*, mas na prática expressa apenas um *desejo* ou vontade da maioria simples (*pluralité*) — e daí deriva um problema técnico: como formular um procedimento de votação que capture essa vontade sem distorção.
+
+O núcleo analítico do texto é o que hoje se conhece como **paradoxo de Condorcet** (ou "efeito Condorcet"): a demonstração de que a agregação de preferências individuais transitivas, por meio de comparações pareadas entre candidatos, pode produzir uma preferência coletiva **intransitiva** (cíclica), de modo que a maioria pode preferir A a B, B a C, e C a A simultaneamente. A partir desse achado — que Condorcet atribui à prioridade teórica de Borda quanto à falha do método usual de eleição por pluralidade simples —, o autor examina exaustivamente: (i) as falhas do método comum de votação (nomear apenas um candidato preferido); (ii) a construção lógica de "opiniões" a partir de comparações binárias entre candidatos; (iii) o cálculo combinatório do número de opiniões possíveis e "verdadeiramente possíveis" (não contraditórias); (iv) regras para resolver os casos em que a opinião mais votada é internamente contraditória, mediante o descarte da proposição de menor maioria; e (v) uma reflexão institucional mais ampla sobre a forma das deliberações, o tipo de maioria exigida conforme a natureza da matéria decidida, e a preferência pela eleição mediata (por eleitores) sobre a eleição imediata (direta).
+
+O texto articula, portanto, dois planos que se entrelaçam constantemente: um plano **filosófico-político**, sobre a legitimidade e a racionalidade dos procedimentos deliberativos e eleitorais nos Estados modernos, e um plano **matemático-probabilístico**, que formaliza esses procedimentos por meio de combinatória e cálculo de probabilidades, buscando estabelecer com que grau de certeza um resultado eleitoral corresponde à "verdade" ou ao desejo real da maioria.
+
+---
+
+## Fundamentos político-normativos da eleição (pp. 172–174)
+
+### O problema da forma das eleições
+Condorcet abre afirmando que grande parte das dificuldades da administração dos Estados desapareceria, ou perderia gravidade, se houvesse um bom método de eleição que garantisse que os cargos fossem confiados a homens dignos de ocupá-los. Na ausência disso, uma nação pode gozar de "constituição livre" — no sentido formal de obedecer a leis feitas por seus próprios representantes — sem, contudo, alcançar felicidade pública, pois a escolha de maus representantes obriga a sociedade a recorrer a mecanismos artificiais (equilíbrio de paixões, interesses contraditórios, complicação das "máquinas políticas", mistura de direito hereditário, eleição e sorte) para conter abusos de poder, em vez de confiar diretamente na razão e na virtude dos governantes.
+
+### O que é um "bom" método de eleição
+Não é necessário — nem realista — que os cargos sejam sempre confiados aos mais dignos. Basta que o método assegure:
+- **alta probabilidade** de que a escolha recaia sobre pessoas com qualidade suficiente (ainda que mediana);
+- **baixa probabilidade** de escolhas ruins.
+
+### Julgamento vs. desejo
+Idealmente, a eleição expressaria um *julgamento* sobre o mérito dos candidatos. Na prática, porém, como os indivíduos agem por interesse e paixão tanto quanto por razão, a eleição expressa apenas o *desejo da maioria simples*. Daí decorrem dois objetivos de um bom método eleitoral:
+1. garantir que o desejo dos eleitores esteja em conformidade com sua própria opinião (evitar voto estratégico ou distorcido);
+2. garantir que o resultado da eleição esteja em conformidade com o desejo da maioria.
+
+Condorcet descarta a busca de métodos que "corrijam" uma má escolha deliberada da maioria — isso seria antidemocrático — e critica soluções antigas baseadas em sorteio combinado com eleição como recursos superados, próprios de tempos "mais astutos do que esclarecidos".
+
+### Eleição mediata versus imediata
+Condorcet defende, em geral, a eleição mediata (por meio de eleitores intermediários) sobre a eleição direta, por três razões:
+1. indivíduos pouco esclarecidos são mais capazes de julgar quem seria um bom *eleitor* do que quem seria um bom ocupante de cargo importante;
+2. o interesse em ser apenas eleitor é menor, reduzindo a influência de negociações e corrupção;
+3. o curto intervalo entre a escolha dos eleitores e a eleição definitiva dificulta a articulação de intrigas.
+
+Ainda assim, reafirma que o direito de eleger pertence, em princípio, a todos os cidadãos, sendo a delegação a eleitores intermediários uma opção legítima apenas mediante consentimento.
+
+---
+
+## A dificuldade central: revelar a vontade da maioria (pp. 174–179)
+
+### O único método "rigoroso"
+Para Condorcet, o único método rigoroso de conhecer a vontade da maioria consiste em comparar todos os candidatos **dois a dois**, com base em listas de mérito elaboradas por cada eleitor. Esse método, contudo, é impraticável:
+- com 20 candidatos, são necessárias 190 comparações; com 40, são 780;
+- nem sempre há um candidato superior a todos os outros pela maioria — sendo necessário, então, recorrer a critérios de desempate (maior número de vitórias, maior pluralidade).
+
+### As três condições mínimas de um método aceitável
+Diante da impossibilidade prática do método rigoroso, Condorcet propõe que um método seja considerado bom se:
+1. admite apenas candidatos considerados dignos pela maioria;
+2. prefere os considerados dignos por um número maior;
+3. prefere, entre estes, os considerados mais dignos.
+
+### Crítica ao Regulamento de 24 de janeiro
+Condorcet critica regras que exigem maioria absoluta apenas entre os dois candidatos mais votados, argumentando que tal maioria não expressa um verdadeiro julgamento de mérito, mas apenas que o eleito é "menos desagradável" que seu concorrente direto. Prefere que a maioria absoluta seja exigida em votação por lista, com justificativas explícitas:
+1. o receio de prejudicar um candidato respeitável inibe votos desfavoráveis explícitos;
+2. o receio de ofender alguém poderoso tem efeito semelhante;
+3. o julgamento comparativo (relativo aos concorrentes) é mais fidedigno do que o julgamento absoluto sobre um único nome.
+
+### Segurança da escolha vs. probabilidade do "melhor"
+Condorcet argumenta que, sobretudo na composição de assembleias, é mais importante garantir que os membros sejam **dignos** do que perseguir uma pequena chance de eleger o **mais digno** possível — pois o defeito típico das assembleias não é a falta de gênios, mas o excesso de membros medíocres ou corruptos. Daí sua advertência: para evitar más escolhas, não se deve multiplicar escolhas medíocres apenas por serem consensualmente "aceitáveis".
+
+### Forma das deliberações e o conceito de "opinião"
+Condorcet identifica na **forma das deliberações** uma das principais fontes de erro e incoerência das decisões coletivas. Em assembleias onde o objeto da deliberação é apresentado apenas de modo geral, as opiniões se multiplicam e se aglutinam em torno de líderes de opinião, de modo que o resultado final frequentemente não reflete a real vontade da maioria (inclusive pela prática de votar "sou da opinião do Sr. Fulano").
+
+**Solução proposta:** reduzir toda deliberação a **proposições simples**, respondidas apenas por "sim" ou "não":
+- se as proposições forem independentes entre si, vota-se sucessivamente cada uma;
+- se forem interligadas e puderem gerar contradições, aplica-se o mesmo método das eleições (exclusão sucessiva das proposições com menor maioria).
+
+Um comitê seria encarregado de compilar previamente o quadro de proposições a partir da discussão livre, conciliando liberdade de debate com precisão formal da decisão.
+
+### Maiorias qualificadas conforme a natureza da matéria
+Condorcet defende que o quórum de maioria exigido **não deve ser uniforme**:
+- decisões que restrinjam liberdade, propriedade ou gerem desigualdade exigem maioria **muito forte** (ele sugere, como exemplo, três quartos dos membros e três quartos dos distritos);
+- decisões que ampliem liberdade ou igualdade podem se contentar com maioria **simples**;
+- questões urgentes, que não possam ser adiadas, também comportam maioria simples.
+
+Um regulamento cuidadosamente elaborado classificaria as matérias por natureza, minimizando a necessidade de interpretação — inclusive prevendo que a interpretação de regras duvidosas não caberia à própria assembleia, mas à autoridade de quem a regra emana, e apenas uma vez.
+
+---
+
+## Opinião individual e opinião coletiva (pp. 179–182)
+
+Condorcet estabelece uma analogia estrutural entre o julgamento de um indivíduo isolado e o de uma assembleia:
+- um indivíduo que julga sozinho compara os candidatos dois a dois e deve manter **coerência transitiva** (se prefere B a A e C a B, deve preferir C a A);
+- em uma eleição, os votos de cada eleitor substituem essa avaliação individual — mas, coletivamente, **os três julgamentos da maioria sobre pares de candidatos podem não coexistir** de forma coerente, ainda que cada eleitor, individualmente, seja perfeitamente coerente. É a primeira formulação, no texto, do problema depois batizado de paradoxo de Condorcet.
+
+**Regra de resolução:** quando os julgamentos da maioria entram em contradição, deve-se abandonar a proposição sustentada pela maioria mais fraca e manter as outras duas — escolhendo, portanto, a combinação de proposições **mais provável** no conjunto, e não a proposição isoladamente mais votada.
+
+### O voto completo
+Para que a vontade da maioria seja apurada corretamente, cada eleitor deveria fornecer um **voto completo**: uma lista ordenada por mérito de todos os candidatos (podendo declarar indiferença ou desconhecimento entre alguns). Condorcet rejeita dois extremos:
+- o **voto incompleto** (nomear apenas um candidato), que exclui julgamentos que deveriam ter sido feitos;
+- o **voto forçosamente completo mesmo sobre candidatos desconhecidos**, que introduziria julgamentos aleatórios não realizados de fato (equivalente a dar voto duplo arbitrário a alguns candidatos).
+
+O procedimento ideal, segundo Condorcet, reproduz em escala coletiva o mesmo método que um único indivíduo escrupuloso seguiria: comparação sistemática dois a dois, exclusão das proposições de menor maioria em caso de contradição, e formação da ordem de mérito resultante. Esse é o padrão-modelo ("método natural") ao qual todos os demais métodos práticos devem ser comparados, levando em conta tempo disponível, nível de compreensão dos eleitores e risco de intriga.
+
+---
+
+## Formalização probabilística das decisões coletivas (p. 182–183)
+
+Condorcet estende sua análise das proposições binárias (verdadeiro/falso) para **proposições compostas**, reduzíveis a sistemas de proposições simples:
+- uma proposição composta de 2 proposições simples gera 4 opiniões possíveis; de 3, gera 8; de 4, gera 16 — segue-se, portanto, a lógica combinatória de 2ⁿ.
+- a probabilidade de uma opinião composta ser verdadeira equivale à probabilidade de não haver erro em nenhum dos julgamentos individuais que a compõem.
+
+Observação crítica do autor: uma opinião composta pode obter a maioria dos votos **sem que cada uma de suas proposições constituintes**, isoladamente, tenha maioria — o que torna insuficiente basear a decisão apenas no cálculo de maioria proposição por proposição.
+
+---
+
+## O paradoxo de Borda e a crítica ao método comum de eleição (pp. 183–186)
+
+### Reconhecimento da prioridade de Borda
+Condorcet reconhece que o Cavaleiro de Borda já havia demonstrado que a forma usual de eleição (nomear um único candidato preferido) está sujeita a erros sempre que há mais de dois candidatos e nenhum obtém maioria absoluta. Esse risco:
+- **aumenta** com o número de candidatos;
+- **diminui** com o aumento do número de eleitores (mantido fixo o número de candidatos);
+- é especialmente grave quando o número de candidatos elegíveis se aproxima do número de eleitores (caso, por exemplo, de eleições legislativas com ampla elegibilidade de proprietários).
+
+### Exemplo numérico demonstrativo
+Com 60 eleitores (23 preferem A, 19 preferem B, 18 preferem C), Condorcet constrói um cenário em que, ao se considerar as preferências completas (não apenas o primeiro nome), a maioria real prefere:
+- B é melhor que A (35 x 25)
+- C é melhor que A (37 x 23)
+- C é melhor que B (41 x 19)
+
+**Resultado:** C, que teria o menor número de votos pelo método comum, é na verdade o preferido pela maioria real; A, vencedor pelo método comum, é na realidade o mais distante de obter a maioria. Conclusão de Condorcet: o método comum deve ser rejeitado, ou, no mínimo, restrito a casos em que não seja obrigatório declarar um vencedor, exigindo-se maioria absoluta real.
+
+### Generalização formal (caso de 3 candidatos)
+Usando notação A > B (A preferível a B), Condorcet mostra que quem vota em A afirma implicitamente A > B e A > C, mas nada declara sobre B versus C. Isso permite que a "maioria" aparente de A no método comum não corresponda à maioria real, e até que a verdadeira maioria pertença ao candidato com **menos votos nominais**. Demonstra isso com exemplos numéricos que envolvem variáveis q, q', q'' (votos de cada bloco) e suas subdivisões de preferência.
+
+---
+
+## Opiniões "realmente possíveis" e o caso geral de N candidatos (pp. 186–190)
+
+### Caso de três candidatos
+Com três candidatos há **8 combinações lógicas** possíveis de comparações pareadas, mas apenas **6** são internamente coerentes (não contraditórias) — as outras 2 combinam proposições logicamente incompatíveis. As 6 opiniões coerentes correspondem exatamente às 6 ordenações possíveis dos 3 candidatos (permutações de A, B, C).
+
+### Generalização para N candidatos
+Condorcet propõe um procedimento em três etapas:
+1. listar todas as ordens de mérito não contraditórias possíveis (n! opiniões possíveis para n candidatos);
+2. para cada eleitor, decompor sua ordenação em n(n−1)/2 proposições pareadas e contar os votos que cada proposição recebe;
+3. formar o sistema de n(n−1)/2 proposições vencedoras; se esse sistema corresponder a uma das ordens coerentes, o candidato favorecido é eleito; se corresponder a uma combinação contraditória, excluem-se sucessivamente as proposições de menor pluralidade até restar um sistema coerente.
+
+Esse procedimento é, essencialmente, a formulação original do que hoje se chama **método de Condorcet** de eleição, incluindo sua regra de resolução de ciclos (posteriormente sistematizada por outros autores como "método de Condorcet com desempate por menor maioria").
+
+### O efeito Condorcet ilustrado (exemplo Pedro, Paulo, Jacques)
+Com 60 eleitores distribuídos em 6 ordenações de preferência entre Pedro, Paulo e Jacques, Condorcet obtém:
+- Pedro preferível a Paulo (33 x 27)
+- Jacques preferível a Pedro (35 x 25)
+- Paulo preferível a Jacques (42 x 18)
+
+Um **ciclo intransitivo** perfeito: as três proposições não podem ser simultaneamente verdadeiras. Dependendo de qual par de proposições se tome como base, o "vencedor" lógico muda (Jacques, Pedro ou Paulo, conforme a combinação escolhida) — evidenciando que, sob essa configuração, a eleição pelo método de comparação pareada "não produz nenhum resultado" definitivo, enquanto o método comum (contagem do primeiro colocado de cada eleitor) elegeria Pedro (23 votos) sem revelar a instabilidade subjacente.
+
+Condorcet demonstra ainda que é possível que a maioria favoreça justamente um dos sistemas **contraditórios** (não apenas um sistema coerente), com outro exemplo numérico (23, 19 e 18 votos distribuídos entre proposições que resultam no sistema contraditório A>B, C>A, B>C).
+
+### Fórmulas para o caso de 6 opiniões (3 candidatos)
+Condorcet formaliza algebricamente, usando variáveis qI, qII, qIV, qV, qVII, qVIII (representando os votos das 6 opiniões coerentes), as somas de votos que sustentam cada proposição pareada (A>B, A<B, A>C, A<C, B>C, B<C), permitindo calcular sob quais condições a combinação (3) — uma das opções contraditórias — pode, ainda assim, reunir a maioria em cada uma de suas proposições constituintes. Ilustra numericamente essa possibilidade e destaca que, nesses casos, é preciso comparar diretamente as somas ponderadas das opiniões (como 2qI + 2qII + qIV + qV, entre outras) para decidir qual conjunto de preferências deve prevalecer, notando que, inevitavelmente, a solução final conterá ao menos uma proposição sustentada pela minoria.
+
+---
+
+## Probabilidade e ordem dos intervalos de preferência (p. 191)
+
+Condorcet discute se as três proposições decorrentes de uma ordenação (A>B, A>C, B>C) devem ser consideradas igualmente prováveis, ou se A>C — decorrente logicamente das outras duas — deveria ter probabilidade maior. Após examinar quatro hipóteses (envolvendo comparação direta versus indireta, comparação por uma ou várias qualidades), conclui que é mais prudente tratar todas as proposições como **igualmente prováveis**, dado que a diferença de probabilidade entre elas costuma ser nula ou pequena demais para ser avaliada com precisão.
+
+---
+
+## Busca por procedimentos eleitorais praticáveis (pp. 192–193)
+
+Condorcet reconhece a **impraticabilidade** do método rigoroso completo (listagem de mérito e comparação exaustiva) para assembleias eleitorais reais, mesmo compostas por pessoas esclarecidas, devido a:
+- extensão da lista de candidatos e da declaração inicial de capacidade;
+- dificuldade de ordenar mentalmente um grande número de nomes;
+- tempo necessário para coletar e processar os votos comparativos;
+- complexidade do cálculo do resultado geral.
+
+Diante disso, propõe um **método intermediário e praticável**: considerar apenas os votos ligados às **opiniões verdadeiramente possíveis** (não contraditórias), e escolher, entre as combinações de proposições coerentes, aquela com maior probabilidade combinada — não necessariamente a proposição isolada mais votada.
+
+### Exemplo final com cálculo de probabilidades
+Com dados numéricos (18 votos para A>B, 18 para A>C, 15 para B>A, 15 para C>A, 32 para B>C, 1 para C>B), Condorcet calcula formalmente as probabilidades de duas combinações concorrentes — {A>B, A>C} versus {B>C, B>A} — usando razões de votos (v'/e') elevadas a potências correspondentes aos tamanhos das maiorias envolvidas. Conclui que, embora a combinação B>C, B>A possa ter probabilidade agregada maior, isso decorre apenas de uma de suas proposições ter probabilidade muito alta (32 x 1), e que não se deve preferir uma proposição com probabilidade menor que 1/2 (a favor de B sobre A) a sua contraditória, com probabilidade maior que 1/2 (A sobre B, 18 x 15). Assim, no caso examinado, **A deve ser preferido**, ainda que a combinação inteira que contém B tivesse probabilidade nominal superior — reforçando que a escolha entre combinações concorrentes deve respeitar a superioridade de cada proposição individualmente considerada, e que a preferência agregada só deve prevalecer quando a decisão for estritamente necessária.
+
+---
+
+## Conclusões centrais do texto
+
+1. **Distinção estrutural** entre o que a eleição deveria expressar (julgamento) e o que efetivamente expressa (desejo/vontade da maioria simples), condicionando toda a arquitetura institucional proposta.
+2. **Demonstração matemática** (com base declarada em Borda) de que o método comum de eleição — nomear um único candidato preferido — é logicamente falho e pode eleger quem não é o preferido da maioria real.
+3. **Identificação do paradoxo da intransitividade coletiva** (efeito/paradoxo de Condorcet): mesmo com eleitores individualmente coerentes, a agregação de preferências pareadas pode gerar ciclos sem vencedor lógico definido.
+4. **Proposta de solução prática**: exclusão sucessiva das proposições sustentadas pela menor maioria em caso de contradição, priorizando a combinação de proposições coerentes com maior probabilidade agregada.
+5. **Extensão da lógica eleitoral às deliberações em geral**: decomposição de qualquer objeto de deliberação em proposições simples ("sim"/"não"), com exigência de maiorias qualificadas variáveis conforme a gravidade e a natureza da matéria decidida.
+6. **Preferência declarada pela eleição mediata** sobre a imediata, por razões de capacidade de julgamento do eleitorado, menor exposição à corrupção e menor tempo hábil para intrigas.
+7. **Reconhecimento explícito dos limites práticos** do método matematicamente "ideal", levando Condorcet a propor um método intermediário, viável em assembleias reais, baseado no cálculo de opiniões verdadeiramente possíveis.
