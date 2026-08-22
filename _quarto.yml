@@ -18,4 +18,14 @@ book:
 
 format:
   html:
+    theme: 
+      light: cosmo
+      dark: [cosmo, theme-dark.scss]
     toc: true
+    include-in-header:
+      text: |
+        <style>
+        body {
+          text-align: justify;
+        }
+        </style>
