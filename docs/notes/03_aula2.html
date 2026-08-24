@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.36">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>3&nbsp; Fichamento – Teoria Política II</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../notes/02_aula1.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-845c23b38eaddc0f92fda52bfe77a8c8.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-f418161beb48e0141c760e455f12af2c.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-845c23b38eaddc0f92fda52bfe77a8c8.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-1fe2a718925c18404296c5324cb54f1f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-8574f2a0d4fb1e893535c4604a42507b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-1fe2a718925c18404296c5324cb54f1f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>
+body {
+  text-align: justify;
+}
+</style>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/03_aula2.html">Aula 2</a></li><li class="breadcrumb-item"><a href="../notes/03_aula2.html"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Fichamento</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Teoria Política II</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Prefácio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 1</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/01_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/02_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 2</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/03_aula2.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#síntese-abrangente" id="toc-síntese-abrangente" class="nav-link active" data-scroll-target="#síntese-abrangente"><span class="header-section-number">3.1</span> Síntese abrangente</a></li>
+  <li><a href="#um-teorema-geral-independente-da-forma-das-curvas-p.-14" id="toc-um-teorema-geral-independente-da-forma-das-curvas-p.-14" class="nav-link" data-scroll-target="#um-teorema-geral-independente-da-forma-das-curvas-p.-14"><span class="header-section-number">3.2</span> Um teorema geral, independente da forma das curvas (p.&nbsp;14)</a></li>
+  <li><a href="#ilustração-do-método-de-raciocínio-o-exemplo-aritmético-pp.-1416" id="toc-ilustração-do-método-de-raciocínio-o-exemplo-aritmético-pp.-1416" class="nav-link" data-scroll-target="#ilustração-do-método-de-raciocínio-o-exemplo-aritmético-pp.-1416"><span class="header-section-number">3.3</span> Ilustração do método de raciocínio: o exemplo aritmético (pp.&nbsp;14–16)</a></li>
+  <li><a href="#a-prova-geral-casos-de-número-ímpar-e-par-de-membros-pp.-1618" id="toc-a-prova-geral-casos-de-número-ímpar-e-par-de-membros-pp.-1618" class="nav-link" data-scroll-target="#a-prova-geral-casos-de-número-ímpar-e-par-de-membros-pp.-1618"><span class="header-section-number">3.4</span> A prova geral: casos de número ímpar e par de membros (pp.&nbsp;16–18)</a>
+  <ul class="collapse">
+  <li><a href="#caso-de-número-ímpar-de-membros-i" id="toc-caso-de-número-ímpar-de-membros-i" class="nav-link" data-scroll-target="#caso-de-número-ímpar-de-membros-i"><span class="header-section-number">3.4.1</span> Caso de número ímpar de membros (i)</a></li>
+  <li><a href="#caso-de-número-par-de-membros-presidente-com-ótimo-em-o_½n-ou-abaixo-ii" id="toc-caso-de-número-par-de-membros-presidente-com-ótimo-em-o_½n-ou-abaixo-ii" class="nav-link" data-scroll-target="#caso-de-número-par-de-membros-presidente-com-ótimo-em-o_½n-ou-abaixo-ii"><span class="header-section-number">3.4.2</span> Caso de número par de membros, presidente com ótimo em O_½n ou abaixo (ii)</a></li>
+  <li><a href="#caso-de-número-par-de-membros-presidente-com-ótimo-em-o_½n1-ou-acima-iii" id="toc-caso-de-número-par-de-membros-presidente-com-ótimo-em-o_½n1-ou-acima-iii" class="nav-link" data-scroll-target="#caso-de-número-par-de-membros-presidente-com-ótimo-em-o_½n1-ou-acima-iii"><span class="header-section-number">3.4.3</span> Caso de número par de membros, presidente com ótimo em O_½n+1 ou acima (iii)</a></li>
+  <li><a href="#definição-e-convenção" id="toc-definição-e-convenção" class="nav-link" data-scroll-target="#definição-e-convenção"><span class="header-section-number">3.4.4</span> Definição e convenção</a></li>
+  </ul></li>
+  <li><a href="#analogia-e-contraste-com-a-economia-pp.-1819" id="toc-analogia-e-contraste-com-a-economia-pp.-1819" class="nav-link" data-scroll-target="#analogia-e-contraste-com-a-economia-pp.-1819"><span class="header-section-number">3.5</span> Analogia e contraste com a Economia (pp.&nbsp;18–19)</a></li>
+  <li><a href="#a-propriedade-transitiva-sob-curvas-unimodais-pp.-1820" id="toc-a-propriedade-transitiva-sob-curvas-unimodais-pp.-1820" class="nav-link" data-scroll-target="#a-propriedade-transitiva-sob-curvas-unimodais-pp.-1820"><span class="header-section-number">3.6</span> A propriedade transitiva sob curvas unimodais (pp.&nbsp;18–20)</a></li>
+  <li><a href="#os-procedimentos-de-comitê-α-β-e-γ-pp.-2024" id="toc-os-procedimentos-de-comitê-α-β-e-γ-pp.-2024" class="nav-link" data-scroll-target="#os-procedimentos-de-comitê-α-β-e-γ-pp.-2024"><span class="header-section-number">3.7</span> Os procedimentos de comitê (α), (β) e (γ) (pp.&nbsp;20–24)</a>
+  <ul class="collapse">
+  <li><a href="#procedimento-α-o-procedimento-habitual" id="toc-procedimento-α-o-procedimento-habitual" class="nav-link" data-scroll-target="#procedimento-α-o-procedimento-habitual"><span class="header-section-number">3.7.1</span> Procedimento (α) — o procedimento habitual</a></li>
+  <li><a href="#procedimento-β-teste-contra-o-status-quo-primeiro" id="toc-procedimento-β-teste-contra-o-status-quo-primeiro" class="nav-link" data-scroll-target="#procedimento-β-teste-contra-o-status-quo-primeiro"><span class="header-section-number">3.7.2</span> Procedimento (β) — teste contra o status quo primeiro</a></li>
+  <li><a href="#procedimento-γ-de-grande-interesse-teórico" id="toc-procedimento-γ-de-grande-interesse-teórico" class="nav-link" data-scroll-target="#procedimento-γ-de-grande-interesse-teórico"><span class="header-section-number">3.7.3</span> Procedimento (γ) — de grande interesse teórico</a></li>
+  <li><a href="#teorema-de-convergência-dos-três-procedimentos" id="toc-teorema-de-convergência-dos-três-procedimentos" class="nav-link" data-scroll-target="#teorema-de-convergência-dos-três-procedimentos"><span class="header-section-number">3.7.4</span> Teorema de convergência dos três procedimentos</a></li>
+  </ul></li>
+  <li><a href="#observação-final-uma-condição-mais-restritiva-pp.-2324" id="toc-observação-final-uma-condição-mais-restritiva-pp.-2324" class="nav-link" data-scroll-target="#observação-final-uma-condição-mais-restritiva-pp.-2324"><span class="header-section-number">3.8</span> Observação final: uma condição mais restritiva (pp.&nbsp;23–24)</a></li>
+  <li><a href="#conclusões-centrais-do-capítulo" id="toc-conclusões-centrais-do-capítulo" class="nav-link" data-scroll-target="#conclusões-centrais-do-capítulo"><span class="header-section-number">3.9</span> Conclusões centrais do capítulo</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/03_aula2.html">Aula 2</a></li><li class="breadcrumb-item"><a href="../notes/03_aula2.html"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Fichamento</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Fichamento</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><strong>Referência:</strong> BLACK, Duncan. <em>The Theory of Committees and Elections</em>. Dordrecht: Kluwer Academic Publishers, 1986 [1958]. Cap. IV: “A Committee using a Simple Majority: Single-peaked Preference Curves”, pp.&nbsp;14–24.</p>
+<hr>
+<section id="síntese-abrangente" class="level2" data-number="3.1">
+<h2 data-number="3.1" class="anchored" data-anchor-id="síntese-abrangente"><span class="header-section-number">3.1</span> Síntese abrangente</h2>
+<p>O capítulo IV constitui o núcleo teórico central da obra de Duncan Black: a demonstração formal de que, quando as curvas de preferência de todos os membros de um comitê são <strong>unimodais</strong> (<em>single-peaked</em>) em relação a um mesmo eixo ordenado de alternativas (moções), existe sempre — e apenas — uma alternativa capaz de derrotar todas as demais por maioria simples: a alternativa correspondente ao <strong>ótimo mediano</strong> (<em>0med.</em>). Este é o célebre <strong>teorema do eleitor mediano</strong>, apresentado aqui em sua formulação original.</p>
+<p>Black inicia com um teorema geral e independente de qualquer restrição de forma das curvas — no máximo uma moção pode obter maioria sobre todas as outras — e, em seguida, demonstra, primeiro por meio de um exemplo aritmético-geométrico e depois por prova geral (distinguindo os casos de número ímpar e par de membros), que essa moção única é exatamente a que corresponde ao ótimo do membro mediano. O capítulo avança então para estabelecer a <strong>propriedade transitiva</strong> das decisões de comitê sob curvas unimodais (se <em>a₁</em> derrota <em>a₂</em> e <em>a₂</em> derrota <em>a₃</em>, então <em>a₁</em> derrota <em>a₃</em>), afastando, sob essa condição, o risco de ciclos intransitivos de maioria. Por fim, Black examina três procedimentos de votação distintos — (α), (β) e (γ) — usados na prática ou de interesse teórico, mostrando que, quando as curvas são unimodais em relação a todas as moções (incluindo o <em>status quo</em>, <em>a₀</em>), os três procedimentos convergem para o mesmo resultado: a moção do ótimo mediano.</p>
+<p>O capítulo estabelece, portanto, tanto o resultado matemático fundamental da “teoria do eleitor mediano” quanto sua robustez procedimental — isto é, sua independência em relação à ordem específica de votação empregada pelo comitê, desde que a condição de unimodalidade seja satisfeita.</p>
+<hr>
+</section>
+<section id="um-teorema-geral-independente-da-forma-das-curvas-p.-14" class="level2" data-number="3.2">
+<h2 data-number="3.2" class="anchored" data-anchor-id="um-teorema-geral-independente-da-forma-das-curvas-p.-14"><span class="header-section-number">3.2</span> Um teorema geral, independente da forma das curvas (p.&nbsp;14)</h2>
+<p>Antes de impor qualquer restrição sobre a forma das curvas de preferência, Black estabelece um resultado preliminar válido para <strong>qualquer</strong> formato de curva:</p>
+<blockquote class="blockquote">
+<p><strong>TEOREMA.</strong> No máximo, apenas uma moção pode obter maioria sobre todas as demais.</p>
+</blockquote>
+<p><strong>Prova:</strong> se duas moções, <em>a_h</em> e <em>a_k</em>, pudessem cada uma obter maioria simples sobre todas as outras, então <em>a_h</em> obteria maioria sobre <em>a_k</em> e <em>a_k</em> obteria maioria sobre <em>a_h</em> — o que é absurdo. Logo, no máximo uma moção pode vencer todas as demais.</p>
+<p>Esse teorema funciona como âncora lógica para todo o restante do capítulo: uma vez identificada uma moção vencedora sob curvas unimodais, sabe-se de antemão que ela é necessariamente <strong>a única</strong> capaz de tal façanha.</p>
+<hr>
+</section>
+<section id="ilustração-do-método-de-raciocínio-o-exemplo-aritmético-pp.-1416" class="level2" data-number="3.3">
+<h2 data-number="3.3" class="anchored" data-anchor-id="ilustração-do-método-de-raciocínio-o-exemplo-aritmético-pp.-1416"><span class="header-section-number">3.3</span> Ilustração do método de raciocínio: o exemplo aritmético (pp.&nbsp;14–16)</h2>
+<p>Black introduz um exemplo com cinco membros de um comitê, cujas curvas de preferência (parcialmente desenhadas na Fig. 12) se estendem sobre um eixo horizontal comum, ordenado de modo que essas curvas resultem unimodais. Os ótimos dos membros são nomeados <em>O₁, O₂, O₃, O₄, O₅</em>, na ordem em que ocorrem da esquerda para a direita.</p>
+<p>O raciocínio demonstrativo prossegue por comparações sucessivas: - Se <em>a_h</em> é confrontado com <em>a_k</em> (onde <em>a_h &lt; a_k ≤ O₁</em>), a curva de cada membro é ascendente de <em>a_h</em> a <em>a_k</em>; logo, <em>a_k</em> obtém maioria de 5:5. - Se <em>a_h &lt; a_k ≤ O₂</em>, ao menos os quatro membros com ótimos em ou acima de <em>O₂</em> têm curvas ascendentes nesse intervalo; <em>a_k</em> obtém ao menos 4:5. - Se <em>a_h &lt; a_k ≤ O₃</em>, <em>a_k</em> obtém ao menos 3:5. Padrão análogo se repete para valores acima de <em>O₃</em>: o valor mais próximo de <em>O₃</em> vence com maioria de ao menos 3:5.</p>
+<p>Quando um valor abaixo do ótimo mediano <em>O₃</em> é confrontado com um valor acima de <em>O₃</em>, seria necessário, em princípio, traçar a curva completa de cada membro para apurar o resultado. Mas Black observa que essa questão é irrelevante para o objetivo do capítulo, que é identificar <strong>o valor capaz de vencer todos os demais</strong>: como as curvas de ao menos três membros são descendentes a partir de <em>O₃</em> tanto à esquerda quanto à direita, <strong>O₃ pode derrotar qualquer outro valor no intervalo inteiro por, no mínimo, maioria simples</strong> — e, pelo teorema da seção anterior, esse é o único valor capaz de fazê-lo.</p>
+<hr>
+</section>
+<section id="a-prova-geral-casos-de-número-ímpar-e-par-de-membros-pp.-1618" class="level2" data-number="3.4">
+<h2 data-number="3.4" class="anchored" data-anchor-id="a-prova-geral-casos-de-número-ímpar-e-par-de-membros-pp.-1618"><span class="header-section-number">3.4</span> A prova geral: casos de número ímpar e par de membros (pp.&nbsp;16–18)</h2>
+<p>Black formaliza o resultado do exemplo em um teorema geral, distinguindo três situações, e assumindo que, em caso de empate, o presidente do comitê (<em>chairman</em>) possui voto de qualidade (<em>casting vote</em>):</p>
+<blockquote class="blockquote">
+<p><strong>TEOREMA.</strong> Quando há <em>n</em> membros num comitê, todos com curvas unimodais, e <em>n</em> é ímpar, o valor <em>O_½(n+1)</em> pode obter ao menos maioria simples contra qualquer outro, e é o único valor capaz disso. Quando <em>n</em> é par, se o ótimo do presidente está em <em>O_½n</em> ou abaixo, o valor <em>O_½n</em> obtém maioria simples contra qualquer outro, sendo o único capaz disso; ou, se o ótimo do presidente está em <em>O_½n+1</em> ou acima, o valor <em>O_½n+1</em> obtém maioria simples contra qualquer outro.</p>
+</blockquote>
+<section id="caso-de-número-ímpar-de-membros-i" class="level3" data-number="3.4.1">
+<h3 data-number="3.4.1" class="anchored" data-anchor-id="caso-de-número-ímpar-de-membros-i"><span class="header-section-number">3.4.1</span> Caso de número ímpar de membros (i)</h3>
+<p>Sendo <em>n</em> ímpar, o ótimo mediano é o <em>½(n+1)</em>-ésimo. Ao confrontar <em>O_½(n+1)</em> com qualquer valor inferior <em>a_ll</em>, ao menos <em>½(n+1)</em> membros (aqueles com ótimos em ou à direita de <em>O_½(n+1)</em>) têm curvas ascendentes nesse trecho, garantindo a <em>O_½(n+1)</em> uma maioria de ao menos <em>½(n+1):n</em> — suficiente para maioria simples. O mesmo raciocínio, por simetria, vale para qualquer valor superior. Logo, <em>O_½(n+1)</em> vence qualquer outro valor proposto e, pelo teorema inicial, é o único capaz disso.</p>
+</section>
+<section id="caso-de-número-par-de-membros-presidente-com-ótimo-em-o_½n-ou-abaixo-ii" class="level3" data-number="3.4.2">
+<h3 data-number="3.4.2" class="anchored" data-anchor-id="caso-de-número-par-de-membros-presidente-com-ótimo-em-o_½n-ou-abaixo-ii"><span class="header-section-number">3.4.2</span> Caso de número par de membros, presidente com ótimo em O_½n ou abaixo (ii)</h3>
+<p>Sendo <em>n</em> par, há dois ótimos centrais, <em>O_½n</em> e <em>O_½n+1</em>. Se o presidente tem ótimo em <em>O_½n</em> ou abaixo, <em>O_½n</em> consegue derrotar qualquer valor inferior (pois <em>½n+1</em> membros têm ótimos em ou acima de <em>O_½n</em>, gerando curvas ascendentes suficientes). Contra um valor superior, <em>O_½n</em> ao menos empata (obtendo <em>½n</em> votos de membros com ótimos em ou abaixo dele), e o voto de qualidade do presidente — cuja curva é necessariamente descendente de <em>O_½n</em> para valores mais altos, dado que seu ótimo está em ou abaixo de <em>O_½n</em> — desempata a favor de <em>O_½n</em>. Assim, <em>O_½n</em> obtém ao menos maioria simples contra qualquer valor, sendo o único capaz disso.</p>
+</section>
+<section id="caso-de-número-par-de-membros-presidente-com-ótimo-em-o_½n1-ou-acima-iii" class="level3" data-number="3.4.3">
+<h3 data-number="3.4.3" class="anchored" data-anchor-id="caso-de-número-par-de-membros-presidente-com-ótimo-em-o_½n1-ou-acima-iii"><span class="header-section-number">3.4.3</span> Caso de número par de membros, presidente com ótimo em O_½n+1 ou acima (iii)</h3>
+<p>Por raciocínio simétrico ao anterior, se o ótimo do presidente está em <em>O_½n+1</em> ou acima, é <em>O_½n+1</em> que obtém ao menos maioria simples contra qualquer outro valor.</p>
+</section>
+<section id="definição-e-convenção" class="level3" data-number="3.4.4">
+<h3 data-number="3.4.4" class="anchored" data-anchor-id="definição-e-convenção"><span class="header-section-number">3.4.4</span> Definição e convenção</h3>
+<p>Black introduz duas definições centrais:</p>
+<ul>
+<li><strong>DEFINIÇÃO (moção majoritária):</strong> a moção capaz de obter maioria simples sobre todas as demais moções em questão é a <em>moção majoritária</em>; analogamente, em uma eleição, o candidato capaz disso é o <em>candidato majoritário</em>.</li>
+<li><strong>CONVENÇÃO (ótimo mediano, O_med.):</strong> quando <em>n</em> é ímpar, denota-se <em>O_½(n+1)</em> por <em>O_med.</em>; quando <em>n</em> é par e o ótimo do presidente está em <em>O_½n</em> ou abaixo, denota-se <em>O_½n</em> por <em>O_med.</em>; quando está em <em>O_½n+1</em> ou acima, denota-se <em>O_½n+1</em> por <em>O_med.</em></li>
+</ul>
+<p>Esses três casos são então sintetizados no teorema central do capítulo:</p>
+<blockquote class="blockquote">
+<p><strong>TEOREMA.</strong> Se as curvas dos membros são unimodais, <em>O_med.</em> será capaz de obter maioria simples sobre qualquer uma das outras moções <em>a₁, …, a_m</em> propostas.</p>
+</blockquote>
+<hr>
+</section>
+</section>
+<section id="analogia-e-contraste-com-a-economia-pp.-1819" class="level2" data-number="3.5">
+<h2 data-number="3.5" class="anchored" data-anchor-id="analogia-e-contraste-com-a-economia-pp.-1819"><span class="header-section-number">3.5</span> Analogia e contraste com a Economia (pp.&nbsp;18–19)</h2>
+<p>Black chama atenção para uma <strong>analogia marcante</strong> entre esse teorema e o princípio central da Economia sobre a fixação de preços por oferta e demanda: a moção vencedora se torna determinada assim que a posição do ótimo mediano se torna determinada, independentemente de como as curvas de preferência ou os ótimos dos demais membros se movam — desde que a posição de <em>O_med.</em> permaneça fixa. Isso é comparado à fixação do preço de mercado, que permanece inalterado enquanto o ponto de interseção entre oferta e demanda for fixo, independentemente da forma das curvas acima e abaixo desse ponto — remetendo também à formulação de Böhm-Bawerk sobre os “pares marginais” de compradores e vendedores.</p>
+<p>Contudo, Black destaca que a analogia é <strong>apenas estrutural</strong>, não substantiva: no mercado, o processo de ajuste produz uma <strong>harmonia</strong> na qual todos os consumidores compartilham a mesma valoração marginal entre mercadorias (por exemplo, se um consumidor valoriza 1 lb de chá em 3 lb de açúcar, todo outro consumidor de tais mercadorias fará o mesmo). Já no material das decisões de comitê — ou dos fenômenos políticos em geral — <strong>não existe harmonia análoga</strong>: a persistência de desarmonia e discórdia é tão marcante quanto, no caso econômico, é certa a harmonia.</p>
+<hr>
+</section>
+<section id="a-propriedade-transitiva-sob-curvas-unimodais-pp.-1820" class="level2" data-number="3.6">
+<h2 data-number="3.6" class="anchored" data-anchor-id="a-propriedade-transitiva-sob-curvas-unimodais-pp.-1820"><span class="header-section-number">3.6</span> A propriedade transitiva sob curvas unimodais (pp.&nbsp;18–20)</h2>
+<p>Black demonstra que, sob curvas unimodais, as decisões do comitê respeitam a <strong>transitividade</strong>:</p>
+<blockquote class="blockquote">
+<p>Se <em>a₁</em> pode derrotar <em>a₂</em> em votação, e <em>a₂</em> pode derrotar <em>a₃</em>, então <em>a₁</em> pode derrotar <em>a₃</em>.</p>
+</blockquote>
+<p>A prova é construída considerando todas as ordenações possíveis dos pontos <em>a₁, a₂, a₃, O_med.</em> sobre a reta — havendo 4! = 24 permutações possíveis dos quatro pontos, distribuídas conforme a posição de <em>O_med.</em> (última, primeira, terceira ou segunda posição na ordenação):</p>
+<ul>
+<li><strong>(i)</strong> Quando <em>O_med.</em> ocupa a última posição, apenas uma das seis ordenações possíveis (Fig. 15) é compatível com a condição de que <em>a₁</em> derrote <em>a₂</em> e <em>a₂</em> derrote <em>a₃</em>; nesse caso, a prova de que <em>a₁</em> derrota <em>a₃</em> é imediata.</li>
+<li><strong>(ii)</strong> Por simetria, quando <em>O_med.</em> ocupa a primeira posição, <em>a₁</em> também derrota <em>a₃</em>.</li>
+<li><strong>(iii)</strong> Quando <em>O_med.</em> ocupa a terceira posição, três das seis ordenações são compatíveis com as premissas; Black demonstra a prova detalhadamente para a ordenação <em>a₂ a₁ O_med. a₃</em> (Fig. 16): os membros que votam por <em>a₂</em> contra <em>a₃</em> têm ótimos abaixo de <em>a₂</em>, ou nos intervalos <em>a₂a₁</em> ou <em>a₁a₃</em>; mas todos esses grupos, ao preferirem <em>a₂</em> a <em>a₃</em>, preferem <em>a fortiori</em> também <em>a₁</em> a <em>a₃</em>. Logo, contra <em>a₃</em>, <em>a₁</em> obtém pelo menos tantos votos quanto <em>a₂</em>, e assim <em>a₁</em> derrota <em>a₃</em>. Prova análoga vale para a ordenação simétrica <em>a₃ a₂ O_med. a₁</em>.</li>
+<li><strong>(iv)</strong> Por simetria, o teorema vale quando <em>O_med.</em> ocupa a segunda posição.</li>
+<li><strong>(v)</strong> Os casos restantes (em que <em>a₁</em>, <em>a₂</em> ou <em>a₃</em> coincide com <em>O_med.</em>) são tratados à parte: se <em>a₂</em> coincide com <em>O_med.</em>, <em>a₁</em> não pode derrotar <em>a₂</em> (violando a premissa); se <em>a₃</em> coincide com <em>O_med.</em>, <em>a₂</em> não pode derrotar <em>a₃</em>; se <em>a₁</em> coincide com <em>O_med.</em>, o teorema vale trivialmente.</li>
+</ul>
+<p>Cobertos todos os casos (i)–(v), o teorema é considerado demonstrado em geral.</p>
+<p>Black observa ainda uma <strong>extensão</strong> dessa propriedade: se <em>a₁</em> pode derrotar <em>a₂</em>, <em>a₂</em> pode derrotar <em>a₃</em>, …, e <em>a_{r-1}</em> pode derrotar <em>a_r</em>, então <em>a₁</em> pode derrotar <em>a_r</em>, por aplicações sucessivas da propriedade transitiva.</p>
+<hr>
+</section>
+<section id="os-procedimentos-de-comitê-α-β-e-γ-pp.-2024" class="level2" data-number="3.7">
+<h2 data-number="3.7" class="anchored" data-anchor-id="os-procedimentos-de-comitê-α-β-e-γ-pp.-2024"><span class="header-section-number">3.7</span> Os procedimentos de comitê (α), (β) e (γ) (pp.&nbsp;20–24)</h2>
+<p>Black examina, em seguida, três procedimentos distintos de votação e demonstra que, sob curvas unimodais que incluam também o <em>status quo</em> (<em>a₀</em>), todos convergem para o mesmo resultado: <em>O_med.</em></p>
+<section id="procedimento-α-o-procedimento-habitual" class="level3" data-number="3.7.1">
+<h3 data-number="3.7.1" class="anchored" data-anchor-id="procedimento-α-o-procedimento-habitual"><span class="header-section-number">3.7.1</span> Procedimento (α) — o procedimento habitual</h3>
+<p>É o procedimento quase universalmente empregado na prática: - <strong>Teste (i):</strong> toda moção proposta entra no processo de votação; sempre que uma moção é derrotada por maioria simples, é eliminada. - <strong>Teste (ii):</strong> a moção que sobrevive ao teste (i) é submetida a uma votação final de aceitação ou rejeição, precisando de maioria simples para ser adotada.</p>
+<p>Black mostra que, sob curvas unimodais, a moção que sobrevive ao teste (i) é sempre <em>O_med.</em>, e que ela se torna a decisão do comitê desde que consiga vencer <em>a₀</em> no teste (ii).</p>
+<p><strong>Exemplo 1 (Fig. 17):</strong> com cinco membros cujas curvas — desenhadas de modo a interceptar o eixo horizontal nos valores em relação aos quais cada membro é indiferente a <em>a₀</em> — são unimodais, a moção correspondente a <em>O₃</em> obtém maioria de 3:5 contra qualquer outra moção proposta e maioria de 3:5 contra <em>a₀</em>; logo, <em>O₃</em> é a decisão do comitê pelo procedimento (α).</p>
+</section>
+<section id="procedimento-β-teste-contra-o-status-quo-primeiro" class="level3" data-number="3.7.2">
+<h3 data-number="3.7.2" class="anchored" data-anchor-id="procedimento-β-teste-contra-o-status-quo-primeiro"><span class="header-section-number">3.7.2</span> Procedimento (β) — teste contra o status quo primeiro</h3>
+<p>Um procedimento alternativo, definido por Black: - <strong>Teste (i):</strong> seleciona-se as moções capazes de obter maioria simples contra <em>a₀</em> (manutenção do status quo). - <strong>Teste (ii):</strong> entre as moções que passam no primeiro teste, seleciona-se aquela capaz de obter maioria simples contra todas as demais; se nenhuma moção satisfizer esse teste, adota-se <em>a₀</em>.</p>
+<p>Black demonstra duas proposições sobre esse procedimento:</p>
+<p><strong>Proposição 1:</strong> se o primeiro teste do procedimento (β) resulta em um ou mais conjuntos de valores, todos situados do mesmo lado de <em>O_med.</em>, então o valor mais próximo de <em>O_med.</em> será a decisão do comitê (ilustrado com a Fig. 18, em que os intervalos <em>ab</em> e <em>cd</em> passam no primeiro teste, e o ponto significativo mais próximo de <em>d</em>, do lado de baixo, torna-se a decisão).</p>
+<p>Nesse exemplo, Black observa que, caso o comitê seguisse o procedimento (α) em vez do (β), <em>O_med.</em> seria selecionado pelo teste (i), mas rejeitado ao ser confrontado com <em>a₀</em> no teste (ii) — de modo que o procedimento (β) pode produzir uma decisão diferente de <em>a₀</em>, onde o procedimento (α) resultaria em <em>a₀</em>.</p>
+<p><strong>Proposição 2:</strong> se o teste (i) do procedimento (β) produz conjuntos de valores tanto abaixo quanto acima de <em>O_med.</em> capazes de derrotar <em>a₀</em>, seleciona-se, de cada lado, o valor mais próximo de <em>O_med.</em>; qualquer que desses dois valores obtenha maioria sobre o outro se tornará a decisão do comitê (demonstração indicada com base na Fig. 19 e na propriedade transitiva).</p>
+</section>
+<section id="procedimento-γ-de-grande-interesse-teórico" class="level3" data-number="3.7.3">
+<h3 data-number="3.7.3" class="anchored" data-anchor-id="procedimento-γ-de-grande-interesse-teórico"><span class="header-section-number">3.7.3</span> Procedimento (γ) — de grande interesse teórico</h3>
+<ul>
+<li><strong>Teste (i):</strong> todas as moções são apresentadas antes da votação, e cada uma é confrontada com todas as outras; seleciona-se, se houver, a moção capaz de obter maioria simples sobre todas as demais.</li>
+<li><strong>Teste (ii):</strong> a moção selecionada no primeiro teste é confrontada com <em>a₀</em> para aceitação ou rejeição.</li>
+</ul>
+<p>A menos que uma moção passe em ambos os testes, <em>a₀</em> é a decisão do comitê. Black nota uma diferença procedimental importante: os procedimentos (α) e (β) <strong>não pressupõem</strong> que todas as moções sejam apresentadas antes do início da votação, ao passo que o procedimento (γ) <strong>exige</strong> essa apresentação prévia.</p>
+<p><strong>Exemplo 3 (Fig. 17):</strong> <em>O₃</em>, correspondente ao ótimo mediano, derrota todas as demais moções e também <em>a₀</em>; logo, <em>O₃</em> é a decisão sob o procedimento (γ).</p>
+<p><strong>Exemplo 4 (Fig. 18):</strong> <em>O₄</em> passa no teste (i) mas é derrotado por <em>a₀</em> no teste (ii); <em>a₀</em> é a decisão do comitê.</p>
+</section>
+<section id="teorema-de-convergência-dos-três-procedimentos" class="level3" data-number="3.7.4">
+<h3 data-number="3.7.4" class="anchored" data-anchor-id="teorema-de-convergência-dos-três-procedimentos"><span class="header-section-number">3.7.4</span> Teorema de convergência dos três procedimentos</h3>
+<p>Black conclui a seção com o teorema que unifica os resultados anteriores:</p>
+<blockquote class="blockquote">
+<p><strong>TEOREMA.</strong> Se, em relação a todas as moções envolvidas <em>a₁, …, a_m</em> e <em>a₀</em>, as curvas dos membros são unimodais, então, quer o comitê siga o procedimento (α), (β) ou (γ), sua decisão será <em>O_med.</em></p>
+</blockquote>
+<p>Isso decorre diretamente do fato de que <em>O_med.</em> pode obter maioria simples contra qualquer moção contra a qual seja colocado — podendo ser, inclusive, o próprio <em>a₀</em>, caso em que o estado de coisas existente permanecerá inalterado.</p>
+<hr>
+</section>
+</section>
+<section id="observação-final-uma-condição-mais-restritiva-pp.-2324" class="level2" data-number="3.8">
+<h2 data-number="3.8" class="anchored" data-anchor-id="observação-final-uma-condição-mais-restritiva-pp.-2324"><span class="header-section-number">3.8</span> Observação final: uma condição mais restritiva (pp.&nbsp;23–24)</h2>
+<p>Black encerra o capítulo com uma ressalva metodológica importante: a suposição de que é possível encontrar uma ordenação para as moções <em>a₁, …, a_m</em> <strong>e</strong> <em>a₀</em> no eixo horizontal, tal que as curvas dos membros se tornem unimodais, é <strong>mais restritiva</strong> do que a suposição de que existem curvas unimodais apenas para as moções <em>a₁, …, a_m</em>. Isso porque <em>a₀</em> é uma moção adicional envolvida no problema: embora curvas unimodais possam existir para <em>a₁, …, a_m</em>, elas podem não existir quando se inclui também <em>a₀</em> no conjunto.</p>
+<p>Essa observação prepara a transição para o Capítulo V, que tratará de outras formas de curvas de preferência (unimodais com platô no topo, e outras classes de curvas).</p>
+<hr>
+</section>
+<section id="conclusões-centrais-do-capítulo" class="level2" data-number="3.9">
+<h2 data-number="3.9" class="anchored" data-anchor-id="conclusões-centrais-do-capítulo"><span class="header-section-number">3.9</span> Conclusões centrais do capítulo</h2>
+<ol type="1">
+<li><strong>Teorema geral e prévio</strong>: no máximo uma moção pode obter maioria simples sobre todas as demais, independentemente da forma das curvas de preferência.</li>
+<li><strong>Teorema do ótimo mediano</strong>: sob curvas de preferência unimodais, a moção correspondente ao ótimo do membro mediano (<em>O_med.</em>) é sempre capaz de vencer qualquer outra moção proposta, e é a <strong>única</strong> moção capaz de fazê-lo — resultado que vale tanto para número ímpar quanto par de membros (neste último caso, mediado pelo voto de qualidade do presidente).</li>
+<li><strong>Analogia com a Economia</strong>: o teorema do ótimo mediano evoca a determinação do preço de mercado pela interseção entre oferta e demanda, mas — ao contrário do mercado, onde a analogia revela uma harmonia substantiva entre os agentes — no domínio político não há harmonia correspondente, apenas uma analogia estrutural formal.</li>
+<li><strong>Transitividade sob unimodalidade</strong>: quando as curvas são unimodais, as relações de vitória por maioria entre moções são transitivas, o que evita ciclos intransitivos de maioria (problema que será retomado nos capítulos posteriores, notadamente no Capítulo VII, “Cyclical Majorities”).</li>
+<li><strong>Robustez procedimental</strong>: os três procedimentos examinados — (α) o procedimento usual de eliminação sucessiva, (β) o procedimento que testa primeiro contra o status quo, e (γ) o procedimento que testa todas as moções entre si antes de confrontar a vencedora com o status quo — produzem exatamente o mesmo resultado (<em>O_med.</em>) sempre que as curvas de preferência forem unimodais em relação a <strong>todas</strong> as moções envolvidas, incluindo o próprio status quo (<em>a₀</em>).</li>
+<li><strong>Ressalva sobre o escopo da unimodalidade</strong>: a existência de curvas unimodais para as moções propriamente ditas não garante que a unimodalidade se mantenha quando o status quo é incluído no conjunto de alternativas — condição que se revela mais exigente e que constitui o ponto de partida para a discussão do capítulo seguinte.</li>
+</ol>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../notes/02_aula1.html" class="pagination-link" aria-label="Fichamento">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Fichamento</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

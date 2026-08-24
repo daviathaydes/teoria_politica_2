@@ -1,0 +1,158 @@
+# Fichamento
+
+**Referência:** BLACK, Duncan. *The Theory of Committees and Elections*. Dordrecht: Kluwer Academic Publishers, 1986 [1958]. Cap. IV: "A Committee using a Simple Majority: Single-peaked Preference Curves", pp. 14–24.
+
+---
+
+## Síntese abrangente
+
+O capítulo IV constitui o núcleo teórico central da obra de Duncan Black: a demonstração formal de que, quando as curvas de preferência de todos os membros de um comitê são **unimodais** (*single-peaked*) em relação a um mesmo eixo ordenado de alternativas (moções), existe sempre — e apenas — uma alternativa capaz de derrotar todas as demais por maioria simples: a alternativa correspondente ao **ótimo mediano** (*0med.*). Este é o célebre **teorema do eleitor mediano**, apresentado aqui em sua formulação original.
+
+Black inicia com um teorema geral e independente de qualquer restrição de forma das curvas — no máximo uma moção pode obter maioria sobre todas as outras — e, em seguida, demonstra, primeiro por meio de um exemplo aritmético-geométrico e depois por prova geral (distinguindo os casos de número ímpar e par de membros), que essa moção única é exatamente a que corresponde ao ótimo do membro mediano. O capítulo avança então para estabelecer a **propriedade transitiva** das decisões de comitê sob curvas unimodais (se *a₁* derrota *a₂* e *a₂* derrota *a₃*, então *a₁* derrota *a₃*), afastando, sob essa condição, o risco de ciclos intransitivos de maioria. Por fim, Black examina três procedimentos de votação distintos — (α), (β) e (γ) — usados na prática ou de interesse teórico, mostrando que, quando as curvas são unimodais em relação a todas as moções (incluindo o *status quo*, *a₀*), os três procedimentos convergem para o mesmo resultado: a moção do ótimo mediano.
+
+O capítulo estabelece, portanto, tanto o resultado matemático fundamental da "teoria do eleitor mediano" quanto sua robustez procedimental — isto é, sua independência em relação à ordem específica de votação empregada pelo comitê, desde que a condição de unimodalidade seja satisfeita.
+
+---
+
+## Um teorema geral, independente da forma das curvas (p. 14)
+
+Antes de impor qualquer restrição sobre a forma das curvas de preferência, Black estabelece um resultado preliminar válido para **qualquer** formato de curva:
+
+> **TEOREMA.** No máximo, apenas uma moção pode obter maioria sobre todas as demais.
+
+**Prova:** se duas moções, *a_h* e *a_k*, pudessem cada uma obter maioria simples sobre todas as outras, então *a_h* obteria maioria sobre *a_k* e *a_k* obteria maioria sobre *a_h* — o que é absurdo. Logo, no máximo uma moção pode vencer todas as demais.
+
+Esse teorema funciona como âncora lógica para todo o restante do capítulo: uma vez identificada uma moção vencedora sob curvas unimodais, sabe-se de antemão que ela é necessariamente **a única** capaz de tal façanha.
+
+---
+
+## Ilustração do método de raciocínio: o exemplo aritmético (pp. 14–16)
+
+Black introduz um exemplo com cinco membros de um comitê, cujas curvas de preferência (parcialmente desenhadas na Fig. 12) se estendem sobre um eixo horizontal comum, ordenado de modo que essas curvas resultem unimodais. Os ótimos dos membros são nomeados *O₁, O₂, O₃, O₄, O₅*, na ordem em que ocorrem da esquerda para a direita.
+
+O raciocínio demonstrativo prossegue por comparações sucessivas:
+- Se *a_h* é confrontado com *a_k* (onde *a_h < a_k ≤ O₁*), a curva de cada membro é ascendente de *a_h* a *a_k*; logo, *a_k* obtém maioria de 5:5.
+- Se *a_h < a_k ≤ O₂*, ao menos os quatro membros com ótimos em ou acima de *O₂* têm curvas ascendentes nesse intervalo; *a_k* obtém ao menos 4:5.
+- Se *a_h < a_k ≤ O₃*, *a_k* obtém ao menos 3:5. Padrão análogo se repete para valores acima de *O₃*: o valor mais próximo de *O₃* vence com maioria de ao menos 3:5.
+
+Quando um valor abaixo do ótimo mediano *O₃* é confrontado com um valor acima de *O₃*, seria necessário, em princípio, traçar a curva completa de cada membro para apurar o resultado. Mas Black observa que essa questão é irrelevante para o objetivo do capítulo, que é identificar **o valor capaz de vencer todos os demais**: como as curvas de ao menos três membros são descendentes a partir de *O₃* tanto à esquerda quanto à direita, **O₃ pode derrotar qualquer outro valor no intervalo inteiro por, no mínimo, maioria simples** — e, pelo teorema da seção anterior, esse é o único valor capaz de fazê-lo.
+
+---
+
+## A prova geral: casos de número ímpar e par de membros (pp. 16–18)
+
+Black formaliza o resultado do exemplo em um teorema geral, distinguindo três situações, e assumindo que, em caso de empate, o presidente do comitê (*chairman*) possui voto de qualidade (*casting vote*):
+
+> **TEOREMA.** Quando há *n* membros num comitê, todos com curvas unimodais, e *n* é ímpar, o valor *O_½(n+1)* pode obter ao menos maioria simples contra qualquer outro, e é o único valor capaz disso.
+> Quando *n* é par, se o ótimo do presidente está em *O_½n* ou abaixo, o valor *O_½n* obtém maioria simples contra qualquer outro, sendo o único capaz disso; ou, se o ótimo do presidente está em *O_½n+1* ou acima, o valor *O_½n+1* obtém maioria simples contra qualquer outro.
+
+### Caso de número ímpar de membros (i)
+Sendo *n* ímpar, o ótimo mediano é o *½(n+1)*-ésimo. Ao confrontar *O_½(n+1)* com qualquer valor inferior *a_ll*, ao menos *½(n+1)* membros (aqueles com ótimos em ou à direita de *O_½(n+1)*) têm curvas ascendentes nesse trecho, garantindo a *O_½(n+1)* uma maioria de ao menos *½(n+1):n* — suficiente para maioria simples. O mesmo raciocínio, por simetria, vale para qualquer valor superior. Logo, *O_½(n+1)* vence qualquer outro valor proposto e, pelo teorema inicial, é o único capaz disso.
+
+### Caso de número par de membros, presidente com ótimo em O_½n ou abaixo (ii)
+Sendo *n* par, há dois ótimos centrais, *O_½n* e *O_½n+1*. Se o presidente tem ótimo em *O_½n* ou abaixo, *O_½n* consegue derrotar qualquer valor inferior (pois *½n+1* membros têm ótimos em ou acima de *O_½n*, gerando curvas ascendentes suficientes). Contra um valor superior, *O_½n* ao menos empata (obtendo *½n* votos de membros com ótimos em ou abaixo dele), e o voto de qualidade do presidente — cuja curva é necessariamente descendente de *O_½n* para valores mais altos, dado que seu ótimo está em ou abaixo de *O_½n* — desempata a favor de *O_½n*. Assim, *O_½n* obtém ao menos maioria simples contra qualquer valor, sendo o único capaz disso.
+
+### Caso de número par de membros, presidente com ótimo em O_½n+1 ou acima (iii)
+Por raciocínio simétrico ao anterior, se o ótimo do presidente está em *O_½n+1* ou acima, é *O_½n+1* que obtém ao menos maioria simples contra qualquer outro valor.
+
+### Definição e convenção
+Black introduz duas definições centrais:
+
+- **DEFINIÇÃO (moção majoritária):** a moção capaz de obter maioria simples sobre todas as demais moções em questão é a *moção majoritária*; analogamente, em uma eleição, o candidato capaz disso é o *candidato majoritário*.
+- **CONVENÇÃO (ótimo mediano, O_med.):** quando *n* é ímpar, denota-se *O_½(n+1)* por *O_med.*; quando *n* é par e o ótimo do presidente está em *O_½n* ou abaixo, denota-se *O_½n* por *O_med.*; quando está em *O_½n+1* ou acima, denota-se *O_½n+1* por *O_med.*
+
+Esses três casos são então sintetizados no teorema central do capítulo:
+
+> **TEOREMA.** Se as curvas dos membros são unimodais, *O_med.* será capaz de obter maioria simples sobre qualquer uma das outras moções *a₁, ..., a_m* propostas.
+
+---
+
+## Analogia e contraste com a Economia (pp. 18–19)
+
+Black chama atenção para uma **analogia marcante** entre esse teorema e o princípio central da Economia sobre a fixação de preços por oferta e demanda: a moção vencedora se torna determinada assim que a posição do ótimo mediano se torna determinada, independentemente de como as curvas de preferência ou os ótimos dos demais membros se movam — desde que a posição de *O_med.* permaneça fixa. Isso é comparado à fixação do preço de mercado, que permanece inalterado enquanto o ponto de interseção entre oferta e demanda for fixo, independentemente da forma das curvas acima e abaixo desse ponto — remetendo também à formulação de Böhm-Bawerk sobre os "pares marginais" de compradores e vendedores.
+
+Contudo, Black destaca que a analogia é **apenas estrutural**, não substantiva: no mercado, o processo de ajuste produz uma **harmonia** na qual todos os consumidores compartilham a mesma valoração marginal entre mercadorias (por exemplo, se um consumidor valoriza 1 lb de chá em 3 lb de açúcar, todo outro consumidor de tais mercadorias fará o mesmo). Já no material das decisões de comitê — ou dos fenômenos políticos em geral — **não existe harmonia análoga**: a persistência de desarmonia e discórdia é tão marcante quanto, no caso econômico, é certa a harmonia.
+
+---
+
+## A propriedade transitiva sob curvas unimodais (pp. 18–20)
+
+Black demonstra que, sob curvas unimodais, as decisões do comitê respeitam a **transitividade**:
+
+> Se *a₁* pode derrotar *a₂* em votação, e *a₂* pode derrotar *a₃*, então *a₁* pode derrotar *a₃*.
+
+A prova é construída considerando todas as ordenações possíveis dos pontos *a₁, a₂, a₃, O_med.* sobre a reta — havendo 4! = 24 permutações possíveis dos quatro pontos, distribuídas conforme a posição de *O_med.* (última, primeira, terceira ou segunda posição na ordenação):
+
+- **(i)** Quando *O_med.* ocupa a última posição, apenas uma das seis ordenações possíveis (Fig. 15) é compatível com a condição de que *a₁* derrote *a₂* e *a₂* derrote *a₃*; nesse caso, a prova de que *a₁* derrota *a₃* é imediata.
+- **(ii)** Por simetria, quando *O_med.* ocupa a primeira posição, *a₁* também derrota *a₃*.
+- **(iii)** Quando *O_med.* ocupa a terceira posição, três das seis ordenações são compatíveis com as premissas; Black demonstra a prova detalhadamente para a ordenação *a₂ a₁ O_med. a₃* (Fig. 16): os membros que votam por *a₂* contra *a₃* têm ótimos abaixo de *a₂*, ou nos intervalos *a₂a₁* ou *a₁a₃*; mas todos esses grupos, ao preferirem *a₂* a *a₃*, preferem *a fortiori* também *a₁* a *a₃*. Logo, contra *a₃*, *a₁* obtém pelo menos tantos votos quanto *a₂*, e assim *a₁* derrota *a₃*. Prova análoga vale para a ordenação simétrica *a₃ a₂ O_med. a₁*.
+- **(iv)** Por simetria, o teorema vale quando *O_med.* ocupa a segunda posição.
+- **(v)** Os casos restantes (em que *a₁*, *a₂* ou *a₃* coincide com *O_med.*) são tratados à parte: se *a₂* coincide com *O_med.*, *a₁* não pode derrotar *a₂* (violando a premissa); se *a₃* coincide com *O_med.*, *a₂* não pode derrotar *a₃*; se *a₁* coincide com *O_med.*, o teorema vale trivialmente.
+
+Cobertos todos os casos (i)–(v), o teorema é considerado demonstrado em geral.
+
+Black observa ainda uma **extensão** dessa propriedade: se *a₁* pode derrotar *a₂*, *a₂* pode derrotar *a₃*, ..., e *a_{r-1}* pode derrotar *a_r*, então *a₁* pode derrotar *a_r*, por aplicações sucessivas da propriedade transitiva.
+
+---
+
+## Os procedimentos de comitê (α), (β) e (γ) (pp. 20–24)
+
+Black examina, em seguida, três procedimentos distintos de votação e demonstra que, sob curvas unimodais que incluam também o *status quo* (*a₀*), todos convergem para o mesmo resultado: *O_med.*
+
+### Procedimento (α) — o procedimento habitual
+É o procedimento quase universalmente empregado na prática:
+- **Teste (i):** toda moção proposta entra no processo de votação; sempre que uma moção é derrotada por maioria simples, é eliminada.
+- **Teste (ii):** a moção que sobrevive ao teste (i) é submetida a uma votação final de aceitação ou rejeição, precisando de maioria simples para ser adotada.
+
+Black mostra que, sob curvas unimodais, a moção que sobrevive ao teste (i) é sempre *O_med.*, e que ela se torna a decisão do comitê desde que consiga vencer *a₀* no teste (ii).
+
+**Exemplo 1 (Fig. 17):** com cinco membros cujas curvas — desenhadas de modo a interceptar o eixo horizontal nos valores em relação aos quais cada membro é indiferente a *a₀* — são unimodais, a moção correspondente a *O₃* obtém maioria de 3:5 contra qualquer outra moção proposta e maioria de 3:5 contra *a₀*; logo, *O₃* é a decisão do comitê pelo procedimento (α).
+
+### Procedimento (β) — teste contra o status quo primeiro
+Um procedimento alternativo, definido por Black:
+- **Teste (i):** seleciona-se as moções capazes de obter maioria simples contra *a₀* (manutenção do status quo).
+- **Teste (ii):** entre as moções que passam no primeiro teste, seleciona-se aquela capaz de obter maioria simples contra todas as demais; se nenhuma moção satisfizer esse teste, adota-se *a₀*.
+
+Black demonstra duas proposições sobre esse procedimento:
+
+**Proposição 1:** se o primeiro teste do procedimento (β) resulta em um ou mais conjuntos de valores, todos situados do mesmo lado de *O_med.*, então o valor mais próximo de *O_med.* será a decisão do comitê (ilustrado com a Fig. 18, em que os intervalos *ab* e *cd* passam no primeiro teste, e o ponto significativo mais próximo de *d*, do lado de baixo, torna-se a decisão).
+
+Nesse exemplo, Black observa que, caso o comitê seguisse o procedimento (α) em vez do (β), *O_med.* seria selecionado pelo teste (i), mas rejeitado ao ser confrontado com *a₀* no teste (ii) — de modo que o procedimento (β) pode produzir uma decisão diferente de *a₀*, onde o procedimento (α) resultaria em *a₀*.
+
+**Proposição 2:** se o teste (i) do procedimento (β) produz conjuntos de valores tanto abaixo quanto acima de *O_med.* capazes de derrotar *a₀*, seleciona-se, de cada lado, o valor mais próximo de *O_med.*; qualquer que desses dois valores obtenha maioria sobre o outro se tornará a decisão do comitê (demonstração indicada com base na Fig. 19 e na propriedade transitiva).
+
+### Procedimento (γ) — de grande interesse teórico
+- **Teste (i):** todas as moções são apresentadas antes da votação, e cada uma é confrontada com todas as outras; seleciona-se, se houver, a moção capaz de obter maioria simples sobre todas as demais.
+- **Teste (ii):** a moção selecionada no primeiro teste é confrontada com *a₀* para aceitação ou rejeição.
+
+A menos que uma moção passe em ambos os testes, *a₀* é a decisão do comitê. Black nota uma diferença procedimental importante: os procedimentos (α) e (β) **não pressupõem** que todas as moções sejam apresentadas antes do início da votação, ao passo que o procedimento (γ) **exige** essa apresentação prévia.
+
+**Exemplo 3 (Fig. 17):** *O₃*, correspondente ao ótimo mediano, derrota todas as demais moções e também *a₀*; logo, *O₃* é a decisão sob o procedimento (γ).
+
+**Exemplo 4 (Fig. 18):** *O₄* passa no teste (i) mas é derrotado por *a₀* no teste (ii); *a₀* é a decisão do comitê.
+
+### Teorema de convergência dos três procedimentos
+Black conclui a seção com o teorema que unifica os resultados anteriores:
+
+> **TEOREMA.** Se, em relação a todas as moções envolvidas *a₁, ..., a_m* e *a₀*, as curvas dos membros são unimodais, então, quer o comitê siga o procedimento (α), (β) ou (γ), sua decisão será *O_med.*
+
+Isso decorre diretamente do fato de que *O_med.* pode obter maioria simples contra qualquer moção contra a qual seja colocado — podendo ser, inclusive, o próprio *a₀*, caso em que o estado de coisas existente permanecerá inalterado.
+
+---
+
+## Observação final: uma condição mais restritiva (pp. 23–24)
+
+Black encerra o capítulo com uma ressalva metodológica importante: a suposição de que é possível encontrar uma ordenação para as moções *a₁, ..., a_m* **e** *a₀* no eixo horizontal, tal que as curvas dos membros se tornem unimodais, é **mais restritiva** do que a suposição de que existem curvas unimodais apenas para as moções *a₁, ..., a_m*. Isso porque *a₀* é uma moção adicional envolvida no problema: embora curvas unimodais possam existir para *a₁, ..., a_m*, elas podem não existir quando se inclui também *a₀* no conjunto.
+
+Essa observação prepara a transição para o Capítulo V, que tratará de outras formas de curvas de preferência (unimodais com platô no topo, e outras classes de curvas).
+
+---
+
+## Conclusões centrais do capítulo
+
+1. **Teorema geral e prévio**: no máximo uma moção pode obter maioria simples sobre todas as demais, independentemente da forma das curvas de preferência.
+2. **Teorema do ótimo mediano**: sob curvas de preferência unimodais, a moção correspondente ao ótimo do membro mediano (*O_med.*) é sempre capaz de vencer qualquer outra moção proposta, e é a **única** moção capaz de fazê-lo — resultado que vale tanto para número ímpar quanto par de membros (neste último caso, mediado pelo voto de qualidade do presidente).
+3. **Analogia com a Economia**: o teorema do ótimo mediano evoca a determinação do preço de mercado pela interseção entre oferta e demanda, mas — ao contrário do mercado, onde a analogia revela uma harmonia substantiva entre os agentes — no domínio político não há harmonia correspondente, apenas uma analogia estrutural formal.
+4. **Transitividade sob unimodalidade**: quando as curvas são unimodais, as relações de vitória por maioria entre moções são transitivas, o que evita ciclos intransitivos de maioria (problema que será retomado nos capítulos posteriores, notadamente no Capítulo VII, "Cyclical Majorities").
+5. **Robustez procedimental**: os três procedimentos examinados — (α) o procedimento usual de eliminação sucessiva, (β) o procedimento que testa primeiro contra o status quo, e (γ) o procedimento que testa todas as moções entre si antes de confrontar a vencedora com o status quo — produzem exatamente o mesmo resultado (*O_med.*) sempre que as curvas de preferência forem unimodais em relação a **todas** as moções envolvidas, incluindo o próprio status quo (*a₀*).
+6. **Ressalva sobre o escopo da unimodalidade**: a existência de curvas unimodais para as moções propriamente ditas não garante que a unimodalidade se mantenha quando o status quo é incluído no conjunto de alternativas — condição que se revela mais exigente e que constitui o ponto de partida para a discussão do capítulo seguinte.
