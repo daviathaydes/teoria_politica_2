@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.36">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>4&nbsp; Fichamento – Teoria Política II</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../notes/03_aula2.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-845c23b38eaddc0f92fda52bfe77a8c8.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-f418161beb48e0141c760e455f12af2c.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-845c23b38eaddc0f92fda52bfe77a8c8.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-1fe2a718925c18404296c5324cb54f1f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-8574f2a0d4fb1e893535c4604a42507b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-1fe2a718925c18404296c5324cb54f1f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>
+body {
+  text-align: justify;
+}
+</style>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/03_aula2.html">Aula 2</a></li><li class="breadcrumb-item"><a href="../notes/04_aula2.html"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Fichamento</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Teoria Política II</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Prefácio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 1</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/01_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/02_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 2</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/03_aula2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/04_aula2.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#síntese-abrangente" id="toc-síntese-abrangente" class="nav-link active" data-scroll-target="#síntese-abrangente"><span class="header-section-number">4.1</span> Síntese abrangente</a></li>
+  <li><a href="#the-adequacy-of-voting" id="toc-the-adequacy-of-voting" class="nav-link" data-scroll-target="#the-adequacy-of-voting"><span class="header-section-number">4.2</span> The Adequacy of Voting</a></li>
+  <li><a href="#the-rejection-of-populism" id="toc-the-rejection-of-populism" class="nav-link" data-scroll-target="#the-rejection-of-populism"><span class="header-section-number">4.3</span> The Rejection of Populism</a>
+  <ul class="collapse">
+  <li><a href="#o-argumento-histórico" id="toc-o-argumento-histórico" class="nav-link" data-scroll-target="#o-argumento-histórico"><span class="header-section-number">4.3.1</span> O argumento histórico</a></li>
+  <li><a href="#o-populismo-como-vazio-não-como-erro-moral" id="toc-o-populismo-como-vazio-não-como-erro-moral" class="nav-link" data-scroll-target="#o-populismo-como-vazio-não-como-erro-moral"><span class="header-section-number">4.3.2</span> O populismo como vazio, não como erro moral</a></li>
+  </ul></li>
+  <li><a href="#the-survival-of-liberalism-and-democracy" id="toc-the-survival-of-liberalism-and-democracy" class="nav-link" data-scroll-target="#the-survival-of-liberalism-and-democracy"><span class="header-section-number">4.4</span> The Survival of Liberalism and Democracy</a>
+  <ul class="collapse">
+  <li><a href="#quatro-casos-analíticos" id="toc-quatro-casos-analíticos" class="nav-link" data-scroll-target="#quatro-casos-analíticos"><span class="header-section-number">4.4.1</span> Quatro casos analíticos</a></li>
+  <li><a href="#a-natureza-mínima-mas-real-da-democracia-liberal" id="toc-a-natureza-mínima-mas-real-da-democracia-liberal" class="nav-link" data-scroll-target="#a-natureza-mínima-mas-real-da-democracia-liberal"><span class="header-section-number">4.4.2</span> A natureza mínima, mas real, da democracia liberal</a></li>
+  </ul></li>
+  <li><a href="#are-liberal-and-populist-interpretations-compatible" id="toc-are-liberal-and-populist-interpretations-compatible" class="nav-link" data-scroll-target="#are-liberal-and-populist-interpretations-compatible"><span class="header-section-number">4.5</span> Are Liberal and Populist Interpretations Compatible?</a>
+  <ul class="collapse">
+  <li><a href="#instituições-populistas" id="toc-instituições-populistas" class="nav-link" data-scroll-target="#instituições-populistas"><span class="header-section-number">4.5.1</span> Instituições populistas</a></li>
+  <li><a href="#o-veredito-de-riker" id="toc-o-veredito-de-riker" class="nav-link" data-scroll-target="#o-veredito-de-riker"><span class="header-section-number">4.5.2</span> O veredito de Riker</a></li>
+  </ul></li>
+  <li><a href="#the-preservation-of-liberal-democracy" id="toc-the-preservation-of-liberal-democracy" class="nav-link" data-scroll-target="#the-preservation-of-liberal-democracy"><span class="header-section-number">4.6</span> The Preservation of Liberal Democracy</a>
+  <ul class="collapse">
+  <li><a href="#a-posição-de-madison" id="toc-a-posição-de-madison" class="nav-link" data-scroll-target="#a-posição-de-madison"><span class="header-section-number">4.6.1</span> A posição de Madison</a></li>
+  <li><a href="#as-cinco-restrições-constitucionais-americanas" id="toc-as-cinco-restrições-constitucionais-americanas" class="nav-link" data-scroll-target="#as-cinco-restrições-constitucionais-americanas"><span class="header-section-number">4.6.2</span> As cinco restrições constitucionais americanas</a></li>
+  <li><a href="#a-ameaça-populista-persistente" id="toc-a-ameaça-populista-persistente" class="nav-link" data-scroll-target="#a-ameaça-populista-persistente"><span class="header-section-number">4.6.3</span> A ameaça populista persistente</a></li>
+  <li><a href="#como-minimizar-o-risco" id="toc-como-minimizar-o-risco" class="nav-link" data-scroll-target="#como-minimizar-o-risco"><span class="header-section-number">4.6.4</span> Como minimizar o risco</a></li>
+  <li><a href="#o-estilo-político-americano-resultante" id="toc-o-estilo-político-americano-resultante" class="nav-link" data-scroll-target="#o-estilo-político-americano-resultante"><span class="header-section-number">4.6.5</span> O estilo político americano resultante</a></li>
+  </ul></li>
+  <li><a href="#conclusões-centrais-do-capítulo" id="toc-conclusões-centrais-do-capítulo" class="nav-link" data-scroll-target="#conclusões-centrais-do-capítulo"><span class="header-section-number">4.7</span> Conclusões centrais do capítulo</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/03_aula2.html">Aula 2</a></li><li class="breadcrumb-item"><a href="../notes/04_aula2.html"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Fichamento</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Fichamento</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><strong>Referência:</strong> RIKER, William H. <em>Liberalism Against Populism: A Confrontation Between the Theory of Democracy and the Theory of Social Choice</em>. Prospect Heights: Waveland Press, 1988 [1982]. Cap. 10: “Liberalism, Populism, and the Theory of Social Choice”, pp.&nbsp;233–253.</p>
+<hr>
+<section id="síntese-abrangente" class="level2" data-number="4.1">
+<h2 data-number="4.1" class="anchored" data-anchor-id="síntese-abrangente"><span class="header-section-number">4.1</span> Síntese abrangente</h2>
+<p>O capítulo 10 constitui a síntese conclusiva de toda a argumentação do livro: Riker retoma a questão central colocada no Capítulo 1 — qual a relevância da teoria da escolha social para a teoria da democracia — e a resolve por meio de um confronto direto entre duas interpretações concorrentes do voto: a <strong>populista</strong> e a <strong>liberal</strong>. A interpretação populista sustenta que aquilo que “o povo”, como entidade corporativa, deseja deve ser política pública, e que o povo é livre quando seus desejos se tornam lei. A interpretação liberal, mais modesta, sustenta apenas que a votação deve permitir a rejeição periódica de governantes ofensivos, sem pretender que o resultado da votação expresse coerentemente uma vontade popular substantiva.</p>
+<p>Riker argumenta que a teoria da escolha social — reunindo os resultados de Arrow, Black, Gibbard, Satterthwaite, McKelvey, Schofield e Plott, entre outros, já discutidos nos capítulos anteriores do livro — demonstra de modo definitivo que <strong>o populismo não pode sobreviver</strong>: como os resultados da votação podem ser manipulados (por votação estratégica, controle de agenda ou introdução dinâmica de novas dimensões de conflito) e como nunca se pode saber com certeza se essa manipulação ocorreu, a noção de uma “vontade popular” revelada pelo voto perde qualquer significado interpretável. Já o <strong>liberalismo sobrevive</strong>, precisamente porque exige muito pouco do processo de votação: apenas que seja possível, ainda que de modo intermitente e às vezes aleatório, rejeitar governantes ofensivos. Riker conclui, porém, que essa sobrevivência do liberalismo depende crucialmente da manutenção de <strong>restrições constitucionais</strong> que preservem eleições livres e regulares — pois instituições genuinamente populistas exigem a eliminação dessas mesmas restrições, tornando <strong>liberalismo e populismo institucionalmente incompatíveis</strong> na prática. O capítulo termina com uma reflexão sobre os mecanismos constitucionais (legislatura multicameral, separação entre poderes, federalismo, judiciário independente, mandatos limitados) que historicamente preservaram a democracia liberal nos Estados Unidos, e com um alerta sobre a ameaça persistente que o espírito populista representa para essas restrições.</p>
+<hr>
+</section>
+<section id="the-adequacy-of-voting" class="level2" data-number="4.2">
+<h2 data-number="4.2" class="anchored" data-anchor-id="the-adequacy-of-voting"><span class="header-section-number">4.2</span> The Adequacy of Voting</h2>
+<p>Riker abre reconhecendo que a tradição democrática raramente questionou a confiabilidade do próprio mecanismo de votação na amalgamação de valores individuais em uma decisão social — o medo tradicional foi sempre da “tirania da maioria”, não da adequação do processo pelo qual as maiorias são formadas. Mesmo autores que reconheceram que toda maioria é, na verdade, uma coalizão de minorias (de A. V. Dicey a Anthony Downs) não investigaram sistematicamente como tais coalizões funcionam. Essa é, precisamente, a pergunta da teoria da escolha social, cuja interpretação central é que o processo de composição de escolhas individuais em uma escolha social não inspira confiança na qualidade das maiorias.</p>
+<p>Riker sintetiza essa avaliação em duas conclusões:</p>
+<p><strong>Conclusão 1.</strong> Quando há mais de duas alternativas em qualquer questão — como é quase sempre o caso em qualquer sistema político razoavelmente livre, aberto e justo — existe uma ampla variedade de métodos de votação (agrupados por Riker em três categorias: majoritários, posicionais e utilitários) que <strong>não conduzem, em geral, ao mesmo resultado social</strong> a partir do mesmo conjunto de valores individuais. Como não há razão de prudência ou moralidade para preferir a amalgamação produzida por um método à produzida por outro — todos têm reivindicações justificáveis, ainda que distintas, de equidade —, e como raramente se dispõe de informação suficiente sobre as ordens de preferência para saber o quanto os resultados diferem de método para método, <strong>não se pode afirmar que qualquer método específico amalgama fiel e precisamente os valores dos votantes</strong>. Além disso, qualquer resultado eleitoral particular reflete, em parte, uma escolha constitucional antecedente (a escolha do próprio método), o que torna ainda mais difícil sustentar que a decisão de hoje é uma amalgamação justa dos valores de hoje.</p>
+<p><strong>Conclusão 2.</strong> Mesmo supondo que uma sociedade tenha adotado e definido como justo um método específico de votação, os teoremas de Arrow, de Gibbard e Satterthwaite, e as noções de equilíbrio de Black e Newing, Plott, McKelvey e Schofield mostram que <strong>não há garantia de que o mesmo perfil de valores individuais sempre produza o mesmo resultado</strong> com aquele método — abrindo espaço para manipulação. Riker examina três formas de manipulação: - <strong>Votação estratégica</strong>: pelo teorema de Gibbard, todo método de votação é manipulável dessa forma; como nunca se sabe com certeza quais são as “preferências verdadeiras” dos votantes (só se conhecem as preferências reveladas), nunca se pode ter certeza de quando a votação é estratégica. - <strong>Controle de agenda</strong>: os teoremas sobre independência de trajetória (<em>path independence</em>) mostram que todos os métodos de votação não oligárquicos são suscetíveis a alterações de resultado pelo rearranjo da agenda; os teoremas de McKelvey e Schofield mostram que, exceto em raros e frágeis casos de equilíbrio, a votação majoritária simples pode, com manipulação apropriada da agenda, levar a <strong>qualquer</strong> resultado possível. - <strong>Introdução dinâmica de novas dimensões</strong>: mesmo um equilíbrio aparentemente estável pode ser desestabilizado pela introdução de novos temas e dimensões de conflito, tornando incerta a interpretação dos resultados. Riker ilustra esse ponto retomando o caso histórico do Capítulo 9: por quase 60 anos após 1800, o expansionismo agrário jeffersoniano-jacksoniano (com seus corolários implícitos de escravidão) pareceu um equilíbrio estável, até ser rompido e repudiado em 1856 e 1860 pela questão do <em>free soil</em> — sendo provável que, em 1860, não houvesse vencedor de Condorcet e que, se houvesse, fosse Douglas ou Bell, não Lincoln.</p>
+<p>Como resultado, a manipulação é ao mesmo tempo frequente e não identificável: resultados manipulados são desprovidos de sentido por serem manipulados, e resultados não manipulados são igualmente desprovidos de sentido interpretável porque <strong>não podem ser distinguidos dos manipulados</strong>.</p>
+<hr>
+</section>
+<section id="the-rejection-of-populism" class="level2" data-number="4.3">
+<h2 data-number="4.3" class="anchored" data-anchor-id="the-rejection-of-populism"><span class="header-section-number">4.3</span> The Rejection of Populism</h2>
+<p>Riker define a essência do populismo em duas proposições: (1) aquilo que o povo, como entidade corporativa, deseja deve ser política social; (2) o povo é livre quando seus desejos são lei. Como a teoria da escolha social é um instrumento de análise de proposições morais (e descritivas), e não uma teoria ética para escolher entre elas, ela não pode iluminar diretamente a questão normativa de qual deveria ser a política pública (proposição 1). Mas, se a própria noção de “vontade popular” é obscura, então aquilo que o povo deseja não pode ser política social simplesmente porque <strong>não sabemos e não podemos saber</strong> o que o povo deseja — e, se não conhecemos os desejos do povo, não podemos torná-lo livre ao implementá-los (proposição 2).</p>
+<section id="o-argumento-histórico" class="level3" data-number="4.3.1">
+<h3 data-number="4.3.1" class="anchored" data-anchor-id="o-argumento-histórico"><span class="header-section-number">4.3.1</span> O argumento histórico</h3>
+<p>Riker examina três grandes agrupamentos de ideias que dominaram sucessivamente as eleições presidenciais americanas: o expansionismo agrário de Jefferson e Jackson (1800–1856), o desenvolvimentismo comercial republicano (1860–1928) e o estatismo assistencialista democrata (1932 em diante). Em cada um desses períodos, o programa dominante só prevaleceu enquanto testado em <strong>uma única dimensão</strong>: sempre que uma segunda dimensão saliente se impôs (a escravidão embutida no expansionismo agrário; o comércio puro sem desenvolvimento; o militarismo estatista sobrepujando a redistribuição assistencialista), as maiorias se dissolveram. Não houve, em nenhum desses casos, um verdadeiro vencedor de Condorcet — provavelmente houve sempre <strong>ciclos encobertos e não revelados</strong> de valores populares. A inferência de Riker é clara: a vontade popular só se define enquanto as dimensões do conflito permanecem restritas; assim que as dimensões se multiplicam, a vontade popular se torna irresoluta.</p>
+<p>Riker também rejeita a defesa de que, mesmo com incerteza sobre resultados individuais, uma série de eleições ao longo do tempo estabeleceria um guia aproximado de política: é possível que uma alternativa <em>x</em> vença repetidamente <em>y</em> apenas porque uma terceira alternativa <em>z</em> foi eliminada previamente ou suprimida pela Constituição, pelo método de contagem ou por manipulação — tornando incerto o próprio status de <em>x</em> como vontade verdadeiramente revelada.</p>
+</section>
+<section id="o-populismo-como-vazio-não-como-erro-moral" class="level3" data-number="4.3.2">
+<h3 data-number="4.3.2" class="anchored" data-anchor-id="o-populismo-como-vazio-não-como-erro-moral"><span class="header-section-number">4.3.2</span> O populismo como vazio, não como erro moral</h3>
+<p>Riker traça uma analogia com a história das ideias políticas: assim como a autoridade espiritual do papa perdeu sua clareza política inquestionável com o sucesso da Reforma — não porque a existência da divindade fosse questionada, mas porque já não se sabia com certeza o que a divindade dizia —, o populismo fracassará nas próximas gerações não por ser moralmente errado, mas simplesmente <strong>por ser vazio</strong>: se a votação não revela uma vontade, o imperativo moral do populismo se evapora, pois não há nada a ser comandado.</p>
+<hr>
+</section>
+</section>
+<section id="the-survival-of-liberalism-and-democracy" class="level2" data-number="4.4">
+<h2 data-number="4.4" class="anchored" data-anchor-id="the-survival-of-liberalism-and-democracy"><span class="header-section-number">4.4</span> The Survival of Liberalism and Democracy</h2>
+<p>Diante da rejeição do populismo, Riker pergunta como se sai o liberalismo. Como populismo e liberalismo, tal como definidos, esgotam as possibilidades interpretativas do voto, e como o populismo deve ser rejeitado, a defensabilidade da democracia depende inteiramente de o liberalismo sobreviver — o que Riker sustenta que ele faz, “de modo curioso e sinuoso”, precisamente porque <strong>exige muito pouco</strong> da votação.</p>
+<section id="quatro-casos-analíticos" class="level3" data-number="4.4.1">
+<h3 data-number="4.4.1" class="anchored" data-anchor-id="quatro-casos-analíticos"><span class="header-section-number">4.4.1</span> Quatro casos analíticos</h3>
+<p>Riker parte de uma suposição inicial contrafactual — a existência de uma amalgamação justa e precisa dos valores dos votantes (um “vencedor de Condorcet verdadeiro”) — apenas como padrão heurístico inicial, e examina quatro casos:</p>
+<ol type="1">
+<li>Um funcionário não ofendeu votantes suficientes para ser rejeitado numa amalgamação justa e verdadeira; na votação real, ele não é rejeitado — o método funciona adequadamente.</li>
+<li>A votação real leva à rejeição de um funcionário que, na amalgamação verdadeira, não deveria ser rejeitado (um vencedor de Condorcet perde numa eleição por pluralidade, aprovação ou Borda; ou é derrotado por votação estratégica, manipulação de agenda, ou introdução de candidatos adicionais divisivos). Ainda que muitos liberais contemporâneos considerassem isso uma violação do ideal liberal (e o próprio Madison teria se incomodado com o caso), Riker argumenta que, <strong>estritamente interpretado</strong>, o ideal liberal não foi violado: o liberalismo exige a rejeição do ofensor, não a retenção do não ofensor. Se um sistema admite rejeição, não há razão <em>a priori</em> para que ele não funcione, por vezes, de modo imperfeito.</li>
+<li>Um funcionário efetivamente ofensivo é de fato rejeitado — o método funciona adequadamente.</li>
+<li>Um funcionário ofensivo vence (por manipulação de agenda, invenção de temas adicionais ou oponentes espúrios). Também aqui, estritamente falando, não há violação: o liberalismo exige apenas que seja <strong>possível</strong> rejeitar um ofensor putativo, não que a rejeição de fato ocorra. O sistema de votação não impede a rejeição de ofensores — que é exatamente a condição exigida pelo liberalismo —, mesmo que, em instâncias particulares, um eleitorado desinformado ou manipulado deixe de operar o sistema tal como seus membros gostariam.</li>
+</ol>
+</section>
+<section id="a-natureza-mínima-mas-real-da-democracia-liberal" class="level3" data-number="4.4.2">
+<h3 data-number="4.4.2" class="anchored" data-anchor-id="a-natureza-mínima-mas-real-da-democracia-liberal"><span class="header-section-number">4.4.2</span> A natureza mínima, mas real, da democracia liberal</h3>
+<p>Riker enfatiza o quão pouco está contido na interpretação liberal do voto — próxima, em certo sentido, da visão cínica de que “contar cabeças é melhor do que quebrar cabeças” para resolver o problema da sucessão. O liberalismo <strong>não exige que a sociedade em si aja</strong>: quem escolhe são indivíduos, e a amalgamação social dessas escolhas não precisa ser justa ou coerente — pode até fazer parte de um ciclo social —, mas, se resulta em uma decisão sobre candidatos, isso é, do ponto de vista liberal, adequado. Eleitores de extrema direita e extrema esquerda podem se combinar para derrubar um governante do centro (Riker cita a rejeição de Indira Gandhi pela coalizão incoerente do Janata Party em 1977, na Índia) — e o propósito liberal está cumprido, mesmo sem qualquer coerência ideológica subjacente.</p>
+<p>A democracia que assim sobrevive não é o <strong>governo popular</strong>, mas um <strong>veto popular intermitente, por vezes aleatório, até mesmo perverso</strong>. A teoria da escolha social nos obriga a reconhecer que o povo não pode governar como um corpo corporativo tal como supõem os populistas; em vez disso, são os governantes que governam, sem representar nenhuma vontade popular indefinível — e por isso podem facilmente se tornar tiranos, seja em seu próprio nome, seja em nome de alguma pretensa maioria imaginária. A democracia liberal é simplesmente o veto pelo qual, às vezes, é possível conter a tirania oficial.</p>
+<p>Ainda assim, Riker sustenta que essa forma modesta de democracia satisfaz plenamente a definição de democracia oferecida no Capítulo 1: envolve participação popular (a autodireção concreta de indivíduos que votam e organizam a votação para fazer funcionar o veto democrático); gera liberdade — no sentido negativo de Isaiah Berlin, como ausência de restrição — precisamente porque constitui um freio à tirania; e promove uma forma de igualdade (a <strong>igualdade jurística</strong>, o direito igual de participação democrática), da qual derivam outras noções de igualdade. Riker contrasta essa concepção com a liberdade positiva reivindicada pelo populismo (a capacidade de usar o governo para realizar a própria vontade), que, sob a interpretação populista da vontade popular, corre o risco de se converter em opressão majoritária — ilustrado com exemplos de dirigentes que, sob pretexto de libertar os trabalhadores, os submeteram à propriedade do Estado e ao terrorismo policial, e com “populistas convertidos em ditadores” como Vargas, Gandhi e Perón.</p>
+<hr>
+</section>
+</section>
+<section id="are-liberal-and-populist-interpretations-compatible" class="level2" data-number="4.5">
+<h2 data-number="4.5" class="anchored" data-anchor-id="are-liberal-and-populist-interpretations-compatible"><span class="header-section-number">4.5</span> Are Liberal and Populist Interpretations Compatible?</h2>
+<p>Riker introduz duas abreviações: <strong>LR</strong> (<em>liberal rejectability</em> — “os cidadãos são capazes de rejeitar alguns governantes”) e <strong>PI</strong> (<em>populist incorporability</em> — “os cidadãos são capazes de incorporar a vontade popular na lei”). A pergunta central é: é possível garantir LR e, por vezes, também obter PI como benefício extra? Isso só ocorre se LR e PI forem complementares; se forem inconsistentes, populismo e liberalismo são incompatíveis.</p>
+<section id="instituições-populistas" class="level3" data-number="4.5.1">
+<h3 data-number="4.5.1" class="anchored" data-anchor-id="instituições-populistas"><span class="header-section-number">4.5.1</span> Instituições populistas</h3>
+<p>O ideal populista exige que os governantes movam-se rápida e seguramente para incorporar em lei a decisão popular expressa numa plataforma eleitoral; restrições constitucionais que retardem esse processo são, do ponto de vista populista, intoleráveis. A forma institucional mais simples correspondente é a <strong>ditadura constitucional</strong> — executivos ditatoriais que se submetem a eleições ou plebiscitos reais, mas governam por decreto ou por meio de uma legislatura complacente (comum em governos latino-americanos; Riker aponta o México como exemplo ambíguo, já que os presidentes mexicanos nunca disputam reeleição). Uma forma mais complexa surge quando governos parlamentares degeneram em uma <strong>legislatura soberana e autorregenerativa</strong>, dirigida por um líder de um partido majoritário disciplinado, sem restrições externas (executivo eleito separadamente, tribunais independentes) nem internas (múltiplas câmaras com bases eleitorais distintas) — permitindo ao líder tanto adotar rapidamente as plataformas partidárias quanto manipular o momento e as condições das eleições para garantir sua própria permanência no cargo.</p>
+<p>Riker identifica a <strong>Grã-Bretanha contemporânea</strong> como a aproximação atual mais próxima desse ideal: os controles externos sobre a Câmara dos Comuns foram removidos (a Câmara dos Lordes foi neutralizada pelo <em>Parliament Act</em> de 1911; a última tentativa de liberdade pessoal da Coroa foi repelida na abdicação de Eduardo VIII em 1937); terceiros partidos fortes — traço característico dos parlamentos do século XIX — foram eliminados com o declínio do Liberalismo após a década de 1920; as lideranças nacionais dos dois principais partidos assumiram o controle das indicações, disciplinando os parlamentares; e a liderança nacional do partido majoritário se consolidou no primeiro-ministro. O que até agora salvou o sistema britânico da ditadura constitucional é, segundo Riker, a tradição liberal de três séculos de eleições livres e regulares — tradição que, contudo, já parece ameaçada (o mandato de cinco anos foi duas vezes estendido sob pretexto de guerra, e o momento das eleições passou a ser escolha estratégica do próprio governo).</p>
+</section>
+<section id="o-veredito-de-riker" class="level3" data-number="4.5.2">
+<h3 data-number="4.5.2" class="anchored" data-anchor-id="o-veredito-de-riker"><span class="header-section-number">4.5.2</span> O veredito de Riker</h3>
+<p>Sob a interpretação populista da votação, é fácil para os governantes acreditarem que seus programas são a “verdadeira” vontade do povo, mais preciosa do que a constituição e as eleições livres — reforçando a arrogância natural dos governantes com uma justificativa embutida para a tirania, uma versão contemporânea do direito divino. A principal ameaça à democracia não é, portanto, a tentação excepcional de subverter eleições, mas a <strong>capacidade excepcional</strong> de fazê-lo quando as restrições constitucionais são eliminadas — o que explica por que democracias populistas revertem tão frequentemente a autocracias.</p>
+<blockquote class="blockquote">
+<p><strong>Resposta de Riker à pergunta do título</strong>: <strong>não</strong>. LR não é compatível, na prática, com PI, porque as restrições constitucionais praticamente associadas ao liberalismo <strong>precisam ser destruídas</strong> para se alcançar o populismo.</p>
+</blockquote>
+<hr>
+</section>
+</section>
+<section id="the-preservation-of-liberal-democracy" class="level2" data-number="4.6">
+<h2 data-number="4.6" class="anchored" data-anchor-id="the-preservation-of-liberal-democracy"><span class="header-section-number">4.6</span> The Preservation of Liberal Democracy</h2>
+<p>Riker pergunta, por fim, se a democracia pode ser preservada apenas com a interpretação liberal do voto, <strong>sem</strong> as limitações constitucionais tipicamente a ela associadas — e responde que não, tanto em sua própria avaliação quanto na de Madison: um regime liberal sem tais limitações tenderia a operar, para todos os efeitos práticos, como um regime populista, movendo-se inevitavelmente em direção a alguma forma de opressão pelos governantes.</p>
+<section id="a-posição-de-madison" class="level3" data-number="4.6.1">
+<h3 data-number="4.6.1" class="anchored" data-anchor-id="a-posição-de-madison"><span class="header-section-number">4.6.1</span> A posição de Madison</h3>
+<p>Madison argumentava que eleições populares regulares eram condição necessária, mas não suficiente, para a preservação do sistema liberal — sendo também necessárias limitações constitucionais. Riker cita a passagem célebre do <em>Federalista</em> nº 51: a dependência do povo é, sem dúvida, o controle primário sobre o governo, mas a experiência ensinou à humanidade a necessidade de <strong>precauções auxiliares</strong> — as restrições constitucionais.</p>
+</section>
+<section id="as-cinco-restrições-constitucionais-americanas" class="level3" data-number="4.6.2">
+<h3 data-number="4.6.2" class="anchored" data-anchor-id="as-cinco-restrições-constitucionais-americanas"><span class="header-section-number">4.6.2</span> As cinco restrições constitucionais americanas</h3>
+<p>Riker enumera as restrições que, segundo ele, impediram com sucesso, por duzentos anos, que um único governante ou partido acumulasse poder suficiente para subverter as eleições:</p>
+<ol type="1">
+<li><strong>Legislatura multicameral</strong> (na prática, três “câmaras”: presidente, Senado e Câmara dos Representantes, baseadas em divisões distintas do eleitorado) — mantém separados os interesses dos governantes, impedindo a fusão de seu poder em tirania.</li>
+<li><strong>Divisão entre autoridade legislativa e executiva</strong> — no sistema americano, pouco mais do que uma extensão das diferentes bases eleitorais da legislatura multicameral.</li>
+<li><strong>Divisão de autoridade entre governos nacional e locais</strong> (o federalismo americano) — cuja verdadeira função restritiva não é a divisão legal de competências, mas a <strong>localização resultante dos partidos políticos</strong>, que impede sua liderança nacional centralizada.</li>
+<li><strong>Judiciário independente</strong> — capaz de bloquear ações, mas sem base eleitoral própria, por isso sempre perde em situações de crise; é, portanto, uma restrição menos importante que a legislatura multicameral ou a descentralização partidária.</li>
+<li><strong>Mandato limitado e eleições regulares</strong> — a restrição fundamental, mas não autoexecutável: depende da força da tradição e das demais restrições listadas.</li>
+</ol>
+<p>Riker observa que a única restrição importante presente em outras democracias constitucionais e ausente do sistema americano é um <strong>sistema de mais de dois partidos</strong> que impeça qualquer partido isolado de ser sempre maioria — restrição parcialmente substituída, no caso americano, pela descentralização partidária.</p>
+</section>
+<section id="a-ameaça-populista-persistente" class="level3" data-number="4.6.3">
+<h3 data-number="4.6.3" class="anchored" data-anchor-id="a-ameaça-populista-persistente"><span class="header-section-number">4.6.3</span> A ameaça populista persistente</h3>
+<p>Riker traça um histórico da tensão populista latente na tradição política americana: os ataques jacksonianos à estabilidade burocrática; os ataques de filósofos populistas (Charles Beard, J. Allen Smith) a todo tipo de limitação constitucional; a defesa persistente de um sistema rígido de dois partidos disciplinados (permitindo que uma “maioria” promulgue imediatamente seu programa); e, em décadas recentes, a idealização da “liderança presidencial” — eufemismo para a transcendência das limitações constitucionais pela dominação de um presidente quase monárquico, endossado populisticamente. A isso soma-se a noção populista de expressão direta da vontade popular por referendos e pesquisas de opinião pública — desenvolvidos na era progressista, mas que geraram legislação inconsistente e bizarra — e, mais recentemente, propostas de votação por televisão a cabo sobre o conteúdo de leis, substituindo a própria legislatura.</p>
+<p>Como o século XX é, em escala mundial, uma era populista, Riker adverte que os populistas americanos podem muito bem ter sucesso em corroer essas restrições. Ele conclui: <strong>o populismo coloca a democracia em risco</strong>, pois a democracia depende do controle dos governantes por sanções eleitorais, e o espírito e as instituições populistas permitem que os governantes adulterem essa mesma sanção.</p>
+</section>
+<section id="como-minimizar-o-risco" class="level3" data-number="4.6.4">
+<h3 data-number="4.6.4" class="anchored" data-anchor-id="como-minimizar-o-risco"><span class="header-section-number">4.6.4</span> Como minimizar o risco</h3>
+<p>Riker propõe duas defesas principais: (1) a manutenção ardente das restrições constitucionais tradicionais herdadas do <em>whiggismo</em> do século XVIII (partidos descentralizados e governo multicameral); e (2) a disseminação ampla das descobertas da teoria da escolha social, de modo que a cidadania se torne consciente do vazio da interpretação populista do voto — ainda que Riker reconheça, em nota pessoal, que levou “uma vintena de anos” de reflexão sobre as descobertas de Black e Arrow para rejeitar o populismo que ele próprio inicialmente professava.</p>
+</section>
+<section id="o-estilo-político-americano-resultante" class="level3" data-number="4.6.5">
+<h3 data-number="4.6.5" class="anchored" data-anchor-id="o-estilo-político-americano-resultante"><span class="header-section-number">4.6.5</span> O estilo político americano resultante</h3>
+<p>Riker encerra observando que, com exceção do grande desastre da Guerra Civil, os piores traços da escassez política raramente floresceram nos Estados Unidos — não porque grupos não tenham tentado dominar uns aos outros, mas porque as coalizões políticas estão sempre mudando e as restrições constitucionais dificultam a organização de situações de soma zero. Não há, em consequência, ideologias elaboradamente racionalizadas com conjuntos de políticas públicas logicamente arranjados; em vez disso, líderes políticos se dedicam quase sempre a compromissos pragmáticos e marginais, e apenas em raras grandes crises emergem grandes líderes — que sempre desaparecem quando as crises se dissipam.</p>
+<p>A razão desse estilo é a própria existência das limitações constitucionais: a democracia liberal quase garante alguma <strong>circulação de liderança</strong>, de modo que o grande poder é tipicamente fugaz e nenhum interesse é permanentemente estabelecido. O multicameralismo e o federalismo reforçaram o localismo partidário, forçando os governantes a <strong>persuadir em vez de controlar</strong>. O efeito total é que a política pública não muda de forma rápida ou abrupta o suficiente para prejudicar gravemente ninguém — o que explica por que, exceto na Guerra Civil, os Estados Unidos evitaram os piores traços da escassez política. Isso se deve, em parte, à sorte, mas também à feliz combinação entre democracia liberal e restrições constitucionais que, até agora, preservou o país dos ódios e da opressão implícitos no populismo.</p>
+<hr>
+</section>
+</section>
+<section id="conclusões-centrais-do-capítulo" class="level2" data-number="4.7">
+<h2 data-number="4.7" class="anchored" data-anchor-id="conclusões-centrais-do-capítulo"><span class="header-section-number">4.7</span> Conclusões centrais do capítulo</h2>
+<ol type="1">
+<li><strong>Duas conclusões sobre a inadequação da votação</strong>: (1) diferentes métodos de votação, todos com reivindicações justificáveis de equidade, produzem resultados sociais diferentes a partir do mesmo perfil de valores individuais, de modo que nenhum método específico pode ser considerado uma amalgamação verdadeiramente justa; (2) mesmo fixado um método, os resultados são vulneráveis à votação estratégica (Gibbard-Satterthwaite), ao controle de agenda (McKelvey-Schofield) e à introdução dinâmica de novas dimensões de conflito — tornando praticamente impossível distinguir resultados manipulados de não manipulados.</li>
+<li><strong>O populismo não pode sobreviver</strong> à teoria da escolha social: suas duas proposições centrais (que a vontade corporativa do povo deve ser política pública, e que o povo é livre quando essa vontade se torna lei) desmoronam porque a própria noção de vontade popular revelada pelo voto é indeterminável — não por erro moral, mas por vazio técnico e conceitual.</li>
+<li><strong>O liberalismo sobrevive</strong>, precisamente por exigir pouco: apenas que seja possível — não necessário, nem garantido — rejeitar governantes ofensivos. A democracia que resulta dessa sobrevivência é um veto popular intermitente e por vezes aleatório, não um governo popular substantivo, mas ainda assim capaz de gerar participação, liberdade negativa e igualdade jurística.</li>
+<li><strong>Liberalismo e populismo são institucionalmente incompatíveis na prática</strong>: a incorporabilidade populista (PI) exige a eliminação das restrições constitucionais que sustentam a rejeitabilidade liberal (LR); regimes populistas tendem sistematicamente a corroer as próprias eleições livres que lhes dariam legitimidade.</li>
+<li><strong>A preservação da democracia liberal depende de restrições constitucionais</strong> — legislatura multicameral, separação entre poderes, federalismo (sobretudo pela descentralização partidária), judiciário independente e mandatos limitados —, sendo a descentralização partidária e o multicameralismo, segundo Riker, as restrições mais decisivas, por forçarem a circulação de lideranças e a persuasão em vez do controle.</li>
+<li><strong>Alerta final</strong>: como o espírito populista é persistente e globalmente dominante no século XX, e como a defesa mais eficaz contra ele (a disseminação da teoria da escolha social) é uma tarefa lenta, de gerações, a preservação da democracia liberal depende, no curto prazo, sobretudo da manutenção deliberada das restrições constitucionais tradicionais.</li>
+</ol>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../notes/03_aula2.html" class="pagination-link" aria-label="Fichamento">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Fichamento</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

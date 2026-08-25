@@ -14,6 +14,7 @@ book:
     - part: "Aula 2"
       chapters:
         - notes/03_aula2.qmd
+        - notes/04_aula2.qmd
 
 format:
   html:
