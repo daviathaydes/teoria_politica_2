@@ -15,7 +15,9 @@ book:
       chapters:
         - notes/03_aula2.qmd
         - notes/04_aula2.qmd
-
+    - part: "Aula 3"
+      chapters:
+        - notes/05_aula3.qmd
 format:
   html:
     theme: 

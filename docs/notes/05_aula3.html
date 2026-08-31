@@ -1,0 +1,1003 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.25">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>5&nbsp; Fichamento – Teoria Política II</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../notes/04_aula2.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-707d8167ce6003fca903bfe2be84ab7f.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-70a47bd5681a7291082a5b9f83d58762.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-e089b58206153871ca56f34ed1e6f23c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-70a47bd5681a7291082a5b9f83d58762.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>
+body {
+  text-align: justify;
+}
+</style>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/05_aula3.html">Aula 3</a></li><li class="breadcrumb-item"><a href="../notes/05_aula3.html"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Fichamento</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="../index.html" class="sidebar-logo-link">
+      </a>
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Teoria Política II</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Prefácio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 1</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/01_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/02_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 2</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/03_aula2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/04_aula2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 3</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/05_aula3.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#síntese-abrangente" id="toc-síntese-abrangente" class="nav-link active" data-scroll-target="#síntese-abrangente"><span class="header-section-number">5.1</span> Síntese abrangente</a></li>
+  <li><a href="#federalist-no.-10-madison-da-facção-e-dos-meios-de-controlar-seus-efeitos" id="toc-federalist-no.-10-madison-da-facção-e-dos-meios-de-controlar-seus-efeitos" class="nav-link" data-scroll-target="#federalist-no.-10-madison-da-facção-e-dos-meios-de-controlar-seus-efeitos"><span class="header-section-number">5.2</span> Federalist No.&nbsp;10 (Madison) — Da facção e dos meios de controlar seus efeitos</a>
+  <ul class="collapse">
+  <li><a href="#o-problema-da-facção" id="toc-o-problema-da-facção" class="nav-link" data-scroll-target="#o-problema-da-facção"><span class="header-section-number">5.2.1</span> O problema da facção</a></li>
+  <li><a href="#duas-curas-possíveis-ambas-descartadas" id="toc-duas-curas-possíveis-ambas-descartadas" class="nav-link" data-scroll-target="#duas-curas-possíveis-ambas-descartadas"><span class="header-section-number">5.2.2</span> Duas curas possíveis, ambas descartadas</a></li>
+  <li><a href="#a-origem-latente-da-facção-na-natureza-humana-e-na-propriedade" id="toc-a-origem-latente-da-facção-na-natureza-humana-e-na-propriedade" class="nav-link" data-scroll-target="#a-origem-latente-da-facção-na-natureza-humana-e-na-propriedade"><span class="header-section-number">5.2.3</span> A origem latente da facção na natureza humana e na propriedade</a></li>
+  <li><a href="#a-conclusão-controlar-os-efeitos-não-as-causas" id="toc-a-conclusão-controlar-os-efeitos-não-as-causas" class="nav-link" data-scroll-target="#a-conclusão-controlar-os-efeitos-não-as-causas"><span class="header-section-number">5.2.4</span> A conclusão: controlar os efeitos, não as causas</a></li>
+  <li><a href="#democracia-pura-versus-república" id="toc-democracia-pura-versus-república" class="nav-link" data-scroll-target="#democracia-pura-versus-república"><span class="header-section-number">5.2.5</span> Democracia pura versus República</a></li>
+  <li><a href="#o-efeito-da-delegação-representação" id="toc-o-efeito-da-delegação-representação" class="nav-link" data-scroll-target="#o-efeito-da-delegação-representação"><span class="header-section-number">5.2.6</span> O efeito da delegação (representação)</a></li>
+  <li><a href="#o-efeito-da-extensão-territorial" id="toc-o-efeito-da-extensão-territorial" class="nav-link" data-scroll-target="#o-efeito-da-extensão-territorial"><span class="header-section-number">5.2.7</span> O efeito da extensão territorial</a></li>
+  <li><a href="#a-extensão-da-união-como-remédio-republicano" id="toc-a-extensão-da-união-como-remédio-republicano" class="nav-link" data-scroll-target="#a-extensão-da-união-como-remédio-republicano"><span class="header-section-number">5.2.8</span> A extensão da União como remédio republicano</a></li>
+  </ul></li>
+  <li><a href="#federalist-no.-51-madison-da-estrutura-interna-do-governo-como-meio-de-manter-a-separação-dos-poderes" id="toc-federalist-no.-51-madison-da-estrutura-interna-do-governo-como-meio-de-manter-a-separação-dos-poderes" class="nav-link" data-scroll-target="#federalist-no.-51-madison-da-estrutura-interna-do-governo-como-meio-de-manter-a-separação-dos-poderes"><span class="header-section-number">5.3</span> Federalist No.&nbsp;51 (Madison) — Da estrutura interna do governo como meio de manter a separação dos poderes</a>
+  <ul class="collapse">
+  <li><a href="#o-problema-como-manter-a-separação-de-poderes-na-prática" id="toc-o-problema-como-manter-a-separação-de-poderes-na-prática" class="nav-link" data-scroll-target="#o-problema-como-manter-a-separação-de-poderes-na-prática"><span class="header-section-number">5.3.1</span> O problema: como manter a separação de poderes na prática</a></li>
+  <li><a href="#o-princípio-vontade-própria-e-mínima-dependência-recíproca" id="toc-o-princípio-vontade-própria-e-mínima-dependência-recíproca" class="nav-link" data-scroll-target="#o-princípio-vontade-própria-e-mínima-dependência-recíproca"><span class="header-section-number">5.3.2</span> O princípio: vontade própria e mínima dependência recíproca</a></li>
+  <li><a href="#a-fórmula-central-a-ambição-deve-neutralizar-a-ambição" id="toc-a-fórmula-central-a-ambição-deve-neutralizar-a-ambição" class="nav-link" data-scroll-target="#a-fórmula-central-a-ambição-deve-neutralizar-a-ambição"><span class="header-section-number">5.3.3</span> A fórmula central: a ambição deve neutralizar a ambição</a></li>
+  <li><a href="#a-aplicação-assimétrica-fortalecer-o-executivo-dividir-o-legislativo" id="toc-a-aplicação-assimétrica-fortalecer-o-executivo-dividir-o-legislativo" class="nav-link" data-scroll-target="#a-aplicação-assimétrica-fortalecer-o-executivo-dividir-o-legislativo"><span class="header-section-number">5.3.4</span> A aplicação assimétrica: fortalecer o Executivo, dividir o Legislativo</a></li>
+  <li><a href="#duas-seguranças-específicas-do-sistema-federal-americano" id="toc-duas-seguranças-específicas-do-sistema-federal-americano" class="nav-link" data-scroll-target="#duas-seguranças-específicas-do-sistema-federal-americano"><span class="header-section-number">5.3.5</span> Duas seguranças específicas do sistema federal americano</a></li>
+  <li><a href="#a-justiça-como-fim-do-governo-e-o-exemplo-de-rhode-island" id="toc-a-justiça-como-fim-do-governo-e-o-exemplo-de-rhode-island" class="nav-link" data-scroll-target="#a-justiça-como-fim-do-governo-e-o-exemplo-de-rhode-island"><span class="header-section-number">5.3.6</span> A justiça como fim do governo e o exemplo de Rhode Island</a></li>
+  </ul></li>
+  <li><a href="#federalist-no.-78-hamilton-do-judiciário-federal" id="toc-federalist-no.-78-hamilton-do-judiciário-federal" class="nav-link" data-scroll-target="#federalist-no.-78-hamilton-do-judiciário-federal"><span class="header-section-number">5.4</span> Federalist No.&nbsp;78 (Hamilton) — Do Judiciário federal</a>
+  <ul class="collapse">
+  <li><a href="#os-três-aspectos-da-constituição-do-judiciário" id="toc-os-três-aspectos-da-constituição-do-judiciário" class="nav-link" data-scroll-target="#os-três-aspectos-da-constituição-do-judiciário"><span class="header-section-number">5.4.1</span> Os três aspectos da constituição do Judiciário</a></li>
+  <li><a href="#o-mandato-vitalício-condicionado-à-boa-conduta" id="toc-o-mandato-vitalício-condicionado-à-boa-conduta" class="nav-link" data-scroll-target="#o-mandato-vitalício-condicionado-à-boa-conduta"><span class="header-section-number">5.4.2</span> O mandato vitalício condicionado à boa conduta</a></li>
+  <li><a href="#o-judiciário-como-o-mais-fraco-dos-três-poderes" id="toc-o-judiciário-como-o-mais-fraco-dos-três-poderes" class="nav-link" data-scroll-target="#o-judiciário-como-o-mais-fraco-dos-três-poderes"><span class="header-section-number">5.4.3</span> O Judiciário como o mais fraco dos três poderes</a></li>
+  <li><a href="#a-independência-judicial-como-defesa-das-constituições-limitadas" id="toc-a-independência-judicial-como-defesa-das-constituições-limitadas" class="nav-link" data-scroll-target="#a-independência-judicial-como-defesa-das-constituições-limitadas"><span class="header-section-number">5.4.4</span> A independência judicial como defesa das constituições limitadas</a></li>
+  <li><a href="#a-justificação-teórica-do-controle-de-constitucionalidade" id="toc-a-justificação-teórica-do-controle-de-constitucionalidade" class="nav-link" data-scroll-target="#a-justificação-teórica-do-controle-de-constitucionalidade"><span class="header-section-number">5.4.5</span> A justificação teórica do controle de constitucionalidade</a></li>
+  <li><a href="#a-analogia-com-estatutos-conflitantes-e-a-regra-de-precedência" id="toc-a-analogia-com-estatutos-conflitantes-e-a-regra-de-precedência" class="nav-link" data-scroll-target="#a-analogia-com-estatutos-conflitantes-e-a-regra-de-precedência"><span class="header-section-number">5.4.6</span> A analogia com estatutos conflitantes e a regra de precedência</a></li>
+  <li><a href="#refutação-da-objeção-sobre-o-arbítrio-judicial" id="toc-refutação-da-objeção-sobre-o-arbítrio-judicial" class="nav-link" data-scroll-target="#refutação-da-objeção-sobre-o-arbítrio-judicial"><span class="header-section-number">5.4.7</span> Refutação da objeção sobre o arbítrio judicial</a></li>
+  <li><a href="#a-independência-judicial-diante-das-paixões-populares-momentâneas" id="toc-a-independência-judicial-diante-das-paixões-populares-momentâneas" class="nav-link" data-scroll-target="#a-independência-judicial-diante-das-paixões-populares-momentâneas"><span class="header-section-number">5.4.8</span> A independência judicial diante das paixões populares momentâneas</a></li>
+  <li><a href="#por-que-o-mandato-deve-ser-permanente-quatro-argumentos" id="toc-por-que-o-mandato-deve-ser-permanente-quatro-argumentos" class="nav-link" data-scroll-target="#por-que-o-mandato-deve-ser-permanente-quatro-argumentos"><span class="header-section-number">5.4.9</span> Por que o mandato deve ser permanente: quatro argumentos</a></li>
+  <li><a href="#conclusão-o-exemplo-da-grã-bretanha" id="toc-conclusão-o-exemplo-da-grã-bretanha" class="nav-link" data-scroll-target="#conclusão-o-exemplo-da-grã-bretanha"><span class="header-section-number">5.4.10</span> Conclusão: o exemplo da Grã-Bretanha</a></li>
+  </ul></li>
+  <li><a href="#conclusões-centrais-dos-três-papéis" id="toc-conclusões-centrais-dos-três-papéis" class="nav-link" data-scroll-target="#conclusões-centrais-dos-três-papéis"><span class="header-section-number">5.5</span> Conclusões centrais dos três papéis</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/05_aula3.html">Aula 3</a></li><li class="breadcrumb-item"><a href="../notes/05_aula3.html"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Fichamento</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Fichamento</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><strong>Referência:</strong> BALL, Terence (ed.). <em>The Federalist with the Letters of “Brutus”</em>. Cambridge Texts in the History of Political Thought. New York: Cambridge University Press, 2003. Papers n.&nbsp;10 e 51 (James Madison) e n.&nbsp;78 (Alexander Hamilton).</p>
+<hr>
+<section id="síntese-abrangente" class="level2" data-number="5.1">
+<h2 data-number="5.1" class="anchored" data-anchor-id="síntese-abrangente"><span class="header-section-number">5.1</span> Síntese abrangente</h2>
+<p>Os três papéis reunidos neste fichamento constituem alguns dos textos mais centrais de <em>O Federalista</em> para a teoria constitucional americana, cada um tratando de um problema distinto, mas interligado, da engenharia institucional republicana. O <strong>Paper 10</strong> (Madison) enfrenta o problema clássico do <strong>faccionismo</strong>: como controlar os efeitos destrutivos de facções — grupos unidos por paixão ou interesse comum contrário aos direitos de terceiros ou ao interesse permanente da comunidade — sem sacrificar a liberdade que as torna possíveis. Madison rejeita a supressão das causas da facção (por ser pior do que o próprio mal) e propõe, em vez disso, controlar seus efeitos por meio de dois mecanismos institucionais: o <strong>princípio republicano da representação</strong> (que refina e amplia a vontade pública por meio de um corpo de cidadãos eleitos) e a <strong>extensão territorial da república</strong> (que multiplica interesses e partidos, dificultando a formação de uma maioria facciosa coesa). Esse argumento culmina na defesa da União extensa como remédio republicano para as doenças mais incidentes ao próprio governo republicano.</p>
+<p>O <strong>Paper 51</strong> (Madison) desloca o foco da extensão territorial para a <strong>estrutura interna do governo</strong>, respondendo à pergunta de como manter, na prática, a separação de poderes estabelecida na Constituição. A resposta madisoniana é engenhar um sistema de <strong>freios e contrapesos</strong> em que cada departamento tenha “vontade própria” e meios constitucionais de resistir às usurpações dos demais — sintetizado na célebre fórmula “a ambição deve ser feita para neutralizar a ambição”. Madison articula ainda dois níveis de segurança específicos do sistema federal americano: a dupla divisão de poder (entre União e estados, e depois entre departamentos dentro de cada governo) e a multiplicação de interesses e seitas como garantia contra a opressão de uma maioria sobre uma minoria — argumento que retoma e aprofunda a lógica da “república extensa” do Paper 10.</p>
+<p>O <strong>Paper 78</strong> (Hamilton) volta-se para o <strong>desenho do Judiciário federal</strong>, defendendo duas características institucionais centrais: o mandato vitalício condicionado à boa conduta (<em>during good behaviour</em>) e a irredutibilidade da remuneração dos juízes. Hamilton argumenta que o Judiciário é o “mais fraco” dos três poderes — não dispõe da espada (Executivo) nem da bolsa (Legislativo), apenas do julgamento —, e que essa fraqueza estrutural exige proteções especiais para garantir sua independência. É neste texto que Hamilton formula a doutrina fundacional do <strong>controle judicial de constitucionalidade</strong> (<em>judicial review</em>): como a Constituição é lei fundamental superior às leis ordinárias, cabe aos tribunais, ao interpretar a lei, dar preferência à Constituição sempre que houver conflito insanável entre ela e um estatuto — não por superioridade do Judiciário sobre o Legislativo, mas porque o poder do povo, expresso na Constituição, é superior a ambos.</p>
+<p>Em conjunto, os três papéis desenham as bases teóricas da arquitetura constitucional americana: controle das facções pela extensão da esfera republicana (10), controle recíproco dos poderes internos do governo (51), e independência do Judiciário como guardião da Constituição diante de eventuais excessos do Legislativo, inclusive quando estes refletem paixões populares momentâneas (78).</p>
+<hr>
+</section>
+<section id="federalist-no.-10-madison-da-facção-e-dos-meios-de-controlar-seus-efeitos" class="level2" data-number="5.2">
+<h2 data-number="5.2" class="anchored" data-anchor-id="federalist-no.-10-madison-da-facção-e-dos-meios-de-controlar-seus-efeitos"><span class="header-section-number">5.2</span> Federalist No.&nbsp;10 (Madison) — Da facção e dos meios de controlar seus efeitos</h2>
+<section id="o-problema-da-facção" class="level3" data-number="5.2.1">
+<h3 data-number="5.2.1" class="anchored" data-anchor-id="o-problema-da-facção"><span class="header-section-number">5.2.1</span> O problema da facção</h3>
+<p>Madison define <strong>facção</strong> como um número de cidadãos, seja maioria ou minoria do todo, unidos e movidos por algum impulso comum de paixão ou de interesse, adverso aos direitos de outros cidadãos ou aos interesses permanentes e agregados da comunidade. A instabilidade, injustiça e confusão introduzidas nos conselhos públicos por esse fenômeno têm sido, segundo Madison, as “doenças mortais” sob as quais os governos populares pereceram em toda parte — e são também o tema favorito dos adversários da liberdade para desacreditar governos populares.</p>
+</section>
+<section id="duas-curas-possíveis-ambas-descartadas" class="level3" data-number="5.2.2">
+<h3 data-number="5.2.2" class="anchored" data-anchor-id="duas-curas-possíveis-ambas-descartadas"><span class="header-section-number">5.2.2</span> Duas curas possíveis, ambas descartadas</h3>
+<p>Há dois métodos de curar os males da facção: <strong>remover suas causas</strong> ou <strong>controlar seus efeitos</strong>. Remover as causas, por sua vez, admite duas vias, ambas rejeitadas por Madison: 1. <strong>Destruir a liberdade</strong> essencial à existência da facção — remédio pior do que a doença, pois a liberdade está para a facção assim como o ar está para o fogo: aboli-la para eliminar a facção seria tão insensato quanto aniquilar o ar por alimentar o fogo. 2. <strong>Dar a todo cidadão as mesmas opiniões, paixões e interesses</strong> — remédio impraticável, pois enquanto a razão humana permanecer falível e livre para se exercer, formar-se-ão opiniões diferentes; e a diversidade nas faculdades humanas, da qual se origina o próprio direito de propriedade, é um obstáculo insuperável à uniformidade de interesses.</p>
+</section>
+<section id="a-origem-latente-da-facção-na-natureza-humana-e-na-propriedade" class="level3" data-number="5.2.3">
+<h3 data-number="5.2.3" class="anchored" data-anchor-id="a-origem-latente-da-facção-na-natureza-humana-e-na-propriedade"><span class="header-section-number">5.2.3</span> A origem latente da facção na natureza humana e na propriedade</h3>
+<p>As causas latentes da facção estão semeadas na própria natureza humana: zelo por diferentes opiniões religiosas ou políticas, apego a diferentes líderes em disputa pelo poder, e — a fonte mais comum e duradoura — a <strong>distribuição desigual da propriedade</strong>. Proprietários e não proprietários, credores e devedores, interesses agrários, manufatureiros, mercantis e financeiros dividem necessariamente a sociedade em classes distintas. Regular esses interesses conflitantes constitui, para Madison, a <strong>tarefa principal da legislação moderna</strong>, envolvendo inevitavelmente o espírito de partido nas operações ordinárias do governo — já que os próprios legisladores são, com frequência, partes interessadas nas causas que decidem (como no caso paradigmático da regulação de dívidas privadas, ou da tributação sobre diferentes tipos de propriedade).</p>
+</section>
+<section id="a-conclusão-controlar-os-efeitos-não-as-causas" class="level3" data-number="5.2.4">
+<h3 data-number="5.2.4" class="anchored" data-anchor-id="a-conclusão-controlar-os-efeitos-não-as-causas"><span class="header-section-number">5.2.4</span> A conclusão: controlar os efeitos, não as causas</h3>
+<p>Como as causas da facção não podem ser removidas, o alívio só pode ser buscado no controle de seus efeitos. Se a facção é <strong>minoritária</strong>, o princípio republicano do voto regular já a neutraliza. O problema grave surge quando a facção é <strong>majoritária</strong>: nesse caso, a própria forma de governo popular permite-lhe sacrificar o bem público e os direitos de outros cidadãos à sua paixão ou interesse dominante. Assegurar o bem público e os direitos privados contra esse perigo, preservando ao mesmo tempo o espírito e a forma do governo popular, é, para Madison, o grande objetivo a que se dirige toda a investigação — o “grande desiderato” pelo qual essa forma de governo pode ser resgatada do opróbrio sob o qual há tanto tempo padece.</p>
+</section>
+<section id="democracia-pura-versus-república" class="level3" data-number="5.2.5">
+<h3 data-number="5.2.5" class="anchored" data-anchor-id="democracia-pura-versus-república"><span class="header-section-number">5.2.5</span> Democracia pura versus República</h3>
+<p>Madison distingue <strong>democracia pura</strong> (uma sociedade pequena, cujos cidadãos administram o governo pessoalmente) de <strong>república</strong> (governo baseado no esquema da representação). Numa democracia pura, uma paixão ou interesse comum será sentido quase sempre por uma maioria do todo, e nada existe para conter o impulso de sacrificar a parte mais fraca — daí porque tais democracias sempre foram espetáculos de turbulência, incompatíveis com a segurança pessoal e os direitos de propriedade, e tão curtas em suas vidas quanto violentas em suas mortes. Políticos teóricos que patrocinaram essa forma de governo supuseram erroneamente que, ao reduzir a humanidade a uma perfeita igualdade em direitos políticos, ela se tornaria igualmente equalizada em posses, opiniões e paixões.</p>
+<p>A <strong>república</strong>, por sua vez, oferece a cura buscada, e difere da democracia em dois pontos essenciais: 1. <strong>A delegação do governo a um pequeno número de cidadãos eleitos pelos demais</strong>; 2. <strong>O maior número de cidadãos e maior extensão territorial</strong> que pode ser abrangida sob esse governo.</p>
+</section>
+<section id="o-efeito-da-delegação-representação" class="level3" data-number="5.2.6">
+<h3 data-number="5.2.6" class="anchored" data-anchor-id="o-efeito-da-delegação-representação"><span class="header-section-number">5.2.6</span> O efeito da delegação (representação)</h3>
+<p>O primeiro efeito da delegação é <strong>refinar e ampliar a visão pública</strong>, ao passá-la pelo crivo de um corpo escolhido de cidadãos cuja sabedoria discerne melhor o interesse verdadeiro do país. Sob tal arranjo, a voz pública pronunciada pelos representantes pode ser mais consonante com o bem público do que se pronunciada diretamente pelo povo reunido. O efeito, contudo, pode se inverter: homens de temperamento faccioso, preconceitos locais ou desígnios sinistros podem, por intriga ou corrupção, obter primeiro os sufrágios e depois trair os interesses do povo.</p>
+<p>A questão que se coloca é se <strong>repúblicas pequenas ou extensas</strong> são mais favoráveis à eleição de guardiões apropriados do bem-estar público. Madison decide claramente pela república extensa, por duas razões: 1. O número de representantes, não sendo proporcional ao de eleitores e sendo proporcionalmente maior na pequena república, torna a grande república mais capaz de apresentar uma opção mais ampla, e portanto maior probabilidade de escolha adequada. 2. Como cada representante é escolhido por um número maior de cidadãos na república extensa, torna-se mais difícil para candidatos indignos praticar com sucesso as artes viciosas pelas quais eleições costumam ser conduzidas, e os sufrágios do povo tendem a se concentrar em homens de mérito mais atraente e caráter mais estabelecido.</p>
+<p>Madison reconhece haver um meio-termo: ampliar demais o número de eleitores torna o representante pouco familiarizado com as circunstâncias locais; reduzi-lo demais o torna excessivamente apegado a interesses locais menores. A Constituição Federal, segundo ele, forma uma “feliz combinação” nesse aspecto, reservando os grandes interesses agregados à legislatura nacional e os interesses locais e particulares às legislaturas estaduais.</p>
+</section>
+<section id="o-efeito-da-extensão-territorial" class="level3" data-number="5.2.7">
+<h3 data-number="5.2.7" class="anchored" data-anchor-id="o-efeito-da-extensão-territorial"><span class="header-section-number">5.2.7</span> O efeito da extensão territorial</h3>
+<p>O segundo ponto de diferença — o maior número de cidadãos e extensão territorial da república — é o que principalmente torna combinações facciosas menos temíveis do que numa democracia. Quanto menor a sociedade, menos numerosos são os partidos e interesses distintos que a compõem; quanto menos numerosos esses partidos, mais frequentemente uma maioria será encontrada do mesmo partido; e quanto menor o número de indivíduos que compõem essa maioria, e menor o espaço em que estão situados, mais facilmente eles poderão concertar e executar seus planos de opressão. Ao ampliar a esfera, incorpora-se uma variedade maior de partidos e interesses, tornando menos provável que uma maioria do todo tenha um motivo comum para invadir os direitos de outros cidadãos — e, mesmo que tal motivo exista, será mais difícil para todos os que o sentem descobrir sua própria força e agir em uníssono.</p>
+</section>
+<section id="a-extensão-da-união-como-remédio-republicano" class="level3" data-number="5.2.8">
+<h3 data-number="5.2.8" class="anchored" data-anchor-id="a-extensão-da-união-como-remédio-republicano"><span class="header-section-number">5.2.8</span> A extensão da União como remédio republicano</h3>
+<p>Madison conclui que a mesma vantagem que uma república tem sobre uma democracia no controle dos efeitos da facção é desfrutada por uma república extensa sobre uma pequena — e, portanto, pela <strong>União sobre os Estados</strong> que a compõem. A influência de líderes facciosos pode acender uma chama dentro de seu Estado particular, mas será incapaz de espalhar uma conflagração geral pelos demais Estados: uma seita religiosa pode degenerar em facção política numa parte da Confederação, mas a variedade de seitas dispersas por toda ela protege os conselhos nacionais desse perigo; do mesmo modo, uma mania por papel-moeda, pela abolição de dívidas ou pela divisão igualitária de propriedade dificilmente permeará todo o corpo da União, tal como uma epidemia é mais provável de contaminar um único condado do que um Estado inteiro. Na extensão e na estrutura adequada da União, conclui Madison, encontra-se um <strong>remédio republicano para as doenças mais incidentes ao próprio governo republicano</strong> — e é essa constatação que deve inspirar o zelo pelo espírito federalista.</p>
+<hr>
+</section>
+</section>
+<section id="federalist-no.-51-madison-da-estrutura-interna-do-governo-como-meio-de-manter-a-separação-dos-poderes" class="level2" data-number="5.3">
+<h2 data-number="5.3" class="anchored" data-anchor-id="federalist-no.-51-madison-da-estrutura-interna-do-governo-como-meio-de-manter-a-separação-dos-poderes"><span class="header-section-number">5.3</span> Federalist No.&nbsp;51 (Madison) — Da estrutura interna do governo como meio de manter a separação dos poderes</h2>
+<section id="o-problema-como-manter-a-separação-de-poderes-na-prática" class="level3" data-number="5.3.1">
+<h3 data-number="5.3.1" class="anchored" data-anchor-id="o-problema-como-manter-a-separação-de-poderes-na-prática"><span class="header-section-number">5.3.1</span> O problema: como manter a separação de poderes na prática</h3>
+<p>Madison pergunta a que expediente recorrer para manter, na prática, a partição de poderes entre os diferentes departamentos, tal como estabelecida na Constituição — já que as provisões meramente exteriores (isto é, textuais) mostram-se inadequadas por si sós. A resposta está em <strong>contrivar a estrutura interior do governo</strong> de modo que suas partes constituintes, por suas relações mútuas, sejam o meio de manter cada uma em seu devido lugar.</p>
+</section>
+<section id="o-princípio-vontade-própria-e-mínima-dependência-recíproca" class="level3" data-number="5.3.2">
+<h3 data-number="5.3.2" class="anchored" data-anchor-id="o-princípio-vontade-própria-e-mínima-dependência-recíproca"><span class="header-section-number">5.3.2</span> O princípio: vontade própria e mínima dependência recíproca</h3>
+<p>Para fundar devidamente o exercício separado e distinto dos diferentes poderes de governo, cada departamento deve ter <strong>vontade própria</strong> e, consequentemente, deve ser constituído de modo que os membros de cada um tenham a menor participação possível na nomeação dos membros dos outros. Rigorosamente aplicado, esse princípio exigiria que todas as nomeações para as magistraturas suprema-executiva, legislativa e judiciária derivassem da mesma fonte de autoridade — o povo — por canais sem qualquer comunicação entre si. Madison reconhece, contudo, que algumas exceções são necessárias: no caso do Judiciário, em particular, seria inexpediente insistir rigorosamente nesse princípio, tanto porque a qualificação peculiar exigida dos membros recomenda um modo de escolha que melhor assegure essa qualificação, quanto porque a permanência do cargo logo destruiria qualquer sentido de dependência em relação à autoridade que o conferiu.</p>
+<p>É igualmente evidente que os membros de cada departamento devem depender o mínimo possível dos demais quanto aos <strong>emolumentos</strong> anexos a seus cargos: se o magistrado executivo ou os juízes não fossem independentes da legislatura nesse particular, sua independência em qualquer outro aspecto seria meramente nominal.</p>
+</section>
+<section id="a-fórmula-central-a-ambição-deve-neutralizar-a-ambição" class="level3" data-number="5.3.3">
+<h3 data-number="5.3.3" class="anchored" data-anchor-id="a-fórmula-central-a-ambição-deve-neutralizar-a-ambição"><span class="header-section-number">5.3.3</span> A fórmula central: a ambição deve neutralizar a ambição</h3>
+<p>A grande segurança contra a concentração gradual de todos os poderes em um mesmo departamento consiste em dar àqueles que administram cada departamento os meios constitucionais e os motivos pessoais necessários para resistir às usurpações dos outros. A provisão para a defesa deve ser proporcional ao perigo do ataque.</p>
+<blockquote class="blockquote">
+<p>“A ambição deve ser feita para neutralizar a ambição. O interesse do homem deve estar conectado aos direitos constitucionais do cargo.”</p>
+</blockquote>
+<p>Madison reconhece que pode ser uma reflexão desfavorável sobre a natureza humana que tais artifícios sejam necessários para controlar os abusos do governo — mas pergunta: o que é o próprio governo senão a maior de todas as reflexões sobre a natureza humana? Se os homens fossem anjos, nenhum governo seria necessário; se anjos governassem os homens, nenhum controle externo ou interno sobre o governo seria necessário. Ao formar um governo que será administrado por homens sobre homens, a grande dificuldade reside nisto: primeiro, capacitar o governo a controlar os governados; e, em seguida, obrigá-lo a controlar a si mesmo. A dependência do povo é, sem dúvida, o controle primário sobre o governo — mas a experiência ensinou à humanidade a necessidade de <strong>precauções auxiliares</strong>.</p>
+</section>
+<section id="a-aplicação-assimétrica-fortalecer-o-executivo-dividir-o-legislativo" class="level3" data-number="5.3.4">
+<h3 data-number="5.3.4" class="anchored" data-anchor-id="a-aplicação-assimétrica-fortalecer-o-executivo-dividir-o-legislativo"><span class="header-section-number">5.3.4</span> A aplicação assimétrica: fortalecer o Executivo, dividir o Legislativo</h3>
+<p>Como não é possível dar a cada departamento um poder igual de autodefesa, e como, em governo republicano, a autoridade legislativa necessariamente predomina, o remédio para esse inconveniente é <strong>dividir a legislatura em ramos diferentes</strong>, tornando-os, por diferentes modos de eleição e diferentes princípios de ação, tão pouco conectados entre si quanto a natureza de suas funções comuns permitir. Simetricamente, a fraqueza do Executivo pode exigir que ele seja fortificado — um veto absoluto sobre a legislatura parece, à primeira vista, a defesa natural do magistrado executivo, mas Madison pondera que tal veto talvez não fosse nem inteiramente seguro nem por si só suficiente (podendo não ser exercido com a firmeza necessária em ocasiões ordinárias, ou ser abusado perfidamente em ocasiões extraordinárias).</p>
+</section>
+<section id="duas-seguranças-específicas-do-sistema-federal-americano" class="level3" data-number="5.3.5">
+<h3 data-number="5.3.5" class="anchored" data-anchor-id="duas-seguranças-específicas-do-sistema-federal-americano"><span class="header-section-number">5.3.5</span> Duas seguranças específicas do sistema federal americano</h3>
+<p>Madison identifica duas considerações particularmente aplicáveis ao sistema federal americano:</p>
+<p><strong>Primeira — a dupla divisão do poder.</strong> Em uma república simples, todo o poder cedido pelo povo é submetido à administração de um único governo, e usurpações são evitadas pela divisão desse governo em departamentos distintos. Na <strong>república composta</strong> da América, o poder cedido pelo povo é primeiro dividido entre dois governos distintos (União e Estados), e depois a porção destinada a cada um é subdividida entre departamentos separados. Daí resulta uma <strong>segurança dupla</strong> para os direitos do povo: os diferentes governos se controlam mutuamente, ao mesmo tempo em que cada um se controla internamente.</p>
+<p><strong>Segunda — a multiplicidade de interesses e seitas.</strong> É de grande importância, numa república, não apenas proteger a sociedade da opressão de seus governantes, mas também proteger uma parte da sociedade da injustiça da outra. Há apenas dois métodos de prevenir esse mal: criar uma vontade na comunidade independente da maioria (método precário, pois um poder independente da sociedade pode abraçar tanto as visões injustas da maioria quanto os interesses legítimos da minoria, ou voltar-se contra ambas as partes); ou compreender na sociedade tantas descrições distintas de cidadãos que torne improvável, senão impraticável, uma combinação injusta da maioria do todo. É este segundo método que se exemplifica na república federal dos Estados Unidos: toda a autoridade nela derivará da sociedade e dependerá dela, mas a própria sociedade estará fragmentada em tantas partes, interesses e classes de cidadãos que os direitos dos indivíduos ou da minoria correrão pouco risco de combinações interessadas da maioria.</p>
+<p>Madison estabelece a analogia central: em um governo livre, a segurança para os direitos civis deve ser a mesma que para os direitos religiosos — consiste, no primeiro caso, na <strong>multiplicidade de interesses</strong>, e, no segundo, na <strong>multiplicidade de seitas</strong>. O grau de segurança em ambos os casos dependerá do número de interesses e seitas, o que, por sua vez, depende da extensão territorial e do número de pessoas compreendidas sob o mesmo governo — retomando e reforçando, assim, o argumento central do Paper 10.</p>
+</section>
+<section id="a-justiça-como-fim-do-governo-e-o-exemplo-de-rhode-island" class="level3" data-number="5.3.6">
+<h3 data-number="5.3.6" class="anchored" data-anchor-id="a-justiça-como-fim-do-governo-e-o-exemplo-de-rhode-island"><span class="header-section-number">5.3.6</span> A justiça como fim do governo e o exemplo de Rhode Island</h3>
+<p>Madison conclui que a justiça é o fim do governo, é o fim da sociedade civil, e sempre foi e sempre será perseguida até ser obtida ou até que a liberdade se perca em sua busca. Numa sociedade em que a facção mais forte pode facilmente unir-se e oprimir a mais fraca, reina a anarquia tanto quanto num estado de natureza em que o indivíduo mais fraco não está seguro contra a violência do mais forte. Madison ilustra com o exemplo hipotético de Rhode Island, separado da Confederação: a insegurança dos direitos sob a forma popular de governo, dentro de limites tão estreitos, se manifestaria em opressões reiteradas de maiorias facciosas, a ponto de que algum poder inteiramente independente do povo seria logo reclamado pela própria voz das facções cujo mau governo teria provado sua necessidade. Na república extensa dos Estados Unidos, ao contrário, entre a grande variedade de interesses, partidos e seitas que ela abrange, uma coalizão da maioria de toda a sociedade dificilmente se formaria senão sobre princípios de justiça e do bem geral — e, havendo menos perigo para a minoria, há também menos pretexto para introduzir no governo uma vontade independente da própria sociedade.</p>
+<hr>
+</section>
+</section>
+<section id="federalist-no.-78-hamilton-do-judiciário-federal" class="level2" data-number="5.4">
+<h2 data-number="5.4" class="anchored" data-anchor-id="federalist-no.-78-hamilton-do-judiciário-federal"><span class="header-section-number">5.4</span> Federalist No.&nbsp;78 (Hamilton) — Do Judiciário federal</h2>
+<section id="os-três-aspectos-da-constituição-do-judiciário" class="level3" data-number="5.4.1">
+<h3 data-number="5.4.1" class="anchored" data-anchor-id="os-três-aspectos-da-constituição-do-judiciário"><span class="header-section-number">5.4.1</span> Os três aspectos da constituição do Judiciário</h3>
+<p>Hamilton anuncia que examinará três objetos relativos à constituição do departamento judiciário: (1) o modo de nomeação dos juízes; (2) o mandato pelo qual devem ocupar seus cargos; (3) a partição da autoridade judiciária entre diferentes tribunais e suas relações entre si. Quanto ao primeiro, remete às discussões já feitas sobre a nomeação de funcionários da União em geral, concentrando-se no capítulo sobre o <strong>mandato dos juízes</strong> — sua duração no cargo, as provisões para seu sustento, e as precauções quanto à sua responsabilidade.</p>
+</section>
+<section id="o-mandato-vitalício-condicionado-à-boa-conduta" class="level3" data-number="5.4.2">
+<h3 data-number="5.4.2" class="anchored" data-anchor-id="o-mandato-vitalício-condicionado-à-boa-conduta"><span class="header-section-number">5.4.2</span> O mandato vitalício condicionado à boa conduta</h3>
+<p>Segundo o plano da Convenção, todos os juízes nomeados pelos Estados Unidos devem ocupar seus cargos <strong>durante boa conduta</strong> (<em>during good behaviour</em>), em conformidade com as constituições estaduais mais aprovadas. Hamilton considera esse padrão uma das mais valiosas melhorias modernas na prática do governo: numa monarquia, é um excelente antídoto ao despotismo do príncipe; numa república, é uma barreira igualmente excelente às usurpações e opressões do corpo representativo — sendo o melhor expediente concebível, em qualquer governo, para assegurar uma administração das leis firme, íntegra e imparcial.</p>
+</section>
+<section id="o-judiciário-como-o-mais-fraco-dos-três-poderes" class="level3" data-number="5.4.3">
+<h3 data-number="5.4.3" class="anchored" data-anchor-id="o-judiciário-como-o-mais-fraco-dos-três-poderes"><span class="header-section-number">5.4.3</span> O Judiciário como o mais fraco dos três poderes</h3>
+<p>Hamilton argumenta que, num governo em que os poderes estão separados, o Judiciário será sempre, por natureza de suas funções, <strong>o menos perigoso</strong> para os direitos políticos da Constituição, porque será o menos capaz de afetá-los. O Executivo não apenas distribui as honras, mas empunha <strong>a espada</strong> da comunidade; o Legislativo não apenas comanda <strong>a bolsa</strong>, mas prescreve as regras pelas quais os deveres e direitos de cada cidadão devem ser regulados. O Judiciário, ao contrário, não tem influência sobre a espada nem sobre a bolsa, nenhuma direção sobre a força ou a riqueza da sociedade, e não pode tomar nenhuma resolução ativa — pode-se dizer verdadeiramente que não tem <strong>Força nem Vontade</strong>, mas apenas <strong>julgamento</strong>, dependendo em última instância do braço executivo até mesmo para a eficácia de suas sentenças.</p>
+<p>Dessa constatação Hamilton extrai consequências importantes: o Judiciário é, sem comparação, o mais fraco dos três departamentos de poder, incapaz de atacar com sucesso qualquer um dos outros dois; toda cautela possível é necessária para permitir que ele se defenda contra os ataques deles. Ainda que opressões individuais possam eventualmente proceder dos tribunais de justiça, a liberdade geral do povo nunca poderá ser ameaçada por essa via — desde que o Judiciário permaneça verdadeiramente distinto tanto do Legislativo quanto do Executivo (citando Montesquieu: “não há liberdade se o poder de julgar não estiver separado dos poderes legislativo e executivo”). A liberdade nada tem a temer do Judiciário isoladamente, mas teria tudo a temer de sua união com qualquer um dos outros departamentos — daí a <strong>permanência no cargo</strong> ser um ingrediente indispensável de sua constituição, e, em grande medida, a <strong>cidadela da justiça pública e da segurança pública</strong>.</p>
+</section>
+<section id="a-independência-judicial-como-defesa-das-constituições-limitadas" class="level3" data-number="5.4.4">
+<h3 data-number="5.4.4" class="anchored" data-anchor-id="a-independência-judicial-como-defesa-das-constituições-limitadas"><span class="header-section-number">5.4.4</span> A independência judicial como defesa das constituições limitadas</h3>
+<p>A completa independência dos tribunais é peculiarmente essencial numa <strong>constituição limitada</strong> — isto é, uma que contém exceções específicas à autoridade legislativa (como a proibição de leis de banimento ou leis <em>ex post facto</em>). Tais limitações só podem ser preservadas na prática por meio dos tribunais de justiça, cujo dever deve ser declarar nulos todos os atos contrários ao teor manifesto da constituição; sem isso, todas as reservas de direitos ou privilégios particulares equivaleriam a nada.</p>
+</section>
+<section id="a-justificação-teórica-do-controle-de-constitucionalidade" class="level3" data-number="5.4.5">
+<h3 data-number="5.4.5" class="anchored" data-anchor-id="a-justificação-teórica-do-controle-de-constitucionalidade"><span class="header-section-number">5.4.5</span> A justificação teórica do controle de constitucionalidade</h3>
+<p>Hamilton enfrenta diretamente a objeção de que a doutrina de que os tribunais podem declarar nulos atos legislativos contrários à constituição implicaria uma superioridade do Judiciário sobre o Legislativo. Seu argumento central:</p>
+<ol type="1">
+<li>Todo ato de uma autoridade delegada, contrário aos termos da comissão sob a qual é exercida, é nulo. Nenhum ato legislativo contrário à constituição pode, portanto, ser válido. Negar isso equivaleria a afirmar que o delegado é maior do que seu principal, que o servo está acima de seu senhor, que os representantes do povo são superiores ao próprio povo.</li>
+<li>Não é razoável supor que a constituição pretendesse permitir aos representantes do povo substituir sua própria vontade à de seus constituintes. É muito mais racional supor que os tribunais foram concebidos como um <strong>corpo intermediário</strong> entre o povo e a legislatura, destinado, entre outras coisas, a manter esta última dentro dos limites atribuídos à sua autoridade.</li>
+<li>A interpretação das leis é a província própria e peculiar dos tribunais. Uma constituição é, de fato, e deve ser considerada pelos juízes como <strong>lei fundamental</strong>. Cabe a eles, portanto, determinar seu significado, assim como o significado de qualquer ato particular emanado do corpo legislativo. Havendo variância irreconciliável entre os dois, aquele que possui obrigação e validade superiores deve ser preferido — ou seja, <strong>a constituição deve ser preferida ao estatuto, a intenção do povo à intenção de seus agentes</strong>.</li>
+</ol>
+<p>Hamilton enfatiza que essa conclusão não supõe, de modo algum, superioridade do poder judicial sobre o legislativo — supõe apenas que o <strong>poder do povo é superior a ambos</strong>, e que, quando a vontade da legislatura declarada em seus estatutos se opõe à vontade do povo declarada na constituição, os juízes devem se guiar por esta última, e não pela primeira. Os juízes devem regular suas decisões pelas leis fundamentais, e não pelas que não o são.</p>
+</section>
+<section id="a-analogia-com-estatutos-conflitantes-e-a-regra-de-precedência" class="level3" data-number="5.4.6">
+<h3 data-number="5.4.6" class="anchored" data-anchor-id="a-analogia-com-estatutos-conflitantes-e-a-regra-de-precedência"><span class="header-section-number">5.4.6</span> A analogia com estatutos conflitantes e a regra de precedência</h3>
+<p>Hamilton ilustra esse exercício de discrição judicial com um caso familiar: quando dois estatutos vigentes colidem entre si sem cláusula revogatória expressa, cabe aos tribunais fixar seu significado e operação, reconciliando-os quando possível ou, quando impraticável, dando efeito a um em exclusão do outro — regra geralmente resolvida pela preferência ao ato mais recente no tempo. Mas, no caso de atos conflitantes entre uma autoridade superior e outra subordinada (entre um poder originário e um derivado), a natureza e razão da coisa indicam o inverso dessa regra: o ato prévio da autoridade superior deve ser preferido ao ato subsequente da autoridade inferior — daí decorre que, sempre que um estatuto particular contravenha a constituição, será dever dos tribunais judiciais aderir a esta e desconsiderar aquele.</p>
+</section>
+<section id="refutação-da-objeção-sobre-o-arbítrio-judicial" class="level3" data-number="5.4.7">
+<h3 data-number="5.4.7" class="anchored" data-anchor-id="refutação-da-objeção-sobre-o-arbítrio-judicial"><span class="header-section-number">5.4.7</span> Refutação da objeção sobre o arbítrio judicial</h3>
+<p>À objeção de que os tribunais poderiam, sob pretexto de incompatibilidade, substituir sua própria vontade pelas intenções constitucionais da legislatura, Hamilton responde que essa possibilidade existiria igualmente no caso de dois estatutos contraditórios, ou em qualquer julgamento sobre um único estatuto: os tribunais devem declarar o <strong>sentido da lei</strong> e, se estivessem dispostos a exercer <strong>VONTADE</strong> em vez de <strong>JULGAMENTO</strong>, a consequência seria igualmente a substituição de seu arbítrio ao do corpo legislativo — argumento que, se provasse algo, provaria que não deveria haver juízes distintos daquele corpo. Se os tribunais são, portanto, os baluartes de uma constituição limitada contra as usurpações legislativas, essa consideração fornece forte argumento em favor do <strong>mandato permanente</strong> dos cargos judiciais, pois nada contribui tanto para aquele espírito independente nos juízes essencial ao desempenho fiel de tão árdua função.</p>
+</section>
+<section id="a-independência-judicial-diante-das-paixões-populares-momentâneas" class="level3" data-number="5.4.8">
+<h3 data-number="5.4.8" class="anchored" data-anchor-id="a-independência-judicial-diante-das-paixões-populares-momentâneas"><span class="header-section-number">5.4.8</span> A independência judicial diante das paixões populares momentâneas</h3>
+<p>A independência dos juízes é igualmente necessária para proteger a constituição e os direitos individuais dos efeitos de “maus humores” que artes de homens desonestos ou conjunturas particulares às vezes disseminam entre o próprio povo — humores que, embora cedam rapidamente diante de informação melhor e reflexão mais deliberada, tendem, entretanto, a ocasionar inovações perigosas no governo e sérias opressões da parte minoritária da comunidade. Hamilton reconhece o princípio republicano fundamental de que o povo tem direito de alterar ou abolir a constituição estabelecida sempre que a considerar incompatível com sua felicidade — mas isso não implica que os representantes do povo, sempre que uma inclinação momentânea tomar conta da maioria de seus constituintes de forma incompatível com as provisões da constituição vigente, estejam justificados em violar essas provisões, nem que os tribunais estejam sob maior obrigação de conivência com tais infrações do que quando estas procedessem inteiramente das cabalas do corpo representativo. Até que o povo tenha, por algum ato solene e autoritativo, anulado ou alterado a forma estabelecida, ela permanece vinculante — e, ainda assim, Hamilton reconhece que seria necessária uma porção incomum de fortaleza por parte dos juízes para cumprir seu dever como guardiões fiéis da constituição quando invasões legislativas dela tivessem sido instigadas pela <strong>voz majoritária da própria comunidade</strong>.</p>
+<p>Além das infrações à constituição propriamente dita, a independência judicial serve também para mitigar os males imediatos de leis injustas e parciais que afetem direitos privados de classes particulares de cidadãos, operando como um <strong>freio sobre o corpo legislativo</strong> na própria aprovação dessas leis — pois, percebendo que obstáculos ao êxito de uma intenção iníqua devem ser esperados dos escrúpulos dos tribunais, os legisladores são de certo modo compelidos, pelos próprios motivos da injustiça que planejam, a qualificar suas tentativas.</p>
+</section>
+<section id="por-que-o-mandato-deve-ser-permanente-quatro-argumentos" class="level3" data-number="5.4.9">
+<h3 data-number="5.4.9" class="anchored" data-anchor-id="por-que-o-mandato-deve-ser-permanente-quatro-argumentos"><span class="header-section-number">5.4.9</span> Por que o mandato deve ser permanente: quatro argumentos</h3>
+<p>Hamilton reúne os argumentos em favor da permanência do cargo judicial: 1. Nomeações periódicas, de qualquer forma reguladas ou por quem quer que sejam feitas, seriam de algum modo fatais à independência necessária dos juízes: se o poder de fazê-las coubesse ao Executivo ou ao Legislativo, haveria risco de complacência indevida com o ramo que o possuísse; se a ambos, haveria relutância em arriscar o desagrado de qualquer um deles; se ao povo, ou a pessoas por ele escolhidas para esse fim específico, haveria disposição excessiva de consultar a popularidade, comprometendo a confiança de que nada seria consultado senão a constituição e as leis. 2. Há uma razão adicional e de peso, derivada da <strong>natureza das qualificações</strong> exigidas dos juízes: um código volumoso de leis é um dos inconvenientes necessariamente associados às vantagens de um governo livre; para evitar o arbítrio nos tribunais, é indispensável que estes sejam limitados por regras e precedentes estritos — cujo registro inevitavelmente se acumula a um volume considerável, exigindo estudo longo e laborioso. Poucos homens na sociedade terão habilidade jurídica suficiente para qualificá-los como juízes, e menor ainda será o número dos que reúnem a integridade requerida com o conhecimento requerido. Um mandato temporário desencorajaria naturalmente tais homens de abandonar uma linha lucrativa de prática para aceitar um assento no tribunal, tendendo a lançar a administração da justiça em mãos menos capazes.</p>
+</section>
+<section id="conclusão-o-exemplo-da-grã-bretanha" class="level3" data-number="5.4.10">
+<h3 data-number="5.4.10" class="anchored" data-anchor-id="conclusão-o-exemplo-da-grã-bretanha"><span class="header-section-number">5.4.10</span> Conclusão: o exemplo da Grã-Bretanha</h3>
+<p>Hamilton conclui que não há dúvida de que a Convenção agiu sabiamente ao copiar dos modelos daquelas constituições que estabeleceram a boa conduta como mandato dos cargos judiciais, e que o plano teria sido inescusavelmente defeituoso caso carecesse dessa importante característica de bom governo — sendo a experiência da Grã-Bretanha um ilustre comentário sobre a excelência dessa instituição.</p>
+<hr>
+</section>
+</section>
+<section id="conclusões-centrais-dos-três-papéis" class="level2" data-number="5.5">
+<h2 data-number="5.5" class="anchored" data-anchor-id="conclusões-centrais-dos-três-papéis"><span class="header-section-number">5.5</span> Conclusões centrais dos três papéis</h2>
+<ol type="1">
+<li><strong>Paper 10</strong>: a facção — sobretudo a facção majoritária — é o mal mais temível dos governos populares; como suas causas (a liberdade e a diversidade humana) não podem ser removidas sem custo maior do que o próprio mal, o remédio deve incidir sobre seus efeitos. A <strong>república</strong> (governo representativo) e, sobretudo, a <strong>extensão territorial</strong> da república — ao multiplicar interesses e partidos, dificultando a formação de maiorias facciosas coesas — constituem, juntas, um “remédio republicano para as doenças mais incidentes ao próprio governo republicano”. Este argumento fundamenta teoricamente a opção pela União extensa sobre confederações mais restritas ou pequenas repúblicas estaduais isoladas.</li>
+<li><strong>Paper 51</strong>: a separação de poderes, para se manter na prática, exige que cada departamento do governo tenha vontade própria e meios institucionais de resistir às usurpações dos demais — resumido na fórmula “a ambição deve neutralizar a ambição”. O sistema federal americano oferece uma <strong>segurança dupla</strong> aos direitos do povo, por meio da dupla divisão do poder (entre União e Estados, e depois entre departamentos) e da multiplicidade de interesses e seitas como garantia contra a opressão da minoria pela maioria — argumento que retoma e amplia, em chave institucional interna, a lógica da república extensa já desenvolvida no Paper 10.</li>
+<li><strong>Paper 78</strong>: o Judiciário, por não dispor de força nem de vontade própria — apenas de julgamento —, é estruturalmente o mais fraco dos três poderes, e por isso mesmo requer proteções especiais (mandato vitalício condicionado à boa conduta, irredutibilidade de remuneração) para preservar sua independência. É dessa independência que deriva a doutrina do <strong>controle judicial de constitucionalidade</strong>: como o poder do povo, expresso na Constituição, é superior tanto ao Judiciário quanto ao Legislativo, cabe aos tribunais, na função interpretativa que lhes é própria, preferir a Constituição a qualquer estatuto ordinário que a contrarie — inclusive diante de leis aprovadas sob pressão de maiorias populares momentâneas, desde que estas não tenham, por ato solene e formal, alterado a própria Constituição.</li>
+<li><strong>Articulação entre os três textos</strong>: os papéis compõem um argumento unificado sobre como controlar o poder da maioria sem destruir o governo popular — por meio da extensão territorial (10), da fragmentação interna dos poderes governamentais (51) e da blindagem institucional de um poder não eletivo capaz de servir de guardião da Constituição contra excessos tanto do Legislativo quanto de paixões populares transitórias (78).</li>
+</ol>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../notes/04_aula2.html" class="pagination-link" aria-label="Fichamento">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Fichamento</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
