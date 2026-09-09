@@ -1,0 +1,121 @@
+# Fichamento
+
+**Referência:** PAINE, Thomas. *The Agrarian Justice*. Start Publishing LLC, 2012.
+
+*(Texto original publicado em Paris, 1797, sob o título* Agrarian Justice, Opposed to Agrarian Law, and to Agrarian Monopoly*. Fichamento elaborado a partir do texto integral do tratado, conforme reproduzido na edição consultada.)*
+
+---
+
+## Síntese
+
+*Agrarian Justice* é um tratado político-econômico em que Thomas Paine formula uma distinção fundamental entre propriedade natural (a terra, tal como criada) e propriedade artificial (o que é produzido pelo trabalho humano), para sustentar que, embora a segunda seja legitimamente individual, a primeira pertence originalmente a toda a humanidade. Dessa premissa deriva sua tese central: a civilização, ao instituir a propriedade fundiária cultivada, produziu um bem coletivo (o aumento da produtividade da terra) mas às custas de despojar a maioria da humanidade de sua herança natural, criando um tipo de pobreza que não existia no estado natural. Paine não propõe a abolição da propriedade privada da terra nem sua redistribuição, mas sim a criação de um **Fundo Nacional**, financiado por um imposto de 10% sobre a transmissão hereditária de bens (móveis e imóveis), a partir do qual seriam pagos: (a) quinze libras esterlinas a cada indivíduo ao completar 21 anos, como compensação parcial pela perda da herança natural; e (b) dez libras anuais, vitalícias, a todo indivíduo a partir dos 50 anos, bem como a pessoas com deficiência. O autor insiste, com veemência retórica, que essa proposta constitui um direito de justiça — e não um ato de caridade —, e apresenta cálculos numéricos detalhados, baseados nos dados fiscais ingleses da época, para demonstrar sua viabilidade prática. O texto encerra-se com um plano operacional concreto de execução na França revolucionária, incluindo mecanismos de comissários cantonais, registro de heranças e emissão de notas bancárias lastreadas nos títulos de dívida.
+
+---
+
+## Contexto de produção e propósito imediato do texto
+
+Paine escreveu o texto no inverno de 1795-1796, após sua libertação da prisão do Luxemburgo, e o publicou apenas em 1797, motivado por um episódio específico: um sermão do bispo Watson, de Llandaff, intitulado *The Wisdom and Goodness of God in having made both Rich and Poor*. Paine classifica essa tese como uma "falsidade abominável", argumentando que "Deus fez apenas Macho e Fêmea, e deu-lhes a Terra como herança" — a desigualdade de riqueza não é, portanto, obra divina, mas produto de um sistema histórico e reformável. Esse ataque à naturalização religiosa da pobreza funciona como gatilho polêmico e como moldura ideológica de toda a obra: se a pobreza não é desígnio divino, ela é injustiça social passível de correção por meio de legislação.
+
+O texto é dirigido formalmente "À Legislatura e ao Diretório Executivo da República Francesa", e Paine declara explicitamente que o plano "não se destina a nenhum país em particular", pois o princípio em que se baseia é geral.
+
+---
+
+## O fundamento filosófico: duas espécies de propriedade
+
+Paine estabelece, logo na abertura dirigida à Legislatura francesa, a distinção que sustenta todo o argumento:
+
+- **Propriedade natural**: aquilo que é obra do Criador — Terra, Ar e Água. Dessa não pode haver desigualdade legítima, pois nenhum ser humano a produziu.
+- **Propriedade artificial ou adquirida**: aquilo que é produzido pelo homem. Aqui a desigualdade é inevitável, pois a produção não é igual entre os indivíduos.
+
+Segundo o autor, "todo indivíduo nascido no mundo nasce como legítimo proprietário de uma certa espécie de propriedade, ou de seu valor equivalente" — ou seja, um direito de nascença sobre a propriedade natural, independentemente de riqueza ou condição.
+
+---
+
+## Crítica ao estado de civilização
+
+Paine parte de uma comparação entre o estado civilizado europeu e o estado natural, exemplificado pelos povos indígenas da América do Norte. Sua tese é provocativa: a pobreza, tal como observada nas ruas europeias, **não existe no estado natural** — ela é produto específico da civilização. Ao mesmo tempo, o estado natural carece dos benefícios da agricultura, das artes e das ciências.
+
+Dessa comparação decorre o que Paine chama de primeiro princípio da civilização, sistematicamente violado na prática: "a condição de toda pessoa nascida no mundo após o início de um estado de civilização não deveria ser pior do que se ela tivesse nascido antes desse período". Para Paine, a realidade é o oposto: milhões de europeus vivem em condição pior do que teriam vivido entre os indígenas americanos ou antes do advento da civilização.
+
+Paine também observa que o movimento histórico é unidirecional: "é sempre possível ir do estado natural ao estado civilizado, mas nunca é possível ir do estado civilizado ao estado natural", pois a densidade populacional sob cultivo tornou impossível o retorno à subsistência por caça — motivo pelo qual a solução não pode ser a abolição da propriedade fundiária, mas sua compensação.
+
+---
+
+## A origem histórica da propriedade fundiária
+
+Um dos argumentos mais elaborados do texto é a reconstrução histórica da origem da propriedade da terra, que Paine situa precisamente no advento do cultivo:
+
+- No estado de caçadores, não havia propriedade fundiária.
+- No estado de pastores (exemplificado por Abraão, Isaac, Jacó e Jó, cuja riqueza bíblica é descrita em rebanhos, não em terras), tampouco havia — as disputas por poços na Arábia demonstram, para Paine, a inexistência de propriedade da terra nesse estágio.
+- A propriedade fundiária "começou com o cultivo", porque se tornou impossível separar o valor da melhoria feita pelo trabalho do valor da terra sobre a qual essa melhoria foi realizada. O valor da melhoria, superior ao da terra natural, absorveu-a, até que "o direito comum de todos se confundiu com o direito cultivado do indivíduo".
+
+Paine sustenta que, apesar dessa fusão prática, **os dois direitos permanecem distintos**: o direito à melhoria (legítimo, individual) e o direito à terra em si (que continua sendo, por origem, propriedade comum). Daí sua formulação central: "todo proprietário de terra cultivada deve à comunidade uma renda fundiária [*ground-rent*]" — é dessa renda fundiária que o fundo proposto deveria, em princípio, ser financiado.
+
+O autor recusa expressamente qualquer legitimidade a uma "Lei Agrária" (redistribuição da terra), distinguindo seu projeto — a "Justiça Agrária" — desse modelo: como a melhoria pertence a quem a produziu, herdou ou comprou, não há justificativa para redistribuir a terra cultivada, apenas para compensar quem foi excluído do direito natural sobre ela.
+
+---
+
+## O plano proposto: estrutura e valores
+
+O núcleo prescritivo do texto consiste na criação de um Fundo Nacional com dois tipos de pagamento, a serem feitos a **toda pessoa, rica ou pobre**, para evitar distinções invidiosas:
+
+1. **Quinze libras esterlinas**, pagas uma única vez, a cada pessoa ao atingir 21 anos — compensação parcial pela perda da herança natural decorrente da introdução da propriedade fundiária.
+2. **Dez libras esterlinas anuais**, vitalícias, a toda pessoa a partir dos 50 anos (incluindo as já vivas nessa idade), e também a pessoas cegas ou coxas incapazes de prover seu próprio sustento, independentemente da idade.
+
+Paine é explícito quanto à possibilidade de recusa voluntária: quem não desejar receber pode destinar o valor ao fundo comum.
+
+---
+
+## A fonte do financiamento: o imposto sobre a herança
+
+Embora o fundamento teórico do plano seja a renda fundiária (*ground-rent*), Paine reconhece que a cobrança periódica dessa renda seria impraticável de se instituir imediatamente. Propõe, então, uma solução de transição: cobrar **10% do valor de toda propriedade, móvel e imóvel**, no momento de sua transmissão por herança — não em vida, mas exatamente na passagem da propriedade de um falecido a seus herdeiros.
+
+Paine justifica essa escolha por sua neutralidade prática: "quem lega nada dá; quem recebe nada paga" — o único efeito é que o monopólio da herança natural, ao qual nunca houve direito legítimo, cessa naquele momento específico. Argumenta ainda que essa opção não interfere na cobrança de impostos correntes nem prejudica possuidores presentes.
+
+Paine estende essa lógica também à propriedade pessoal (não fundiária), com justificativa distinta: como a acumulação de riqueza pessoal depende inteiramente da existência da sociedade (é impossível a um indivíduo isolado, "numa ilha ou continente", tornar-se rico), todo acúmulo de propriedade pessoal além do que as próprias mãos produzem é devido, em parte, de volta à sociedade.
+
+### Os cálculos apresentados
+
+Paine desenvolve estimativas numéricas detalhadas, tomando como base os dados do orçamento inglês apresentados por William Pitt:
+
+- Capital nacional inglês estimado: £1.300.000.000.
+- Assumindo um giro médio de 30 anos (idade de maturidade aos 21, expectativa de vida adicional média de 30 anos), a trigésima parte revolve anualmente por herança: £43.333.333.
+- Dessa soma, aplicando 10% sobre a parcela transmitida a herdeiros diretos (~£30 milhões) e 10% + 10% adicional sobre a parcela colateral/estranhos (~£13,3 milhões, para compensar a ausência de herdeiros diretos e absorver os *escheats*), chega-se a um fundo anual de **£5.666.666**.
+- Estimando a população inglesa em 7,5 milhões, com cerca de 400 mil pessoas acima de 50 anos (custo: £4.000.000) e 90 mil pessoas chegando aos 21 anos que efetivamente reclamariam o benefício (custo: £1.350.000), resta um saldo de £316.666 destinado a cegos e coxos.
+
+Paine usa esse exercício não apenas para demonstrar exequibilidade, mas como provocação política direta a Pitt, contrastando o gasto proposto com os recursos que o governo inglês destinava à guerra contra a França e ao financiamento de "reis Bourbon".
+
+---
+
+## Argumento central: justiça, não caridade
+
+Paine reitera, em múltiplas passagens, que sua proposta não deve ser lida como generosidade filantrópica, mas como reparação de um direito violado: "não é caridade, mas um direito — não uma dádiva, mas justiça, que estou defendendo". Essa distinção tem consequências práticas em sua argumentação:
+
+- A caridade individual, por mais "magnífica", é sempre insuficiente diante da extensão da miséria — "pode aliviar sua consciência, mas não seu coração".
+- Somente um princípio organizado "como um sistema de roldanas" pode remover o peso da miséria em escala social.
+- Por ser justiça, e não caridade, o plano não deveria depender da escolha discricionária de indivíduos isolados, mas ser ato do corpo político como um todo, "nascendo espontaneamente dos princípios da revolução".
+
+O autor também argumenta em termos de interesse prático (não apenas de princípio): o plano beneficiaria os próprios possuidores de riqueza, ao dar à posse de propriedade um grau de segurança que nenhum governo europeu, "já cambaleante em seus fundamentos", poderia oferecer — na medida em que reduz as tensões sociais que alimentam movimentos revolucionários radicais, como a conspiração de Babeuf, mencionada explicitamente no texto como exemplo do perigo de deixar o "defeito" da desigualdade sem reparação constitucional.
+
+---
+
+## O mecanismo de execução proposto para a França
+
+A parte final do tratado detalha um procedimento administrativo concreto:
+
+1. Cada cantão elegeria três comissários responsáveis por registrar os fatos relevantes à execução do plano.
+2. A lei fixaria o modo de apuração do patrimônio de pessoas falecidas.
+3. O herdeiro principal (ou representante legal, em caso de menoridade) firmaria compromisso de pagar os 10% aos comissários do cantão, em quatro parcelas trimestrais dentro de um ano, ficando metade do patrimônio como garantia até a quitação.
+4. Os títulos de compromisso seriam registrados localmente e depositados no banco nacional em Paris, que publicaria trimestralmente o montante em sua posse.
+5. O banco nacional emitiria notas bancárias lastreadas nesses títulos, destinadas ao pagamento das pensões e compensações; sugere-se um registro honorífico para quem voluntariamente suspender seu direito de sacar do fundo, ao menos durante a guerra em curso.
+6. O influxo trimestral de numerário garantiria liquidez permanente ao sistema de notas.
+7. As notas, lastreadas em propriedade real de valor superior a quatro vezes o montante emitido, adquiririam valor permanente e poderiam ser aceitas no pagamento de impostos e empréstimos, equivalendo a numerário.
+8. No primeiro ano, os pagamentos dos 10% deveriam ser feitos em numerário; após esse período, poderiam ser feitos em notas do próprio fundo ou em numerário.
+
+Paine encerra o corpo do tratado com uma declaração pessoal de compromisso financeiro (cem libras esterlinas para o fundo, tanto na França quanto, eventualmente, na Inglaterra) e com uma peroração retórica sobre o poder dos "princípios" revolucionários, que "penetrarão onde um exército de soldados não pode" — nem o Reno, nem o Canal, nem o Oceano poderão deter seu avanço.
+
+---
+
+## Observações conclusivas
+
+O tratado articula, de forma notavelmente sistemática para sua época, dois elementos que viriam a ser retomados separadamente por correntes econômicas posteriores: a tributação do valor da terra (fundamentada na distinção entre valor natural e valor da melhoria) e um benefício universal e incondicional, distribuído independentemente de riqueza, trabalho ou mérito. A tensão interna do texto — entre o princípio ideal (renda fundiária periódica sobre toda a terra) e o mecanismo prático efetivamente proposto (imposto único de 10% sobre herança, incidente também sobre propriedade não fundiária) — é reconhecida implicitamente pelo próprio Paine, que justifica a opção pragmática por razões de exequibilidade imediata, sem abandonar a afirmação do princípio de que a terra é, em sua origem, propriedade comum da humanidade.

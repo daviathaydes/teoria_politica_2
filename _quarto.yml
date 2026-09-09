@@ -23,6 +23,7 @@ book:
       chapters:
         - notes/07_aula4.qmd
         - notes/08_aula4.qmd
+        - notes/09_aula4.qmd
 format:
   html:
     theme: 
