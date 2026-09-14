@@ -1,0 +1,90 @@
+# Fichamento
+
+**Referência:** HUME, David (1998). *An Enquiry Concerning the Principles of Morals*. Oxford: Oxford University Press. Seção 5, "Why Utility Pleases", pp. 104–118.
+
+---
+
+## Síntese
+
+Na Seção 5 do *Enquiry Concerning the Principles of Morals*, Hume investiga por que a utilidade agrada e propõe que essa atração é fonte de boa parte de nossas distinções morais. Na Parte 1, o autor estabelece que a utilidade das virtudes sociais é constantemente invocada, na vida comum e nos julgamentos estéticos, como critério de aprovação — mas observa que essa utilidade só pode agradar se servir ao interesse de alguém, e não necessariamente ao interesse do próprio observador, já que frequentemente aprovamos ações benéficas a pessoas distantes de nós, sem qualquer conexão com nosso bem-estar pessoal. Na Parte 2, Hume ataca diretamente a "teoria egoísta" (self-love theory), segundo a qual toda aprovação moral derivaria, em última instância, do interesse próprio do observador. Por meio de uma sequência de exemplos — de cenas teatrais e poesia a episódios históricos e à observação cotidiana —, Hume argumenta que a simpatia (*sympathy*) com a felicidade ou o sofrimento alheios é um princípio distinto, irredutível ao amor-próprio, e que essa simpatia, embora naturalmente mais fraca para com pessoas distantes, é corrigida e generalizada pelo julgamento na formação de padrões morais estáveis e compartilháveis na linguagem e no discurso social. A seção conclui afirmando que a utilidade é fonte central — embora não única — da origem da moralidade.
+
+---
+
+## Parte 1: a utilidade como critério de aprovação
+
+### O apelo constante à utilidade na vida comum
+
+Hume abre observando que é "pensamento tão natural" atribuir à utilidade o louvor que conferimos às virtudes sociais, que se esperaria encontrar esse princípio em toda parte nos escritores morais, como fundamento principal de seus raciocínios. Na vida comum, argumenta, a circunstância da utilidade é sempre invocada: não se supõe que maior elogio se possa fazer a um homem do que exibir sua utilidade ao público e enumerar os serviços prestados à humanidade e à sociedade.
+
+### A analogia estética: forma e função
+
+Para sustentar essa observação, Hume recorre a exemplos de julgamento estético: um navio parece mais belo a um marinheiro quando sua proa é larga e intumescida além da popa — contrariando a regularidade geométrica precisa — porque essa forma serve à navegação; um edifício cujas portas e janelas fossem quadrados exatos feriria a vista, por mal adaptado à figura humana a que o edifício se destina. Dessa analogia, Hume extrai a pergunta retórica central da abertura: se a falta de adequação funcional gera desagrado estético, por que seria surpreendente que um homem cujos hábitos e conduta são nocivos à sociedade se torne objeto de desaprovação, comunicando a todo espectador os mais fortes sentimentos de desgosto e ódio?
+
+Em nota de rodapé, Hume faz uma ressalva importante: não se deve supor que, por um objeto inanimado poder ser tão útil quanto um homem, ele mereça também a designação de "virtuoso" — os sentimentos suscitados pela utilidade são, nos dois casos, muito diferentes; o sentimento dirigido a magistrados ou estadistas benéficos é misturado de afeição, estima e aprovação, o que não ocorre com objetos inanimados.
+
+### Contra a redução cética: moralidade não é mera convenção educacional
+
+Hume examina e rejeita a tese cética (antiga e moderna) de que todas as distinções morais derivariam inteiramente da educação — inventadas por políticos para tornar os homens tratáveis e subjugar sua ferocidade natural. Reconhece que o princípio da educação e do preceito tem influência poderosa, podendo aumentar ou diminuir sentimentos de aprovação além de seu padrão natural, e mesmo criar, em casos particulares, sentimentos artificiais (como em práticas supersticiosas). Mas recusa que *toda* afeição ou repulsa moral tenha essa origem: se a natureza não tivesse feito distinção alguma fundada na constituição original da mente, palavras como "honroso" e "vergonhoso", "amável" e "odioso", "nobre" e "desprezível" jamais teriam existido em língua alguma — nem políticos, ainda que tivessem inventado esses termos, poderiam torná-los inteligíveis a uma audiência. Hume classifica esse paradoxo cético como "nada mais superficial".
+
+### A beleza natural das virtudes sociais e a origem no agradável
+
+Hume conclui a primeira metade da Parte 1 afirmando que as virtudes sociais devem ter beleza e amabilidade naturais que, antecedentes a todo preceito ou educação, as recomendam à estima da humanidade não instruída. Como a utilidade pública dessas virtudes é a circunstância principal de que derivam seu mérito, segue-se que o fim que elas tendem a promover deve ser, de algum modo, agradável — seja por considerações de interesse próprio, seja por motivações mais generosas.
+
+---
+
+## Parte 2: refutação da teoria do amor-próprio (self-love)
+
+### A tese a ser refutada
+
+Hardin situa aqui a segunda metade do argumento: alguns filósofos, notando a conexão estreita entre o interesse de cada indivíduo e o da comunidade, julgaram-se autorizados a reduzir toda preocupação com o público à preocupação com a própria felicidade e preservação. Hume reconhece que essa posição é "desculpável" e cita Políbio como autoridade antiga que atribuiu essa origem egoísta a todos os sentimentos de virtude — mas insiste que a questão não deve ser decidida por autoridade, e que "a voz da natureza e da experiência parece claramente se opor à teoria egoísta".
+
+### O experimentum crucis: casos de dissociação entre interesse privado e sentimento moral
+
+Hume propõe um "experimento crucial" (expressão que atribui a Bacon): encontrar casos em que o interesse privado esteja separado do interesse público, ou mesmo lhe seja contrário, e verificar se o sentimento moral persiste. Sua resposta é afirmativa, e reforçada: onde os interesses distinto e privado convergem sensivelmente, encontra-se sempre um aumento sensível do sentimento — o que chamamos propriamente de gratidão e vingança. Diante desses casos, Hume conclui ser necessário "renunciar à teoria que explica todo sentimento moral pelo princípio do amor-próprio" e adotar uma "afeição mais pública", reconhecendo que os interesses da sociedade não nos são, mesmo por si mesmos, inteiramente indiferentes.
+
+Ele reforça o ponto com um argumento lógico: a utilidade é apenas uma tendência a certo fim, e é contraditório em termos que algo agrade como meio para um fim que não nos afeta de modo algum. Logo, se a utilidade é fonte de sentimento moral, e se essa utilidade nem sempre é considerada com referência a si mesmo, segue-se que tudo o que contribui para a felicidade da sociedade se recomenda diretamente à nossa aprovação e boa vontade.
+
+### Exemplos de aprovação sem interesse próprio
+
+Hume ilustra a dissociação entre interesse privado e sentimento moral com uma série extensa de exemplos, organizados em graus crescentes de distância do observador:
+
+- **Ações virtuosas em épocas e países remotos**: louvamos frequentemente ações virtuosas realizadas em eras muito distantes e países remotos, onde a mais sutil imaginação não descobriria qualquer aparência de interesse próprio.
+- **Feitos nobres de adversários**: um ato generoso, corajoso ou nobre, realizado por um adversário, comanda nossa aprovação, mesmo quando reconhecidamente prejudicial ao nosso interesse particular.
+- **O episódio de Ésquines e Demóstenes**: Hume narra o caso de um estadista banido que, ao ouvir de um inimigo generoso oferta de ajuda no exílio, exclama arrependimento por deixar amigos "onde até os inimigos são tão generosos" — e nota que continuamos a tributar esse louvor mesmo sabendo que o episódio se passou em Atenas há cerca de dois mil anos, e que os envolvidos eram Ésquines e Demóstenes.
+- **A pergunta "o que me importa isso?"**: Hume observa que essa pergunta seria pertinente em poucas ocasiões e que, se tivesse a influência universal e infalível que a teoria egoísta pressupõe, tornaria ridícula toda composição literária ou conversa contendo louvor ou censura de homens.
+- **A crítica ao "subterfúgio" imaginativo**: Hume antecipa e refuta a objeção de que nos "transportamos" pela imaginação a essas épocas distantes, considerando qual vantagem teríamos obtido caso fôssemos contemporâneos — chamando essa resposta de "fraco subterfúgio", pois não é concebível que um sentimento real surja de um interesse conhecidamente imaginário, sobretudo quando o interesse real é mantido em vista e é frequentemente reconhecido como distinto — e às vezes oposto — ao imaginário.
+
+### O princípio da simpatia demonstrado por acumulação de casos
+
+A parte central e mais extensa da Parte 2 consiste numa sequência cumulativa de ilustrações do princípio da simpatia (que Hume ainda não nomeia tecnicamente nesta seção, mas cujo funcionamento descreve em detalhe):
+
+- **A casa hospitaleira**: ao entrar num apartamento confortável e bem planejado, recebemos prazer da própria ideia de conforto que ele apresenta; a aparição do anfitrião hospitaleiro e bem-humorado embeleza a cena inteira. Ao saber que um vizinho opressor tentou despojá-lo de sua herança, sentimos indignação imediata; ao saber que esse vizinho escravizou províncias e despovoou cidades, somos tomados de horror e da mais forte antipatia.
+- **O teatro**: quem entra num teatro é imediatamente afetado pela visão de uma multidão participando de um mesmo entretenimento, e experimenta maior sensibilidade a todo sentimento compartilhado com seus semelhantes. Todo movimento cênico, conduzido por um poeta hábil, é comunicado "como que por magia" aos espectadores, que choram, tremem, ressentem-se e se alegram. É considerado contrário às regras da arte representar personagens frios e indiferentes — um confidente distante, sem interesse imediato na catástrofe, deve ser evitado pelo poeta, pois comunicaria indiferença semelhante à audiência.
+- **A poesia pastoral**: Hume observa que Sannazário errou ao transferir a cena pastoril para a orla marítima, pois a ideia de labuta e perigo dos pescadores é dolorosa, por simpatia inevitável com toda concepção de felicidade ou miséria humana.
+- **A preferência etária entre Ovídio e Horácio**: cita um poeta francês que preferia Ovídio aos vinte anos e Horácio aos quarenta, para ilustrar que entramos mais facilmente em sentimentos semelhantes aos que sentimos diariamente — mas nenhuma paixão bem representada pode nos ser inteiramente indiferente, pois não há paixão da qual todo homem não carregue, ao menos, as sementes.
+- **Notícias e acontecimentos distantes**: qualquer evento recente que afete o destino de estados, províncias ou muitos indivíduos interessa mesmo a quem não tem bem-estar imediatamente envolvido; tal notícia é propagada com celeridade e ouvida com avidez.
+- **A leitura da história**: a leitura histórica não seria entretenimento algum se nosso coração não batesse em movimentos correspondentes aos descritos pelo historiador. Hume contrasta autores "frios" (Tucídides sobre as pequenas cidades gregas, Suetônio sobre Nero e Tibério) com autores que despertam viva simpatia (o perigo de Siracusa ou Veneza; Tácito ao descrever Sorano e Trásea) — evidenciando que quanto mais próximo e vívido o relato, maior a simpatia suscitada, independentemente do interesse pessoal do leitor.
+- **Casos triviais de simpatia sensorial**: até a gagueira de uma pessoa provoca simpatia com esse desconforto trivial; combinações de sílabas difíceis de pronunciar parecem, por espécie de simpatia, ásperas e desagradáveis ao ouvido, mesmo na leitura silenciosa — evidência, para Hume, da delicadeza extrema desse princípio.
+- **Julgamentos de beleza corporal e vestuário**: posturas e movimentos desimpedidos são sempre belos; roupas que aquecem sem sobrecarregar o corpo são bem talhadas — em todo julgamento de beleza, os sentimentos da pessoa afetada entram em consideração e se comunicam ao espectador.
+
+### A correção do julgamento: analogia com a percepção visual
+
+Hume introduz uma distinção importante para explicar por que julgamentos morais permanecem relativamente estáveis apesar da variação natural da simpatia com a distância: assim como o julgamento corrige as variações de tamanho aparente que os objetos sofrem conforme a distância (um mesmo objeto ao dobro da distância projeta imagem de metade do tamanho na retina, mas o imaginamos do mesmo tamanho, porque sabemos que a diferença está em nossa posição, não no objeto), também corrigimos as desigualdades de nossas emoções internas. Um estadista que serve nosso próprio país em nosso próprio tempo recebe sempre regard mais apaixonado do que um cuja influência benéfica operou em eras distantes — mas reconhecemos que o mérito é igualmente grande em ambos os casos, ainda que os sentimentos não se elevem à mesma altura.
+
+Hume estende essa mesma lógica corretiva ao problema da malícia absoluta: uma criatura absolutamente maliciosa e despeitada, se existisse na natureza, deveria ser pior que indiferente às imagens de vício e virtude — todos os seus sentimentos seriam invertidos. Cita o exemplo de Tímon, "o misantropo", que, apesar de sua fama de ódio à humanidade, acolheu Alcibíades com afeto, prevendo (e aprovando implicitamente) que ele seria causa de grandes calamidades — ilustrando que mesmo o mais depravado ainda reconhece, embora invertidamente, a força das distinções morais. Hume conclui que a malícia absoluta, desinteressada e não provocada, provavelmente nunca teve lugar em peito humano algum: mesmo a crueldade de Nero, se voluntária e não mero efeito de medo constante, exigiria que Tigelino (e não Sêneca ou Burro) tivesse merecido sua aprovação estável — hipótese que Hume trata como praticamente inconcebível.
+
+### A linguagem moral como padrão geral e público
+
+Hume conclui a Parte 2 explicando por que, apesar de a simpatia ser naturalmente mais fraca com pessoas remotas do que com pessoas próximas e contíguas, formamos e usamos um padrão moral geral e relativamente uniforme: o intercurso de sentimentos na sociedade e na conversação nos obriga a negligenciar essas diferenças de proximidade, tornando nossos sentimentos mais públicos e sociais, precisamente porque a linguagem geral, formada para uso geral, deve se basear em pontos de vista mais gerais — de outro modo o discurso moral seria ininteligível entre interlocutores situados de modo diferente. Esse padrão comum, ainda que o coração não adira inteiramente a ele em cada instância particular, é suficiente para servir a todos os propósitos do discurso — em companhia, no púlpito, no teatro e nas escolas.
+
+---
+
+## Conclusão da seção: convergência de evidências a priori e a posteriori
+
+Hume encerra a Seção 5 reafirmando, por dois caminhos complementares, a tese central: considerando o assunto *a priori* (a partir dos princípios da constituição humana), é impossível que uma criatura como o homem seja totalmente indiferente ao bem-estar de seus semelhantes; considerando-o *a posteriori* (a partir das consequências observadas), constata-se como fato que a circunstância da utilidade é, em todos os assuntos, fonte de louvor e aprovação — sendo a fonte única do alto apreço dado à justiça, fidelidade, honra, lealdade e castidade, e inseparável de todas as demais virtudes sociais (humanidade, generosidade, caridade, afabilidade, brandura, misericórdia e moderação). Hume nota ainda que essa tendência ao bem público move-nos não por considerações de interesse próprio, mas por uma influência muito mais universal e extensiva, o que reforça a evidência da tese por convergência independente de duas linhas de raciocínio. A seção termina com a expectativa explícita de que o restante do argumento (não incluído neste trecho) trará confirmação adicional, mostrando a origem de outros sentimentos de estima a partir de princípios semelhantes.
+
+---
+
+## Observações conclusivas
+
+O trecho constitui um dos momentos mais programáticos do *Enquiry*: Hume não apenas afirma que a utilidade agrada, mas constrói metodicamente, por acumulação empírica de exemplos (estéticos, teatrais, históricos, cotidianos), a demonstração de que essa satisfação não pode ser reduzida ao amor-próprio, exigindo o reconhecimento de um princípio distinto — a simpatia com a felicidade e o sofrimento alheios — como fonte independente e genuína de aprovação moral. O argumento é deliberadamente cumulativo e não dedutivo: Hume não pretende provar a tese por um único argumento decisivo, mas por convergência de múltiplas linhas de evidência extraídas da "vida comum e da prática", método que ele próprio destaca ao final como fonte de "evidência incontestável".

@@ -1,0 +1,108 @@
+# Fichamento
+
+**Referência:** HARDIN, Russell (2007). *David Hume: Moral and Political Theorist*. Oxford: Oxford University Press. Cap. "Utilitarianism", pp. 155–172.
+
+---
+
+## Síntese
+
+Neste capítulo, Russell Hardin examina em que sentido — e em que sentido não — David Hume pode ser classificado como utilitarista. A tese central do autor é que Hume não é um utilitarista de ato (*act-utilitarian*), nem um utilitarista de regra (*rule-utilitarian*), mas sim aquilo que Hardin denomina **utilitarista institucional** (*institutional utilitarian*): alguém que valoriza a utilidade primariamente como critério de avaliação de instituições e arranjos sociais, e não como guia direto para a ação individual cotidiana. Hardin sustenta essa classificação a partir de uma leitura psicológica, e não normativa, de Hume — para quem a moralidade não é objeto de verdade, mas de sentimento de aprovação (*approbation*), e a utilidade agrada porque serve à vantagem mútua. O capítulo também confronta duas críticas influentes ao utilitarismo humeano: a acusação de que Hume não seria propriamente consequencialista (associada a Richard Hiskes) e a crítica de John Rawls de que o utilitarismo "não leva a sério a distinção entre pessoas". Hardin rejeita ambas, argumentando que a primeira confunde o momento da decisão (sempre *ex ante*) com o julgamento retrospectivo dos resultados, e que a segunda se aplica, quando muito, ao utilitarismo benthamita cardinal — não ao ordinalismo humeano — e, de todo modo, recai também sobre a própria teoria de justiça rawlsiana. O capítulo conclui que Hume é utilitarista em sua psicologia moral, mas não como filósofo especulativo empenhado em fundamentar uma verdade moral substantiva.
+
+---
+
+## O problema classificatório: por que Hume resiste a rótulos simples
+
+Hardin abre reconhecendo a diversidade de leituras acadêmicas de Hume — utilitarista, utilitarista de regra, "utilitarista pela metade", ou simplesmente não utilitarista; consequencialista ou não consequencialista — observando o fato notável de que essas interpretações divergentes se apoiam, com frequência, nas mesmas passagens do texto humeano. Essa ambiguidade textual é, para Hardin, sintoma de que Hume não se encaixa perfeitamente em nenhuma categoria pós-benthamita, já que escreveu antes da sistematização do utilitarismo como escola.
+
+### A rejeição do utilitarismo de ato
+
+Hardin considera "trivialmente evidente" que Hume não é um utilitarista de ato, pois este não atribui aos indivíduos compromisso suficiente com a beneficência para agirem pelo bem-estar geral em vez do próprio. Hume nega a existência de um "amor geral à humanidade enquanto tal" (T3.2.1.12) e observa que a força do altruísmo declina conforme aumenta a distância social em relação ao agente: "um homem naturalmente ama seus filhos mais que seus sobrinhos, seus sobrinhos mais que seus primos, seus primos mais que estranhos, sendo tudo o mais igual" (T3.2.1.18). Hardin compara essa posição à célebre observação atribuída a J. B. S. Haldane sobre sacrificar-se por parentes na proporção do grau de parentesco genético — com a diferença de que, em Hume, o fundamento é social e não genético. Hardin cunha por isso a expressão "Hume é o Haldane da benevolência".
+
+---
+
+## Hume como "utilitarista psicológico" e institucional
+
+Hardin insiste que Hume não pode ser utilitarista no sentido de sustentar a verdade de posições morais substantivas, pois rejeita qualquer pretensão de verdade em ética. Por isso o qualifica como **utilitarista psicológico**: alguém que constata, como fato sobre a natureza humana, que a utilidade agrada. Ao mesmo tempo, como Hume concentra-se mais nas instituições sociais — fundamentais para o benefício pessoal de cada um — do que na ação individual isolada, Hardin propõe chamá-lo de **utilitarista institucional**, quer dizer, alguém que julgamos correto por valorizar as instituições sociais na medida em que estas nos trazem utilidade.
+
+O autor situa Hume como o primeiro grande pensador a invocar regularmente a utilidade como fundamento e justificação da ação, precursor imediato da tradição que floresceria com Francis Hutcheson, William Paley, Jeremy Bentham, John Austin, John Stuart Mill, Henry Sidgwick e economistas como Edgeworth.
+
+---
+
+## Teoria do valor versus consequencialismo: onde reside a crítica legítima
+
+Hardin distingue dois alvos possíveis de crítica ao utilitarismo: a **teoria do valor** (o que conta como bem-estar) e o **welfarismo/consequencialismo** (a estrutura de avaliar ações por seus resultados). Segundo o autor, a maior parte das críticas populares ao utilitarismo mira a teoria do valor cardinal e interpessoalmente comparável de Bentham — teoria que, segundo Hardin, nem o próprio Bentham invocava sistematicamente em seus escritos utilitaristas mais importantes, e que Hume certamente jamais sustentou. Hardin nota que essa teoria cardinal foi abandonada pelos próprios economistas já nos anos 1930, com a "revolução ordinalista", sendo hoje de interesse quase exclusivamente histórico.
+
+Hume, ao contrário, é inteiramente **ordinalista**: seu utilitarismo trata apenas de tornar as pessoas relativamente melhores, sem qualquer medida de quanto melhor. Hardin aponta a vantagem e o custo dessa posição: é realista, porque geralmente não podemos fazer mais do que comparações ordinais, mas tem como preço a indeterminação frequente de suas recomendações práticas.
+
+Hardin também observa que "utilidade agrada" é, em si, apenas uma afirmação de autoamor (*self-love*), e não ainda utilitarismo moral propriamente dito — para ser utilitarista no sentido universalista, seria necessário agradar-se também da utilidade alheia, de todos os outros. Hume não afirma isso como disposição geral: para ele, o bem público nos é indiferente exceto quando a simpatia nos interessa por ele, como em casos nos quais não temos interesse próprio em jogo (T3.3.6.1).
+
+---
+
+## Primeira crítica examinada: Hume não seria consequencialista?
+
+Hardin dedica uma seção a responder à crítica de que Hume não seria genuinamente consequencialista, representada pelo crítico "simpático" Richard Hiskes, que observa que, para Hume, "um motivo virtuoso é requisito para tornar uma ação virtuosa" (T3.2.1.4) — o que sugeriria ênfase na motivação, e não nas consequências.
+
+A resposta de Hardin é de natureza lógica: toda decisão, seja qual for a teoria moral adotada, é necessariamente tomada *ex ante*, antes de se conhecerem as consequências reais. Julgar se uma ação foi virtuosa, para Hume, é julgar se, no momento da decisão, após examinar as alternativas, o agente esperava boas consequências — más consequências efetivas podem decorrer de avaliação inadequada ou de acaso imprevisível. Hardin contrasta essa posição com a do deontólogo rígido, que também opera *ex ante* mas se isenta de responsabilidade pelo resultado ("fiz a única coisa certa, é lamentável que o céu tenha desabado"), enquanto o utilitarista assume o risco ("tentei o melhor, mas o mundo não cooperou"). Conclusão de Hardin: não há crítica válida à tentativa de lidar com essa indeterminação factual, pois ela afeta igualmente qualquer teoria moral séria.
+
+---
+
+## Segunda crítica examinada: a acusação rawlsiana de desrespeito às pessoas
+
+Hardin dedica atenção considerável à crítica de John Rawls, para quem o utilitarismo "não leva a sério a distinção entre as pessoas". Hardin nota, de início, uma assimetria metodológica em Rawls: este exclui explicitamente o utilitarismo humeano de sua crítica e ataca especificamente o utilitarismo benthamita — apesar do título de sua obra sobre o tema ser *Lectures on the History of Moral Philosophy*, que sugeriria tratamento mais amplo.
+
+Hardin também rebate a afirmação de Rawls de que ninguém aceitaria desvantagem permanente para tornar outros muito melhores — chamando-a de afirmação psicológica "certamente falsa": de fato, aceitamos regularmente **riscos** de ficar pior em troca de melhores chances de ganho próprio ou alheio (o exemplo dado é o de dirigir pela Highway 101 até São Francisco, aceitando o risco de acidente grave por um benefício menor — um jantar agradável).
+
+O ponto central da defesa de Hardin, porém, é este: a acusação de que o utilitarismo "funde todas as pessoas em uma" para fins de atribuição de utilidade aplica-se, com igual força, à própria teoria da justiça de Rawls — pois esta também subordina o bem-estar de um indivíduo particular ao arranjo social ideal (o princípio maximin, que favorece o grupo mais desfavorecido mesmo à custa de outros indivíduos específicos estarem em posição pior do que estariam sob outro arranjo). Hardin conclui, de forma incisiva, que expressões como "respeito pelas pessoas" costumam ser "definições persuasivas" vazias de conteúdo substantivo, e cita a resposta de John Stuart Mill a essa linha de crítica, que a define como um "tipo de absurdo" que os homens deveriam deixar de repetir.
+
+---
+
+## Hume não é utilitarista de regra
+
+Hardin refuta explicitamente a leitura de Hume como *rule-utilitarian* — a posição segundo a qual determinaríamos de antemão regras gerais que produzem bons resultados e, a partir daí, simplesmente as seguiríamos sem exceção. O autor apresenta três passagens do Livro 3 do *Treatise*, uma de cada parte, como evidência contrária:
+
+1. Hume afirma que a razão não pode ter regras para todos os problemas morais possíveis (T3.1.2.6) — o que tornaria qualquer teoria baseada em regras "desesperadamente inadequada".
+2. A observação de que somos "poderosamente viciados em regras gerais" e tendemos a estendê-las além de sua justificativa original (T3.2.9.3) é, segundo Hardin, uma constatação **psicológica**, não uma recomendação normativa — Hume descreve essa tendência como um erro cognitivo comum, não como princípio a ser seguido.
+3. A afirmação de que regras gerais "criam uma espécie de probabilidade" que influencia o juízo e sempre a imaginação (T3.3.1.20), mesmo quando faltam as circunstâncias que tornariam benéfico segui-las, reforça essa leitura crítica do "viés de regra".
+
+Hardin também analisa a passagem frequentemente citada em defesa da tese contrária — "devemos, portanto, proceder por regras gerais... na modificação da lei da natureza relativa à estabilidade da posse" (T3.2.10.3) — argumentando que ela apenas expressa a defesa humeana de leis explícitas e sistematicamente aplicadas, e não configura utilitarismo de regra em sentido técnico: se a simples defesa da aplicação sistemática da lei bastasse para caracterizar "utilitarismo de regra", então praticamente todo teórico político e jurídico sério seria um utilitarista de regra, esvaziando a distinção.
+
+O único grande pensador utilitarista inicial que de fato defendeu algo próximo ao utilitarismo de regra, segundo Hardin, foi G. E. Moore — cujo argumento (a moralidade do senso comum seria inerentemente utilitarista, e por isso nunca se deveria romper uma regra moral estabelecida) Hardin considera pouco convincente, por depositar confiança excessiva na "evolução social" das regras em detrimento do cálculo individual.
+
+---
+
+## O núcleo da proposta de Hardin: utilitarismo institucional
+
+Tendo excluído as leituras de ato e de regra, Hardin desenvolve sua interpretação positiva. Argumenta que, embora Hume não seja motivado por simpatia suficiente para agir diretamente pelo bem-estar de estranhos distantes, ele constantemente recorre à utilidade, ao prazer, à ausência de dor, ao bem-estar, à felicidade e aos interesses — todos com implicações welfaristas — precisamente quando trata de **instituições e convenções sociais**: governo, mercado, partidos políticos, organização do parlamento, a lei da propriedade, os contratos.
+
+A chave do argumento é a observação humeana de que promessas (contratos), "se tivessem apenas sua própria obrigação intrínseca, sem a sanção separada do governo, teriam pouca eficácia" (T3.2.6.7) — o que revela que os deveres privados dependem dos públicos, e não o inverso. Hardin generaliza esse padrão: quase todas as recomendações políticas de Hume operam no nível de arranjos institucionais amplos, e não no nível da ação individual isolada.
+
+### A estrutura de duas etapas (two-stage program)
+
+Hardin formaliza essa leitura como um programa em **dois estágios**:
+
+1. **No primeiro estágio** (*ex ante*), ao considerar um arranjo institucional geral, o indivíduo tem pouco interesse pessoal imediato em jogo, mas pode simpatizar com o interesse geral de que a instituição produza bons resultados para todos — julgando a partir de sua própria participação mínima na vantagem mútua.
+2. **No segundo estágio**, o indivíduo age sob a influência dos incentivos que a instituição já estabelecida cria, como ao cumprir um contrato legal cuja execução é garantida pelos tribunais.
+
+Segundo Hardin, é essa simpatia muito geral, dirigida a arranjos distantes e não a pessoas próximas, que define o utilitarismo institucional de Hume — mesmo excluindo qualquer forma de utilitarismo de ato nas relações cotidianas.
+
+---
+
+## Resposta à crítica de Stroud sobre a origem da justiça
+
+Hardin examina e rejeita a crítica de Barry Stroud, segundo a qual a teoria humeana da origem da justiça falharia em explicar por que indivíduos seriam efetivamente motivados a cumprir as instituições de justiça (e não apenas a aprová-las em abstrato, podendo "trapacear" quando conveniente). Hardin responde que essa crítica está "formulada no nível errado": a teoria de Hume trata da justificação das instituições de justiça como um todo — incluindo os dispositivos do direito penal que coíbem o roubo —, e não pretende explicar por que cada ação individual sob essas instituições seria moralmente motivada. Aprovar a instituição já inclui aprovar seus mecanismos coercitivos.
+
+Hardin sustenta que a simpatia pelo interesse público é, em Hume, fonte de **aprovação moral** (um tipo de conhecimento/juízo), mas não necessariamente **motivação para agir** — a menos que essa aprovação esteja ligada a alguma paixão motivadora. Cita a afirmação de Hume de que, na conduta ordinária da vida, os homens não olham tão longe quanto o interesse público ao pagarem suas dívidas ou se absterem de roubo, pois esse é "um motivo demasiado remoto e sublime para afetar a generalidade da humanidade" (T3.2.1.11).
+
+---
+
+## Implicações e limites do utilitarismo institucional
+
+Hardin reconhece que esse programa institucionalista tem alcance limitado: a única reivindicação de vantagem mútua genuína que se pode fazer é a de que **dispor de um sistema de governo capaz de produzir ordem benéfica** já serve à vantagem mútua — o que é, admite o autor, um programa relativamente modesto para uma teoria moral e política. Ainda assim, Hardin o considera mais amplo do que o de outras teorias morais, que frequentemente se limitam a modelos ideais na esperança de que as instituições venham a se ajustar a eles; Hume, ao contrário, "permanece quase sempre com os pés no chão".
+
+O autor também defende que a indeterminação resultante desse modelo não deve ser vista como falha, mas como reflexo fiel da indeterminação do próprio mundo social: resultados sociais decorrem de escolhas interativas de múltiplos agentes (estrutura de teoria dos jogos), de modo que não há, em geral, uma teoria determinada de "escolha ótima" quando se escolhe contra outros escolhedores.
+
+---
+
+## Observações conclusivas
+
+Hardin encerra o capítulo com uma formulação sintética e deliberadamente ambivalente: Hume não é utilitarista **como filósofo especulativo**, pois recusa-se a afirmar a verdade de qualquer conteúdo moral substantivo; mas é utilitarista **em sua psicologia**, de modo claro e consistente. A justificativa última, na formulação lapidar do autor, é simplesmente esta: "porque a utilidade agrada" (*because utility pleases*). O capítulo assim recusa tanto a leitura de Hume como precursor estrito do utilitarismo benthamita-consequencialista de ato quanto a leitura como um rule-utilitarian avant la lettre, posicionando-o antes como fundador de uma terceira via — o utilitarismo institucional — que, segundo Hardin, permanece relevante e subteorizada na filosofia moral e política contemporânea.

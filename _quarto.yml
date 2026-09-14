@@ -24,6 +24,10 @@ book:
         - notes/07_aula4.qmd
         - notes/08_aula4.qmd
         - notes/09_aula4.qmd
+    - part: "Aula 5"
+      chapters:    
+        - notes/10_aula5.qmd
+        - notes/11_aula5.qmd
 format:
   html:
     theme: 

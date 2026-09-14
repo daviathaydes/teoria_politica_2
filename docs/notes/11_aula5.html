@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.25">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>11&nbsp; Fichamento – Teoria Política II</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../notes/10_aula5.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-707d8167ce6003fca903bfe2be84ab7f.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-70a47bd5681a7291082a5b9f83d58762.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-2c09ffef55b6bc6202b1c328d209c809.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-70a47bd5681a7291082a5b9f83d58762.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>
+body {
+  text-align: justify;
+}
+</style>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/10_aula5.html">Aula 5</a></li><li class="breadcrumb-item"><a href="../notes/11_aula5.html"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Fichamento</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="../index.html" class="sidebar-logo-link">
+      </a>
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Teoria Política II</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Prefácio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 1</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/01_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/02_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 2</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/03_aula2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/04_aula2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 3</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/05_aula3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/06_aula3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 4</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/07_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/08_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/09_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 5</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/10_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/11_aula5.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#síntese" id="toc-síntese" class="nav-link active" data-scroll-target="#síntese"><span class="header-section-number">11.1</span> Síntese</a></li>
+  <li><a href="#parte-1-a-utilidade-como-critério-de-aprovação" id="toc-parte-1-a-utilidade-como-critério-de-aprovação" class="nav-link" data-scroll-target="#parte-1-a-utilidade-como-critério-de-aprovação"><span class="header-section-number">11.2</span> Parte 1: a utilidade como critério de aprovação</a>
+  <ul class="collapse">
+  <li><a href="#o-apelo-constante-à-utilidade-na-vida-comum" id="toc-o-apelo-constante-à-utilidade-na-vida-comum" class="nav-link" data-scroll-target="#o-apelo-constante-à-utilidade-na-vida-comum"><span class="header-section-number">11.2.1</span> O apelo constante à utilidade na vida comum</a></li>
+  <li><a href="#a-analogia-estética-forma-e-função" id="toc-a-analogia-estética-forma-e-função" class="nav-link" data-scroll-target="#a-analogia-estética-forma-e-função"><span class="header-section-number">11.2.2</span> A analogia estética: forma e função</a></li>
+  <li><a href="#contra-a-redução-cética-moralidade-não-é-mera-convenção-educacional" id="toc-contra-a-redução-cética-moralidade-não-é-mera-convenção-educacional" class="nav-link" data-scroll-target="#contra-a-redução-cética-moralidade-não-é-mera-convenção-educacional"><span class="header-section-number">11.2.3</span> Contra a redução cética: moralidade não é mera convenção educacional</a></li>
+  <li><a href="#a-beleza-natural-das-virtudes-sociais-e-a-origem-no-agradável" id="toc-a-beleza-natural-das-virtudes-sociais-e-a-origem-no-agradável" class="nav-link" data-scroll-target="#a-beleza-natural-das-virtudes-sociais-e-a-origem-no-agradável"><span class="header-section-number">11.2.4</span> A beleza natural das virtudes sociais e a origem no agradável</a></li>
+  </ul></li>
+  <li><a href="#parte-2-refutação-da-teoria-do-amor-próprio-self-love" id="toc-parte-2-refutação-da-teoria-do-amor-próprio-self-love" class="nav-link" data-scroll-target="#parte-2-refutação-da-teoria-do-amor-próprio-self-love"><span class="header-section-number">11.3</span> Parte 2: refutação da teoria do amor-próprio (self-love)</a>
+  <ul class="collapse">
+  <li><a href="#a-tese-a-ser-refutada" id="toc-a-tese-a-ser-refutada" class="nav-link" data-scroll-target="#a-tese-a-ser-refutada"><span class="header-section-number">11.3.1</span> A tese a ser refutada</a></li>
+  <li><a href="#o-experimentum-crucis-casos-de-dissociação-entre-interesse-privado-e-sentimento-moral" id="toc-o-experimentum-crucis-casos-de-dissociação-entre-interesse-privado-e-sentimento-moral" class="nav-link" data-scroll-target="#o-experimentum-crucis-casos-de-dissociação-entre-interesse-privado-e-sentimento-moral"><span class="header-section-number">11.3.2</span> O experimentum crucis: casos de dissociação entre interesse privado e sentimento moral</a></li>
+  <li><a href="#exemplos-de-aprovação-sem-interesse-próprio" id="toc-exemplos-de-aprovação-sem-interesse-próprio" class="nav-link" data-scroll-target="#exemplos-de-aprovação-sem-interesse-próprio"><span class="header-section-number">11.3.3</span> Exemplos de aprovação sem interesse próprio</a></li>
+  <li><a href="#o-princípio-da-simpatia-demonstrado-por-acumulação-de-casos" id="toc-o-princípio-da-simpatia-demonstrado-por-acumulação-de-casos" class="nav-link" data-scroll-target="#o-princípio-da-simpatia-demonstrado-por-acumulação-de-casos"><span class="header-section-number">11.3.4</span> O princípio da simpatia demonstrado por acumulação de casos</a></li>
+  <li><a href="#a-correção-do-julgamento-analogia-com-a-percepção-visual" id="toc-a-correção-do-julgamento-analogia-com-a-percepção-visual" class="nav-link" data-scroll-target="#a-correção-do-julgamento-analogia-com-a-percepção-visual"><span class="header-section-number">11.3.5</span> A correção do julgamento: analogia com a percepção visual</a></li>
+  <li><a href="#a-linguagem-moral-como-padrão-geral-e-público" id="toc-a-linguagem-moral-como-padrão-geral-e-público" class="nav-link" data-scroll-target="#a-linguagem-moral-como-padrão-geral-e-público"><span class="header-section-number">11.3.6</span> A linguagem moral como padrão geral e público</a></li>
+  </ul></li>
+  <li><a href="#conclusão-da-seção-convergência-de-evidências-a-priori-e-a-posteriori" id="toc-conclusão-da-seção-convergência-de-evidências-a-priori-e-a-posteriori" class="nav-link" data-scroll-target="#conclusão-da-seção-convergência-de-evidências-a-priori-e-a-posteriori"><span class="header-section-number">11.4</span> Conclusão da seção: convergência de evidências a priori e a posteriori</a></li>
+  <li><a href="#observações-conclusivas" id="toc-observações-conclusivas" class="nav-link" data-scroll-target="#observações-conclusivas"><span class="header-section-number">11.5</span> Observações conclusivas</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/10_aula5.html">Aula 5</a></li><li class="breadcrumb-item"><a href="../notes/11_aula5.html"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Fichamento</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Fichamento</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><strong>Referência:</strong> HUME, David (1998). <em>An Enquiry Concerning the Principles of Morals</em>. Oxford: Oxford University Press. Seção 5, “Why Utility Pleases”, pp.&nbsp;104–118.</p>
+<hr>
+<section id="síntese" class="level2" data-number="11.1">
+<h2 data-number="11.1" class="anchored" data-anchor-id="síntese"><span class="header-section-number">11.1</span> Síntese</h2>
+<p>Na Seção 5 do <em>Enquiry Concerning the Principles of Morals</em>, Hume investiga por que a utilidade agrada e propõe que essa atração é fonte de boa parte de nossas distinções morais. Na Parte 1, o autor estabelece que a utilidade das virtudes sociais é constantemente invocada, na vida comum e nos julgamentos estéticos, como critério de aprovação — mas observa que essa utilidade só pode agradar se servir ao interesse de alguém, e não necessariamente ao interesse do próprio observador, já que frequentemente aprovamos ações benéficas a pessoas distantes de nós, sem qualquer conexão com nosso bem-estar pessoal. Na Parte 2, Hume ataca diretamente a “teoria egoísta” (self-love theory), segundo a qual toda aprovação moral derivaria, em última instância, do interesse próprio do observador. Por meio de uma sequência de exemplos — de cenas teatrais e poesia a episódios históricos e à observação cotidiana —, Hume argumenta que a simpatia (<em>sympathy</em>) com a felicidade ou o sofrimento alheios é um princípio distinto, irredutível ao amor-próprio, e que essa simpatia, embora naturalmente mais fraca para com pessoas distantes, é corrigida e generalizada pelo julgamento na formação de padrões morais estáveis e compartilháveis na linguagem e no discurso social. A seção conclui afirmando que a utilidade é fonte central — embora não única — da origem da moralidade.</p>
+<hr>
+</section>
+<section id="parte-1-a-utilidade-como-critério-de-aprovação" class="level2" data-number="11.2">
+<h2 data-number="11.2" class="anchored" data-anchor-id="parte-1-a-utilidade-como-critério-de-aprovação"><span class="header-section-number">11.2</span> Parte 1: a utilidade como critério de aprovação</h2>
+<section id="o-apelo-constante-à-utilidade-na-vida-comum" class="level3" data-number="11.2.1">
+<h3 data-number="11.2.1" class="anchored" data-anchor-id="o-apelo-constante-à-utilidade-na-vida-comum"><span class="header-section-number">11.2.1</span> O apelo constante à utilidade na vida comum</h3>
+<p>Hume abre observando que é “pensamento tão natural” atribuir à utilidade o louvor que conferimos às virtudes sociais, que se esperaria encontrar esse princípio em toda parte nos escritores morais, como fundamento principal de seus raciocínios. Na vida comum, argumenta, a circunstância da utilidade é sempre invocada: não se supõe que maior elogio se possa fazer a um homem do que exibir sua utilidade ao público e enumerar os serviços prestados à humanidade e à sociedade.</p>
+</section>
+<section id="a-analogia-estética-forma-e-função" class="level3" data-number="11.2.2">
+<h3 data-number="11.2.2" class="anchored" data-anchor-id="a-analogia-estética-forma-e-função"><span class="header-section-number">11.2.2</span> A analogia estética: forma e função</h3>
+<p>Para sustentar essa observação, Hume recorre a exemplos de julgamento estético: um navio parece mais belo a um marinheiro quando sua proa é larga e intumescida além da popa — contrariando a regularidade geométrica precisa — porque essa forma serve à navegação; um edifício cujas portas e janelas fossem quadrados exatos feriria a vista, por mal adaptado à figura humana a que o edifício se destina. Dessa analogia, Hume extrai a pergunta retórica central da abertura: se a falta de adequação funcional gera desagrado estético, por que seria surpreendente que um homem cujos hábitos e conduta são nocivos à sociedade se torne objeto de desaprovação, comunicando a todo espectador os mais fortes sentimentos de desgosto e ódio?</p>
+<p>Em nota de rodapé, Hume faz uma ressalva importante: não se deve supor que, por um objeto inanimado poder ser tão útil quanto um homem, ele mereça também a designação de “virtuoso” — os sentimentos suscitados pela utilidade são, nos dois casos, muito diferentes; o sentimento dirigido a magistrados ou estadistas benéficos é misturado de afeição, estima e aprovação, o que não ocorre com objetos inanimados.</p>
+</section>
+<section id="contra-a-redução-cética-moralidade-não-é-mera-convenção-educacional" class="level3" data-number="11.2.3">
+<h3 data-number="11.2.3" class="anchored" data-anchor-id="contra-a-redução-cética-moralidade-não-é-mera-convenção-educacional"><span class="header-section-number">11.2.3</span> Contra a redução cética: moralidade não é mera convenção educacional</h3>
+<p>Hume examina e rejeita a tese cética (antiga e moderna) de que todas as distinções morais derivariam inteiramente da educação — inventadas por políticos para tornar os homens tratáveis e subjugar sua ferocidade natural. Reconhece que o princípio da educação e do preceito tem influência poderosa, podendo aumentar ou diminuir sentimentos de aprovação além de seu padrão natural, e mesmo criar, em casos particulares, sentimentos artificiais (como em práticas supersticiosas). Mas recusa que <em>toda</em> afeição ou repulsa moral tenha essa origem: se a natureza não tivesse feito distinção alguma fundada na constituição original da mente, palavras como “honroso” e “vergonhoso”, “amável” e “odioso”, “nobre” e “desprezível” jamais teriam existido em língua alguma — nem políticos, ainda que tivessem inventado esses termos, poderiam torná-los inteligíveis a uma audiência. Hume classifica esse paradoxo cético como “nada mais superficial”.</p>
+</section>
+<section id="a-beleza-natural-das-virtudes-sociais-e-a-origem-no-agradável" class="level3" data-number="11.2.4">
+<h3 data-number="11.2.4" class="anchored" data-anchor-id="a-beleza-natural-das-virtudes-sociais-e-a-origem-no-agradável"><span class="header-section-number">11.2.4</span> A beleza natural das virtudes sociais e a origem no agradável</h3>
+<p>Hume conclui a primeira metade da Parte 1 afirmando que as virtudes sociais devem ter beleza e amabilidade naturais que, antecedentes a todo preceito ou educação, as recomendam à estima da humanidade não instruída. Como a utilidade pública dessas virtudes é a circunstância principal de que derivam seu mérito, segue-se que o fim que elas tendem a promover deve ser, de algum modo, agradável — seja por considerações de interesse próprio, seja por motivações mais generosas.</p>
+<hr>
+</section>
+</section>
+<section id="parte-2-refutação-da-teoria-do-amor-próprio-self-love" class="level2" data-number="11.3">
+<h2 data-number="11.3" class="anchored" data-anchor-id="parte-2-refutação-da-teoria-do-amor-próprio-self-love"><span class="header-section-number">11.3</span> Parte 2: refutação da teoria do amor-próprio (self-love)</h2>
+<section id="a-tese-a-ser-refutada" class="level3" data-number="11.3.1">
+<h3 data-number="11.3.1" class="anchored" data-anchor-id="a-tese-a-ser-refutada"><span class="header-section-number">11.3.1</span> A tese a ser refutada</h3>
+<p>Hardin situa aqui a segunda metade do argumento: alguns filósofos, notando a conexão estreita entre o interesse de cada indivíduo e o da comunidade, julgaram-se autorizados a reduzir toda preocupação com o público à preocupação com a própria felicidade e preservação. Hume reconhece que essa posição é “desculpável” e cita Políbio como autoridade antiga que atribuiu essa origem egoísta a todos os sentimentos de virtude — mas insiste que a questão não deve ser decidida por autoridade, e que “a voz da natureza e da experiência parece claramente se opor à teoria egoísta”.</p>
+</section>
+<section id="o-experimentum-crucis-casos-de-dissociação-entre-interesse-privado-e-sentimento-moral" class="level3" data-number="11.3.2">
+<h3 data-number="11.3.2" class="anchored" data-anchor-id="o-experimentum-crucis-casos-de-dissociação-entre-interesse-privado-e-sentimento-moral"><span class="header-section-number">11.3.2</span> O experimentum crucis: casos de dissociação entre interesse privado e sentimento moral</h3>
+<p>Hume propõe um “experimento crucial” (expressão que atribui a Bacon): encontrar casos em que o interesse privado esteja separado do interesse público, ou mesmo lhe seja contrário, e verificar se o sentimento moral persiste. Sua resposta é afirmativa, e reforçada: onde os interesses distinto e privado convergem sensivelmente, encontra-se sempre um aumento sensível do sentimento — o que chamamos propriamente de gratidão e vingança. Diante desses casos, Hume conclui ser necessário “renunciar à teoria que explica todo sentimento moral pelo princípio do amor-próprio” e adotar uma “afeição mais pública”, reconhecendo que os interesses da sociedade não nos são, mesmo por si mesmos, inteiramente indiferentes.</p>
+<p>Ele reforça o ponto com um argumento lógico: a utilidade é apenas uma tendência a certo fim, e é contraditório em termos que algo agrade como meio para um fim que não nos afeta de modo algum. Logo, se a utilidade é fonte de sentimento moral, e se essa utilidade nem sempre é considerada com referência a si mesmo, segue-se que tudo o que contribui para a felicidade da sociedade se recomenda diretamente à nossa aprovação e boa vontade.</p>
+</section>
+<section id="exemplos-de-aprovação-sem-interesse-próprio" class="level3" data-number="11.3.3">
+<h3 data-number="11.3.3" class="anchored" data-anchor-id="exemplos-de-aprovação-sem-interesse-próprio"><span class="header-section-number">11.3.3</span> Exemplos de aprovação sem interesse próprio</h3>
+<p>Hume ilustra a dissociação entre interesse privado e sentimento moral com uma série extensa de exemplos, organizados em graus crescentes de distância do observador:</p>
+<ul>
+<li><strong>Ações virtuosas em épocas e países remotos</strong>: louvamos frequentemente ações virtuosas realizadas em eras muito distantes e países remotos, onde a mais sutil imaginação não descobriria qualquer aparência de interesse próprio.</li>
+<li><strong>Feitos nobres de adversários</strong>: um ato generoso, corajoso ou nobre, realizado por um adversário, comanda nossa aprovação, mesmo quando reconhecidamente prejudicial ao nosso interesse particular.</li>
+<li><strong>O episódio de Ésquines e Demóstenes</strong>: Hume narra o caso de um estadista banido que, ao ouvir de um inimigo generoso oferta de ajuda no exílio, exclama arrependimento por deixar amigos “onde até os inimigos são tão generosos” — e nota que continuamos a tributar esse louvor mesmo sabendo que o episódio se passou em Atenas há cerca de dois mil anos, e que os envolvidos eram Ésquines e Demóstenes.</li>
+<li><strong>A pergunta “o que me importa isso?”</strong>: Hume observa que essa pergunta seria pertinente em poucas ocasiões e que, se tivesse a influência universal e infalível que a teoria egoísta pressupõe, tornaria ridícula toda composição literária ou conversa contendo louvor ou censura de homens.</li>
+<li><strong>A crítica ao “subterfúgio” imaginativo</strong>: Hume antecipa e refuta a objeção de que nos “transportamos” pela imaginação a essas épocas distantes, considerando qual vantagem teríamos obtido caso fôssemos contemporâneos — chamando essa resposta de “fraco subterfúgio”, pois não é concebível que um sentimento real surja de um interesse conhecidamente imaginário, sobretudo quando o interesse real é mantido em vista e é frequentemente reconhecido como distinto — e às vezes oposto — ao imaginário.</li>
+</ul>
+</section>
+<section id="o-princípio-da-simpatia-demonstrado-por-acumulação-de-casos" class="level3" data-number="11.3.4">
+<h3 data-number="11.3.4" class="anchored" data-anchor-id="o-princípio-da-simpatia-demonstrado-por-acumulação-de-casos"><span class="header-section-number">11.3.4</span> O princípio da simpatia demonstrado por acumulação de casos</h3>
+<p>A parte central e mais extensa da Parte 2 consiste numa sequência cumulativa de ilustrações do princípio da simpatia (que Hume ainda não nomeia tecnicamente nesta seção, mas cujo funcionamento descreve em detalhe):</p>
+<ul>
+<li><strong>A casa hospitaleira</strong>: ao entrar num apartamento confortável e bem planejado, recebemos prazer da própria ideia de conforto que ele apresenta; a aparição do anfitrião hospitaleiro e bem-humorado embeleza a cena inteira. Ao saber que um vizinho opressor tentou despojá-lo de sua herança, sentimos indignação imediata; ao saber que esse vizinho escravizou províncias e despovoou cidades, somos tomados de horror e da mais forte antipatia.</li>
+<li><strong>O teatro</strong>: quem entra num teatro é imediatamente afetado pela visão de uma multidão participando de um mesmo entretenimento, e experimenta maior sensibilidade a todo sentimento compartilhado com seus semelhantes. Todo movimento cênico, conduzido por um poeta hábil, é comunicado “como que por magia” aos espectadores, que choram, tremem, ressentem-se e se alegram. É considerado contrário às regras da arte representar personagens frios e indiferentes — um confidente distante, sem interesse imediato na catástrofe, deve ser evitado pelo poeta, pois comunicaria indiferença semelhante à audiência.</li>
+<li><strong>A poesia pastoral</strong>: Hume observa que Sannazário errou ao transferir a cena pastoril para a orla marítima, pois a ideia de labuta e perigo dos pescadores é dolorosa, por simpatia inevitável com toda concepção de felicidade ou miséria humana.</li>
+<li><strong>A preferência etária entre Ovídio e Horácio</strong>: cita um poeta francês que preferia Ovídio aos vinte anos e Horácio aos quarenta, para ilustrar que entramos mais facilmente em sentimentos semelhantes aos que sentimos diariamente — mas nenhuma paixão bem representada pode nos ser inteiramente indiferente, pois não há paixão da qual todo homem não carregue, ao menos, as sementes.</li>
+<li><strong>Notícias e acontecimentos distantes</strong>: qualquer evento recente que afete o destino de estados, províncias ou muitos indivíduos interessa mesmo a quem não tem bem-estar imediatamente envolvido; tal notícia é propagada com celeridade e ouvida com avidez.</li>
+<li><strong>A leitura da história</strong>: a leitura histórica não seria entretenimento algum se nosso coração não batesse em movimentos correspondentes aos descritos pelo historiador. Hume contrasta autores “frios” (Tucídides sobre as pequenas cidades gregas, Suetônio sobre Nero e Tibério) com autores que despertam viva simpatia (o perigo de Siracusa ou Veneza; Tácito ao descrever Sorano e Trásea) — evidenciando que quanto mais próximo e vívido o relato, maior a simpatia suscitada, independentemente do interesse pessoal do leitor.</li>
+<li><strong>Casos triviais de simpatia sensorial</strong>: até a gagueira de uma pessoa provoca simpatia com esse desconforto trivial; combinações de sílabas difíceis de pronunciar parecem, por espécie de simpatia, ásperas e desagradáveis ao ouvido, mesmo na leitura silenciosa — evidência, para Hume, da delicadeza extrema desse princípio.</li>
+<li><strong>Julgamentos de beleza corporal e vestuário</strong>: posturas e movimentos desimpedidos são sempre belos; roupas que aquecem sem sobrecarregar o corpo são bem talhadas — em todo julgamento de beleza, os sentimentos da pessoa afetada entram em consideração e se comunicam ao espectador.</li>
+</ul>
+</section>
+<section id="a-correção-do-julgamento-analogia-com-a-percepção-visual" class="level3" data-number="11.3.5">
+<h3 data-number="11.3.5" class="anchored" data-anchor-id="a-correção-do-julgamento-analogia-com-a-percepção-visual"><span class="header-section-number">11.3.5</span> A correção do julgamento: analogia com a percepção visual</h3>
+<p>Hume introduz uma distinção importante para explicar por que julgamentos morais permanecem relativamente estáveis apesar da variação natural da simpatia com a distância: assim como o julgamento corrige as variações de tamanho aparente que os objetos sofrem conforme a distância (um mesmo objeto ao dobro da distância projeta imagem de metade do tamanho na retina, mas o imaginamos do mesmo tamanho, porque sabemos que a diferença está em nossa posição, não no objeto), também corrigimos as desigualdades de nossas emoções internas. Um estadista que serve nosso próprio país em nosso próprio tempo recebe sempre regard mais apaixonado do que um cuja influência benéfica operou em eras distantes — mas reconhecemos que o mérito é igualmente grande em ambos os casos, ainda que os sentimentos não se elevem à mesma altura.</p>
+<p>Hume estende essa mesma lógica corretiva ao problema da malícia absoluta: uma criatura absolutamente maliciosa e despeitada, se existisse na natureza, deveria ser pior que indiferente às imagens de vício e virtude — todos os seus sentimentos seriam invertidos. Cita o exemplo de Tímon, “o misantropo”, que, apesar de sua fama de ódio à humanidade, acolheu Alcibíades com afeto, prevendo (e aprovando implicitamente) que ele seria causa de grandes calamidades — ilustrando que mesmo o mais depravado ainda reconhece, embora invertidamente, a força das distinções morais. Hume conclui que a malícia absoluta, desinteressada e não provocada, provavelmente nunca teve lugar em peito humano algum: mesmo a crueldade de Nero, se voluntária e não mero efeito de medo constante, exigiria que Tigelino (e não Sêneca ou Burro) tivesse merecido sua aprovação estável — hipótese que Hume trata como praticamente inconcebível.</p>
+</section>
+<section id="a-linguagem-moral-como-padrão-geral-e-público" class="level3" data-number="11.3.6">
+<h3 data-number="11.3.6" class="anchored" data-anchor-id="a-linguagem-moral-como-padrão-geral-e-público"><span class="header-section-number">11.3.6</span> A linguagem moral como padrão geral e público</h3>
+<p>Hume conclui a Parte 2 explicando por que, apesar de a simpatia ser naturalmente mais fraca com pessoas remotas do que com pessoas próximas e contíguas, formamos e usamos um padrão moral geral e relativamente uniforme: o intercurso de sentimentos na sociedade e na conversação nos obriga a negligenciar essas diferenças de proximidade, tornando nossos sentimentos mais públicos e sociais, precisamente porque a linguagem geral, formada para uso geral, deve se basear em pontos de vista mais gerais — de outro modo o discurso moral seria ininteligível entre interlocutores situados de modo diferente. Esse padrão comum, ainda que o coração não adira inteiramente a ele em cada instância particular, é suficiente para servir a todos os propósitos do discurso — em companhia, no púlpito, no teatro e nas escolas.</p>
+<hr>
+</section>
+</section>
+<section id="conclusão-da-seção-convergência-de-evidências-a-priori-e-a-posteriori" class="level2" data-number="11.4">
+<h2 data-number="11.4" class="anchored" data-anchor-id="conclusão-da-seção-convergência-de-evidências-a-priori-e-a-posteriori"><span class="header-section-number">11.4</span> Conclusão da seção: convergência de evidências a priori e a posteriori</h2>
+<p>Hume encerra a Seção 5 reafirmando, por dois caminhos complementares, a tese central: considerando o assunto <em>a priori</em> (a partir dos princípios da constituição humana), é impossível que uma criatura como o homem seja totalmente indiferente ao bem-estar de seus semelhantes; considerando-o <em>a posteriori</em> (a partir das consequências observadas), constata-se como fato que a circunstância da utilidade é, em todos os assuntos, fonte de louvor e aprovação — sendo a fonte única do alto apreço dado à justiça, fidelidade, honra, lealdade e castidade, e inseparável de todas as demais virtudes sociais (humanidade, generosidade, caridade, afabilidade, brandura, misericórdia e moderação). Hume nota ainda que essa tendência ao bem público move-nos não por considerações de interesse próprio, mas por uma influência muito mais universal e extensiva, o que reforça a evidência da tese por convergência independente de duas linhas de raciocínio. A seção termina com a expectativa explícita de que o restante do argumento (não incluído neste trecho) trará confirmação adicional, mostrando a origem de outros sentimentos de estima a partir de princípios semelhantes.</p>
+<hr>
+</section>
+<section id="observações-conclusivas" class="level2" data-number="11.5">
+<h2 data-number="11.5" class="anchored" data-anchor-id="observações-conclusivas"><span class="header-section-number">11.5</span> Observações conclusivas</h2>
+<p>O trecho constitui um dos momentos mais programáticos do <em>Enquiry</em>: Hume não apenas afirma que a utilidade agrada, mas constrói metodicamente, por acumulação empírica de exemplos (estéticos, teatrais, históricos, cotidianos), a demonstração de que essa satisfação não pode ser reduzida ao amor-próprio, exigindo o reconhecimento de um princípio distinto — a simpatia com a felicidade e o sofrimento alheios — como fonte independente e genuína de aprovação moral. O argumento é deliberadamente cumulativo e não dedutivo: Hume não pretende provar a tese por um único argumento decisivo, mas por convergência de múltiplas linhas de evidência extraídas da “vida comum e da prática”, método que ele próprio destaca ao final como fonte de “evidência incontestável”.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../notes/10_aula5.html" class="pagination-link" aria-label="Fichamento">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Fichamento</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
