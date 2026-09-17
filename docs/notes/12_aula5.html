@@ -1,0 +1,1123 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.36">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>12&nbsp; Fichamento – Teoria Política II</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../notes/11_aula5.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-845c23b38eaddc0f92fda52bfe77a8c8.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-f418161beb48e0141c760e455f12af2c.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-845c23b38eaddc0f92fda52bfe77a8c8.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-1fe2a718925c18404296c5324cb54f1f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-46e1849e6cccf1bb0e8950f83a3d70be.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-1fe2a718925c18404296c5324cb54f1f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>
+body {
+  text-align: justify;
+}
+</style>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/10_aula5.html">Aula 5</a></li><li class="breadcrumb-item"><a href="../notes/12_aula5.html"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Fichamento</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Teoria Política II</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Prefácio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 1</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/01_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/02_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 2</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/03_aula2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/04_aula2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 3</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/05_aula3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/06_aula3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 4</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/07_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/08_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/09_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 5</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/10_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/11_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/12_aula5.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#síntese" id="toc-síntese" class="nav-link active" data-scroll-target="#síntese"><span class="header-section-number">12.1</span> Síntese</a></li>
+  <li><a href="#capítulo-iii-as-linhas-de-indiferença-dos-gostos" id="toc-capítulo-iii-as-linhas-de-indiferença-dos-gostos" class="nav-link" data-scroll-target="#capítulo-iii-as-linhas-de-indiferença-dos-gostos"><span class="header-section-number">12.2</span> Capítulo III: as linhas de indiferença dos gostos</a>
+  <ul class="collapse">
+  <li><a href="#o-exemplo-do-pão-e-do-vinho-52" id="toc-o-exemplo-do-pão-e-do-vinho-52" class="nav-link" data-scroll-target="#o-exemplo-do-pão-e-do-vinho-52"><span class="header-section-number">12.2.1</span> O exemplo do pão e do vinho (§ 52)</a></li>
+  <li><a href="#a-representação-gráfica-e-a-curva-de-indiferença-5354" id="toc-a-representação-gráfica-e-a-curva-de-indiferença-5354" class="nav-link" data-scroll-target="#a-representação-gráfica-e-a-curva-de-indiferença-5354"><span class="header-section-number">12.2.2</span> A representação gráfica e a curva de indiferença (§§ 53–54)</a></li>
+  <li><a href="#o-ponto-metodológico-central-curvas-de-indiferença-como-dado-factual-não-como-derivação-da-utilidade" id="toc-o-ponto-metodológico-central-curvas-de-indiferença-como-dado-factual-não-como-derivação-da-utilidade" class="nav-link" data-scroll-target="#o-ponto-metodológico-central-curvas-de-indiferença-como-dado-factual-não-como-derivação-da-utilidade"><span class="header-section-number">12.2.3</span> O ponto metodológico central: curvas de indiferença como dado factual, não como derivação da utilidade</a></li>
+  <li><a href="#o-sistema-de-índices-55" id="toc-o-sistema-de-índices-55" class="nav-link" data-scroll-target="#o-sistema-de-índices-55"><span class="header-section-number">12.2.4</span> O sistema de índices (§ 55)</a></li>
+  <li><a href="#generalização-cobertura-do-plano-por-curvas-de-indiferença-5657" id="toc-generalização-cobertura-do-plano-por-curvas-de-indiferença-5657" class="nav-link" data-scroll-target="#generalização-cobertura-do-plano-por-curvas-de-indiferença-5657"><span class="header-section-number">12.2.5</span> Generalização: cobertura do plano por curvas de indiferença (§§ 56–57)</a></li>
+  <li><a href="#a-metáfora-da-colina-do-prazer-5859" id="toc-a-metáfora-da-colina-do-prazer-5859" class="nav-link" data-scroll-target="#a-metáfora-da-colina-do-prazer-5859"><span class="header-section-number">12.2.6</span> A metáfora da colina do prazer (§§ 58–59)</a></li>
+  <li><a href="#trajetórias-pontos-terminais-e-pontos-de-tangência-6064" id="toc-trajetórias-pontos-terminais-e-pontos-de-tangência-6064" class="nav-link" data-scroll-target="#trajetórias-pontos-terminais-e-pontos-de-tangência-6064"><span class="header-section-number">12.2.7</span> Trajetórias, pontos terminais e pontos de tangência (§§ 60–64)</a></li>
+  </ul></li>
+  <li><a href="#capítulo-iv-os-gostos-tastes" id="toc-capítulo-iv-os-gostos-tastes" class="nav-link" data-scroll-target="#capítulo-iv-os-gostos-tastes"><span class="header-section-number">12.3</span> Capítulo IV: os gostos (Tastes)</a>
+  <ul class="collapse">
+  <li><a href="#ofelimidade-total-versus-ofelimidade-elementar-32" id="toc-ofelimidade-total-versus-ofelimidade-elementar-32" class="nav-link" data-scroll-target="#ofelimidade-total-versus-ofelimidade-elementar-32"><span class="header-section-number">12.3.1</span> Ofelimidade total versus ofelimidade elementar (§ 32)</a></li>
+  <li><a href="#primeira-característica-da-ofelimidade-positividade-33" id="toc-primeira-característica-da-ofelimidade-positividade-33" class="nav-link" data-scroll-target="#primeira-característica-da-ofelimidade-positividade-33"><span class="header-section-number">12.3.2</span> Primeira característica da ofelimidade: positividade (§ 33)</a></li>
+  <li><a href="#segunda-característica-decrescimento-da-ofelimidade-elementar-3334" id="toc-segunda-característica-decrescimento-da-ofelimidade-elementar-3334" class="nav-link" data-scroll-target="#segunda-característica-decrescimento-da-ofelimidade-elementar-3334"><span class="header-section-number">12.3.3</span> Segunda característica: decrescimento da ofelimidade elementar (§§ 33–34)</a></li>
+  <li><a href="#interdependência-entre-mercadorias-dois-tipos-3540" id="toc-interdependência-entre-mercadorias-dois-tipos-3540" class="nav-link" data-scroll-target="#interdependência-entre-mercadorias-dois-tipos-3540"><span class="header-section-number">12.3.4</span> Interdependência entre mercadorias: dois tipos (§§ 35–40)</a></li>
+  <li><a href="#a-tabela-numérica-ilustrativa-41" id="toc-a-tabela-numérica-ilustrativa-41" class="nav-link" data-scroll-target="#a-tabela-numérica-ilustrativa-41"><span class="header-section-number">12.3.5</span> A tabela numérica ilustrativa (§ 41)</a></li>
+  <li><a href="#composição-de-mercadorias-e-generalização-42" id="toc-composição-de-mercadorias-e-generalização-42" class="nav-link" data-scroll-target="#composição-de-mercadorias-e-generalização-42"><span class="header-section-number">12.3.6</span> Composição de mercadorias e generalização (§ 42)</a></li>
+  <li><a href="#características-das-curvas-de-indiferença-derivadas-da-ofelimidade-4345" id="toc-características-das-curvas-de-indiferença-derivadas-da-ofelimidade-4345" class="nav-link" data-scroll-target="#características-das-curvas-de-indiferença-derivadas-da-ofelimidade-4345"><span class="header-section-number">12.3.7</span> Características das curvas de indiferença derivadas da ofelimidade (§§ 43–45)</a></li>
+  </ul></li>
+  <li><a href="#observações-conclusivas" id="toc-observações-conclusivas" class="nav-link" data-scroll-target="#observações-conclusivas"><span class="header-section-number">12.4</span> Observações conclusivas</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/10_aula5.html">Aula 5</a></li><li class="breadcrumb-item"><a href="../notes/12_aula5.html"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Fichamento</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Fichamento</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><strong>Referência:</strong> PARETO, Vilfredo (2014). <em>Manual of Political Economy: A Critical and Variorum Edition</em>. Oxford: Oxford University Press. Cap. III, “The General Concept of Economic Equilibrium”, §§ 52–64, pp.&nbsp;83–85; Cap. IV, “Tastes”, §§ 32–45, pp.&nbsp;132–136.</p>
+<hr>
+<section id="síntese" class="level2" data-number="12.1">
+<h2 data-number="12.1" class="anchored" data-anchor-id="síntese"><span class="header-section-number">12.1</span> Síntese</h2>
+<p>Nos dois trechos selecionados, Pareto constrói o aparato conceitual das curvas de indiferença e da ofelimidade (<em>ophelimity</em> — termo que Pareto cunha para designar o prazer econômico, distinto de “utilidade” em sentido moral) como base para a teoria do equilíbrio econômico. No capítulo III, Pareto parte do exemplo concreto de combinações de pão e vinho para definir a linha de indiferença, propõe um sistema de índices arbitrários (mas ordinalmente consistentes) para representar as preferências, introduz a célebre metáfora da “colina do prazer” e formaliza a noção de trajetória (<em>path</em>) e de ponto terminal. O passo metodológico mais decisivo do capítulo — explicitado na nota de rodapé sobre Edgeworth — é a inversão da relação entre utilidade e curva de indiferença: em vez de deduzir as curvas de indiferença a partir de uma função de utilidade previamente aceita, Pareto propõe tomar as curvas de indiferença como <strong>dado factual observável</strong> e delas inferir tudo o que é necessário à teoria do equilíbrio, dispensando o recurso à ofelimidade cardinal. No capítulo IV, Pareto detalha a distinção entre ofelimidade total e ofelimidade elementar (marginal), estabelece as características gerais da ofelimidade — positividade e decrescimento marginal —, discute os casos de interdependência entre mercadorias (complementaridade e substituibilidade) com auxílio de uma tabela numérica ilustrativa, e conclui derivando as propriedades geométricas das curvas de indiferença (ângulo sempre agudo, convexidade em relação aos eixos) a partir dessas características.</p>
+<hr>
+</section>
+<section id="capítulo-iii-as-linhas-de-indiferença-dos-gostos" class="level2" data-number="12.2">
+<h2 data-number="12.2" class="anchored" data-anchor-id="capítulo-iii-as-linhas-de-indiferença-dos-gostos"><span class="header-section-number">12.2</span> Capítulo III: as linhas de indiferença dos gostos</h2>
+<section id="o-exemplo-do-pão-e-do-vinho-52" class="level3" data-number="12.2.1">
+<h3 data-number="12.2.1" class="anchored" data-anchor-id="o-exemplo-do-pão-e-do-vinho-52"><span class="header-section-number">12.2.1</span> O exemplo do pão e do vinho (§ 52)</h3>
+<p>Pareto parte de um indivíduo guiado apenas por seus gostos, que possui um quilograma de pão e um quilograma de vinho. Conforme seus gostos, ele estaria disposto a trocar um pouco de pão por um pouco de vinho, ou vice-versa: por exemplo, aceitar ter apenas 0,9 quilogramas de pão, desde que possa ter 1,2 quilogramas de vinho. As duas combinações — (1, 1) e (0,9; 1,2) — são, para esse indivíduo, <strong>equivalentes</strong>: ele não prefere uma à outra, é indiferente entre elas. A partir dessa combinação inicial, Pareto deriva uma série inteira de combinações equivalentes, exemplificada numa pequena tabela:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Pão</th>
+<th>1,6</th>
+<th>1,4</th>
+<th>1,2</th>
+<th>1,0</th>
+<th>0,8</th>
+<th>0,6</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Vinho</td>
+<td>0,7</td>
+<td>0,8</td>
+<td>0,9</td>
+<td>1,0</td>
+<td>1,4</td>
+<td>1,8</td>
+</tr>
+</tbody>
+</table>
+<p>Essa série, que poderia ser estendida indefinidamente, é chamada de <strong>série de indiferença</strong>.</p>
+</section>
+<section id="a-representação-gráfica-e-a-curva-de-indiferença-5354" class="level3" data-number="12.2.2">
+<h3 data-number="12.2.2" class="anchored" data-anchor-id="a-representação-gráfica-e-a-curva-de-indiferença-5354"><span class="header-section-number">12.2.2</span> A representação gráfica e a curva de indiferença (§§ 53–54)</h3>
+<p>Pareto introduz dois eixos perpendiculares, OA (quantidades de pão) e OB (quantidades de vinho), e representa a combinação de referência pelo ponto <em>m</em>. Unindo os pontos da série de indiferença, obtém-se a linha <em>nms</em>, que Pareto denomina <strong>linha de indiferença, ou curva de indiferença</strong> — expressão que, em nota, ele atribui explicitamente ao professor F. Y. Edgeworth.</p>
+</section>
+<section id="o-ponto-metodológico-central-curvas-de-indiferença-como-dado-factual-não-como-derivação-da-utilidade" class="level3" data-number="12.2.3">
+<h3 data-number="12.2.3" class="anchored" data-anchor-id="o-ponto-metodológico-central-curvas-de-indiferença-como-dado-factual-não-como-derivação-da-utilidade"><span class="header-section-number">12.2.3</span> O ponto metodológico central: curvas de indiferença como dado factual, não como derivação da utilidade</h3>
+<p>Na mesma nota de rodapé (nota 4, p.&nbsp;83), Pareto marca sua divergência decisiva em relação a Edgeworth: este último assumira a existência da utilidade (ofelimidade) e a partir dela deduzira as curvas de indiferença; Pareto, ao contrário, declara considerar <strong>as curvas de indiferença como um dado factual</strong> (<em>a factual datum</em>) e delas inferir tudo o que é necessário para a teoria do equilíbrio, <strong>sem recorrer à ofelimidade</strong>. Esse é o núcleo do programa ordinalista de Pareto: a curva de indiferença é epistemologicamente anterior e mais segura do que qualquer medida cardinal de prazer.</p>
+</section>
+<section id="o-sistema-de-índices-55" class="level3" data-number="12.2.4">
+<h3 data-number="12.2.4" class="anchored" data-anchor-id="o-sistema-de-índices-55"><span class="header-section-number">12.2.4</span> O sistema de índices (§ 55)</h3>
+<p>Pareto propõe atribuir a cada combinação um índice que deve satisfazer duas condições, sendo por lo demais arbitrário: (1) duas combinações entre as quais a escolha é indiferente devem ter o mesmo índice; (2) entre duas combinações, a preferida deve ter índice mais alto. Chama esses valores de <strong>índices de ofelimidade</strong>, entendidos como índices do prazer desfrutado pelo indivíduo na combinação correspondente. Em nota (nota 5), remete à seção IV, § 32 (o próprio capítulo IV fichado aqui) para outra condição adicional que pode ser útil, mas que não é necessária nesse ponto.</p>
+</section>
+<section id="generalização-cobertura-do-plano-por-curvas-de-indiferença-5657" class="level3" data-number="12.2.5">
+<h3 data-number="12.2.5" class="anchored" data-anchor-id="generalização-cobertura-do-plano-por-curvas-de-indiferença-5657"><span class="header-section-number">12.2.5</span> Generalização: cobertura do plano por curvas de indiferença (§§ 56–57)</h3>
+<p>Todas as combinações de uma mesma série de indiferença compartilham o mesmo índice. Partindo do índice 1 atribuído à linha <em>nms</em>, Pareto considera outra combinação <em>m′</em> (1,1 unidades de pão e 1,1 de vinho) preferida a <em>m</em>, atribuindo-lhe índice 1,1, e traça nova curva de indiferença <em>nlm′n″</em>. Repetindo o procedimento indefinidamente — tanto para combinações melhores quanto piores que <em>m</em> —, cobre-se todo o plano OAB com um número infinito de curvas de indiferença, cada uma com seu índice. Esse conjunto de curvas constitui uma <strong>descrição completa dos gostos do indivíduo</strong> em relação a pão e vinho — e, por extensão, a todas as mercadorias —, suficiente para determinar o equilíbrio econômico. Pareto formula essa suficiência de modo lapidar: “o indivíduo pode desaparecer, desde que deixe esta fotografia de seus gostos.”</p>
+</section>
+<section id="a-metáfora-da-colina-do-prazer-5859" class="level3" data-number="12.2.6">
+<h3 data-number="12.2.6" class="anchored" data-anchor-id="a-metáfora-da-colina-do-prazer-5859"><span class="header-section-number">12.2.6</span> A metáfora da colina do prazer (§§ 58–59)</h3>
+<p>Pareto compara as curvas de indiferença às curvas de nível dos mapas topográficos, que indicam pontos de igual elevação acima do nível do mar. Se os índices de ofelimidade forem entendidos como a altura de pontos de uma colina acima do plano horizontal OAB, obtém-se a imagem da <strong>“colina dos índices de prazer”</strong>. Caso o prazer possa ser efetivamente medido — caso a ofelimidade exista como grandeza cardinal —, um desses conjuntos de índices corresponderá precisamente aos valores de ofelimidade, e a colina correspondente será a “colina do prazer” ou “da ofelimidade” propriamente dita — remissão explícita, em nota, aos apêndices de 1906 e 1909. Um indivíduo que desfruta certa combinação é representado como um ponto nessa colina; quanto mais alto o ponto (a “montanha risonha”, em tradução literal da expressão entre colchetes editoriais), maior o prazer, e entre duas combinações ele sempre preferirá a de ponto mais elevado.</p>
+</section>
+<section id="trajetórias-pontos-terminais-e-pontos-de-tangência-6064" class="level3" data-number="12.2.7">
+<h3 data-number="12.2.7" class="anchored" data-anchor-id="trajetórias-pontos-terminais-e-pontos-de-tangência-6064"><span class="header-section-number">12.2.7</span> Trajetórias, pontos terminais e pontos de tangência (§§ 60–64)</h3>
+<p>Pareto introduz a noção de <strong>trajetória</strong> (<em>path</em>): um indivíduo que passa sucessivamente por diferentes combinações de pão e vinho (pontos <em>b</em>, <em>b′</em>, <em>b″</em>… na projeção horizontal) percorre, sobre a colina, um caminho que se projeta no plano como uma linha contínua — a trajetória <em>bc</em>. Se o indivíduo seguisse infinitos caminhos parciais (<em>hb</em>, <em>h′b′</em>, <em>h″b″</em>…) parando em pontos sucessivos, deve ser considerado como tendo seguido efetivamente a trajetória completa formada por esses pontos.</p>
+<p>Em seguida, Pareto examina o caso de uma trajetória <em>mn</em> tangente a uma curva de indiferença <em>tl′</em> no ponto <em>c</em>, com os índices de ofelimidade crescendo de <em>t</em> a <em>t′</em>. Define <strong>ponto terminal</strong> como o ponto além do qual obstáculos não permitem ao indivíduo prosseguir — encontrado apenas na subida de <em>m</em> para <em>c</em>, não na descida de <em>c</em> para <em>n</em>. O ponto terminal e o ponto de tangência compartilham uma propriedade comum: ambos são os pontos mais altos alcançáveis por um indivíduo seguindo a trajetória dada (o ponto <em>c</em> é o mais alto de toda a trajetória; o ponto <em>a</em> é o mais alto do trecho <em>ma</em> que os obstáculos permitem percorrer). Pareto anuncia, ao final (§ 64), que mostrará adiante como é conveniente, para a exposição das teorias econômicas, representar fenômenos econômicos por meio de curvas de indiferença e trajetórias.</p>
+<hr>
+</section>
+</section>
+<section id="capítulo-iv-os-gostos-tastes" class="level2" data-number="12.3">
+<h2 data-number="12.3" class="anchored" data-anchor-id="capítulo-iv-os-gostos-tastes"><span class="header-section-number">12.3</span> Capítulo IV: os gostos (Tastes)</h2>
+<section id="ofelimidade-total-versus-ofelimidade-elementar-32" class="level3" data-number="12.3.1">
+<h3 data-number="12.3.1" class="anchored" data-anchor-id="ofelimidade-total-versus-ofelimidade-elementar-32"><span class="header-section-number">12.3.1</span> Ofelimidade total versus ofelimidade elementar (§ 32)</h3>
+<p>Pareto distingue dois conceitos centrais: a <strong>ofelimidade total</strong> (ou seu índice) é o prazer proporcionado pela quantidade total possuída de uma mercadoria A; a <strong>ofelimidade elementar</strong> (ou marginal) é o quociente entre o prazer procurado por um acréscimo muito pequeno de A e esse acréscimo. Geometricamente, se um indivíduo está representado como um ponto na “colina do prazer” (remissão ao § 58 do capítulo III), a ofelimidade total corresponde à altura desse ponto; cortando a colina com um plano vertical paralelo ao eixo de A, obtém-se uma curva cuja inclinação da tangente, no ponto em que o indivíduo se encontra, é igual à ofelimidade elementar.</p>
+<p>Pareto reafirma a possibilidade de comparações ordinais (um homem pode saber se o prazer de uma combinação I é igual, maior ou menor que o de uma combinação II — é esse fato, aliás, que permitiu construir os índices de ofelimidade no capítulo III), mas nega a possibilidade de comparações cardinais precisas: um homem sabe que o terceiro copo de vinho dá menos prazer que o segundo, mas não pode saber quanto vinho a mais seria necessário para igualar o prazer do segundo copo. Daí a dificuldade em tratar a ofelimidade como grandeza mensurável, “exceto como mera hipótese”.</p>
+<p>Em passagem entre colchetes editoriais (nota [b]), Pareto acrescenta o princípio de incomensurabilidade interpessoal: a ofelimidade de um indivíduo e a de outro são grandezas heterogêneas, que não podem ser somadas nem comparadas — “nenhuma ponte, como dizem os ingleses” (<em>no bridge</em>) — de modo que a expressão “soma das ofelimidades desfrutadas por indivíduos diferentes” não tem sentido algum.</p>
+</section>
+<section id="primeira-característica-da-ofelimidade-positividade-33" class="level3" data-number="12.3.2">
+<h3 data-number="12.3.2" class="anchored" data-anchor-id="primeira-característica-da-ofelimidade-positividade-33"><span class="header-section-number">12.3.2</span> Primeira característica da ofelimidade: positividade (§ 33)</h3>
+<p>Sob a hipótese de que as quantidades de mercadorias consideradas são apenas aquelas à disposição do indivíduo, a ofelimidade é sempre positiva.</p>
+</section>
+<section id="segunda-característica-decrescimento-da-ofelimidade-elementar-3334" class="level3" data-number="12.3.3">
+<h3 data-number="12.3.3" class="anchored" data-anchor-id="segunda-característica-decrescimento-da-ofelimidade-elementar-3334"><span class="header-section-number">12.3.3</span> Segunda característica: decrescimento da ofelimidade elementar (§§ 33–34)</h3>
+<p>Pareto observa que a ofelimidade elementar de uma mercadoria diminui à medida que aumenta a quantidade consumida — regularidade já reconhecida pelos primeiros economistas que estudaram o tema. Rejeita, porém, a tentativa de fundamentar essa propriedade na lei psicofísica de Fechner (citando Fechner, <em>Revision der Hauptpunkte der Psychophysik</em>, 1888, e Wundt), por considerar mais seguro recorrer diretamente à experiência.</p>
+<p>Reconhece exceções notáveis: o colecionador que se apega mais à coleção quanto mais completa ela se torna; o proprietário rural cada vez mais ávido por novas terras à medida que sua propriedade cresce; e o avaro, cuja avidez por aumentar o tesouro cresce com a posse. Nota ainda que a poupança tem ofelimidade própria, independente do rendimento em juros, que cresce até certo limite e depois decresce — exceto no caso do avaro.</p>
+</section>
+<section id="interdependência-entre-mercadorias-dois-tipos-3540" class="level3" data-number="12.3.4">
+<h3 data-number="12.3.4" class="anchored" data-anchor-id="interdependência-entre-mercadorias-dois-tipos-3540"><span class="header-section-number">12.3.4</span> Interdependência entre mercadorias: dois tipos (§§ 35–40)</h3>
+<p>Pareto distingue dois tipos de interdependência entre as ofelimidades de mercadorias diferentes:</p>
+<ul>
+<li><strong>Interdependência do primeiro tipo (α)</strong> — mercadorias <strong>complementares</strong>. A ofelimidade elementar de A tende a decrescer com o aumento da própria quantidade de A, frequentemente de modo mais acentuado do que no caso independente; e, crucialmente, a ofelimidade elementar de A <strong>aumenta</strong> quando aumentam as quantidades de outras mercadorias B, C… com as quais A é complementar (exemplo dado: uma lâmpada adicional vale mais quando há bastante óleo disponível para queimar nela).</li>
+<li><strong>Interdependência do segundo tipo (β)</strong> — mercadorias <strong>substitutas</strong>. Aqui ocorre o inverso: se A pode substituir B, a ofelimidade elementar de A será tanto menor quanto mais abundante for o substituto B. Pareto observa ainda (§ 36) que, nesse caso, a ofelimidade elementar pode decrescer até tornar-se zero, permanecendo nula até que a mercadoria seja eliminada do consumo ou substituída por mercadoria superior.</li>
+</ul>
+<p>O caso do botão de camisa (§ 35) ilustra uma exceção aparente — o botão que falta tem ofelimidade maior que os demais, e o seguinte, menor ainda — mas Pareto a trata como fenômeno de variação descontínua irrelevante em termos agregados, já que camisas não são vendidas com um botão faltando; ao considerar o consumo de milhares de camisas e botões, a regra geral do decrescimento se restabelece sem erro significativo.</p>
+</section>
+<section id="a-tabela-numérica-ilustrativa-41" class="level3" data-number="12.3.5">
+<h3 data-number="12.3.5" class="anchored" data-anchor-id="a-tabela-numérica-ilustrativa-41"><span class="header-section-number">12.3.5</span> A tabela numérica ilustrativa (§ 41)</h3>
+<p>Pareto apresenta uma tabela com números escolhidos arbitrariamente, apenas para tornar tangíveis essas considerações, comparando o prazer fornecido por combinações de quantidades de A e B:</p>
+<p><strong>Dependência do primeiro tipo (α):</strong></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>A</th>
+<th>B</th>
+<th>Prazer (AB)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>10</td>
+<td>10</td>
+<td>5,0</td>
+</tr>
+<tr class="even">
+<td>11</td>
+<td>10</td>
+<td>5,4</td>
+</tr>
+<tr class="odd">
+<td>10</td>
+<td>11</td>
+<td>5,2</td>
+</tr>
+<tr class="even">
+<td>11</td>
+<td>11</td>
+<td>6,1</td>
+</tr>
+</tbody>
+</table>
+<p>Prazer de 1 unidade adicional de A: 0,4 (quando B=10) e 0,9 (quando B=11) — diferença de <strong>+0,5</strong> (positiva, característica da complementaridade).</p>
+<p><strong>Dependência do primeiro tipo (β):</strong></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>A</th>
+<th>B</th>
+<th>Prazer (AB)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>10</td>
+<td>10</td>
+<td>5,0</td>
+</tr>
+<tr class="even">
+<td>11</td>
+<td>10</td>
+<td>5,1</td>
+</tr>
+<tr class="odd">
+<td>10</td>
+<td>11</td>
+<td>5,15</td>
+</tr>
+<tr class="even">
+<td>11</td>
+<td>11</td>
+<td>7</td>
+</tr>
+</tbody>
+</table>
+<p>Prazer de 1 unidade adicional de A: 0,1 e 1,85 — diferença de <strong>+1,75</strong>.</p>
+<p><strong>Dependência do segundo tipo:</strong></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>A</th>
+<th>B</th>
+<th>Prazer (AB)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>10</td>
+<td>10</td>
+<td>5,0</td>
+</tr>
+<tr class="even">
+<td>11</td>
+<td>10</td>
+<td>5,9</td>
+</tr>
+<tr class="odd">
+<td>10</td>
+<td>11</td>
+<td>6,0</td>
+</tr>
+<tr class="even">
+<td>11</td>
+<td>11</td>
+<td>6,1</td>
+</tr>
+</tbody>
+</table>
+<p>Prazer de 1 unidade adicional de A: 0,9 e 0,1 — diferença de <strong>–0,8</strong> (negativa, característica da substituibilidade).</p>
+<p>Pareto nota que essa diferença é sempre idêntica à obtida comparando os prazeres proporcionados por 1 unidade de B, pois se assumiu implicitamente que o prazer da combinação AB independe da ordem de consumo.</p>
+</section>
+<section id="composição-de-mercadorias-e-generalização-42" class="level3" data-number="12.3.6">
+<h3 data-number="12.3.6" class="anchored" data-anchor-id="composição-de-mercadorias-e-generalização-42"><span class="header-section-number">12.3.6</span> Composição de mercadorias e generalização (§ 42)</h3>
+<p>Pareto propõe compor uma mercadoria A a partir de doses proporcionais de duas outras mercadorias B e C (exemplo: 1 unidade de pão e 2 unidades de vinho). Se B e C são independentes, ou dependentes do primeiro tipo, o raciocínio anterior se repete: a ofelimidade de A decresce, em geral, à medida que a quantidade de A aumenta.</p>
+</section>
+<section id="características-das-curvas-de-indiferença-derivadas-da-ofelimidade-4345" class="level3" data-number="12.3.7">
+<h3 data-number="12.3.7" class="anchored" data-anchor-id="características-das-curvas-de-indiferença-derivadas-da-ofelimidade-4345"><span class="header-section-number">12.3.7</span> Características das curvas de indiferença derivadas da ofelimidade (§§ 43–45)</h3>
+<p>Pareto observa que os economistas tradicionalmente buscaram primeiro as características da ofelimidade a partir da experiência, para depois inferir delas as propriedades das linhas de indiferença — mas esse processo pode ser invertido, e, no caso geral de mercadorias interdependentes, o estudo das linhas de indiferença chega a resultados mais facilmente do que recorrer apenas à experiência sobre a ofelimidade.</p>
+<p>Duas propriedades geométricas são derivadas:</p>
+<ol type="1">
+<li><strong>O ângulo formado pelas curvas de indiferença nos eixos é sempre agudo</strong> (§ 44) — consequência direta de a quantidade de uma mercadoria ter de aumentar para compensar a diminuição de outra, o que corresponde exatamente à positividade constante das ofelimidades elementares.</li>
+<li><strong>As curvas de indiferença são sempre convexas em relação aos eixos</strong> (§ 45), assumindo formato semelhante a <em>t</em> e nunca a <em>s</em>, <em>s′</em> (Figura 29) — pois, para compensar a perda de pequena quantidade de uma mercadoria, é necessária cada vez menos quantidade de outra à medida que se possui mais da primeira. Formas côncavas exigiriam mercadorias cujo valor unitário aumentasse com a posse — caso que Pareto classifica como “muito excepcional”.</li>
+</ol>
+<p>O capítulo encerra (§§ 46–47) estendendo essas propriedades ao caso de várias mercadorias A, B, C…, mostrando como qualquer uma delas pode ser tomada como “moeda” de referência para comparações par a par com as demais, preservando as mesmas propriedades de convexidade e permitindo tratar despesas e receitas líquidas como deslocamentos ao longo dessas curvas de indiferença generalizadas.</p>
+<hr>
+</section>
+</section>
+<section id="observações-conclusivas" class="level2" data-number="12.4">
+<h2 data-number="12.4" class="anchored" data-anchor-id="observações-conclusivas"><span class="header-section-number">12.4</span> Observações conclusivas</h2>
+<p>Os dois trechos, lidos em conjunto, evidenciam a arquitetura conceitual pela qual Pareto reformula a teoria da utilidade marginal recebida da geração anterior (Jevons, Menger, Walras, Edgeworth) em termos ordinalistas. O movimento decisivo — explicitado na nota sobre Edgeworth do capítulo III — é epistemológico: tomar a curva de indiferença, observável a partir do comportamento de escolha, como dado primário, e reduzir a ofelimidade a uma construção auxiliar (os “índices”), dispensável para a determinação do equilíbrio. O capítulo IV, por sua vez, mostra que mesmo mantendo provisoriamente a hipótese cardinalista (“suporemos que a ofelimidade é uma grandeza”), as propriedades centrais da teoria — positividade, decrescimento marginal, convexidade das curvas de indiferença — podem ser derivadas de poucos princípios gerais e ilustradas numericamente sem comprometimento com pressupostos psicológicos fortes, como a lei de Fechner, que Pareto explicitamente recusa como fundamento necessário.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../notes/11_aula5.html" class="pagination-link" aria-label="Fichamento">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Fichamento</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

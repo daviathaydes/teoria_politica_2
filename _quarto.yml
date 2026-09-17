@@ -28,6 +28,7 @@ book:
       chapters:    
         - notes/10_aula5.qmd
         - notes/11_aula5.qmd
+        - notes/12_aula5.qmd
 format:
   html:
     theme: 

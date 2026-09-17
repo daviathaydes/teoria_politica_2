@@ -1,0 +1,140 @@
+# Fichamento
+
+**Referência:** PARETO, Vilfredo (2014). *Manual of Political Economy: A Critical and Variorum Edition*. Oxford: Oxford University Press. Cap. III, "The General Concept of Economic Equilibrium", §§ 52–64, pp. 83–85; Cap. IV, "Tastes", §§ 32–45, pp. 132–136.
+
+---
+
+## Síntese
+
+Nos dois trechos selecionados, Pareto constrói o aparato conceitual das curvas de indiferença e da ofelimidade (*ophelimity* — termo que Pareto cunha para designar o prazer econômico, distinto de "utilidade" em sentido moral) como base para a teoria do equilíbrio econômico. No capítulo III, Pareto parte do exemplo concreto de combinações de pão e vinho para definir a linha de indiferença, propõe um sistema de índices arbitrários (mas ordinalmente consistentes) para representar as preferências, introduz a célebre metáfora da "colina do prazer" e formaliza a noção de trajetória (*path*) e de ponto terminal. O passo metodológico mais decisivo do capítulo — explicitado na nota de rodapé sobre Edgeworth — é a inversão da relação entre utilidade e curva de indiferença: em vez de deduzir as curvas de indiferença a partir de uma função de utilidade previamente aceita, Pareto propõe tomar as curvas de indiferença como **dado factual observável** e delas inferir tudo o que é necessário à teoria do equilíbrio, dispensando o recurso à ofelimidade cardinal. No capítulo IV, Pareto detalha a distinção entre ofelimidade total e ofelimidade elementar (marginal), estabelece as características gerais da ofelimidade — positividade e decrescimento marginal —, discute os casos de interdependência entre mercadorias (complementaridade e substituibilidade) com auxílio de uma tabela numérica ilustrativa, e conclui derivando as propriedades geométricas das curvas de indiferença (ângulo sempre agudo, convexidade em relação aos eixos) a partir dessas características.
+
+---
+
+## Capítulo III: as linhas de indiferença dos gostos
+
+### O exemplo do pão e do vinho (§ 52)
+
+Pareto parte de um indivíduo guiado apenas por seus gostos, que possui um quilograma de pão e um quilograma de vinho. Conforme seus gostos, ele estaria disposto a trocar um pouco de pão por um pouco de vinho, ou vice-versa: por exemplo, aceitar ter apenas 0,9 quilogramas de pão, desde que possa ter 1,2 quilogramas de vinho. As duas combinações — (1, 1) e (0,9; 1,2) — são, para esse indivíduo, **equivalentes**: ele não prefere uma à outra, é indiferente entre elas. A partir dessa combinação inicial, Pareto deriva uma série inteira de combinações equivalentes, exemplificada numa pequena tabela:
+
+| Pão | 1,6 | 1,4 | 1,2 | 1,0 | 0,8 | 0,6 |
+|---|---|---|---|---|---|---|
+| Vinho | 0,7 | 0,8 | 0,9 | 1,0 | 1,4 | 1,8 |
+
+Essa série, que poderia ser estendida indefinidamente, é chamada de **série de indiferença**.
+
+### A representação gráfica e a curva de indiferença (§§ 53–54)
+
+Pareto introduz dois eixos perpendiculares, OA (quantidades de pão) e OB (quantidades de vinho), e representa a combinação de referência pelo ponto *m*. Unindo os pontos da série de indiferença, obtém-se a linha *nms*, que Pareto denomina **linha de indiferença, ou curva de indiferença** — expressão que, em nota, ele atribui explicitamente ao professor F. Y. Edgeworth.
+
+### O ponto metodológico central: curvas de indiferença como dado factual, não como derivação da utilidade
+
+Na mesma nota de rodapé (nota 4, p. 83), Pareto marca sua divergência decisiva em relação a Edgeworth: este último assumira a existência da utilidade (ofelimidade) e a partir dela deduzira as curvas de indiferença; Pareto, ao contrário, declara considerar **as curvas de indiferença como um dado factual** (*a factual datum*) e delas inferir tudo o que é necessário para a teoria do equilíbrio, **sem recorrer à ofelimidade**. Esse é o núcleo do programa ordinalista de Pareto: a curva de indiferença é epistemologicamente anterior e mais segura do que qualquer medida cardinal de prazer.
+
+### O sistema de índices (§ 55)
+
+Pareto propõe atribuir a cada combinação um índice que deve satisfazer duas condições, sendo por lo demais arbitrário: (1) duas combinações entre as quais a escolha é indiferente devem ter o mesmo índice; (2) entre duas combinações, a preferida deve ter índice mais alto. Chama esses valores de **índices de ofelimidade**, entendidos como índices do prazer desfrutado pelo indivíduo na combinação correspondente. Em nota (nota 5), remete à seção IV, § 32 (o próprio capítulo IV fichado aqui) para outra condição adicional que pode ser útil, mas que não é necessária nesse ponto.
+
+### Generalização: cobertura do plano por curvas de indiferença (§§ 56–57)
+
+Todas as combinações de uma mesma série de indiferença compartilham o mesmo índice. Partindo do índice 1 atribuído à linha *nms*, Pareto considera outra combinação *m′* (1,1 unidades de pão e 1,1 de vinho) preferida a *m*, atribuindo-lhe índice 1,1, e traça nova curva de indiferença *nlm′n″*. Repetindo o procedimento indefinidamente — tanto para combinações melhores quanto piores que *m* —, cobre-se todo o plano OAB com um número infinito de curvas de indiferença, cada uma com seu índice. Esse conjunto de curvas constitui uma **descrição completa dos gostos do indivíduo** em relação a pão e vinho — e, por extensão, a todas as mercadorias —, suficiente para determinar o equilíbrio econômico. Pareto formula essa suficiência de modo lapidar: "o indivíduo pode desaparecer, desde que deixe esta fotografia de seus gostos."
+
+### A metáfora da colina do prazer (§§ 58–59)
+
+Pareto compara as curvas de indiferença às curvas de nível dos mapas topográficos, que indicam pontos de igual elevação acima do nível do mar. Se os índices de ofelimidade forem entendidos como a altura de pontos de uma colina acima do plano horizontal OAB, obtém-se a imagem da **"colina dos índices de prazer"**. Caso o prazer possa ser efetivamente medido — caso a ofelimidade exista como grandeza cardinal —, um desses conjuntos de índices corresponderá precisamente aos valores de ofelimidade, e a colina correspondente será a "colina do prazer" ou "da ofelimidade" propriamente dita — remissão explícita, em nota, aos apêndices de 1906 e 1909. Um indivíduo que desfruta certa combinação é representado como um ponto nessa colina; quanto mais alto o ponto (a "montanha risonha", em tradução literal da expressão entre colchetes editoriais), maior o prazer, e entre duas combinações ele sempre preferirá a de ponto mais elevado.
+
+### Trajetórias, pontos terminais e pontos de tangência (§§ 60–64)
+
+Pareto introduz a noção de **trajetória** (*path*): um indivíduo que passa sucessivamente por diferentes combinações de pão e vinho (pontos *b*, *b′*, *b″*... na projeção horizontal) percorre, sobre a colina, um caminho que se projeta no plano como uma linha contínua — a trajetória *bc*. Se o indivíduo seguisse infinitos caminhos parciais (*hb*, *h′b′*, *h″b″*...) parando em pontos sucessivos, deve ser considerado como tendo seguido efetivamente a trajetória completa formada por esses pontos.
+
+Em seguida, Pareto examina o caso de uma trajetória *mn* tangente a uma curva de indiferença *tl′* no ponto *c*, com os índices de ofelimidade crescendo de *t* a *t′*. Define **ponto terminal** como o ponto além do qual obstáculos não permitem ao indivíduo prosseguir — encontrado apenas na subida de *m* para *c*, não na descida de *c* para *n*. O ponto terminal e o ponto de tangência compartilham uma propriedade comum: ambos são os pontos mais altos alcançáveis por um indivíduo seguindo a trajetória dada (o ponto *c* é o mais alto de toda a trajetória; o ponto *a* é o mais alto do trecho *ma* que os obstáculos permitem percorrer). Pareto anuncia, ao final (§ 64), que mostrará adiante como é conveniente, para a exposição das teorias econômicas, representar fenômenos econômicos por meio de curvas de indiferença e trajetórias.
+
+---
+
+## Capítulo IV: os gostos (Tastes)
+
+### Ofelimidade total versus ofelimidade elementar (§ 32)
+
+Pareto distingue dois conceitos centrais: a **ofelimidade total** (ou seu índice) é o prazer proporcionado pela quantidade total possuída de uma mercadoria A; a **ofelimidade elementar** (ou marginal) é o quociente entre o prazer procurado por um acréscimo muito pequeno de A e esse acréscimo. Geometricamente, se um indivíduo está representado como um ponto na "colina do prazer" (remissão ao § 58 do capítulo III), a ofelimidade total corresponde à altura desse ponto; cortando a colina com um plano vertical paralelo ao eixo de A, obtém-se uma curva cuja inclinação da tangente, no ponto em que o indivíduo se encontra, é igual à ofelimidade elementar.
+
+Pareto reafirma a possibilidade de comparações ordinais (um homem pode saber se o prazer de uma combinação I é igual, maior ou menor que o de uma combinação II — é esse fato, aliás, que permitiu construir os índices de ofelimidade no capítulo III), mas nega a possibilidade de comparações cardinais precisas: um homem sabe que o terceiro copo de vinho dá menos prazer que o segundo, mas não pode saber quanto vinho a mais seria necessário para igualar o prazer do segundo copo. Daí a dificuldade em tratar a ofelimidade como grandeza mensurável, "exceto como mera hipótese".
+
+Em passagem entre colchetes editoriais (nota [b]), Pareto acrescenta o princípio de incomensurabilidade interpessoal: a ofelimidade de um indivíduo e a de outro são grandezas heterogêneas, que não podem ser somadas nem comparadas — "nenhuma ponte, como dizem os ingleses" (*no bridge*) — de modo que a expressão "soma das ofelimidades desfrutadas por indivíduos diferentes" não tem sentido algum.
+
+### Primeira característica da ofelimidade: positividade (§ 33)
+
+Sob a hipótese de que as quantidades de mercadorias consideradas são apenas aquelas à disposição do indivíduo, a ofelimidade é sempre positiva.
+
+### Segunda característica: decrescimento da ofelimidade elementar (§§ 33–34)
+
+Pareto observa que a ofelimidade elementar de uma mercadoria diminui à medida que aumenta a quantidade consumida — regularidade já reconhecida pelos primeiros economistas que estudaram o tema. Rejeita, porém, a tentativa de fundamentar essa propriedade na lei psicofísica de Fechner (citando Fechner, *Revision der Hauptpunkte der Psychophysik*, 1888, e Wundt), por considerar mais seguro recorrer diretamente à experiência.
+
+Reconhece exceções notáveis: o colecionador que se apega mais à coleção quanto mais completa ela se torna; o proprietário rural cada vez mais ávido por novas terras à medida que sua propriedade cresce; e o avaro, cuja avidez por aumentar o tesouro cresce com a posse. Nota ainda que a poupança tem ofelimidade própria, independente do rendimento em juros, que cresce até certo limite e depois decresce — exceto no caso do avaro.
+
+### Interdependência entre mercadorias: dois tipos (§§ 35–40)
+
+Pareto distingue dois tipos de interdependência entre as ofelimidades de mercadorias diferentes:
+
+- **Interdependência do primeiro tipo (α)** — mercadorias **complementares**. A ofelimidade elementar de A tende a decrescer com o aumento da própria quantidade de A, frequentemente de modo mais acentuado do que no caso independente; e, crucialmente, a ofelimidade elementar de A **aumenta** quando aumentam as quantidades de outras mercadorias B, C... com as quais A é complementar (exemplo dado: uma lâmpada adicional vale mais quando há bastante óleo disponível para queimar nela).
+- **Interdependência do segundo tipo (β)** — mercadorias **substitutas**. Aqui ocorre o inverso: se A pode substituir B, a ofelimidade elementar de A será tanto menor quanto mais abundante for o substituto B. Pareto observa ainda (§ 36) que, nesse caso, a ofelimidade elementar pode decrescer até tornar-se zero, permanecendo nula até que a mercadoria seja eliminada do consumo ou substituída por mercadoria superior.
+
+O caso do botão de camisa (§ 35) ilustra uma exceção aparente — o botão que falta tem ofelimidade maior que os demais, e o seguinte, menor ainda — mas Pareto a trata como fenômeno de variação descontínua irrelevante em termos agregados, já que camisas não são vendidas com um botão faltando; ao considerar o consumo de milhares de camisas e botões, a regra geral do decrescimento se restabelece sem erro significativo.
+
+### A tabela numérica ilustrativa (§ 41)
+
+Pareto apresenta uma tabela com números escolhidos arbitrariamente, apenas para tornar tangíveis essas considerações, comparando o prazer fornecido por combinações de quantidades de A e B:
+
+**Dependência do primeiro tipo (α):**
+
+| A | B | Prazer (AB) |
+|---|---|---|
+| 10 | 10 | 5,0 |
+| 11 | 10 | 5,4 |
+| 10 | 11 | 5,2 |
+| 11 | 11 | 6,1 |
+
+Prazer de 1 unidade adicional de A: 0,4 (quando B=10) e 0,9 (quando B=11) — diferença de **+0,5** (positiva, característica da complementaridade).
+
+**Dependência do primeiro tipo (β):**
+
+| A | B | Prazer (AB) |
+|---|---|---|
+| 10 | 10 | 5,0 |
+| 11 | 10 | 5,1 |
+| 10 | 11 | 5,15 |
+| 11 | 11 | 7 |
+
+Prazer de 1 unidade adicional de A: 0,1 e 1,85 — diferença de **+1,75**.
+
+**Dependência do segundo tipo:**
+
+| A | B | Prazer (AB) |
+|---|---|---|
+| 10 | 10 | 5,0 |
+| 11 | 10 | 5,9 |
+| 10 | 11 | 6,0 |
+| 11 | 11 | 6,1 |
+
+Prazer de 1 unidade adicional de A: 0,9 e 0,1 — diferença de **–0,8** (negativa, característica da substituibilidade).
+
+Pareto nota que essa diferença é sempre idêntica à obtida comparando os prazeres proporcionados por 1 unidade de B, pois se assumiu implicitamente que o prazer da combinação AB independe da ordem de consumo.
+
+### Composição de mercadorias e generalização (§ 42)
+
+Pareto propõe compor uma mercadoria A a partir de doses proporcionais de duas outras mercadorias B e C (exemplo: 1 unidade de pão e 2 unidades de vinho). Se B e C são independentes, ou dependentes do primeiro tipo, o raciocínio anterior se repete: a ofelimidade de A decresce, em geral, à medida que a quantidade de A aumenta.
+
+### Características das curvas de indiferença derivadas da ofelimidade (§§ 43–45)
+
+Pareto observa que os economistas tradicionalmente buscaram primeiro as características da ofelimidade a partir da experiência, para depois inferir delas as propriedades das linhas de indiferença — mas esse processo pode ser invertido, e, no caso geral de mercadorias interdependentes, o estudo das linhas de indiferença chega a resultados mais facilmente do que recorrer apenas à experiência sobre a ofelimidade.
+
+Duas propriedades geométricas são derivadas:
+
+1. **O ângulo formado pelas curvas de indiferença nos eixos é sempre agudo** (§ 44) — consequência direta de a quantidade de uma mercadoria ter de aumentar para compensar a diminuição de outra, o que corresponde exatamente à positividade constante das ofelimidades elementares.
+2. **As curvas de indiferença são sempre convexas em relação aos eixos** (§ 45), assumindo formato semelhante a *t* e nunca a *s*, *s′* (Figura 29) — pois, para compensar a perda de pequena quantidade de uma mercadoria, é necessária cada vez menos quantidade de outra à medida que se possui mais da primeira. Formas côncavas exigiriam mercadorias cujo valor unitário aumentasse com a posse — caso que Pareto classifica como "muito excepcional".
+
+O capítulo encerra (§§ 46–47) estendendo essas propriedades ao caso de várias mercadorias A, B, C..., mostrando como qualquer uma delas pode ser tomada como "moeda" de referência para comparações par a par com as demais, preservando as mesmas propriedades de convexidade e permitindo tratar despesas e receitas líquidas como deslocamentos ao longo dessas curvas de indiferença generalizadas.
+
+---
+
+## Observações conclusivas
+
+Os dois trechos, lidos em conjunto, evidenciam a arquitetura conceitual pela qual Pareto reformula a teoria da utilidade marginal recebida da geração anterior (Jevons, Menger, Walras, Edgeworth) em termos ordinalistas. O movimento decisivo — explicitado na nota sobre Edgeworth do capítulo III — é epistemológico: tomar a curva de indiferença, observável a partir do comportamento de escolha, como dado primário, e reduzir a ofelimidade a uma construção auxiliar (os "índices"), dispensável para a determinação do equilíbrio. O capítulo IV, por sua vez, mostra que mesmo mantendo provisoriamente a hipótese cardinalista ("suporemos que a ofelimidade é uma grandeza"), as propriedades centrais da teoria — positividade, decrescimento marginal, convexidade das curvas de indiferença — podem ser derivadas de poucos princípios gerais e ilustradas numericamente sem comprometimento com pressupostos psicológicos fortes, como a lei de Fechner, que Pareto explicitamente recusa como fundamento necessário.
