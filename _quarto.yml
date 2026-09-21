@@ -29,6 +29,9 @@ book:
         - notes/10_aula5.qmd
         - notes/11_aula5.qmd
         - notes/12_aula5.qmd
+    - part: "Aula 6"
+      chapters:    
+        - notes/13_aula6.qmd
 format:
   html:
     theme: 
