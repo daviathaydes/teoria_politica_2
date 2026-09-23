@@ -1,0 +1,1133 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.25">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>14&nbsp; Fichamento – Teoria Política II</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../notes/13_aula6.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-707d8167ce6003fca903bfe2be84ab7f.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-70a47bd5681a7291082a5b9f83d58762.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-2c09ffef55b6bc6202b1c328d209c809.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-70a47bd5681a7291082a5b9f83d58762.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>
+body {
+  text-align: justify;
+}
+</style>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/13_aula6.html">Aula 6</a></li><li class="breadcrumb-item"><a href="../notes/14_aula6.html"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Fichamento</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="../index.html" class="sidebar-logo-link">
+      </a>
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Teoria Política II</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Prefácio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 1</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/01_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/02_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 2</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/03_aula2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/04_aula2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 3</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/05_aula3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/06_aula3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 4</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/07_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/08_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/09_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 5</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/10_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/11_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/12_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 6</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/13_aula6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/14_aula6.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#síntese" id="toc-síntese" class="nav-link active" data-scroll-target="#síntese"><span class="header-section-number">14.1</span> Síntese</a></li>
+  <li><a href="#da-distinção-entre-proletariado-dos-cortiços-e-proletariado-industrial-fechamento-da-seção-3-e-seção-4" id="toc-da-distinção-entre-proletariado-dos-cortiços-e-proletariado-industrial-fechamento-da-seção-3-e-seção-4" class="nav-link" data-scroll-target="#da-distinção-entre-proletariado-dos-cortiços-e-proletariado-industrial-fechamento-da-seção-3-e-seção-4"><span class="header-section-number">14.2</span> Da distinção entre proletariado dos cortiços e proletariado industrial (fechamento da seção 3 e seção 4)</a></li>
+  <li><a href="#o-surgimento-de-um-abismo-entre-proletariado-industrial-e-proletariado-dos-cortiços-seção-5" id="toc-o-surgimento-de-um-abismo-entre-proletariado-industrial-e-proletariado-dos-cortiços-seção-5" class="nav-link" data-scroll-target="#o-surgimento-de-um-abismo-entre-proletariado-industrial-e-proletariado-dos-cortiços-seção-5"><span class="header-section-number">14.3</span> O surgimento de um abismo entre proletariado industrial e proletariado dos cortiços (seção 5)</a>
+  <ul class="collapse">
+  <li><a href="#as-condições-materiais-que-reforçam-a-solidariedade-operária" id="toc-as-condições-materiais-que-reforçam-a-solidariedade-operária" class="nav-link" data-scroll-target="#as-condições-materiais-que-reforçam-a-solidariedade-operária"><span class="header-section-number">14.3.1</span> As condições materiais que reforçam a solidariedade operária</a></li>
+  </ul></li>
+  <li><a href="#o-conflito-entre-tendências-elevadoras-e-degradantes-seção-6" id="toc-o-conflito-entre-tendências-elevadoras-e-degradantes-seção-6" class="nav-link" data-scroll-target="#o-conflito-entre-tendências-elevadoras-e-degradantes-seção-6"><span class="header-section-number">14.4</span> O conflito entre tendências elevadoras e degradantes (seção 6)</a></li>
+  <li><a href="#filantropia-e-legislação-trabalhista-seção-7" id="toc-filantropia-e-legislação-trabalhista-seção-7" class="nav-link" data-scroll-target="#filantropia-e-legislação-trabalhista-seção-7"><span class="header-section-number">14.5</span> Filantropia e legislação trabalhista (seção 7)</a>
+  <ul class="collapse">
+  <li><a href="#a-gênese-histórica-do-problema-da-pobreza" id="toc-a-gênese-histórica-do-problema-da-pobreza" class="nav-link" data-scroll-target="#a-gênese-histórica-do-problema-da-pobreza"><span class="header-section-number">14.5.1</span> A gênese histórica do “problema da pobreza”</a></li>
+  <li><a href="#a-legislação-trabalhista-como-exceção-notável-dentro-da-filantropia" id="toc-a-legislação-trabalhista-como-exceção-notável-dentro-da-filantropia" class="nav-link" data-scroll-target="#a-legislação-trabalhista-como-exceção-notável-dentro-da-filantropia"><span class="header-section-number">14.5.2</span> A legislação trabalhista como exceção notável dentro da filantropia</a></li>
+  </ul></li>
+  <li><a href="#o-movimento-sindical-seção-8" id="toc-o-movimento-sindical-seção-8" class="nav-link" data-scroll-target="#o-movimento-sindical-seção-8"><span class="header-section-number">14.6</span> O movimento sindical (seção 8)</a>
+  <ul class="collapse">
+  <li><a href="#origem-medieval-aprendizes-contra-mestres" id="toc-origem-medieval-aprendizes-contra-mestres" class="nav-link" data-scroll-target="#origem-medieval-aprendizes-contra-mestres"><span class="header-section-number">14.6.1</span> Origem medieval: aprendizes contra mestres</a></li>
+  <li><a href="#a-transformação-pela-manufatura-e-pela-maquinaria" id="toc-a-transformação-pela-manufatura-e-pela-maquinaria" class="nav-link" data-scroll-target="#a-transformação-pela-manufatura-e-pela-maquinaria"><span class="header-section-number">14.6.2</span> A transformação pela manufatura e pela maquinaria</a></li>
+  <li><a href="#a-divisão-entre-trabalhadores-qualificados-e-não-qualificados" id="toc-a-divisão-entre-trabalhadores-qualificados-e-não-qualificados" class="nav-link" data-scroll-target="#a-divisão-entre-trabalhadores-qualificados-e-não-qualificados"><span class="header-section-number">14.6.3</span> A divisão entre trabalhadores qualificados e não qualificados</a></li>
+  <li><a href="#o-proletariado-militante-como-núcleo-do-movimento-socialista" id="toc-o-proletariado-militante-como-núcleo-do-movimento-socialista" class="nav-link" data-scroll-target="#o-proletariado-militante-como-núcleo-do-movimento-socialista"><span class="header-section-number">14.6.4</span> O “proletariado militante” como núcleo do movimento socialista</a></li>
+  </ul></li>
+  <li><a href="#a-luta-política-seção-9" id="toc-a-luta-política-seção-9" class="nav-link" data-scroll-target="#a-luta-política-seção-9"><span class="header-section-number">14.7</span> A luta política (seção 9)</a>
+  <ul class="collapse">
+  <li><a href="#por-que-a-luta-meramente-econômica-é-insuficiente" id="toc-por-que-a-luta-meramente-econômica-é-insuficiente" class="nav-link" data-scroll-target="#por-que-a-luta-meramente-econômica-é-insuficiente"><span class="header-section-number">14.7.1</span> Por que a luta meramente econômica é insuficiente</a></li>
+  <li><a href="#a-necessidade-de-imprensa-livre-e-direito-de-reunião-nas-condições-modernas" id="toc-a-necessidade-de-imprensa-livre-e-direito-de-reunião-nas-condições-modernas" class="nav-link" data-scroll-target="#a-necessidade-de-imprensa-livre-e-direito-de-reunião-nas-condições-modernas"><span class="header-section-number">14.7.2</span> A necessidade de imprensa livre e direito de reunião nas condições modernas</a></li>
+  <li><a href="#a-falsa-oposição-entre-luta-econômica-e-luta-política" id="toc-a-falsa-oposição-entre-luta-econômica-e-luta-política" class="nav-link" data-scroll-target="#a-falsa-oposição-entre-luta-econômica-e-luta-política"><span class="header-section-number">14.7.3</span> A falsa oposição entre luta econômica e luta política</a></li>
+  <li><a href="#a-atividade-parlamentar-como-caminho-próprio-do-proletariado" id="toc-a-atividade-parlamentar-como-caminho-próprio-do-proletariado" class="nav-link" data-scroll-target="#a-atividade-parlamentar-como-caminho-próprio-do-proletariado"><span class="header-section-number">14.7.4</span> A atividade parlamentar como caminho próprio do proletariado</a></li>
+  </ul></li>
+  <li><a href="#o-partido-operário-seção-10" id="toc-o-partido-operário-seção-10" class="nav-link" data-scroll-target="#o-partido-operário-seção-10"><span class="header-section-number">14.8</span> O partido operário (seção 10)</a>
+  <ul class="collapse">
+  <li><a href="#da-utilidade-limitada-do-voto-à-necessidade-de-partido-próprio" id="toc-da-utilidade-limitada-do-voto-à-necessidade-de-partido-próprio" class="nav-link" data-scroll-target="#da-utilidade-limitada-do-voto-à-necessidade-de-partido-próprio"><span class="header-section-number">14.8.1</span> Da utilidade limitada do voto à necessidade de partido próprio</a></li>
+  <li><a href="#a-inevitabilidade-da-vitória-proletária-e-do-caráter-socialista-do-partido" id="toc-a-inevitabilidade-da-vitória-proletária-e-do-caráter-socialista-do-partido" class="nav-link" data-scroll-target="#a-inevitabilidade-da-vitória-proletária-e-do-caráter-socialista-do-partido"><span class="header-section-number">14.8.2</span> A inevitabilidade da vitória proletária e do caráter socialista do partido</a></li>
+  <li><a href="#a-necessária-transição-à-produção-socialista" id="toc-a-necessária-transição-à-produção-socialista" class="nav-link" data-scroll-target="#a-necessária-transição-à-produção-socialista"><span class="header-section-number">14.8.3</span> A necessária transição à produção socialista</a></li>
+  </ul></li>
+  <li><a href="#o-movimento-operário-e-o-socialismo-seção-11" id="toc-o-movimento-operário-e-o-socialismo-seção-11" class="nav-link" data-scroll-target="#o-movimento-operário-e-o-socialismo-seção-11"><span class="header-section-number">14.9</span> O movimento operário e o socialismo (seção 11)</a>
+  <ul class="collapse">
+  <li><a href="#a-origem-filantrópica-e-pré-proletária-do-socialismo-utópico" id="toc-a-origem-filantrópica-e-pré-proletária-do-socialismo-utópico" class="nav-link" data-scroll-target="#a-origem-filantrópica-e-pré-proletária-do-socialismo-utópico"><span class="header-section-number">14.9.1</span> A origem filantrópica e pré-proletária do socialismo utópico</a></li>
+  <li><a href="#o-choque-entre-o-socialismo-filantrópico-e-o-movimento-operário-nascente" id="toc-o-choque-entre-o-socialismo-filantrópico-e-o-movimento-operário-nascente" class="nav-link" data-scroll-target="#o-choque-entre-o-socialismo-filantrópico-e-o-movimento-operário-nascente"><span class="header-section-number">14.9.2</span> O choque entre o socialismo filantrópico e o movimento operário nascente</a></li>
+  <li><a href="#a-desconfiança-recíproca-e-o-socialismo-proletário-primitivo" id="toc-a-desconfiança-recíproca-e-o-socialismo-proletário-primitivo" class="nav-link" data-scroll-target="#a-desconfiança-recíproca-e-o-socialismo-proletário-primitivo"><span class="header-section-number">14.9.3</span> A desconfiança recíproca e o socialismo proletário primitivo</a></li>
+  <li><a href="#a-transformação-proletária-do-socialismo-utópico" id="toc-a-transformação-proletária-do-socialismo-utópico" class="nav-link" data-scroll-target="#a-transformação-proletária-do-socialismo-utópico"><span class="header-section-number">14.9.4</span> A transformação proletária do socialismo utópico</a></li>
+  <li><a href="#a-crítica-de-kautsky-ao-utopismo-proletário-o-exemplo-de-weitling" id="toc-a-crítica-de-kautsky-ao-utopismo-proletário-o-exemplo-de-weitling" class="nav-link" data-scroll-target="#a-crítica-de-kautsky-ao-utopismo-proletário-o-exemplo-de-weitling"><span class="header-section-number">14.9.5</span> A crítica de Kautsky ao utopismo proletário: o exemplo de Weitling</a></li>
+  </ul></li>
+  <li><a href="#o-partido-socialista-união-entre-movimento-operário-e-socialismo-seção-12" id="toc-o-partido-socialista-união-entre-movimento-operário-e-socialismo-seção-12" class="nav-link" data-scroll-target="#o-partido-socialista-união-entre-movimento-operário-e-socialismo-seção-12"><span class="header-section-number">14.10</span> O Partido Socialista: união entre movimento operário e socialismo (seção 12)</a>
+  <ul class="collapse">
+  <li><a href="#a-obra-fundadora-de-marx-e-engels" id="toc-a-obra-fundadora-de-marx-e-engels" class="nav-link" data-scroll-target="#a-obra-fundadora-de-marx-e-engels"><span class="header-section-number">14.10.1</span> A obra fundadora de Marx e Engels</a></li>
+  <li><a href="#o-novo-caráter-conferido-à-luta-de-classes-do-círculo-vicioso-ao-progresso-teleológico" id="toc-o-novo-caráter-conferido-à-luta-de-classes-do-círculo-vicioso-ao-progresso-teleológico" class="nav-link" data-scroll-target="#o-novo-caráter-conferido-à-luta-de-classes-do-círculo-vicioso-ao-progresso-teleológico"><span class="header-section-number">14.10.2</span> O novo caráter conferido à luta de classes: do círculo vicioso ao progresso teleológico</a></li>
+  <li><a href="#a-conclusão-programática" id="toc-a-conclusão-programática" class="nav-link" data-scroll-target="#a-conclusão-programática"><span class="header-section-number">14.10.3</span> A conclusão programática</a></li>
+  </ul></li>
+  <li><a href="#o-caráter-internacional-do-movimento-socialista-seção-13-abertura" id="toc-o-caráter-internacional-do-movimento-socialista-seção-13-abertura" class="nav-link" data-scroll-target="#o-caráter-internacional-do-movimento-socialista-seção-13-abertura"><span class="header-section-number">14.11</span> O caráter internacional do movimento socialista (seção 13 — abertura)</a></li>
+  <li><a href="#observações-conclusivas" id="toc-observações-conclusivas" class="nav-link" data-scroll-target="#observações-conclusivas"><span class="header-section-number">14.12</span> Observações conclusivas</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/13_aula6.html">Aula 6</a></li><li class="breadcrumb-item"><a href="../notes/14_aula6.html"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Fichamento</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Fichamento</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><strong>Referência:</strong> KAUTSKY, Karl (1971). <em>The Class Struggle</em> [<em>Das Erfurter Programm</em>, 1892]. New York: W. W. Norton &amp; Company, Inc.&nbsp;pp.&nbsp;170–202.</p>
+<hr>
+<section id="síntese" class="level2" data-number="14.1">
+<h2 data-number="14.1" class="anchored" data-anchor-id="síntese"><span class="header-section-number">14.1</span> Síntese</h2>
+<p>O trecho fichado corresponde à parte final do capítulo sobre o proletariado na obra clássica de Kautsky de divulgação e sistematização do marxismo — o chamado “Programa de Erfurt comentado”. Partindo da distinção entre o lumpenproletariado (proletariado dos cortiços) e o proletariado industrial assalariado, Kautsky traça a gênese histórica deste último a partir daquele, descreve o processo pelo qual a solidariedade de classe se forma sob as condições da produção moderna, examina o conflito permanente entre tendências elevadoras e degradantes que atuam sobre a classe trabalhadora, discute o papel da filantropia e da legislação trabalhista, narra a formação do movimento sindical a partir dos conflitos medievais entre aprendizes e mestres, argumenta pela necessidade da luta política (e não apenas econômica) do proletariado, defende a inevitabilidade histórica da formação de um partido operário independente com caráter socialista, reconstrói a relação problemática entre o socialismo utópico pré-marxista e o movimento operário nascente, celebra a síntese realizada por Marx e Engels entre socialismo científico e movimento operário como fundamento do Partido Socialista, e conclui com a abertura ao caráter internacional do movimento socialista. O fio condutor de todo o trecho é a tese de que o proletariado industrial — por sua posição estrutural na produção capitalista, e não por caridade ou vontade externa — está destinado a se organizar progressivamente em classe consciente, politicamente independente e, por fim, revolucionária, sendo a fusão entre o movimento operário espontâneo (<em>labor movement</em>) e a doutrina socialista científica o acontecimento que confere sentido histórico definitivo à luta de classes.</p>
+<hr>
+</section>
+<section id="da-distinção-entre-proletariado-dos-cortiços-e-proletariado-industrial-fechamento-da-seção-3-e-seção-4" class="level2" data-number="14.2">
+<h2 data-number="14.2" class="anchored" data-anchor-id="da-distinção-entre-proletariado-dos-cortiços-e-proletariado-industrial-fechamento-da-seção-3-e-seção-4"><span class="header-section-number">14.2</span> Da distinção entre proletariado dos cortiços e proletariado industrial (fechamento da seção 3 e seção 4)</h2>
+<p>Kautsky abre o trecho fechando a caracterização do “proletariado dos cortiços” (<em>slum proletariat</em>), que por caráter e visão de mundo se aproxima dos estratos mais baixos do campesinato e da pequena burguesia: como estes, “perdeu a esperança em seu próprio poder e busca salvar-se por meio de auxílio recebido de cima”.</p>
+<p>É precisamente dessas classes — o lumpenproletariado e os setores a ele mais próximos — que o capitalismo extraiu seu primeiro suprimento de trabalho assalariado, pois necessitava menos de trabalhadores qualificados do que de trabalhadores dóceis, já habituados à obediência e à humildade. Com essa mão de obra, o capitalismo pôde desenvolver-se sem oposição, explorando-a “até o limite”, em jornadas longas e condições quase intoleráveis — remetendo o leitor, para o quadro completo dessa miséria inicial, à obra clássica de Friedrich Engels sobre a classe trabalhadora na Inglaterra.</p>
+</section>
+<section id="o-surgimento-de-um-abismo-entre-proletariado-industrial-e-proletariado-dos-cortiços-seção-5" class="level2" data-number="14.3">
+<h2 data-number="14.3" class="anchored" data-anchor-id="o-surgimento-de-um-abismo-entre-proletariado-industrial-e-proletariado-dos-cortiços-seção-5"><span class="header-section-number">14.3</span> O surgimento de um abismo entre proletariado industrial e proletariado dos cortiços (seção 5)</h2>
+<p>No início da indústria moderna, o termo “proletariado” implicava degenerescência absoluta — visão que Kautsky observa persistir, equivocadamente, entre alguns contemporâneos. Já desde cedo, porém, começou a se formar um grande abismo entre o proletariado industrial e o proletariado dos cortiços: enquanto o segundo permaneceu essencialmente o mesmo ao longo da história (seja em Londres moderna, seja na Roma antiga), o proletariado industrial moderno é, para Kautsky, “um fenômeno absolutamente único”.</p>
+<p>Kautsky elenca três diferenças estruturais fundamentais entre as duas figuras:</p>
+<ol type="1">
+<li><strong>Parasitismo versus produção</strong>: o proletariado dos cortiços é parasita da sociedade; o proletariado industrial é, ao contrário, “a raiz mais importante da vida social moderna” — longe de receber esmolas, sustenta toda a estrutura da sociedade, ainda que a princípio não perceba isso, descobrindo cedo ou tarde que, em vez de receber pão do capitalista, é ele quem fornece o pão ao capitalista.</li>
+<li><strong>Ausência de vínculo pessoal com o explorador</strong>: diferentemente de criados domésticos e aprendizes, os proletários industriais não vivem nem trabalham junto a seus exploradores — as relações pessoais que antes os vinculavam a seus patrões desapareceram.</li>
+<li><strong>Hostilidade de classe em vez de imitação</strong>: o trabalhador moderno não inveja nem imita os ricos, como fazia o pobre pré-capitalista; ele os odeia como inimigos e os despreza como ociosos.</li>
+</ol>
+<p>Esse sentimento, inicialmente esporádico, transforma-se — assim que os trabalhadores descobrem seus interesses comuns e sua oposição comum ao explorador — em grandes organizações e batalhas abertas contra a classe exploradora; a consciência de classe traz consigo um “senso de poder” que representa a regeneração moral da classe trabalhadora, elevando-a definitivamente acima do nível da pobreza parasitária.</p>
+<section id="as-condições-materiais-que-reforçam-a-solidariedade-operária" class="level3" data-number="14.3.1">
+<h3 data-number="14.3.1" class="anchored" data-anchor-id="as-condições-materiais-que-reforçam-a-solidariedade-operária"><span class="header-section-number">14.3.1</span> As condições materiais que reforçam a solidariedade operária</h3>
+<p>Kautsky identifica dois fatores objetivos da produção moderna que reforçam essa solidariedade:</p>
+<ul>
+<li><strong>A cooperação imposta pela produção em larga escala</strong>: enquanto na Idade Média cada artesão produzia um produto acabado, quase industrialmente independente, hoje são necessárias dezenas ou centenas de trabalhadores para produzir um único artigo — a indústria “ensina a cooperação”.</li>
+<li><strong>A uniformidade das condições de trabalho</strong>: nas corporações medievais havia divisões rígidas entre ofícios e hierarquias intermináveis entre os trabalhadores subalternos; na fábrica moderna, ao contrário, praticamente não há gradações — todos os empregados trabalham sob condições quase idênticas, e o trabalhador individual é impotente para alterá-las. A maquinaria acelera ainda mais essa homogeneização, apagando as distinções entre ofícios (o encurtamento constante dos períodos de aprendizagem é um sintoma disso) e forçando o trabalhador a esquecer seu ofício particular para lutar por sua classe inteira.</li>
+</ul>
+<p>Revoltas contra empregadores não são novidade — ocorreram amplamente durante a Idade Média —, mas somente no século XIX essas revoltas assumiram o caráter de <strong>luta de classes</strong>, elevando o conflito a um propósito mais alto que a mera reparação de agravos temporários: o movimento operário tornou-se movimento revolucionário.</p>
+</section>
+</section>
+<section id="o-conflito-entre-tendências-elevadoras-e-degradantes-seção-6" class="level2" data-number="14.4">
+<h2 data-number="14.4" class="anchored" data-anchor-id="o-conflito-entre-tendências-elevadoras-e-degradantes-seção-6"><span class="header-section-number">14.4</span> O conflito entre tendências elevadoras e degradantes (seção 6)</h2>
+<p>A elevação da classe trabalhadora é, para Kautsky, “um processo necessário e inevitável”, mas não pacífico nem regular. A tendência do sistema capitalista — já demonstrada, segundo o autor, no capítulo anterior da obra — é degradar cada vez mais o proletariado; a regeneração moral da classe trabalhadora só é possível em oposição a essa tendência e a seus representantes, os capitalistas, surgindo da nova tendência que as próprias condições modernas de trabalho desenvolvem na classe operária.</p>
+<p>As duas tendências — ascendente e descendente — variam constantemente segundo o lugar e a época, dependendo das condições de mercado, da organização da indústria, do desenvolvimento da maquinaria, do discernimento de capitalistas e trabalhadores etc. Ainda assim, “felizmente para o desenvolvimento humano”, chega um momento na história de cada segmento do proletariado em que as tendências elevadoras prevalecem — e, uma vez despertada a plena consciência de classe (consciência de solidariedade com todos os membros da classe trabalhadora, consciência da força nascida da união), torna-se praticamente impossível empurrar esse grupo de volta à massa degenerada cuja oposição ao sistema não assume outra forma além do “ódio não raciocinado”.</p>
+</section>
+<section id="filantropia-e-legislação-trabalhista-seção-7" class="level2" data-number="14.5">
+<h2 data-number="14.5" class="anchored" data-anchor-id="filantropia-e-legislação-trabalhista-seção-7"><span class="header-section-number">14.5</span> Filantropia e legislação trabalhista (seção 7)</h2>
+<section id="a-gênese-histórica-do-problema-da-pobreza" class="level3" data-number="14.5.1">
+<h3 data-number="14.5.1" class="anchored" data-anchor-id="a-gênese-histórica-do-problema-da-pobreza"><span class="header-section-number">14.5.1</span> A gênese histórica do “problema da pobreza”</h3>
+<p>Sem ajuda externa, o processo de ascensão do proletariado teria começado muito mais tarde e sido muito mais lento e doloroso. Kautsky traça a evolução histórica do tratamento social da pobreza:</p>
+<ul>
+<li>Na Idade Média, a pobreza era suficientemente pequena para ser tratada pela beneficência pública e privada, sem constituir problema social — era vista como “visitação do céu”, destinada a punir os maus ou testar os piedosos, e oferecia aos ricos oportunidade de exercer sua virtude.</li>
+<li>Com o crescimento do sistema capitalista, o desemprego aumentou e a pobreza assumiu proporções colossais, chamando a atenção de pessoas reflexivas e bem-intencionadas; surgiu então o problema de “como abolir a pobreza”, com soluções que iam de esquemas de enforcamento ou deportação dos pobres a planos elaborados de colônias comunistas — sendo apenas as primeiras efetivamente tentadas na prática.</li>
+<li>Por fim, à medida que o sistema capitalista de produção se consolidou como sistema dominante, o problema da pobreza <strong>deixou de existir</strong> enquanto problema para os pensadores da classe capitalista: como a produção capitalista repousa sobre o proletariado, pôr fim a este seria tornar aquela impossível. “Pobreza colossal é o fundamento de riqueza colossal; quem elimina a pobreza das massas ataca a riqueza dos poucos.” Daí que qualquer tentativa de remediar a pobreza dos trabalhadores passe a ser rotulada de “inimiga da lei e da ordem”.</li>
+</ul>
+<p>Kautsky reconhece que medo e compaixão não deixaram de operar mesmo nesse novo contexto — pois a pobreza é fonte de perigo social, gerando pestilência e crime —, mas para a maioria da classe possuidora, que não pode romper com seus próprios interesses, o problema não pode mais ser a <strong>abolição</strong> do proletariado, apenas, no máximo, sua <strong>elevação</strong>: o proletariado deve continuar existindo, mas capaz de trabalhar e satisfeito com sua condição.</p>
+</section>
+<section id="a-legislação-trabalhista-como-exceção-notável-dentro-da-filantropia" class="level3" data-number="14.5.2">
+<h3 data-number="14.5.2" class="anchored" data-anchor-id="a-legislação-trabalhista-como-exceção-notável-dentro-da-filantropia"><span class="header-section-number">14.5.2</span> A legislação trabalhista como exceção notável dentro da filantropia</h3>
+<p>Kautsky considera a maior parte dos métodos filantrópicos inúteis ou apenas capazes de alívio temporário e isolado, com uma exceção notável: a legislação trabalhista. Narra o surgimento das primeiras leis fabris na Inglaterra do início do século XIX, voltadas à proteção dos mais desamparados (mulheres e crianças), destacando que os grandes capitalistas industriais ingleses não constituíam então a seção dominante da classe capitalista — muitos interesses econômicos e políticos de outros setores (pequenos produtores e latifundiários) favoreciam a limitação do poder dos grandes capitalistas sobre seus trabalhadores, e mesmo alguns grandes capitalistas apoiavam as leis por saberem que teriam meios de se adaptar a elas, arruinando seus concorrentes menos abastados.</p>
+<p>Ainda que modestas, essas primeiras conquistas legislativas bastaram para despertar da letargia os setores do proletariado em cujo benefício foram aprovadas, revelando-lhes sua própria importância e o poder que exerciam — mesmo antes de qualquer vitória concreta, a própria luta já lhes conferia autoconsciência e autorrespeito, pondo fim ao desespero.</p>
+<p>Kautsky observa que, à medida que o sistema capitalista se desenvolve plenamente, torna-se cada vez mais imperativa a extensão das leis fabris a todos os ramos da grande indústria, e também à indústria doméstica e à agricultura — mas, paralelamente, cresce também a influência dos grandes capitalistas na sociedade moderna, e proprietários não industriais (latifundiários, pequenos fabricantes, comerciantes) se contagiam pelos modos de pensar capitalistas, de modo que os pensadores e estadistas burgueses, antes líderes de visão, decaem ao papel de meros defensores da classe capitalista. Para medidas trabalhistas de real importância (como a jornada de oito horas), poucos apoiadores se encontram entre a classe possuidora: a filantropia capitalista torna-se cada vez mais tímida, deixando cada vez mais aos próprios trabalhadores a luta por sua proteção — a luta pela legislação trabalhista converte-se, assim, progressivamente, em luta de classes propriamente dita entre proletários e capitalistas. No continente europeu e nos Estados Unidos, onde essa luta começou mais tarde que na Inglaterra, ela já nasceu com esse caráter: o proletariado nada mais tem a esperar das classes possuidoras em seu esforço de elevação, dependendo agora inteiramente de seus próprios esforços.</p>
+</section>
+</section>
+<section id="o-movimento-sindical-seção-8" class="level2" data-number="14.6">
+<h2 data-number="14.6" class="anchored" data-anchor-id="o-movimento-sindical-seção-8"><span class="header-section-number">14.6</span> O movimento sindical (seção 8)</h2>
+<section id="origem-medieval-aprendizes-contra-mestres" class="level3" data-number="14.6.1">
+<h3 data-number="14.6.1" class="anchored" data-anchor-id="origem-medieval-aprendizes-contra-mestres"><span class="header-section-number">14.6.1</span> Origem medieval: aprendizes contra mestres</h3>
+<p>Kautsky remonta a origem das lutas operárias aos conflitos entre aprendizes e mestres ao final da Idade Média — já no século XV, os mestres buscavam escapar do trabalho aumentando o número de aprendizes, ao mesmo tempo em que dificultavam progressivamente que qualquer pessoa, além de seus próprios filhos, se tornasse mestre. Gradualmente afrouxou-se a relação quase familiar entre mestre e aprendiz, iniciando-se a divisão moderna em classes.</p>
+<p>Os aprendizes, bem organizados em cada cidade (cada corporação controlava absolutamente a oferta de mão de obra em seu ofício), puderam empregar, com grande eficácia, as armas que se tornariam familiares nos tempos modernos: a greve e o boicote. Todo o crescente poder do Estado moderno foi mobilizado para reprimi-los — Kautsky afirma que “a supressão da classe trabalhadora tem sido, desde o início, a função principal do Estado” —, mas, apesar da perseguição, os aprendizes formaram sindicatos secretos que se mantiveram vivos.</p>
+</section>
+<section id="a-transformação-pela-manufatura-e-pela-maquinaria" class="level3" data-number="14.6.2">
+<h3 data-number="14.6.2" class="anchored" data-anchor-id="a-transformação-pela-manufatura-e-pela-maquinaria"><span class="header-section-number">14.6.2</span> A transformação pela manufatura e pela maquinaria</h3>
+<p>O que o Estado não conseguiu foi realizado pela evolução industrial. Durante o século XVIII, o crescimento da manufatura trouxe empregados de fábrica sem as vantagens nem do sistema medieval nem do moderno — vivendo em grandes cidades, muitas vezes de origens diversas, com diferentes graus de habilidade exigidos entre ocupações, tornando difícil sua organização; sua única vantagem residia na exigência de habilidade em seu trabalho, o que os protegia de competir com toda a massa de desempregados.</p>
+<p>Foi apenas a introdução da maquinaria que alterou essa última condição, tornando toda a massa de desempregados — incluindo mulheres e crianças proletárias — disponível ao mercado de trabalho capitalista.</p>
+</section>
+<section id="a-divisão-entre-trabalhadores-qualificados-e-não-qualificados" class="level3" data-number="14.6.3">
+<h3 data-number="14.6.3" class="anchored" data-anchor-id="a-divisão-entre-trabalhadores-qualificados-e-não-qualificados"><span class="header-section-number">14.6.3</span> A divisão entre trabalhadores qualificados e não qualificados</h3>
+<p>A tendência de mecanizar todos os ramos da indústria divide os trabalhadores em duas classes: <strong>qualificados</strong>, cujo trabalho exige grau especial de habilidade, e <strong>não qualificados</strong>, cuja marca característica é a facilidade de substituição. Foram naturalmente os trabalhadores qualificados que iniciaram a luta por melhores condições, beneficiados pela vantagem estratégica de serem difíceis de substituir em caso de greve — posição semelhante à dos antigos aprendizes medievais, cujos sindicatos são descendentes diretos das corporações.</p>
+<p>Kautsky é crítico, porém, quanto a uma herança nociva desse legado: a tendência a separar os diversos ofícios entre si. Aqueles em melhor posição de luta conquistaram vantagens superiores e passaram a se considerar uma “aristocracia do trabalho”, contentando-se em ascender à custa de seus companheiros menos afortunados. Políticos e líderes industriais perspicazes souberam explorar essa condição: para Kautsky, os piores inimigos da classe trabalhadora hoje <strong>não são</strong> os estadistas reacionários que buscam abertamente reprimir o movimento operário, mas sim os “falsos amigos” que encorajam sindicatos de ofício isolados, tentando voltar a divisão mais eficiente do exército proletário contra a massa dos trabalhadores não qualificados, os menos capazes de se defender.</p>
+<p>Ainda assim, essa tendência aristocrática está fadada a se quebrar: à medida que a produção mecanizada avança, um ofício após outro é “despencado no abismo do trabalho comum”, ensinando constantemente até às divisões mais bem organizadas que, a longo prazo, sua posição depende da força da classe trabalhadora como um todo — tornando evidente que é política equivocada tentar ascender sobre os ombros dos que afundam em areia movediça. Simultaneamente, uma divisão de trabalhadores não qualificados após outra desperta de sua letargia, em parte como consequência direta dos sucessos alcançados pelos trabalhadores qualificados.</p>
+</section>
+<section id="o-proletariado-militante-como-núcleo-do-movimento-socialista" class="level3" data-number="14.6.4">
+<h3 data-number="14.6.4" class="anchored" data-anchor-id="o-proletariado-militante-como-núcleo-do-movimento-socialista"><span class="header-section-number">14.6.4</span> O “proletariado militante” como núcleo do movimento socialista</h3>
+<p>Desse processo forma-se gradualmente, entre trabalhadores qualificados e não qualificados, um corpo de proletários “em movimento” — o <strong>movimento operário</strong> propriamente dito, a parte do proletariado que luta pelos interesses de toda a classe, sua “igreja militante”. Essa divisão cresce à custa tanto dos “aristocratas do trabalho” quanto da “massa comum” ainda vegetando sem esperança; e, ao passo que o proletariado industrial cresce constantemente em número, sua divisão militante cresce ainda mais rápido, tanto em termos absolutos quanto relativos.</p>
+<p>É precisamente esse proletariado militante que constitui, para Kautsky, “o terreno de recrutamento mais fértil para o socialismo” — o movimento socialista nada mais é do que a parte desse proletariado militante que se tornou consciente de seu objetivo, sendo ambos — socialismo e proletariado militante — tendencialmente idênticos; na Alemanha e na Áustria, afirma Kautsky, essa identidade já é “fato consumado”.</p>
+</section>
+</section>
+<section id="a-luta-política-seção-9" class="level2" data-number="14.7">
+<h2 data-number="14.7" class="anchored" data-anchor-id="a-luta-política-seção-9"><span class="header-section-number">14.7</span> A luta política (seção 9)</h2>
+<section id="por-que-a-luta-meramente-econômica-é-insuficiente" class="level3" data-number="14.7.1">
+<h3 data-number="14.7.1" class="anchored" data-anchor-id="por-que-a-luta-meramente-econômica-é-insuficiente"><span class="header-section-number">14.7.1</span> Por que a luta meramente econômica é insuficiente</h3>
+<p>As primeiras armas do movimento operário moderno — greve e boicote — herdadas dos aprendizes medievais, são insuficientes para o proletariado moderno. Quanto mais as diversas divisões da classe trabalhadora se unificam num único movimento, mais suas lutas devem assumir caráter político: “toda luta de classes é uma luta política.”</p>
+<p>Mesmo as exigências mínimas da luta industrial forçam os trabalhadores a fazer reivindicações políticas: o Estado moderno considera sua função principal impossibilitar a organização eficaz do trabalho, e organizações secretas são substitutos ineficientes das organizações abertas. Quanto mais o proletariado se desenvolve, mais necessita de liberdade de organização.</p>
+</section>
+<section id="a-necessidade-de-imprensa-livre-e-direito-de-reunião-nas-condições-modernas" class="level3" data-number="14.7.2">
+<h3 data-number="14.7.2" class="anchored" data-anchor-id="a-necessidade-de-imprensa-livre-e-direito-de-reunião-nas-condições-modernas"><span class="header-section-number">14.7.2</span> A necessidade de imprensa livre e direito de reunião nas condições modernas</h3>
+<p>Kautsky argumenta que a liberdade de organizar-se, por si só, não basta: nas cidades medievais, o número de trabalhadores de um dado ofício era pequeno, viviam na mesma rua, frequentavam a mesma taverna e se conheciam pessoalmente. Nas condições modernas, com milhares de trabalhadores reunidos em cada centro industrial, um indivíduo só pode conhecer pessoalmente uns poucos companheiros — tornando indispensáveis a imprensa livre e o direito de reunião como meios de comunicação em massa. A imprensa livre é ainda mais necessária diante dos meios modernos de comunicação, que permitem ao capitalista importar fura-greves de regiões distantes: sem organizar sindicatos de alcance nacional, ou mesmo mundial, os trabalhadores são impotentes — o que não pode ser feito sem o auxílio da imprensa.</p>
+<p>Essas liberdades são, para Kautsky, “os pré-requisitos de vida” do proletariado, “a luz e o ar do movimento operário”; quem tenta negá-las, sob qualquer pretexto, deve ser contado entre os piores inimigos da classe trabalhadora.</p>
+</section>
+<section id="a-falsa-oposição-entre-luta-econômica-e-luta-política" class="level3" data-number="14.7.3">
+<h3 data-number="14.7.3" class="anchored" data-anchor-id="a-falsa-oposição-entre-luta-econômica-e-luta-política"><span class="header-section-number">14.7.3</span> A falsa oposição entre luta econômica e luta política</h3>
+<p>Kautsky rejeita explicitamente a tentativa de opor luta política e luta econômica, como se o proletariado devesse dedicar-se exclusivamente a uma ou outra: as duas não podem ser separadas, pois a luta econômica exige direitos políticos, que não caem do céu — sua conquista e manutenção exigem ação política vigorosa. Reciprocamente, a luta política é, em última análise, uma luta econômica — frequentemente de modo direto e aberto, como quando trata de tarifas e leis fabris. “A luta política é meramente uma forma particular da luta econômica, de fato, sua forma mais abrangente e vital.”</p>
+</section>
+<section id="a-atividade-parlamentar-como-caminho-próprio-do-proletariado" class="level3" data-number="14.7.4">
+<h3 data-number="14.7.4" class="anchored" data-anchor-id="a-atividade-parlamentar-como-caminho-próprio-do-proletariado"><span class="header-section-number">14.7.4</span> A atividade parlamentar como caminho próprio do proletariado</h3>
+<p>Como os grandes capitalistas podem influenciar governantes e legisladores diretamente, mas os trabalhadores só podem fazê-lo por meio da atividade parlamentar, Kautsky enfatiza a importância crescente da representação legislativa — pouco importando se um governo é nominalmente republicano, pois em todo país parlamentar cabe ao corpo legislativo conceder as verbas fiscais. A influência de uma classe dentro do parlamento depende, primeiro, da natureza da lei eleitoral vigente; depois, de sua influência entre os eleitores; e, por fim, de sua aptidão para o trabalho parlamentar.</p>
+<p>Kautsky observa que a burguesia, dispondo de todo tipo de talento, sempre conseguiu manipular os parlamentos a seu favor — razão pela qual pequenos capitalistas e agricultores frequentemente perderam a fé na ação legislativa, declarando-se a favor da legislação direta ou denunciando toda forma de atividade política, o que, segundo Kautsky, na realidade “não indica nada além da falência política das classes envolvidas.”</p>
+<p>O proletariado, ao contrário, encontra-se em situação mais favorável: o próprio método de produção moderno reage sobre sua vida intelectual, despertando sede de conhecimento e compreensão dos grandes problemas sociais, tornando-o mais apto que agricultores e pequenos capitalistas a compreender e agir segundo princípios partidários, sem se deixar levar por motivos pessoais e locais. Suas condições de vida permitem-lhe agir em massa por um objetivo comum, e a disciplina rígida imposta pelas formas regulares de sua atividade sindical funciona como excelente “escola parlamentar”, proporcionando treinamento em direito parlamentar e oratória pública.</p>
+<p>Sempre que o proletariado se engaja na atividade parlamentar como classe autoconsciente, o próprio parlamentarismo começa a mudar de caráter, deixando de ser mero instrumento nas mãos da burguesia — essa participação é, para Kautsky, o meio mais eficaz de mobilizar as divisões até então indiferentes do proletariado, conferindo-lhes esperança e confiança: “a alavanca mais poderosa que pode ser utilizada para erguer o proletariado de sua degradação econômica, social e moral.” Além da liberdade de imprensa e do direito de organização, o sufrágio universal deve ser considerado uma das condições pré-requisitos para o desenvolvimento saudável do proletariado.</p>
+</section>
+</section>
+<section id="o-partido-operário-seção-10" class="level2" data-number="14.8">
+<h2 data-number="14.8" class="anchored" data-anchor-id="o-partido-operário-seção-10"><span class="header-section-number">14.8</span> O partido operário (seção 10)</h2>
+<section id="da-utilidade-limitada-do-voto-à-necessidade-de-partido-próprio" class="level3" data-number="14.8.1">
+<h3 data-number="14.8.1" class="anchored" data-anchor-id="da-utilidade-limitada-do-voto-à-necessidade-de-partido-próprio"><span class="header-section-number">14.8.1</span> Da utilidade limitada do voto à necessidade de partido próprio</h3>
+<p>Inicialmente, o voto era útil à classe trabalhadora apenas na medida em que tornava diversos setores da burguesia dependentes dela para obter favores — nas lutas internas entre facções capitalistas (industriais versus latifundiários), estas ofereciam vantagens ao proletariado em troca de apoio. Embora esse procedimento tenha resultado em concessões valiosas, havia um limite definitivo às possibilidades do proletariado enquanto não avançasse além dessa forma de atividade política.</p>
+<p>Os interesses do proletariado e da burguesia são, para Kautsky, “de natureza tão contrária que, a longo prazo, não podem ser harmonizados”: cedo ou tarde, em todo país capitalista, a participação da classe trabalhadora na política deve conduzir à formação de um partido independente, um partido operário. O momento histórico em que o proletariado de determinado país atinge esse ponto depende principalmente de seu desenvolvimento econômico, e secundariamente de dois outros fatores: o discernimento da classe trabalhadora quanto à situação política e econômica, e a atitude dos partidos burgueses entre si.</p>
+</section>
+<section id="a-inevitabilidade-da-vitória-proletária-e-do-caráter-socialista-do-partido" class="level3" data-number="14.8.2">
+<h3 data-number="14.8.2" class="anchored" data-anchor-id="a-inevitabilidade-da-vitória-proletária-e-do-caráter-socialista-do-partido"><span class="header-section-number">14.8.2</span> A inevitabilidade da vitória proletária e do caráter socialista do partido</h3>
+<p>Kautsky afirma que um partido operário independente está fadado a surgir mais cedo ou mais tarde, e que, uma vez formado, deve ter por propósito “a conquista do governo no interesse da classe que representa”. O desenvolvimento econômico conduzirá naturalmente à realização desse propósito — variando o tempo e a maneira em diferentes países, mas sem dúvida quanto à vitória final do proletariado, “pois essa classe cresce constantemente em poder moral e político, bem como em número”, enquanto as classes opostas a ela diminuem constantemente em número e perdem visivelmente poder moral e político, tornando-se, na indústria, não apenas supérfluas mas frequentemente prejudiciais.</p>
+<p>Diferentemente das demais classes exploradas, que puderam transferir o fardo da exploração para outros ombros, o proletariado — “a mais baixa das classes exploradas, pois o proletariado dos cortiços não é explorado” — não dispõe dessa saída: deve pôr fim à sua própria exploração e, no mesmo ato, a toda exploração, pois a raiz da exploração está na propriedade privada dos meios de produção. O proletariado só pode eliminar aquela destruindo esta.</p>
+</section>
+<section id="a-necessária-transição-à-produção-socialista" class="level3" data-number="14.8.3">
+<h3 data-number="14.8.3" class="anchored" data-anchor-id="a-necessária-transição-à-produção-socialista"><span class="header-section-number">14.8.3</span> A necessária transição à produção socialista</h3>
+<p>Kautsky reafirma (remetendo a argumento já desenvolvido antes no livro) que essa transformação não pode se dar enquanto persistir a supremacia da produção mercantil: substituir a produção capitalista pela cooperativa exige substituir a produção para o mercado pela produção para a comunidade e sob controle da comunidade. A produção socialista é, portanto, “o resultado natural de uma vitória do proletariado” — mesmo que a classe trabalhadora não utilizasse deliberadamente seu domínio sobre a máquina de governo para introduzir o sistema socialista, a lógica dos eventos acabaria por convocá-lo, “mas apenas após um desperdício inútil de energia e tempo”. Assim, todo partido operário independente deve, cedo ou tarde, exibir tendências socialistas — “se não socialista no início, deve tornar-se assim no final.”</p>
+<p>Kautsky resume essa seção da análise: as divisões militantes e politicamente autoconscientes do proletariado industrial fornecem o poder por trás do movimento socialista; e, quanto mais a influência do proletariado afeta os modos de pensar e sentir de grupos sociais aliados, mais estes também serão atraídos para o movimento.</p>
+</section>
+</section>
+<section id="o-movimento-operário-e-o-socialismo-seção-11" class="level2" data-number="14.9">
+<h2 data-number="14.9" class="anchored" data-anchor-id="o-movimento-operário-e-o-socialismo-seção-11"><span class="header-section-number">14.9</span> O movimento operário e o socialismo (seção 11)</h2>
+<section id="a-origem-filantrópica-e-pré-proletária-do-socialismo-utópico" class="level3" data-number="14.9.1">
+<h3 data-number="14.9.1" class="anchored" data-anchor-id="a-origem-filantrópica-e-pré-proletária-do-socialismo-utópico"><span class="header-section-number">14.9.1</span> A origem filantrópica e pré-proletária do socialismo utópico</h3>
+<p>Kautsky argumenta que o socialismo é mais antigo que a luta de classes do proletariado, datando de quando o proletariado apareceu pela primeira vez em grande escala — antes que os próprios proletários demonstrassem os primeiros sinais de vida independente. A raiz original do socialismo foi a simpatia de filantropos das classes superiores pelos pobres e miseráveis: os primeiros socialistas eram apenas os mais corajosos e clarividentes desses filantropos, que viam claramente que a existência do proletariado era resultado natural da propriedade privada dos meios de produção e não hesitavam em extrair as conclusões lógicas dessa observação. “O socialismo foi a expressão mais profunda e esplêndida da filantropia burguesa.”</p>
+<p>Sem interesses de classe aos quais apelar, esses socialistas recorriam à simpatia e ao entusiasmo de idealistas das classes superiores, tentando conquistar apoio por meio de descrições sedutoras de uma comunidade socialista, de um lado, e representações persistentes da miséria prevalecente, de outro — esperando, em vão, que ricos e poderosos financiassem o alívio completo da miséria e a instituição de uma sociedade ideal.</p>
+</section>
+<section id="o-choque-entre-o-socialismo-filantrópico-e-o-movimento-operário-nascente" class="level3" data-number="14.9.2">
+<h3 data-number="14.9.2" class="anchored" data-anchor-id="o-choque-entre-o-socialismo-filantrópico-e-o-movimento-operário-nascente"><span class="header-section-number">14.9.2</span> O choque entre o socialismo filantrópico e o movimento operário nascente</h3>
+<p>Nas décadas iniciais do século XIX, o proletariado começou a mostrar sinais de vida independente, culminando num vigoroso movimento operário na França e na Inglaterra durante os anos 1830. Mas os socialistas filantrópicos não compreenderam esse movimento — julgavam impossível que proletários pobres e ignorantes atingissem a elevação moral e o poder social necessários à realização dos planos socialistas, e sentiam mais que desconfiança: o novo fenômeno era inconveniente, ameaçando roubar-lhes seu argumento mais eficaz, pois sua única esperança de conquistar o capitalista sensível residia em demonstrar que toda tentativa de aliviar a miséria e elevar os pobres estava condenada ao fracasso pelas condições da sociedade moderna — premissa diretamente contrariada pelo movimento operário efetivo.</p>
+<p>Ao mesmo tempo, a luta de classes naturalmente azedou a burguesia contra o proletariado: aos olhos dos capitalistas, a classe trabalhadora se transformou de infelizes dignos de pena a “bando de malfeitores” a serem subjugados. A simpatia pelos pobres e miseráveis, raiz principal do socialismo, começou a murchar; os ensinamentos socialistas passaram a parecer, à burguesia aterrorizada, “uma arma perigosa que poderia cair nas mãos da multidão”. Quanto mais forte parecia o movimento operário, mais difícil se tornava a propaganda socialista entre as classes dirigentes, e mais bem definida a oposição destas ao movimento socialista.</p>
+</section>
+<section id="a-desconfiança-recíproca-e-o-socialismo-proletário-primitivo" class="level3" data-number="14.9.3">
+<h3 data-number="14.9.3" class="anchored" data-anchor-id="a-desconfiança-recíproca-e-o-socialismo-proletário-primitivo"><span class="header-section-number">14.9.3</span> A desconfiança recíproca e o socialismo proletário primitivo</h3>
+<p>Enquanto os socialistas acreditavam que os meios para atingir os objetivos do socialismo deveriam vir da classe capitalista, foram compelidos a olhar com suspeita para o movimento operário, e frequentemente a se opor diretamente a ele — passando a considerar a luta de classes inimiga do socialismo. Isso reagiu sobre as classes trabalhadoras, transformando-as, por sua vez, em inimigas do socialismo: os proletários ambiciosos e combativos encontravam apenas oposição entre os socialistas e apenas desânimo em seus ensinamentos, nascendo entre eles desconfiança de toda a doutrina socialista — favorecida pela própria ignorância do proletariado militante em seus primórdios, incapaz ainda de compreender os propósitos do socialismo, movido apenas por um “instinto de classe indefinido” que o levava a desconfiar de tudo que tivesse origem na classe capitalista. Kautsky observa que, especialmente na Inglaterra, essa desconfiança lançou raízes profundas, explicando em parte por que o país permaneceu, até recentemente, comparativamente pouco afetado pelo movimento socialista.</p>
+</section>
+<section id="a-transformação-proletária-do-socialismo-utópico" class="level3" data-number="14.9.4">
+<h3 data-number="14.9.4" class="anchored" data-anchor-id="a-transformação-proletária-do-socialismo-utópico"><span class="header-section-number">14.9.4</span> A transformação proletária do socialismo utópico</h3>
+<p>Ainda assim, a filosofia socialista era suficientemente adequada às necessidades dos proletários pensantes para que as melhores mentes da classe trabalhadora, assim que tiveram oportunidade, se voltassem a ela — trazendo o socialismo burguês sob a influência do pensamento proletário. Os novos socialistas proletários davam pouca importância à classe capitalista: odiavam-na e lutavam contra ela. Em suas mãos, o socialismo pacífico que devia salvar a humanidade pela intervenção dos melhores elementos das classes superiores transformou-se em “socialismo revolucionário violento”, dependente do apoio dos punhos proletários.</p>
+<p>Mesmo esse movimento, porém, essencialmente proletário em sua origem, não compreendia o movimento operário; opunha-se à luta de classes em sua forma mais elevada, a luta política, sendo incapaz de transcender as teorias utópicas — pois, na melhor das hipóteses, um proletário podia apenas apropriar-se, para seus próprios fins, de parte do conhecimento do mundo burguês, faltando-lhe o lazer necessário para levar a investigação científica independente além do ponto alcançado pelos pensadores burgueses. Por isso, o socialismo operário primitivo carregava todas as marcas do utopismo, sem noção da evolução econômica que cria os elementos materiais da produção socialista e, por meio de longa luta, treina a classe destinada a vitalizar esses elementos.</p>
+</section>
+<section id="a-crítica-de-kautsky-ao-utopismo-proletário-o-exemplo-de-weitling" class="level3" data-number="14.9.5">
+<h3 data-number="14.9.5" class="anchored" data-anchor-id="a-crítica-de-kautsky-ao-utopismo-proletário-o-exemplo-de-weitling"><span class="header-section-number">14.9.5</span> A crítica de Kautsky ao utopismo proletário: o exemplo de Weitling</h3>
+<p>Como os utopistas de origem burguesa, os primeiros socialistas proletários viam a sociedade como um edifício que podia ser construído arbitrariamente segundo um plano preconcebido; mas, diferentemente daqueles, não esperavam materiais e espaço da generosidade de milionários ou nobres — confiavam que a própria revolução seria suficiente para derrubar a velha estrutura, vencer seus defensores e dar aos descobridores do novo plano a oportunidade de construir a nova estrutura, a comunidade socialista. Nesse raciocínio não havia lugar para a luta de classes: impacientes com a miséria imediata, os utopistas proletários não acreditavam numa elevação gradual do proletariado — mesmo que a considerassem possível, pareceria muito lenta e complexa. Quanto pior a condição das massas, pensavam esses socialistas primitivos, mais próximo estaria o momento em que sua miséria se tornaria insuportável e elas se levantariam para derrubar a estrutura social opressora; qualquer melhoria gradual pareceria adiar esse momento e, portanto, o momento da libertação permanente. Toda forma de luta de classes que não visasse à derrubada imediata da ordem existente — isto é, todo esforço sério e eficiente — parecia ao socialista primitivo “nada menos que uma traição à humanidade.”</p>
+<p>Kautsky identifica a expressão mais acabada dessa visão nas obras de <strong>Wilhelm Weitling</strong>, e observa que essa forma de pensar ainda não desapareceu: reaparece em toda divisão da classe trabalhadora que começa a ingressar nas fileiras do proletariado militante, em todo país onde o proletariado, pela primeira vez, torna-se consciente de sua condição degradada e se impregna de noções socialistas sem ter alcançado ainda clareza sobre as leis sociais nem confiança em sua capacidade de sustentar uma luta prolongada. Kautsky a compara a “uma doença infantil que ameaça todo jovem movimento socialista que não superou o utopismo” — hoje chamada de anarquismo, embora não esteja necessariamente ligada ao anarquismo enquanto teoria, tendo origem não no entendimento claro, mas na mera oposição instintiva à ordem existente, podendo por isso se associar aos mais variados pontos de vista teóricos. Kautsky nota, porém, uma afinidade curiosa: o socialismo rude e violento dos proletários primitivos costuma se associar à anarquia refinada e pacífica da pequena burguesia — com um elemento em comum entre ambos: o ódio à luta de classes prolongada, especialmente em sua forma mais elevada, a luta política.</p>
+<p>Incapazes de superar a oposição entre socialismo e movimento operário, os utopistas proletários viram, quando compelidos pelas circunstâncias a participar ativamente da luta de classes, sua atividade resultar meramente no engolfamento do socialismo pelo movimento operário — sendo sabido que o movimento anarquista-socialista primitivo acabou por afundar ou no sindicalismo de ofício puro e simples, ou no mero comunismo cooperativista.</p>
+</section>
+</section>
+<section id="o-partido-socialista-união-entre-movimento-operário-e-socialismo-seção-12" class="level2" data-number="14.10">
+<h2 data-number="14.10" class="anchored" data-anchor-id="o-partido-socialista-união-entre-movimento-operário-e-socialismo-seção-12"><span class="header-section-number">14.10</span> O Partido Socialista: união entre movimento operário e socialismo (seção 12)</h2>
+<section id="a-obra-fundadora-de-marx-e-engels" class="level3" data-number="14.10.1">
+<h3 data-number="14.10.1" class="anchored" data-anchor-id="a-obra-fundadora-de-marx-e-engels"><span class="header-section-number">14.10.1</span> A obra fundadora de Marx e Engels</h3>
+<p>Para que movimento socialista e movimento operário se tornassem um só, era necessário que o socialismo fosse elevado além do ponto de vista utópico — obra ilustre, segundo Kautsky, de <strong>Marx e Engels</strong>, que no <em>Manifesto Comunista</em> (1847) lançaram o fundamento científico do socialismo moderno. Eles transformaram “o belo sonho de entusiastas bem-intencionados no objetivo de uma luta grande e séria”, demonstrando-o como resultado natural do desenvolvimento econômico. Ao proletariado militante deram uma concepção clara de sua função histórica, colocando-o em posição de avançar rumo a seu grande objetivo com a máxima rapidez e o mínimo de sacrifícios possível. Os socialistas não precisam mais <strong>descobrir</strong> uma nova ordem social livre; basta-lhes descobrir os elementos dessa ordem já presentes na sociedade existente. Não precisam mais tentar trazer a salvação ao proletariado “de cima”; torna-se seu dever, ao contrário, apoiar a classe trabalhadora em sua luta constante, encorajando suas instituições políticas e econômicas, fazendo tudo ao seu alcance para apressar o dia em que a classe trabalhadora será capaz de salvar a si mesma. “Dar à luta de classes do proletariado a forma mais eficaz — esta é a função do Partido Socialista.”</p>
+</section>
+<section id="o-novo-caráter-conferido-à-luta-de-classes-do-círculo-vicioso-ao-progresso-teleológico" class="level3" data-number="14.10.2">
+<h3 data-number="14.10.2" class="anchored" data-anchor-id="o-novo-caráter-conferido-à-luta-de-classes-do-círculo-vicioso-ao-progresso-teleológico"><span class="header-section-number">14.10.2</span> O novo caráter conferido à luta de classes: do círculo vicioso ao progresso teleológico</h3>
+<p>Kautsky explica por que o ensinamento de Marx e Engels conferiu à luta de classes um caráter inteiramente novo: enquanto a produção socialista não é conscientemente mantida como objetivo, e enquanto os esforços do proletariado militante não ultrapassam o quadro do método de produção existente, a luta de classes parece “mover-se para sempre em círculo” — pois as tendências opressivas da produção capitalista não são eliminadas, apenas contidas; novos grupos da classe média são continuamente lançados ao proletariado; o desejo de lucro ameaça constantemente anular as conquistas das divisões mais favoravelmente situadas do trabalho; toda redução na jornada de trabalho torna-se pretexto para introdução de maquinaria poupadora de mão de obra e intensificação do trabalho; toda melhoria na organização do trabalho é respondida com melhoria na organização do capital; e, o tempo todo, o desemprego aumenta, as crises se agravam e a incerteza da existência se torna mais insuportável.</p>
+<p>A elevação da classe trabalhadora trazida pela luta de classes é, nesse quadro, “mais moral que econômica”: as condições industriais do proletariado melhoram lenta e incertamente, mas seu autorrespeito e o respeito que lhe é dedicado pelas demais classes aumentam — os trabalhadores passam a se considerar iguais às classes superiores, comparando sua condição com a dos outros estratos sociais, fazendo maiores exigências à sociedade (melhores roupas, melhores moradias, mais conhecimento, educação para seus filhos), desejando participar das conquistas da civilização moderna e sentindo com crescente intensidade cada retrocesso, cada nova forma de opressão.</p>
+<p>Essa elevação moral é idêntica às crescentes exigências que o proletariado faz à sociedade, avançando mais rapidamente que as condições de trabalho que necessariamente prevalecem sob o sistema atual de exploração — de modo que o resultado da luta de classes, enquanto restrita ao horizonte da sociedade existente, não pode ser outro senão o <strong>descontentamento crescente</strong> entre os proletários, tornando a luta de classes aparentemente sem propósito enquanto não olhar além do presente sistema de produção. Somente a produção socialista pode acabar com essa disparidade entre as exigências dos trabalhadores e os meios de satisfazê-las: ao eliminar a exploração, tornaria impossíveis tanto os luxos dos exploradores quanto o descontentamento natural dos explorados — removido o padrão estabelecido pelos ricos, as exigências dos trabalhadores seriam medidas pelos meios disponíveis para satisfazê-las. “O descontentamento perpétuo é desconhecido nas sociedades comunistas”; em nosso mundo capitalista, resulta naturalmente da distinção de classes sempre que os explorados se sentem iguais aos exploradores.</p>
+</section>
+<section id="a-conclusão-programática" class="level3" data-number="14.10.3">
+<h3 data-number="14.10.3" class="anchored" data-anchor-id="a-conclusão-programática"><span class="header-section-number">14.10.3</span> A conclusão programática</h3>
+<p>Enquanto a luta de classes do proletariado se opunha ao socialismo, enquanto nada fazia além de tentar melhorar a posição do proletariado dentro do quadro da sociedade existente, não podia alcançar seu objetivo. Mas veio uma grande mudança com a <strong>amalgamação de socialismo e movimento operário</strong>: agora o proletariado tem um objetivo em direção ao qual luta, aproximando-se dele a cada batalha; agora todos os aspectos da luta de classes têm significado, mesmo aqueles que não produzem resultados imediatamente práticos — todo esforço que preserva ou aumenta a autoconsciência do proletariado, ou seu espírito de cooperação e disciplina, vale a pena. Muitas derrotas aparentes se transformam em vitória: cada greve malsucedida, cada lei trabalhista derrotada, significa um passo na direção de assegurar uma vida digna de seres humanos. A partir de agora, conclui Kautsky, o proletariado militante deixa de ser como um exército lutando arduamente para defender posições já conquistadas — deve tornar-se claro, até para o observador mais obtuso, que se trata de “um conquistador irresistível.”</p>
+</section>
+</section>
+<section id="o-caráter-internacional-do-movimento-socialista-seção-13-abertura" class="level2" data-number="14.11">
+<h2 data-number="14.11" class="anchored" data-anchor-id="o-caráter-internacional-do-movimento-socialista-seção-13-abertura"><span class="header-section-number">14.11</span> O caráter internacional do movimento socialista (seção 13 — abertura)</h2>
+<p>O trecho fichado encerra-se com a abertura da última seção, na qual Kautsky afirma que os fundadores do socialismo moderno reconheceram desde o início o caráter internacional que o movimento operário tende a assumir em toda parte, buscando por isso dar ao seu movimento uma base internacional — e inicia a explicação de que o comércio internacional está inevitavelmente ligado ao sistema capitalista de produção, sendo o desenvolvimento do capitalismo, a partir da produção simples de mercadorias, intimamente ligado a essa dimensão internacional (o trecho fornecido termina neste ponto, antes do desenvolvimento completo do argumento).</p>
+<hr>
+</section>
+<section id="observações-conclusivas" class="level2" data-number="14.12">
+<h2 data-number="14.12" class="anchored" data-anchor-id="observações-conclusivas"><span class="header-section-number">14.12</span> Observações conclusivas</h2>
+<p>O trecho fichado constitui uma das exposições mais sistemáticas e pedagógicas da “ortodoxia” da Segunda Internacional sobre a formação da classe operária e sua relação com o socialismo — texto que, publicado originalmente como comentário ao Programa de Erfurt (1892) do Partido Social-Democrata alemão, teve papel decisivo na difusão internacional do marxismo como doutrina de partido de massas. A arquitetura argumentativa de Kautsky é deliberadamente teleológica e evolucionista: parte de distinções sociológicas (lumpenproletariado versus proletariado industrial, trabalhadores qualificados versus não qualificados) para, por meio delas, demonstrar a <strong>inevitabilidade histórica</strong> de um percurso que vai da luta econômica espontânea à luta política organizada, desta à formação de um partido operário independente, e deste, por fim, à fusão com o socialismo científico fundado por Marx e Engels — processo que Kautsky representa não como escolha estratégica contingente, mas como desdobramento necessário das próprias condições materiais da produção capitalista. Essa confiança determinista no “desenvolvimento econômico” como garantia da vitória final do proletariado, central a todo o trecho, tornaria-se posteriormente alvo de crítica por correntes revolucionárias (como o espontaneísmo de Rosa Luxemburgo e o vanguardismo leninista), que questionariam justamente a automaticidade com que Kautsky projeta a transição do movimento operário reformista para a revolução socialista.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../notes/13_aula6.html" class="pagination-link" aria-label="Fichamento">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Fichamento</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

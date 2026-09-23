@@ -32,6 +32,7 @@ book:
     - part: "Aula 6"
       chapters:    
         - notes/13_aula6.qmd
+        - notes/14_aula6.qmd
 format:
   html:
     theme: 
