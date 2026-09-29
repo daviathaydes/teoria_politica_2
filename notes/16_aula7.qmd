@@ -1,0 +1,126 @@
+# Fichamento
+
+MILL, John Stuart (1989). *On Liberty, with The Subjection of Women and Chapters on Socialism*. Cambridge: Cambridge University Press ("Chapters on Socialism", pp. 219–279).
+
+## Síntese
+
+"Chapters on Socialism" reúne os capítulos inacabados que John Stuart Mill escrevia à época de sua morte (1873), publicados postumamente por Helen Taylor em 1879 na *Fortnightly Review*, precedidos de uma "Preliminary Notice" em que a editora explica a origem fragmentária do texto e justifica sua publicação como testemunho do "amadurecimento final" do pensamento de Mill sobre a questão social. O texto examina o Socialismo não como doutrina única, mas como um conjunto de propostas que compartilham a crítica ao sistema de propriedade privada e concorrência e a proposta de substituí-lo por alguma forma de propriedade e gestão coletivas da produção.
+
+Mill organiza o exame em quatro movimentos. Primeiro, expõe longamente — por meio de citações extensas de autores socialistas franceses e ingleses (Louis Blanc, Victor Considérant/Fourier, Robert Owen) — as objeções socialistas à ordem econômica vigente: a desigualdade extrema na distribuição da riqueza, a insegurança da classe trabalhadora, a imoralidade do sistema competitivo, a ociosidade dos que vivem de renda e a "guerra" universal em que consistiria a concorrência. Segundo, submete essas objeções a exame crítico, reconhecendo parcial validade a muitas delas, mas refutando ou relativizando os exageros de diagnóstico: mostra que os salários não decrescem necessariamente com o aumento da população, que a concorrência tem efeitos duplos (baixa e sustenta preços), que a fraude comercial não é inerente ao sistema, e que o lucro do capital, decomposto, corresponde majoritariamente a prêmio de risco e a salário de superintendência, não a uma extração pura sobre o trabalho alheio. Terceiro, analisa as dificuldades específicas do Socialismo — distinguindo Socialismo de escala comunitária (Owen, Fourier) de Socialismo revolucionário e centralizado — quanto à motivação para o trabalho e a gestão sob um regime de igualdade de remuneração, à alocação de tarefas, à decisão coletiva sobre questões como educação, e à viabilidade de uma transição abrupta. Por fim, Mill fecha o fragmento com uma reflexão sobre a natureza histórica e variável da instituição da propriedade privada, argumentando que ela nunca foi um dado fixo e uniforme, mas uma construção social sujeita a revisão contínua, o que autoriza reformas graduais sem que isso implique aceitar o programa socialista revolucionário.
+
+A posição de Mill é de simpatia crítica: rejeita tanto o conservadorismo que trata a propriedade privada como intocável quanto o radicalismo que pretende suprimi-la de imediato por decreto ou revolução. Defende que o Socialismo, sobretudo em suas formas voluntárias e de pequena escala, deve ter "fair trial" (julgamento justo) por meio de experimentação, e que a humanidade ainda não amadureceu moral e intelectualmente para as formas mais exigentes de organização coletiva, ainda que isso não as torne definitivamente inviáveis.
+
+## Introdução: propósito e método do exame
+
+Mill anuncia que pretende examinar o Socialismo "livre de exageros de qualquer dos lados", nem como panaceia nem como quimera. Observa que os socialistas ingleses, mais cautelosos que seus correligionários continentais, não pretendem impor mudanças subitamente, mas prepará-las pela educação da opinião pública, o que os aproxima do método do próprio autor: submeter as instituições existentes e as propostas de substituição ao mesmo escrutínio racional, "como se a questão se colocasse agora pela primeira vez". Mill insiste que nem o princípio da propriedade privada, nem os arranjos econômicos herdados devem ser tomados como pressupostos indiscutíveis: ambos os lados da controvérsia — a defesa da ordem atual e as propostas socialistas — devem ser examinados com a mesma isenção, "não prejulgados como absurdos".
+
+## Socialist objections to the present order of society
+
+Nesta seção, Mill assume o papel de "mero repórter" das teses socialistas, reproduzindo longos excertos de fontes primárias para apresentá-las com fidelidade antes de submetê-las à crítica.
+
+### A crítica de Louis Blanc (Organisation du Travail)
+
+Mill cita extensamente Louis Blanc, que descreve o sistema de concorrência (*la concurrence*) como uma guerra íntima e permanente que opõe todos os interesses, todas as classes, todos os indivíduos entre si: o rico contra o rico, o pobre contra o pobre, o operário contra o operário. Blanc denuncia que a concorrência conduz inevitavelmente à formação de monopólios, pois o mais forte sempre acaba por eliminar os mais fracos, e argumenta que ela reduz sistematicamente os salários ao mínimo de subsistência, ao mesmo tempo em que multiplica os capitais ociosos e a superprodução periódica, geradora de crises comerciais.
+
+### Victor Considérant e a perspectiva fourierista
+
+A visão de Considérant (*Destinée Sociale*), representando o fourierismo, é apresentada com particular extensão. O argumento central é o de que a civilização atual, ao proclamar a liberdade individual sem garantir os meios materiais de exercê-la, condena a maioria da humanidade a uma liberdade puramente nominal: o trabalhador, destituído de propriedade, não é livre para recusar as condições que lhe são impostas pelo detentor do capital, de modo que o "contrato" de trabalho é, na prática, uma forma disfarçada de coação. Considérant insiste sobre a instabilidade e a incerteza da condição do trabalhador assalariado, a degradação moral produzida pela indústria fabril, e a necessidade de reorganizar o trabalho em associações ("falanges") capazes de tornar o trabalho atraente e de garantir a cada membro um mínimo de subsistência, independentemente de sua contribuição produtiva.
+
+### Robert Owen e o Book of the New Moral World
+
+Owen é citado para expor a crítica ao caráter competitivo e individualista da sociedade, que ele considera fonte de todos os vícios sociais — engano recíproco, hostilidade de classes, insegurança —, defendendo em seu lugar a "verdade" de um sistema cooperativo fundado na comunhão de bens e na formação do caráter pelas circunstâncias, e não pela livre escolha individual (tese central de sua filosofia necessitarista).
+
+### Balanço do capítulo de exposição
+
+Mill nota que, apesar da diversidade de escolas — desde o comunismo estrito até formas mais moderadas de cooperativismo —, todas concordam essencialmente nos defeitos que apontam no sistema vigente: a distribuição desigual da riqueza, desproporcional ao mérito ou ao esforço; a dependência do trabalhador em relação ao capitalista; a insegurança da subsistência; e o desperdício de energia produtiva na concorrência mútua, em vez de na cooperação.
+
+## The socialist objections to the present order of society examined
+
+Mill reconhece que as considerações expostas constituem "um caso pavoroso" contra a ordem econômica presente, mas passa a examiná-las criticamente, distinguindo o que nelas é procedente do que é exagerado.
+
+### Sobre os salários e a pressão populacional
+
+Contesta a tese de que os salários tendem necessariamente à baixa: mostra, com base em dados de sua época, que os salários reais haviam de fato aumentado em diversas ocupações, e que a lei de Malthus sobre a população, embora relevante, não implica um empobrecimento fatal da classe trabalhadora, pois a prudência reprodutiva e a elevação do padrão de vida podem contrabalançar a pressão demográfica.
+
+### A dupla função da concorrência
+
+Um dos pontos centrais do exame é a demonstração de que a concorrência tem um efeito duplo: ela tende a baixar os preços (e, portanto, os lucros) pela disputa entre vendedores, mas também tende a sustentar os preços e os salários pela disputa entre compradores e empregadores por trabalho e mercadorias escassos. Mill argumenta que os socialistas, ao denunciarem apenas o primeiro efeito, ignoram que a ausência de concorrência tenderia a manter salários e preços artificialmente baixos em benefício exclusivo de quem controla a oferta.
+
+### Qualidade versus barateamento: as lojas cooperativas como remédio
+
+Reconhece que a concorrência, ao pressionar pelo barateamento, frequentemente sacrifica a qualidade das mercadorias — fenômeno que atribui não à concorrência em si, mas à ignorância e à passividade do consumidor. Propõe como remédio prático as sociedades cooperativas de consumo (*co-operative stores*), que, ao unir os consumidores como parte interessada na qualidade e não apenas no preço, corrigiriam essa distorção sem necessidade de abolir o mercado.
+
+### Desonestidade comercial e falência
+
+Discute a fraude comercial e a legislação sobre falências, reconhecendo que o sistema vigente tolera práticas desonestas, mas nega que isso seja um vício necessário da propriedade privada ou da concorrência, atribuindo-o antes a falhas específicas de regulação e fiscalização, corrigíveis dentro do próprio sistema.
+
+### A decomposição do lucro do capital
+
+Um dos argumentos mais elaborados do texto: Mill propõe uma análise quantitativa do lucro do capital, mostrando que a parcela correspondente à "remuneração pura" do capital enquanto tal (juro puro, isento de risco e de trabalho de gestão) é reduzida — da ordem de apenas cerca de 3% —, sendo o restante do lucro atribuível ao prêmio de seguro contra o risco do empreendimento e ao salário de superintendência (isto é, à remuneração do trabalho de direção e gestão exercido pelo capitalista ou empresário). Essa decomposição visa mostrar que a crítica socialista ao "lucro sem trabalho" incide, na realidade, sobre uma fração muito menor da renda do capital do que geralmente se supõe, e que boa parte do que é chamado de "exploração" corresponde a formas legítimas de remuneração por risco e trabalho.
+
+## The difficulties of Socialism
+
+Mill distingue, entre os que se autodenominam socialistas, duas espécies de projetos: os de escala comunitária ou de pequena associação (village community), como os de Owen e Fourier, que propõem substituir a propriedade privada e a concorrência por outros motivos de ação em comunidades voluntárias e experimentais; e os de escala revolucionária e centralizada, que pretendem reorganizar de uma só vez toda a produção e distribuição da sociedade sob administração unificada.
+
+### O problema motivacional sob o Comunismo
+
+Mill examina detidamente a questão do incentivo ao trabalho e à gestão eficiente sob um regime comunista de remuneração igualitária. Reconhece que, sob o Comunismo, poderia haver excelentes motivos morais — o senso de dever público, o desejo de aprovação social — capazes de suprir, em parte, o motivo do interesse pessoal direto. Mas observa que esse motivo dificilmente poderia, como regra geral, ser posto em ação de modo suficiente entre os gestores ordinários e, sobretudo, entre os trabalhadores comuns, que, recebendo salário fixo independentemente de seu empenho individual, não teriam estímulo direto para o esforço superior ao mínimo exigido — problema análogo ao da "ação coletiva" e da diluição de responsabilidade em grandes agregados.
+
+### Comparação com a parceria industrial existente
+
+Mill contrapõe a essas dificuldades a experiência já em curso da parceria industrial e da participação nos lucros (*industrial partnership*, *profit-sharing*), que, sem abolir a propriedade privada nem a concorrência, associa os trabalhadores aos resultados da empresa, corrigindo parte dos defeitos apontados pelos socialistas sem incorrer nos riscos motivacionais do comunismo integral. Para Mill, esse é um caminho de reforma gradual e testável, superior à ruptura revolucionária.
+
+### Dificuldades estruturais: alocação de tarefas e decisão coletiva
+
+Aponta ainda dificuldades práticas na organização de uma sociedade comunista: como alocar tarefas desiguais em penosidade e atratividade de forma justa; como decidir coletivamente sobre questões que hoje são de escolha privada, como a educação dos filhos — Mill nota que, sob um regime em que todos partilham dos recursos comuns, decisões desse tipo tenderiam a se tornar assuntos de deliberação coletiva, com risco de uniformização e perda da diversidade de escolhas individuais que ele valoriza (tema que ecoa suas preocupações de *On Liberty*).
+
+### Conclusão sobre o Comunismo: não descartado, mas prematuro
+
+Mill não declara o Comunismo inviável em definitivo; reconhece que, mediante cultivo moral e intelectual prévio da humanidade, e por meio de experimentação voluntária em pequena escala, tais arranjos poderiam eventualmente ter sucesso. Mas insiste que não há, no estado presente, teste possível senão o da experimentação gradual — e que impor tal sistema por decreto ou revolução a uma população despreparada seria condená-lo ao fracasso.
+
+### O Fourierismo como forma superior de Socialismo
+
+Entre as variantes examinadas, Mill reserva elogio comparativamente maior ao sistema de Fourier, que considera mais sofisticado por prever: (i) a organização do trabalho em grupos livremente constituídos segundo a afinidade e a atração recíproca (o "trabalho atraente"), de modo a mitigar o problema motivacional; (ii) a garantia de um mínimo de subsistência a todos os membros, independentemente de sua contribuição; e (iii) a divisão dos produtos em três partes, destinadas respectivamente ao trabalho, ao capital e ao talento — preservando, assim, algum papel para a propriedade e para a diferenciação de recompensas. Por essas razões, Mill defende que o fourierismo merece "fair trial", isto é, uma oportunidade real de experimentação, antes de ser descartado.
+
+### A crítica ao Socialismo revolucionário centralizado
+
+Mill encerra a seção com uma condenação enfática do projeto de Socialismo revolucionário que pretende apoderar-se de uma só vez de toda a terra e capital da sociedade e administrá-los centralizadamente — plano que qualifica de "quimérico". Argumenta que, mesmo que tal apropriação fosse alcançada, os próprios socialistas revolucionários não teriam alternativa senão fragmentar a administração em pequenas comunidades; e que fazê-lo com a população geral, despreparada e moralmente não cultivada — em vez de com uma "população seleta" already disposta e educada para a cooperação —, redundaria em "fracasso desastroso".
+
+Mill associa o ódio (*hate*) às injustiças existentes como o "princípio animador" de muitos socialistas revolucionários — ódio que classifica como "muito desculpável", mas perigoso, pois levaria a pôr fim ao sistema presente a qualquer custo, inclusive à custa dos próprios que sofrem sob ele, na esperança de que do caos emergisse um "Kosmos" melhor. Cita longamente Hobbes (*Leviathan*, Parte I, cap. XIII) sobre o estado de natureza — onde não há indústria, cultivo, navegação, conhecimento nem sociedade, apenas "medo contínuo e perigo de morte violenta", e a vida do homem é "solitária, pobre, sórdida, brutal e curta" — para advertir que o caos revolucionário é a pior condição possível de onde partir para construir uma nova ordem, exigindo "muitas eras de conflito, violência e opressão tirânica do fraco pelo forte" antes que uma nova organização estável pudesse emergir. Conclui que, mesmo que os mais pobres da sociedade civilizada estejam em condição tão má quanto a do estado de natureza, isso não implica que o remédio seja reduzir todos os demais à mesma miséria; ao contrário, é pela mesma via de organização progressiva que already beneficiou alguns que se deve buscar elevar os demais.
+
+## The idea of private property not fixed but variable
+
+O fragmento se encerra com uma reflexão de fundo sobre a natureza da propriedade privada, que serve de conclusão geral ao exame do Socialismo.
+
+### A propriedade privada como recurso presente, não solução definitiva
+
+Mill retoma que as considerações anteriores mostram que uma renovação completa da estrutura social, tal como contemplada pelo Socialismo — substituindo inteiramente a propriedade privada e a concorrência por outra base —, embora valiosa como ideal e mesmo como "profecia de possibilidades últimas", não está disponível como recurso presente, pois exige de quem conduziria a nova ordem qualidades morais e intelectuais que precisam ser testadas e, na maioria dos casos, ainda criadas — o que não pode ser feito por "Ato do Parlamento", mas apenas por obra de tempo considerável. Por um longo período, o princípio da propriedade individual manterá o campo; e mesmo que socialistas viessem a ocupar um governo revolucionário, a própria instituição da propriedade privada sobreviveria — seja porque os que detêm bens não a abandonariam voluntariamente, seja porque o povo, dependente dela para subsistência e segurança, não a abandonaria até que um substituto estivesse "em pleno funcionamento".
+
+### Dever de revisão impessoal das leis de propriedade
+
+Mill sustenta, no entanto, que, sendo a propriedade individual de existência apenas "provisória" (ainda que por um longo prazo), isso não significa que deva subsistir sem modificação durante todo esse prazo, nem que todos os direitos hoje associados a ela lhe pertençam inerentemente. Ao contrário, é dever e interesse daqueles que mais diretamente se beneficiam das leis de propriedade dar consideração imparcial a todas as propostas que as tornem menos onerosas para a maioria — obrigação tanto de justiça quanto de prudência, para que se coloquem "do lado certo" diante das tentativas, sempre prováveis, de trazer prematuramente formas socialistas de sociedade.
+
+### A variabilidade histórica do conceito de propriedade
+
+Mill desenvolve, com apoio explícito em Sir Henry Maine (*Ancient Law*), uma demonstração histórica de que a "propriedade" nunca foi uma categoria fixa e uniforme, mas variou amplamente conforme o tempo e o lugar:
+- Em estádios primitivos, o direito de propriedade não incluía o direito de legado (bequest); a faculdade de dispor da propriedade por testamento foi instituição tardia na Europa, e por muito tempo limitada em favor dos "herdeiros naturais".
+- A ideia primitiva de propriedade pertencia à família, não ao indivíduo: o chefe de família administrava, mas não podia dispor dos bens de modo a privar os coproprietários (outros membros) do gozo conjunto ou da sucessão.
+- Pelo direito judaico, a propriedade sobre imóveis era concessão temporária, revertendo ao estoque comum no ano sabático para redistribuição.
+- Em muitos países da Ásia, a propriedade da terra era fragmentada entre múltiplas partes — o Estado (com direito a uma renda pesada), cultivadores efetivos (com direito de posse enquanto pagassem a renda costumeira), coletores intermediários e comunidades de aldeia (cuja propriedade coletiva era inalienável sem consentimento comunitário).
+- Na Europa medieval, a terra era detida do soberano sob tenência de serviço; na Grã-Bretanha, mesmo o "freeholder" é, tecnicamente, apenas "tenant" da Coroa.
+- Na Rússia, mesmo sob a servidão, o direito do proprietário fundiário era limitado por direitos coletivos dos servos organizados em comunidade.
+- As reformas de Stein na Prússia aboliram tanto os direitos quanto as obrigações da servidão, dividindo a terra entre proprietário e camponês.
+- Na Toscana, o sistema de meação (*metayer*) faz do arrendatário virtual coproprietário, garantindo-lhe posse permanente e metade do produto bruto.
+- O próprio direito de propriedade já se estendeu, em diversas épocas e lugares, à posse de seres humanos (escravidão), a cargos públicos (ofícios venais na França pré-revolucionária, cargos de patente na Grã-Bretanha) e a postos militares — extensões hoje abolidas ou em vias de abolição.
+
+### Conclusão: a propriedade como criação revisável da mente humana
+
+Dessa revisão histórica, Mill extrai a conclusão de que a ideia de propriedade "não é uma coisa única, idêntica ao longo da história e incapaz de alteração, mas é variável como todas as demais criações da mente humana"; em qualquer momento dado, é apenas uma expressão sucinta dos direitos sobre as coisas conferidos pela lei ou pelo costume de determinada sociedade naquele momento — sem que a lei e o costume de um dado tempo e lugar tenham direito a serem estereotipados para sempre. Consequentemente, não é resposta válida a uma proposta de reforma dizer simplesmente que ela conflita com "a ideia de propriedade": a questão correta não é adaptar todos os assuntos humanos à ideia existente de propriedade, mas adaptar as ideias existentes de propriedade ao crescimento e aperfeiçoamento dos assuntos humanos. Mill ressalva que isso não prejudica a reivindicação equitativa dos proprietários a serem indenizados pelo Estado por direitos legais de que sejam despojados em benefício público — tema que anuncia tratar "adiante" (fora do fragmento disponível). Sob essa condição, contudo, a sociedade está plenamente autorizada a abrogar ou alterar qualquer direito de propriedade particular que, após consideração suficiente, julgue obstar ao bem público — e o "caso terrível" que os socialistas conseguem construir contra a ordem econômica presente exige consideração plena de todos os meios pelos quais a instituição possa ser feita funcionar de modo mais benéfico para a "larga porção da sociedade que atualmente desfruta a menor parcela de seus benefícios diretos".
+
+## Observações conclusivas
+
+O fragmento de "Chapters on Socialism" revela um Mill maduro exercendo, sobre a questão social, o mesmo método de exame plural e experimental que caracteriza sua obra madura: nem apologia da ordem estabelecida, nem adesão ao programa revolucionário, mas um utilitarismo aberto à reforma institucional, condicionado à comprovação empírica e ao amadurecimento moral dos agentes envolvidos. A estrutura argumentativa do texto — expor com fidelidade as objeções socialistas antes de submetê-las a exame — é coerente com o compromisso metodológico explicitado na Introdução de tratar a controvérsia "como se surgisse agora pela primeira vez", evitando o prejulgamento de qualquer das partes.
+
+Do ponto de vista analítico, dois movimentos merecem destaque. Primeiro, a distinção entre Socialismo de pequena escala e voluntário (Owen, Fourier) e Socialismo revolucionário e centralizado é o eixo que organiza todo o juízo de Mill: ele reserva simpatia e disposição à experimentação para o primeiro, e reserva sua crítica mais contundente — incluindo a comparação implícita com o Terror (a menção a Robespierre e Saint-Just, referida no material anteriormente lido) e a citação de Hobbes sobre o estado de natureza — para o segundo, cuja pretensão de reorganização abrupta e total da sociedade Mill considera "quimérica" e potencialmente catastrófica. Segundo, a tese final sobre a variabilidade histórica da propriedade funciona como o fecho lógico de todo o argumento: ao demonstrar, com extenso aparato histórico-comparativo (direito romano, judaico, asiático, europeu medieval, russo, prussiano, toscano), que a propriedade jamais foi uma instituição fixa e universal, Mill retira o terreno tanto do conservadorismo que a trata como sagrada e imutável quanto do radicalismo que pressupõe ser necessário aboli-la inteiramente para corrigir suas injustiças: se a propriedade é sempre uma construção social revisável, a reforma gradual das suas regras é não apenas possível, mas moralmente devida.
+
+O texto, embora inacabado — Mill morreu antes de completar os capítulos subsequentes sobre a questão da compensação aos proprietários desapropriados, explicitamente anunciados como tema "a ser discutido adiante" —, constitui um documento importante da recepção crítica do Socialismo pelo liberalismo utilitarista do século XIX: nem hostilidade doutrinária, nem endosso programático, mas convite ao "fair trial" experimental das propostas de reorganização econômica, subordinado à premissa de que nenhuma mudança institucional de tal magnitude deve ser imposta antes que a evidência e a maturação moral da sociedade a autorizem.

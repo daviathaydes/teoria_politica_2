@@ -1,0 +1,167 @@
+# Fichamento
+
+**Referência:** BERNSTEIN, Eduard (1993). *The Preconditions of Socialism* [*Die Voraussetzungen des Sozialismus und die Aufgaben der Sozialdemokratie*, 1899]. Cambridge Texts in the History of Political Thought. Cambridge: Cambridge University Press. pp. 98–109 e 136–188.
+
+---
+
+## Síntese
+
+O trecho fichado corresponde à quase totalidade do Capítulo 4 da obra magna do revisionismo socialista de Eduard Bernstein — "As tarefas e oportunidades da social-democracia" —, com exceção apenas da seção intermediária (b), sobre cooperativas de consumo, que não integra o recorte enviado. Bernstein reexamina criticamente as duas "precondições" que o materialismo histórico marxista atribui à realização do socialismo — um determinado grau de desenvolvimento capitalista (concentração empresarial) e a conquista do poder político pelo proletariado organizado — e conclui que a primeira está apenas parcialmente cumprida (pequenas e médias empresas continuam predominantes em número, sobretudo na agricultura) e que a segunda não pode mais ser pensada nos termos insurrecionais originais de Marx e Engels. A partir daí, desenvolve sua tese central: a **democracia** não é mero instrumento tático a serviço da revolução, mas é simultaneamente **meio e fim** — "a forma em que o socialismo será realizado" —, o que torna obsoleta e contraproducente a linguagem da "ditadura do proletariado" e da revolução violenta. O capítulo prossegue com um exame detalhado das tarefas práticas imediatas da social-democracia alemã: a questão do exército permanente versus milícia popular, a política externa e colonial, a questão agrária, as cooperativas, a política municipal e a extensão do sufrágio — culminando na afirmação programática de que a social-democracia deve assumir abertamente aquilo que, segundo Bernstein, ela já é na prática: "um partido democrático-socialista de reforma".
+
+---
+
+## (a) As precondições políticas e econômicas do socialismo
+
+### A definição de socialismo como cooperação
+
+Bernstein abre discutindo a dificuldade de definir "socialismo" de modo preciso, observando que as definições correntes variam conforme derivem de ideias jurídicas (igualdade, justiça), de uma caracterização como ciência social, de sua identificação com a luta de classes proletária, ou de sua explicação como "economia cooperativa". Para Bernstein, a caracterização mais precisa é a que toma a ideia de **cooperação** como ponto de partida, por expressar simultaneamente uma relação econômica e uma relação jurídica — sendo o aspecto jurídico, insiste o autor, tão importante quanto o econômico, já que identificamos as formas de sociedade não por seus fundamentos tecnológicos (idade da pedra, do bronze, da eletricidade), mas pelo princípio básico de suas instituições jurídicas (ordem feudal, capitalista, burguesa). É nesse sentido — coerente com a etimologia da palavra (*socius* = associado) — que o termo será usado.
+
+### As duas precondições segundo o materialismo histórico
+
+O materialismo histórico localiza as precondições do socialismo, em primeiro lugar, no **desenvolvimento moderno da produção**: a disseminação da grande empresa capitalista fornece uma base material crescente para a transformação socialista, pois nela a produção já está socialmente organizada, ainda que a gestão e a apropriação do lucro permaneçam individuais. Como segunda precondição, tem-se o **exercício do poder político pela classe operária organizada em partido de classe** — forma que, segundo Marx, seria a "ditadura do proletariado" no período de transição.
+
+### A crítica empírica à primeira precondição: a concentração industrial é apenas parcial
+
+Bernstein desenvolve aqui sua conhecida contestação empírica à tese da concentração capitalista inexorável. Mesmo na Prússia (país industrialmente avançado), a grande empresa e os negócios dela dependentes representam, no máximo, metade da população ocupada na produção — quadro semelhante na Alemanha como um todo e na Inglaterra. Na agricultura, ao contrário, pequenas e médias propriedades permanecem não apenas predominantes em proporção, mas bem posicionadas para fortalecer sua posição.
+
+Bernstein responde longamente às críticas que Parvus e Heinrich Cunow lhe dirigiram nas páginas da *Sächsische Arbeiter-Zeitung* e da *Neue Zeit* sobre seu uso das estatísticas empresariais, reiterando, com dados do setor de construção alemão (1882–1895: aumento de autônomos de 146.175 para 177.012, e de empregados de 580.121 para 777.705), que a centralização produtiva, embora real, está longe de eliminar a pequena empresa.
+
+Conclui que, se o Estado alemão quisesse expropriar imediatamente todas as empresas com vinte ou mais trabalhadores, ainda restariam centenas de milhares de empresas privadas empregando mais de 4 milhões de trabalhadores na indústria e comércio, e, na agricultura, mais de 5 milhões de propriedades privadas (caso se nacionalizassem apenas as de mais de 20 hectares) com quase 9 milhões de trabalhadores — magnitude que exigiria do Estado recursos de julgamento, expertise e talento gerencial "gigantescos". Bernstein descarta a ideia de que a intelligentsia moderna poderia suprir essa lacuna administrativa, observando ironicamente que "é precisamente nesse embarras de richesses que reside o perigo".
+
+### A crítica à segunda precondição: a tomada revolucionária do poder
+
+Bernstein passa então a discutir a segunda via — a conquista do poder político —, que pode ocorrer pela luta parlamentar (uso do sufrágio e de todos os demais meios legais) ou pelo uso da força por meio da revolução. Observa que Marx e Engels, até tarde em suas vidas, consideraram essa segunda via quase inevitável em toda parte, citando declarações de Jules Guesde e Parvus sobre a rapidez com que uma revolução operária poderia transformar a economia.
+
+Bernstein revisita a referência ao Terror da Revolução Francesa como modelo da "ditadura do proletariado" em Marx e Engels (citando a observação de Engels, no *Anti-Dühring*, sobre a descoberta de Saint-Simon de que o Terror deveria ser entendido como o governo das massas despossuídas), e argumenta que os despossuídos de 1793 só foram capazes de "lutar as batalhas de outros" — seu "governo" durou apenas enquanto durou o próprio Terror.
+
+### A heterogeneidade do proletariado moderno
+
+O argumento decisivo de Bernstein aqui é sociológico: o proletariado moderno, ainda que constitua a maioria absoluta da população nos países avançados, é "uma mistura de elementos extraordinariamente variados" — mais diferenciado ainda do que o "povo" de 1789. Embora, sob as relações de propriedade atuais, esses grupos tenham interesses comuns ou semelhantes, rapidamente se tornariam conscientes de suas diferenças assim que os grupos proprietários e dominantes fossem removidos. Bernstein retoma sua tese (já expressa em outros textos) de que os trabalhadores assalariados modernos não são a massa homogênea e uniformemente destituída de propriedade prevista pelo *Manifesto Comunista* — nas indústrias manufatureiras mais avançadas encontra-se uma hierarquia diferenciada de trabalhadores, entre os quais o sentimento de solidariedade é apenas ténue.
+
+Nesse contexto, Bernstein trava um debate extenso com Heinrich Cunow sobre se essa observação vale apenas para a Inglaterra (onde a diferenciação de ofícios teria raízes nas antigas guildas) ou também para a Alemanha e o continente. Bernstein rejeita a explicação "guildista" para o sindicalismo inglês (observando que as guildas foram expropriadas já na Reforma, exceto em Londres — e é justamente em Londres que o movimento sindical menos avançou) e argumenta que a diferenciação salarial e de condições de trabalho entre ofícios (o fabricante de ferramentas de precisão versus o mineiro de carvão, o decorador qualificado versus o carregador) produz necessariamente diferentes modos e necessidades de vida — fenômeno que, embora atenuado por circunstâncias especiais (o domínio do movimento político, a supressão artificial dos sindicatos), também se manifesta na Alemanha.
+
+### O proletariado industrial é minoria da população
+
+Mesmo supondo ausência de diferenciação interna, Bernstein observa que os trabalhadores industriais constituem, em toda parte, **minoria da população**: na Alemanha, 7 milhões (incluindo trabalhadores da indústria doméstica) entre 19 milhões de pessoas com renda própria — aos quais se somam funcionários públicos técnicos, empregados do comércio e trabalhadores agrícolas, todos com diferenciação ainda mais pronunciada.
+
+### A quantificação do apoio real ao socialismo
+
+Bernstein apresenta números precisos para desmontar a suposição de que o voto socialista equivale a consciência socialista efetiva: na Alemanha, onde a social-democracia é mais forte que em qualquer outro país, havia apenas 2.100.000 eleitores socialistas entre 4.500.000 trabalhadores industriais adultos (mais meio milhão de empregados adultos do comércio) — mais da metade dos trabalhadores industriais alemães sendo, à época, indiferente, incompreensiva ou hostil à social-democracia. Além disso, o voto socialista expressa "principalmente uma demanda vaga, e não uma intenção definida": apenas cerca de 420.000 trabalhadores organizados em sindicatos ao final de 1897, numa força de trabalho de 6.165.735 pessoas nos ofícios correspondentes (razão de um organizado para onze não organizados). Somando os politicamente ativos fora dos sindicatos, Bernstein estima cerca de 900.000 trabalhadores com interesse ativo demonstrável em sua própria emancipação — 40% dos votantes social-democratas.
+
+Bernstein também contesta a "tabela de forças sociais" apresentada por Parvus (15 milhões de "exército proletário" contra 1.600.000 de "exército capitalista"), acusando-o de incluir, com "compostura verdadeiramente oriental", os 5.600.000 empregados agrícolas no "exército proletário" e de reivindicar, com igual audácia, 2 milhões de "proletários no comércio".
+
+### A impraticabilidade da tomada estatal imediata da produção
+
+Bernstein conclui a seção (a) afirmando não haver dúvida de que uma tomada imediata de toda a produção e distribuição pelo Estado está fora de cogitação — o Estado não poderia sequer assumir o grosso das médias e grandes empresas, e as autoridades locais poderiam, no máximo, municipalizar empresas que produzem bens ou serviços localmente. Toma o exemplo de cidades industriais médias (Augsburgo, Barmen, Dortmund, Hanau, Mannheim) para argumentar que nenhuma autoridade local poderia gerir com sucesso todas as fábricas e empresas comerciais locais de uma só vez — restando, em todos esses casos, a questão prática se reduz à **potencialidade econômica das cooperativas** (tema da seção intermediária (b), sobre cooperativas de consumo, que não consta no recorte fichado).
+
+---
+
+## (c) Democracia e socialismo
+
+*(Esta seção abre com as epígrafes de Lassalle — "quem diz sufrágio universal profere um grito de reconciliação" — e uma referência a 24 de fevereiro de 1848 como alvorecer de nova era histórica.)*
+
+### O ponto de partida econômico: sindicatos e taxa de lucro
+
+Bernstein inicia discutindo a luta sindical por salários como conflito entre taxa salarial e taxa de lucro do ponto de vista capitalista, e observa que um aumento salarial que afete apenas a taxa de lucro será, em geral, vantajoso para a comunidade — modificando o dito de Destutt de Tracy (citado por Marx) para: "baixas taxas de lucro indicam alto grau de bem-estar entre a massa do povo".
+
+### A tese central: sindicatos como elemento democrático da indústria
+
+Por sua posição sociopolítica, os sindicatos são, para Bernstein, "o elemento democrático na indústria" — sua tendência é corroer o poder absoluto do capital e dar ao trabalhador influência direta na gestão industrial. Bernstein atribui a ingleses (Sidney e Beatrice Webb, em *The Theory and Practice of the British Trade Unions* — descrita como tratado sobre "democracia industrial" — e Thorold Rogers, que chamou o sindicato de "Labour Partnership") o crédito de terem sido os primeiros a compreender os sindicatos como órgãos indispensáveis da democracia, e não meras coalizões transitórias.
+
+Crucialmente, Bernstein sustenta que um sindicato que controlasse um ramo inteiro da indústria (ideal de socialistas mais antigos) seria, na prática, uma "cooperativa produtora monopolista" e, ao afirmar e implementar seu monopólio, entraria em conflito tanto com o socialismo quanto com a democracia — "associação contra a comunidade não tem mais relação com o socialismo do que a gestão oligárquica dos assuntos públicos".
+
+### A definição negativa de democracia
+
+Bernstein propõe uma definição de democracia que se tornaria célebre: em vez da definição formal — "governo pelo povo" —, propõe defini-la negativamente como **ausência de governo de classe**: um estado de sociedade em que nenhuma classe tem privilégio político oposto à comunidade como um todo. Essa definição negativa tem a vantagem, sobre "governo pelo povo", de deixar menos espaço para a ideia de opressão do indivíduo pela maioria — hoje considerada "antidemocrática", embora originalmente compatível com o "governo pelo povo" (Bernstein cita, em nota extensa, o blanquista Hyppolyte Castille, que glorificava o Terror e Robespierre exatamente nesses termos).
+
+Democracia, para Bernstein, não é ausência de lei, mas ausência de leis que criem ou sancionem exceções baseadas em propriedade, nascimento ou confissão religiosa. O conceito moderno de democracia inclui uma ideia de justiça — igualdade de direitos para todos os membros da comunidade — que limita a regra da maioria. Bernstein argumenta que, quanto mais a democracia se consolida, mais oferece garantia de que a maioria não fará leis que causem dano duradouro à liberdade pessoal, pois "a maioria de hoje pode facilmente se tornar a minoria de amanhã".
+
+### Democracia como meio e fim
+
+A formulação central e mais citada do capítulo: "Democracia é tanto meio quanto fim. É uma arma na luta pelo socialismo, e é a forma na qual o socialismo será realizado." Bernstein reconhece limites práticos (na Suíça, onde o proletariado industrial é minoria, a democracia não pode por si só dar-lhe o poder político; na Inglaterra, onde é maioria, não pode torná-lo senhor da indústria — em parte por falta de inclinação, em parte por falta de preparo), mas documenta, com dados ingleses desde a reforma eleitoral de 1867 (expansão do voto aos trabalhadores urbanos), avanços significativos "na direção do socialismo, senão no próprio socialismo": criação de escolas estatais (frequência escolar de 4,38% da população em 1865 para 14,2% em 1896; gasto estatal com escolas elementares de 15 milhões de marcos em 1872 para 127 milhões em 1896), aumento dos impostos diretos (de 120 milhões de marcos em 1866 para 330 milhões em 1898), redução do absolutismo da propriedade agrária.
+
+### O caráter conservador (no sentido moderado) e a crítica à "ditadura do proletariado"
+
+Bernstein observa que a democracia é, em certo sentido, "conservadora": ao contrário do absolutismo, que engana tanto seus apoiadores quanto seus opositores sobre a extensão de suas capacidades, a democracia é "a escola do compromisso", ensinando partidos e classes a reconhecer os limites de seu poder. O sufrágio universal torna seus membros "sócios virtuais" da comunidade, e essa parceria virtual acaba conduzindo à parceria real — mesmo quando, num primeiro momento, parece apenas "o direito de escolher o açougueiro".
+
+Bernstein cita o próprio exemplo alemão: o sufrágio universal, que a princípio serviu a Bismarck para forjar a lei antissocialista de 1878, acabou por obrigá-lo a servi-lo — "o terror dos próprios junkers do leste do Elba".
+
+Daí a crítica explícita ao termo "ditadura do proletariado": "Faz sentido, por exemplo, manter a frase 'ditadura do proletariado' numa época em que os representantes da social-democracia se colocaram, sempre que possível, na arena do trabalho parlamentar, na luta por uma representação popular que reflita adequadamente seu número, e na luta pela participação popular na legislação — tudo isso inconsistente com ditadura?" A frase, para Bernstein, é tão obsoleta que só pode ser conciliada com a realidade "esvaziando a palavra ditadura de seu significado real".
+
+### A crítica ao uso do termo "bürgerlich" (burguês/civil)
+
+Bernstein dedica uma seção filológica e política à ambiguidade do termo alemão *bürgerlich*, propondo que se use o empréstimo *bourgeois* especificamente para o cidadão privilegiado, reservando *Bürger*/*bürgerlich* ao conceito de cidadão de direitos iguais. Argumenta que a social-democracia não quer "romper a sociedade civil e fazer de todos os seus membros proletários juntos", mas sim "elevar o trabalhador da posição social de proletário à de cidadão" — substituindo não a "sociedade civil" (*bürgerliche Gesellschaft*), mas a ordem capitalista por uma ordem socialista.
+
+### Socialismo como herdeiro do liberalismo
+
+Uma das teses mais controvertidas do trecho: "com respeito ao liberalismo como movimento histórico, o socialismo é seu herdeiro legítimo, não apenas cronologicamente, mas também intelectualmente." Bernstein argumenta que a jornada máxima de trabalho legalmente imposta é, na verdade, "uma delimitação da liberdade mínima" — proibição de vender a própria liberdade por mais de um certo número de horas diárias —, situando-se no mesmo princípio da proibição liberal contra a servidão pessoal permanente. Rastreia essa linhagem até a soberania popular de Rousseau no *Contrato Social* e à Constituição francesa de 1793 (que Babeuf e os Iguais consideravam "excelente ponto de partida" para seus objetivos comunistas). Conclui que "não há pensamento liberal que não seja também parte do equipamento intelectual do socialismo" — inclusive o princípio da responsabilidade econômica individual, que, segundo Bernstein, o socialismo não pode negar nem em teoria nem na prática: "não há liberdade sem responsabilidade". Daí sua fórmula: o socialismo pode ser chamado de **"liberalismo organizado"**.
+
+### O debate Marx-Proudhon sobre a Comuna e o autogoverno local
+
+Bernstein desenvolve uma comparação extensa e provocativa entre o programa comunal de Marx em *A Guerra Civil na França* e o federalismo de Proudhon em *Capacité Politique des Classes Ouvrières*, citando longas passagens de ambos para demonstrar que, quanto à forma política (destruição do poder estatal centralizado, restauração da soberania comunal, sufrágio universal como instrumento de escolha de delegados responsáveis), "por mais diferenças que possa haver entre Marx e o 'pequeno-burguês' Proudhon, nesse ponto seu modo de pensar é o mais próximo possível." Bernstein expressa reservas quanto à ideia de que a democracia deva necessariamente abolir o sistema estatal moderno em favor de uma federação de delegações comunais, defendendo a necessidade de um órgão representativo nacional, ao menos em período de transição — mas destaca a importância central que ambos os autores atribuem ao autogoverno local como precondição da emancipação social, mostrando como "os antagonistas Proudhon e Marx se reencontram — no liberalismo".
+
+### A democracia sindical como modelo: os Webb
+
+Bernstein remete extensamente à obra *Industrial Democracy* dos Webb para ilustrar quanto de experimentação foi necessário, ao longo de mais de setenta anos de liberdade evolutiva, para que os sindicatos ingleses encontrassem uma forma eficaz de governo — rejeitando ideias "doutrinárias" de democracia (mandato vinculado, funcionário não remunerado, corpo representativo central sem poder) em favor de uma democracia eficiente com assembleias representativas, funcionários remunerados e governo central pleno.
+
+### Conclusão programática da seção (c)
+
+Bernstein encerra com a "conclusão bastante banal" de que a vitória da democracia — a criação de organizações sociais e políticas democráticas — é precondição indispensável para a realização do socialismo. Cita explicitamente periódicos socialistas suíços, espanhóis e ingleses (Basle *Vorwärts*, Pablo Iglesias, *Labour Leader*, *Clarion*) em apoio à tese de que a via para o socialismo passa pela "formação de uma verdadeira democracia" — "devemos construir uma nação de democratas antes que o socialismo seja possível."
+
+---
+
+## (d) As tarefas mais imediatas da social-democracia
+
+*(Esta seção abre com epígrafe de Schiller, Maria Stuart: "E o que ela é, isso ela ousa parecer.")*
+
+### As tarefas variam por país e circunstância histórica
+
+Bernstein começa observando que as tarefas de um partido dependem de múltiplos fatores (desenvolvimento econômico, político, intelectual e moral; natureza dos partidos concorrentes; recursos disponíveis; e fatores ideológicos subjetivos), de modo que, embora seja possível estabelecer princípios políticos gerais de validade universal para a social-democracia, não se pode redigir um único programa de ação válido para todos os países.
+
+### Democracia como fundamento histórico do movimento socialista
+
+Reafirma que a democracia é precondição do socialismo em grau maior do que geralmente se supõe: sem certo número de instituições ou tradições democráticas, a doutrina socialista contemporânea seria "completamente impossível" — poderia haver movimento operário, mas não social-democracia. O movimento socialista moderno é produto da Revolução Francesa e das concepções de direito por ela difundidas, distintas da tradição de comunismo popular ligada ao cristianismo primitivo, que existia independentemente, mas era "mal definida e semimística".
+
+### Ressalvas ao Programa de Erfurt
+
+Bernstein declara não pretender propor alterações às demandas imediatas do Programa de Erfurt da social-democracia alemã, mas expressa reservas pontuais — por exemplo, quanto à demanda de administração da justiça e assistência jurídica gratuita, que considera recomendável apenas dentro de limites. Cita trecho de artigo próprio de 1891 (coescrito com Kautsky) no qual já expressava ceticismo quanto a formulações programáticas, incluindo a distinção fundamental entre proletário "empobrecido" e "pauper": "há um mundo inteiro nessa distinção; é a essência de nossa luta, a esperança de nossa vitória."
+
+### Exército permanente versus milícia popular
+
+Bernstein reformula a questão debatida no partido ("exército permanente ou milícia") como "exército governamental ou exército popular" — a verdadeira questão política sendo se o exército deve ser instrumento do governo ou força de defesa armada da nação, subordinado à representação popular e não à coroa. Quanto ao aspecto técnico (duração do serviço, treinamento), confessa não ser suficientemente especialista para julgamento definitivo, mas defende que uma redução significativa do tempo de serviço militar seria possível sem prejuízo do potencial militar, desde que a juventude seja adequadamente treinada.
+
+### A questão nacional e o "pátria" do trabalhador
+
+Bernstein questiona a validade contemporânea da proposição do *Manifesto Comunista* — "o proletário não tem pátria" — argumentando que ela pode ter se aplicado ao trabalhador destituído de direitos dos anos 1840, mas perde força à medida que o trabalhador deixa de ser proletário e se torna cidadão pela influência da social-democracia: o trabalhador com direito de voto igual, cujos filhos a comunidade educa, cuja saúde protege, terá uma pátria sem por isso deixar de ser cidadão do mundo. Bernstein defende que, em uma eventual conquista do poder político, a social-democracia seria forçada, como os Independentes na Revolução Inglesa e os Jacobinos na Revolução Francesa, a demonstrar visão tão clara dos interesses nacionais quanto dos interesses de classe.
+
+### O caso de Kiaochow e a política colonial
+
+Como exemplo concreto de aplicação desses princípios, Bernstein discute o arrendamento alemão da baía de Kiaochow (1897) na China: critica as circunstâncias do arrendamento e a política de partilha da China, mas discorda da posição de que o partido devesse, por princípio, condenar a própria aquisição — pois a Alemanha tem interesse legítimo em que a China não se torne presa exclusiva de outra potência estrangeira ou coalizão.
+
+Quanto à questão colonial em geral, Bernstein argumenta que, atualmente, é "questão de completa indiferença" para o socialismo se novas colônias têm sucesso, rejeitando a noção de que a expansão colonial atrasaria a realização do socialismo — noção que, para ele, repousa na "ideia completamente ultrapassada" de que o socialismo depende do empobrecimento crescente das massas (teoria da imiserização, que Bernstein considera já abandonada, inclusive por Cunow, com quem debate longamente a interpretação correta da passagem de Marx em *O Capital* sobre a "massa crescente de miséria"). Defende que "não é a conquista, mas o cultivo da terra que confere direito histórico ao seu uso" — reconhecendo apenas um "direito condicional dos selvagens" à terra que ocupam.
+
+### O programa agrário
+
+Bernstein discute longamente o debate interno do partido sobre política agrária, engajando-se criticamente com o programa de "neutralização do campesinato" que Kautsky expusera em *Die Agrarfrage* (1899). Concorda com Kautsky que não há razão para abolir a propriedade fundiária camponesa após uma vitória social-democrata, mas questiona a subestimação, por Kautsky, da influência do trabalhador agrícola no autogoverno municipal. Propõe três eixos de ação imediata para a população agrícola: (1) oposição aos remanescentes do feudalismo fundiário e luta pela democracia municipal e provincial; (2) proteção e alívio para as classes trabalhadoras agrícolas (incluindo revisão da proposta de Kautsky de proibir trabalho infantil noturno, que Bernstein considera impraticável no contexto rural sazonal); (3) oposição ao absolutismo da propriedade e incentivo à cooperação (limitação da concentração fundiária, redução de aluguéis excessivos, facilitação legal de fusões cooperativas).
+
+### Cooperativas agrícolas e política municipal
+
+Bernstein observa que as cooperativas de crédito, compra, laticínios e trabalho fizeram progresso extraordinário entre as populações rurais, mas que, na Alemanha, são majoritariamente "cooperativas camponesas" — terreno de elementos anti-socialistas (liberais pequeno-burgueses, clericais, antissemitas) — de modo que caberia à social-democracia mostrar ao trabalhador agrícola um caminho próprio para aproveitar os métodos cooperativos, exigindo sobretudo terra suficiente e abertura de mercado, via extensão do direito de expropriação municipal.
+
+Na política municipal propriamente dita, Bernstein defende: extensão do direito de expropriação municipal (limitado por regras de direito comum contra ação arbitrária de maiorias ocasionais — "confiscação" só se justifica em casos de pressão extrema de circunstâncias, guerra ou epidemia); administração municipal independente do Estado; municipalização de empresas de caráter monopolista voltadas a necessidades gerais da comunidade; política trabalhista municipal exigindo salários e condições mínimas equivalentes aos acordados pelas organizações de trabalhadores relevantes, sem, contudo, criar uma "classe privilegiada" entre trabalhadores municipais que encareça desproporcionalmente a produção pública.
+
+### O sufrágio como instrumento central e sua vulnerabilidade
+
+Bernstein reconhece que o sufrágio do Reichstag é o meio mais efetivo de que a social-democracia dispõe na Alemanha, mas alerta que não está imune a ataques — mudanças técnicas na lei eleitoral poderiam tornar excepcional a vitória de um candidato socialista independente, sem que isso exija necessariamente uma crise revolucionária. Apresenta dados sobre a desaceleração do crescimento eleitoral socialista (aumento de 87% entre 1887-1890, 25% entre 1890-1893, mas apenas 18% entre 1893-1898) como argumento contra expectativas de progresso automático e acelerado.
+
+### A conclusão programática: "um partido democrático-socialista de reforma"
+
+O capítulo culmina na formulação mais célebre e polêmica de toda a obra: a social-democracia deveria ter "coragem de se emancipar da fraseologia que é, de fato, obsoleta, e decidir-se a aparecer como o que é, na realidade, hoje: **um partido democrático-socialista de reforma**". Bernstein esclarece que isso não significa renunciar ao "assim chamado direito de revolução" — direito puramente especulativo que nenhuma constituição pode consagrar nem nenhum código pode proibir —, mas afirmar que a social-democracia já é, na prática, um partido que busca a transformação socialista da sociedade por meio da reforma democrática e econômica.
+
+Bernstein defende-se das acusações de blanquismo que lhe foram dirigidas na Conferência de Stuttgart (1898), citando como evidência de que suas teses já correspondem à prática efetiva do partido: os princípios de reforma democrática de Kautsky sobre a questão agrária, o programa municipal de Brandemburgo, o apoio parlamentar a tribunais industriais obrigatórios, a aliança eleitoral com a democracia burguesa em Stuttgart para as eleições municipais, a introdução de seguro-desemprego por sindicatos (abandonando seu caráter de "sindicato puro"), e o estabelecimento de cooperativas de consumo por socialistas e sindicalistas em Hamburgo e Elberfeld. Conclui com uma comparação histórica: os trabalhadores ingleses conquistaram o direito ao voto não quando o movimento cartista era mais revolucionário, mas quando abandonaram palavras de ordem revolucionárias e forjaram aliança com a burguesia radical para a conquista de reformas.
+
+---
+
+## Observações conclusivas
+
+O trecho fichado constitui o núcleo programático de *As Precondições do Socialismo*, obra fundadora do que ficaria conhecido como "revisionismo" na história do marxismo e da social-democracia europeia. O movimento argumentativo de Bernstein é duplo: por um lado, uma crítica empírica às previsões econômicas do marxismo ortodoxo (concentração inexorável do capital, homogeneização e imiserização do proletariado, colapso catastrófico do capitalismo); por outro, uma reformulação normativa que desloca o centro de gravidade da teoria socialista da tomada revolucionária do poder estatal para a construção gradual, dentro das instituições democráticas existentes, das condições jurídicas, políticas e econômicas de uma ordem cooperativa. A tese "democracia é meio e fim" e a reivindicação de que o socialismo é "herdeiro legítimo" do liberalismo representam a ruptura mais explícita do texto com a ortodoxia marxista de sua época — ruptura que Bernstein, significativamente, não apresenta como abandono do objetivo socialista, mas como sua formulação mais honesta e consequente diante da prática já efetivamente seguida pela social-democracia alemã e internacional. O debate registrado no texto com Parvus, Cunow e (implicitamente) Kautsky documenta, em primeira mão, a polêmica que se seguiria à publicação da obra e que marcaria decisivamente as cisões futuras do movimento socialista entre reforma e revolução.

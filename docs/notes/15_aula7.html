@@ -1,0 +1,1130 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.25">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>15&nbsp; Fichamento – Teoria Política II</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../notes/16_aula7.html" rel="next">
+<link href="../notes/14_aula6.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-707d8167ce6003fca903bfe2be84ab7f.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-70a47bd5681a7291082a5b9f83d58762.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-2c09ffef55b6bc6202b1c328d209c809.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-70a47bd5681a7291082a5b9f83d58762.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>
+body {
+  text-align: justify;
+}
+</style>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/15_aula7.html">Aula 7</a></li><li class="breadcrumb-item"><a href="../notes/15_aula7.html"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Fichamento</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="../index.html" class="sidebar-logo-link">
+      </a>
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Teoria Política II</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Prefácio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 1</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/01_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/02_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 2</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/03_aula2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/04_aula2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 3</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/05_aula3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/06_aula3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 4</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/07_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/08_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/09_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 5</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/10_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/11_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/12_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 6</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/13_aula6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/14_aula6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 7</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/15_aula7.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/16_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/17_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#síntese" id="toc-síntese" class="nav-link active" data-scroll-target="#síntese"><span class="header-section-number">15.1</span> Síntese</a></li>
+  <li><a href="#a-as-precondições-políticas-e-econômicas-do-socialismo" id="toc-a-as-precondições-políticas-e-econômicas-do-socialismo" class="nav-link" data-scroll-target="#a-as-precondições-políticas-e-econômicas-do-socialismo"><span class="header-section-number">15.2</span> (a) As precondições políticas e econômicas do socialismo</a>
+  <ul class="collapse">
+  <li><a href="#a-definição-de-socialismo-como-cooperação" id="toc-a-definição-de-socialismo-como-cooperação" class="nav-link" data-scroll-target="#a-definição-de-socialismo-como-cooperação"><span class="header-section-number">15.2.1</span> A definição de socialismo como cooperação</a></li>
+  <li><a href="#as-duas-precondições-segundo-o-materialismo-histórico" id="toc-as-duas-precondições-segundo-o-materialismo-histórico" class="nav-link" data-scroll-target="#as-duas-precondições-segundo-o-materialismo-histórico"><span class="header-section-number">15.2.2</span> As duas precondições segundo o materialismo histórico</a></li>
+  <li><a href="#a-crítica-empírica-à-primeira-precondição-a-concentração-industrial-é-apenas-parcial" id="toc-a-crítica-empírica-à-primeira-precondição-a-concentração-industrial-é-apenas-parcial" class="nav-link" data-scroll-target="#a-crítica-empírica-à-primeira-precondição-a-concentração-industrial-é-apenas-parcial"><span class="header-section-number">15.2.3</span> A crítica empírica à primeira precondição: a concentração industrial é apenas parcial</a></li>
+  <li><a href="#a-crítica-à-segunda-precondição-a-tomada-revolucionária-do-poder" id="toc-a-crítica-à-segunda-precondição-a-tomada-revolucionária-do-poder" class="nav-link" data-scroll-target="#a-crítica-à-segunda-precondição-a-tomada-revolucionária-do-poder"><span class="header-section-number">15.2.4</span> A crítica à segunda precondição: a tomada revolucionária do poder</a></li>
+  <li><a href="#a-heterogeneidade-do-proletariado-moderno" id="toc-a-heterogeneidade-do-proletariado-moderno" class="nav-link" data-scroll-target="#a-heterogeneidade-do-proletariado-moderno"><span class="header-section-number">15.2.5</span> A heterogeneidade do proletariado moderno</a></li>
+  <li><a href="#o-proletariado-industrial-é-minoria-da-população" id="toc-o-proletariado-industrial-é-minoria-da-população" class="nav-link" data-scroll-target="#o-proletariado-industrial-é-minoria-da-população"><span class="header-section-number">15.2.6</span> O proletariado industrial é minoria da população</a></li>
+  <li><a href="#a-quantificação-do-apoio-real-ao-socialismo" id="toc-a-quantificação-do-apoio-real-ao-socialismo" class="nav-link" data-scroll-target="#a-quantificação-do-apoio-real-ao-socialismo"><span class="header-section-number">15.2.7</span> A quantificação do apoio real ao socialismo</a></li>
+  <li><a href="#a-impraticabilidade-da-tomada-estatal-imediata-da-produção" id="toc-a-impraticabilidade-da-tomada-estatal-imediata-da-produção" class="nav-link" data-scroll-target="#a-impraticabilidade-da-tomada-estatal-imediata-da-produção"><span class="header-section-number">15.2.8</span> A impraticabilidade da tomada estatal imediata da produção</a></li>
+  </ul></li>
+  <li><a href="#c-democracia-e-socialismo" id="toc-c-democracia-e-socialismo" class="nav-link" data-scroll-target="#c-democracia-e-socialismo"><span class="header-section-number">15.3</span> (c) Democracia e socialismo</a>
+  <ul class="collapse">
+  <li><a href="#o-ponto-de-partida-econômico-sindicatos-e-taxa-de-lucro" id="toc-o-ponto-de-partida-econômico-sindicatos-e-taxa-de-lucro" class="nav-link" data-scroll-target="#o-ponto-de-partida-econômico-sindicatos-e-taxa-de-lucro"><span class="header-section-number">15.3.1</span> O ponto de partida econômico: sindicatos e taxa de lucro</a></li>
+  <li><a href="#a-tese-central-sindicatos-como-elemento-democrático-da-indústria" id="toc-a-tese-central-sindicatos-como-elemento-democrático-da-indústria" class="nav-link" data-scroll-target="#a-tese-central-sindicatos-como-elemento-democrático-da-indústria"><span class="header-section-number">15.3.2</span> A tese central: sindicatos como elemento democrático da indústria</a></li>
+  <li><a href="#a-definição-negativa-de-democracia" id="toc-a-definição-negativa-de-democracia" class="nav-link" data-scroll-target="#a-definição-negativa-de-democracia"><span class="header-section-number">15.3.3</span> A definição negativa de democracia</a></li>
+  <li><a href="#democracia-como-meio-e-fim" id="toc-democracia-como-meio-e-fim" class="nav-link" data-scroll-target="#democracia-como-meio-e-fim"><span class="header-section-number">15.3.4</span> Democracia como meio e fim</a></li>
+  <li><a href="#o-caráter-conservador-no-sentido-moderado-e-a-crítica-à-ditadura-do-proletariado" id="toc-o-caráter-conservador-no-sentido-moderado-e-a-crítica-à-ditadura-do-proletariado" class="nav-link" data-scroll-target="#o-caráter-conservador-no-sentido-moderado-e-a-crítica-à-ditadura-do-proletariado"><span class="header-section-number">15.3.5</span> O caráter conservador (no sentido moderado) e a crítica à “ditadura do proletariado”</a></li>
+  <li><a href="#a-crítica-ao-uso-do-termo-bürgerlich-burguêscivil" id="toc-a-crítica-ao-uso-do-termo-bürgerlich-burguêscivil" class="nav-link" data-scroll-target="#a-crítica-ao-uso-do-termo-bürgerlich-burguêscivil"><span class="header-section-number">15.3.6</span> A crítica ao uso do termo “bürgerlich” (burguês/civil)</a></li>
+  <li><a href="#socialismo-como-herdeiro-do-liberalismo" id="toc-socialismo-como-herdeiro-do-liberalismo" class="nav-link" data-scroll-target="#socialismo-como-herdeiro-do-liberalismo"><span class="header-section-number">15.3.7</span> Socialismo como herdeiro do liberalismo</a></li>
+  <li><a href="#o-debate-marx-proudhon-sobre-a-comuna-e-o-autogoverno-local" id="toc-o-debate-marx-proudhon-sobre-a-comuna-e-o-autogoverno-local" class="nav-link" data-scroll-target="#o-debate-marx-proudhon-sobre-a-comuna-e-o-autogoverno-local"><span class="header-section-number">15.3.8</span> O debate Marx-Proudhon sobre a Comuna e o autogoverno local</a></li>
+  <li><a href="#a-democracia-sindical-como-modelo-os-webb" id="toc-a-democracia-sindical-como-modelo-os-webb" class="nav-link" data-scroll-target="#a-democracia-sindical-como-modelo-os-webb"><span class="header-section-number">15.3.9</span> A democracia sindical como modelo: os Webb</a></li>
+  <li><a href="#conclusão-programática-da-seção-c" id="toc-conclusão-programática-da-seção-c" class="nav-link" data-scroll-target="#conclusão-programática-da-seção-c"><span class="header-section-number">15.3.10</span> Conclusão programática da seção (c)</a></li>
+  </ul></li>
+  <li><a href="#d-as-tarefas-mais-imediatas-da-social-democracia" id="toc-d-as-tarefas-mais-imediatas-da-social-democracia" class="nav-link" data-scroll-target="#d-as-tarefas-mais-imediatas-da-social-democracia"><span class="header-section-number">15.4</span> (d) As tarefas mais imediatas da social-democracia</a>
+  <ul class="collapse">
+  <li><a href="#as-tarefas-variam-por-país-e-circunstância-histórica" id="toc-as-tarefas-variam-por-país-e-circunstância-histórica" class="nav-link" data-scroll-target="#as-tarefas-variam-por-país-e-circunstância-histórica"><span class="header-section-number">15.4.1</span> As tarefas variam por país e circunstância histórica</a></li>
+  <li><a href="#democracia-como-fundamento-histórico-do-movimento-socialista" id="toc-democracia-como-fundamento-histórico-do-movimento-socialista" class="nav-link" data-scroll-target="#democracia-como-fundamento-histórico-do-movimento-socialista"><span class="header-section-number">15.4.2</span> Democracia como fundamento histórico do movimento socialista</a></li>
+  <li><a href="#ressalvas-ao-programa-de-erfurt" id="toc-ressalvas-ao-programa-de-erfurt" class="nav-link" data-scroll-target="#ressalvas-ao-programa-de-erfurt"><span class="header-section-number">15.4.3</span> Ressalvas ao Programa de Erfurt</a></li>
+  <li><a href="#exército-permanente-versus-milícia-popular" id="toc-exército-permanente-versus-milícia-popular" class="nav-link" data-scroll-target="#exército-permanente-versus-milícia-popular"><span class="header-section-number">15.4.4</span> Exército permanente versus milícia popular</a></li>
+  <li><a href="#a-questão-nacional-e-o-pátria-do-trabalhador" id="toc-a-questão-nacional-e-o-pátria-do-trabalhador" class="nav-link" data-scroll-target="#a-questão-nacional-e-o-pátria-do-trabalhador"><span class="header-section-number">15.4.5</span> A questão nacional e o “pátria” do trabalhador</a></li>
+  <li><a href="#o-caso-de-kiaochow-e-a-política-colonial" id="toc-o-caso-de-kiaochow-e-a-política-colonial" class="nav-link" data-scroll-target="#o-caso-de-kiaochow-e-a-política-colonial"><span class="header-section-number">15.4.6</span> O caso de Kiaochow e a política colonial</a></li>
+  <li><a href="#o-programa-agrário" id="toc-o-programa-agrário" class="nav-link" data-scroll-target="#o-programa-agrário"><span class="header-section-number">15.4.7</span> O programa agrário</a></li>
+  <li><a href="#cooperativas-agrícolas-e-política-municipal" id="toc-cooperativas-agrícolas-e-política-municipal" class="nav-link" data-scroll-target="#cooperativas-agrícolas-e-política-municipal"><span class="header-section-number">15.4.8</span> Cooperativas agrícolas e política municipal</a></li>
+  <li><a href="#o-sufrágio-como-instrumento-central-e-sua-vulnerabilidade" id="toc-o-sufrágio-como-instrumento-central-e-sua-vulnerabilidade" class="nav-link" data-scroll-target="#o-sufrágio-como-instrumento-central-e-sua-vulnerabilidade"><span class="header-section-number">15.4.9</span> O sufrágio como instrumento central e sua vulnerabilidade</a></li>
+  <li><a href="#a-conclusão-programática-um-partido-democrático-socialista-de-reforma" id="toc-a-conclusão-programática-um-partido-democrático-socialista-de-reforma" class="nav-link" data-scroll-target="#a-conclusão-programática-um-partido-democrático-socialista-de-reforma"><span class="header-section-number">15.4.10</span> A conclusão programática: “um partido democrático-socialista de reforma”</a></li>
+  </ul></li>
+  <li><a href="#observações-conclusivas" id="toc-observações-conclusivas" class="nav-link" data-scroll-target="#observações-conclusivas"><span class="header-section-number">15.5</span> Observações conclusivas</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/15_aula7.html">Aula 7</a></li><li class="breadcrumb-item"><a href="../notes/15_aula7.html"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Fichamento</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Fichamento</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><strong>Referência:</strong> BERNSTEIN, Eduard (1993). <em>The Preconditions of Socialism</em> [<em>Die Voraussetzungen des Sozialismus und die Aufgaben der Sozialdemokratie</em>, 1899]. Cambridge Texts in the History of Political Thought. Cambridge: Cambridge University Press. pp.&nbsp;98–109 e 136–188.</p>
+<hr>
+<section id="síntese" class="level2" data-number="15.1">
+<h2 data-number="15.1" class="anchored" data-anchor-id="síntese"><span class="header-section-number">15.1</span> Síntese</h2>
+<p>O trecho fichado corresponde à quase totalidade do Capítulo 4 da obra magna do revisionismo socialista de Eduard Bernstein — “As tarefas e oportunidades da social-democracia” —, com exceção apenas da seção intermediária (b), sobre cooperativas de consumo, que não integra o recorte enviado. Bernstein reexamina criticamente as duas “precondições” que o materialismo histórico marxista atribui à realização do socialismo — um determinado grau de desenvolvimento capitalista (concentração empresarial) e a conquista do poder político pelo proletariado organizado — e conclui que a primeira está apenas parcialmente cumprida (pequenas e médias empresas continuam predominantes em número, sobretudo na agricultura) e que a segunda não pode mais ser pensada nos termos insurrecionais originais de Marx e Engels. A partir daí, desenvolve sua tese central: a <strong>democracia</strong> não é mero instrumento tático a serviço da revolução, mas é simultaneamente <strong>meio e fim</strong> — “a forma em que o socialismo será realizado” —, o que torna obsoleta e contraproducente a linguagem da “ditadura do proletariado” e da revolução violenta. O capítulo prossegue com um exame detalhado das tarefas práticas imediatas da social-democracia alemã: a questão do exército permanente versus milícia popular, a política externa e colonial, a questão agrária, as cooperativas, a política municipal e a extensão do sufrágio — culminando na afirmação programática de que a social-democracia deve assumir abertamente aquilo que, segundo Bernstein, ela já é na prática: “um partido democrático-socialista de reforma”.</p>
+<hr>
+</section>
+<section id="a-as-precondições-políticas-e-econômicas-do-socialismo" class="level2" data-number="15.2">
+<h2 data-number="15.2" class="anchored" data-anchor-id="a-as-precondições-políticas-e-econômicas-do-socialismo"><span class="header-section-number">15.2</span> (a) As precondições políticas e econômicas do socialismo</h2>
+<section id="a-definição-de-socialismo-como-cooperação" class="level3" data-number="15.2.1">
+<h3 data-number="15.2.1" class="anchored" data-anchor-id="a-definição-de-socialismo-como-cooperação"><span class="header-section-number">15.2.1</span> A definição de socialismo como cooperação</h3>
+<p>Bernstein abre discutindo a dificuldade de definir “socialismo” de modo preciso, observando que as definições correntes variam conforme derivem de ideias jurídicas (igualdade, justiça), de uma caracterização como ciência social, de sua identificação com a luta de classes proletária, ou de sua explicação como “economia cooperativa”. Para Bernstein, a caracterização mais precisa é a que toma a ideia de <strong>cooperação</strong> como ponto de partida, por expressar simultaneamente uma relação econômica e uma relação jurídica — sendo o aspecto jurídico, insiste o autor, tão importante quanto o econômico, já que identificamos as formas de sociedade não por seus fundamentos tecnológicos (idade da pedra, do bronze, da eletricidade), mas pelo princípio básico de suas instituições jurídicas (ordem feudal, capitalista, burguesa). É nesse sentido — coerente com a etimologia da palavra (<em>socius</em> = associado) — que o termo será usado.</p>
+</section>
+<section id="as-duas-precondições-segundo-o-materialismo-histórico" class="level3" data-number="15.2.2">
+<h3 data-number="15.2.2" class="anchored" data-anchor-id="as-duas-precondições-segundo-o-materialismo-histórico"><span class="header-section-number">15.2.2</span> As duas precondições segundo o materialismo histórico</h3>
+<p>O materialismo histórico localiza as precondições do socialismo, em primeiro lugar, no <strong>desenvolvimento moderno da produção</strong>: a disseminação da grande empresa capitalista fornece uma base material crescente para a transformação socialista, pois nela a produção já está socialmente organizada, ainda que a gestão e a apropriação do lucro permaneçam individuais. Como segunda precondição, tem-se o <strong>exercício do poder político pela classe operária organizada em partido de classe</strong> — forma que, segundo Marx, seria a “ditadura do proletariado” no período de transição.</p>
+</section>
+<section id="a-crítica-empírica-à-primeira-precondição-a-concentração-industrial-é-apenas-parcial" class="level3" data-number="15.2.3">
+<h3 data-number="15.2.3" class="anchored" data-anchor-id="a-crítica-empírica-à-primeira-precondição-a-concentração-industrial-é-apenas-parcial"><span class="header-section-number">15.2.3</span> A crítica empírica à primeira precondição: a concentração industrial é apenas parcial</h3>
+<p>Bernstein desenvolve aqui sua conhecida contestação empírica à tese da concentração capitalista inexorável. Mesmo na Prússia (país industrialmente avançado), a grande empresa e os negócios dela dependentes representam, no máximo, metade da população ocupada na produção — quadro semelhante na Alemanha como um todo e na Inglaterra. Na agricultura, ao contrário, pequenas e médias propriedades permanecem não apenas predominantes em proporção, mas bem posicionadas para fortalecer sua posição.</p>
+<p>Bernstein responde longamente às críticas que Parvus e Heinrich Cunow lhe dirigiram nas páginas da <em>Sächsische Arbeiter-Zeitung</em> e da <em>Neue Zeit</em> sobre seu uso das estatísticas empresariais, reiterando, com dados do setor de construção alemão (1882–1895: aumento de autônomos de 146.175 para 177.012, e de empregados de 580.121 para 777.705), que a centralização produtiva, embora real, está longe de eliminar a pequena empresa.</p>
+<p>Conclui que, se o Estado alemão quisesse expropriar imediatamente todas as empresas com vinte ou mais trabalhadores, ainda restariam centenas de milhares de empresas privadas empregando mais de 4 milhões de trabalhadores na indústria e comércio, e, na agricultura, mais de 5 milhões de propriedades privadas (caso se nacionalizassem apenas as de mais de 20 hectares) com quase 9 milhões de trabalhadores — magnitude que exigiria do Estado recursos de julgamento, expertise e talento gerencial “gigantescos”. Bernstein descarta a ideia de que a intelligentsia moderna poderia suprir essa lacuna administrativa, observando ironicamente que “é precisamente nesse embarras de richesses que reside o perigo”.</p>
+</section>
+<section id="a-crítica-à-segunda-precondição-a-tomada-revolucionária-do-poder" class="level3" data-number="15.2.4">
+<h3 data-number="15.2.4" class="anchored" data-anchor-id="a-crítica-à-segunda-precondição-a-tomada-revolucionária-do-poder"><span class="header-section-number">15.2.4</span> A crítica à segunda precondição: a tomada revolucionária do poder</h3>
+<p>Bernstein passa então a discutir a segunda via — a conquista do poder político —, que pode ocorrer pela luta parlamentar (uso do sufrágio e de todos os demais meios legais) ou pelo uso da força por meio da revolução. Observa que Marx e Engels, até tarde em suas vidas, consideraram essa segunda via quase inevitável em toda parte, citando declarações de Jules Guesde e Parvus sobre a rapidez com que uma revolução operária poderia transformar a economia.</p>
+<p>Bernstein revisita a referência ao Terror da Revolução Francesa como modelo da “ditadura do proletariado” em Marx e Engels (citando a observação de Engels, no <em>Anti-Dühring</em>, sobre a descoberta de Saint-Simon de que o Terror deveria ser entendido como o governo das massas despossuídas), e argumenta que os despossuídos de 1793 só foram capazes de “lutar as batalhas de outros” — seu “governo” durou apenas enquanto durou o próprio Terror.</p>
+</section>
+<section id="a-heterogeneidade-do-proletariado-moderno" class="level3" data-number="15.2.5">
+<h3 data-number="15.2.5" class="anchored" data-anchor-id="a-heterogeneidade-do-proletariado-moderno"><span class="header-section-number">15.2.5</span> A heterogeneidade do proletariado moderno</h3>
+<p>O argumento decisivo de Bernstein aqui é sociológico: o proletariado moderno, ainda que constitua a maioria absoluta da população nos países avançados, é “uma mistura de elementos extraordinariamente variados” — mais diferenciado ainda do que o “povo” de 1789. Embora, sob as relações de propriedade atuais, esses grupos tenham interesses comuns ou semelhantes, rapidamente se tornariam conscientes de suas diferenças assim que os grupos proprietários e dominantes fossem removidos. Bernstein retoma sua tese (já expressa em outros textos) de que os trabalhadores assalariados modernos não são a massa homogênea e uniformemente destituída de propriedade prevista pelo <em>Manifesto Comunista</em> — nas indústrias manufatureiras mais avançadas encontra-se uma hierarquia diferenciada de trabalhadores, entre os quais o sentimento de solidariedade é apenas ténue.</p>
+<p>Nesse contexto, Bernstein trava um debate extenso com Heinrich Cunow sobre se essa observação vale apenas para a Inglaterra (onde a diferenciação de ofícios teria raízes nas antigas guildas) ou também para a Alemanha e o continente. Bernstein rejeita a explicação “guildista” para o sindicalismo inglês (observando que as guildas foram expropriadas já na Reforma, exceto em Londres — e é justamente em Londres que o movimento sindical menos avançou) e argumenta que a diferenciação salarial e de condições de trabalho entre ofícios (o fabricante de ferramentas de precisão versus o mineiro de carvão, o decorador qualificado versus o carregador) produz necessariamente diferentes modos e necessidades de vida — fenômeno que, embora atenuado por circunstâncias especiais (o domínio do movimento político, a supressão artificial dos sindicatos), também se manifesta na Alemanha.</p>
+</section>
+<section id="o-proletariado-industrial-é-minoria-da-população" class="level3" data-number="15.2.6">
+<h3 data-number="15.2.6" class="anchored" data-anchor-id="o-proletariado-industrial-é-minoria-da-população"><span class="header-section-number">15.2.6</span> O proletariado industrial é minoria da população</h3>
+<p>Mesmo supondo ausência de diferenciação interna, Bernstein observa que os trabalhadores industriais constituem, em toda parte, <strong>minoria da população</strong>: na Alemanha, 7 milhões (incluindo trabalhadores da indústria doméstica) entre 19 milhões de pessoas com renda própria — aos quais se somam funcionários públicos técnicos, empregados do comércio e trabalhadores agrícolas, todos com diferenciação ainda mais pronunciada.</p>
+</section>
+<section id="a-quantificação-do-apoio-real-ao-socialismo" class="level3" data-number="15.2.7">
+<h3 data-number="15.2.7" class="anchored" data-anchor-id="a-quantificação-do-apoio-real-ao-socialismo"><span class="header-section-number">15.2.7</span> A quantificação do apoio real ao socialismo</h3>
+<p>Bernstein apresenta números precisos para desmontar a suposição de que o voto socialista equivale a consciência socialista efetiva: na Alemanha, onde a social-democracia é mais forte que em qualquer outro país, havia apenas 2.100.000 eleitores socialistas entre 4.500.000 trabalhadores industriais adultos (mais meio milhão de empregados adultos do comércio) — mais da metade dos trabalhadores industriais alemães sendo, à época, indiferente, incompreensiva ou hostil à social-democracia. Além disso, o voto socialista expressa “principalmente uma demanda vaga, e não uma intenção definida”: apenas cerca de 420.000 trabalhadores organizados em sindicatos ao final de 1897, numa força de trabalho de 6.165.735 pessoas nos ofícios correspondentes (razão de um organizado para onze não organizados). Somando os politicamente ativos fora dos sindicatos, Bernstein estima cerca de 900.000 trabalhadores com interesse ativo demonstrável em sua própria emancipação — 40% dos votantes social-democratas.</p>
+<p>Bernstein também contesta a “tabela de forças sociais” apresentada por Parvus (15 milhões de “exército proletário” contra 1.600.000 de “exército capitalista”), acusando-o de incluir, com “compostura verdadeiramente oriental”, os 5.600.000 empregados agrícolas no “exército proletário” e de reivindicar, com igual audácia, 2 milhões de “proletários no comércio”.</p>
+</section>
+<section id="a-impraticabilidade-da-tomada-estatal-imediata-da-produção" class="level3" data-number="15.2.8">
+<h3 data-number="15.2.8" class="anchored" data-anchor-id="a-impraticabilidade-da-tomada-estatal-imediata-da-produção"><span class="header-section-number">15.2.8</span> A impraticabilidade da tomada estatal imediata da produção</h3>
+<p>Bernstein conclui a seção (a) afirmando não haver dúvida de que uma tomada imediata de toda a produção e distribuição pelo Estado está fora de cogitação — o Estado não poderia sequer assumir o grosso das médias e grandes empresas, e as autoridades locais poderiam, no máximo, municipalizar empresas que produzem bens ou serviços localmente. Toma o exemplo de cidades industriais médias (Augsburgo, Barmen, Dortmund, Hanau, Mannheim) para argumentar que nenhuma autoridade local poderia gerir com sucesso todas as fábricas e empresas comerciais locais de uma só vez — restando, em todos esses casos, a questão prática se reduz à <strong>potencialidade econômica das cooperativas</strong> (tema da seção intermediária (b), sobre cooperativas de consumo, que não consta no recorte fichado).</p>
+<hr>
+</section>
+</section>
+<section id="c-democracia-e-socialismo" class="level2" data-number="15.3">
+<h2 data-number="15.3" class="anchored" data-anchor-id="c-democracia-e-socialismo"><span class="header-section-number">15.3</span> (c) Democracia e socialismo</h2>
+<p><em>(Esta seção abre com as epígrafes de Lassalle — “quem diz sufrágio universal profere um grito de reconciliação” — e uma referência a 24 de fevereiro de 1848 como alvorecer de nova era histórica.)</em></p>
+<section id="o-ponto-de-partida-econômico-sindicatos-e-taxa-de-lucro" class="level3" data-number="15.3.1">
+<h3 data-number="15.3.1" class="anchored" data-anchor-id="o-ponto-de-partida-econômico-sindicatos-e-taxa-de-lucro"><span class="header-section-number">15.3.1</span> O ponto de partida econômico: sindicatos e taxa de lucro</h3>
+<p>Bernstein inicia discutindo a luta sindical por salários como conflito entre taxa salarial e taxa de lucro do ponto de vista capitalista, e observa que um aumento salarial que afete apenas a taxa de lucro será, em geral, vantajoso para a comunidade — modificando o dito de Destutt de Tracy (citado por Marx) para: “baixas taxas de lucro indicam alto grau de bem-estar entre a massa do povo”.</p>
+</section>
+<section id="a-tese-central-sindicatos-como-elemento-democrático-da-indústria" class="level3" data-number="15.3.2">
+<h3 data-number="15.3.2" class="anchored" data-anchor-id="a-tese-central-sindicatos-como-elemento-democrático-da-indústria"><span class="header-section-number">15.3.2</span> A tese central: sindicatos como elemento democrático da indústria</h3>
+<p>Por sua posição sociopolítica, os sindicatos são, para Bernstein, “o elemento democrático na indústria” — sua tendência é corroer o poder absoluto do capital e dar ao trabalhador influência direta na gestão industrial. Bernstein atribui a ingleses (Sidney e Beatrice Webb, em <em>The Theory and Practice of the British Trade Unions</em> — descrita como tratado sobre “democracia industrial” — e Thorold Rogers, que chamou o sindicato de “Labour Partnership”) o crédito de terem sido os primeiros a compreender os sindicatos como órgãos indispensáveis da democracia, e não meras coalizões transitórias.</p>
+<p>Crucialmente, Bernstein sustenta que um sindicato que controlasse um ramo inteiro da indústria (ideal de socialistas mais antigos) seria, na prática, uma “cooperativa produtora monopolista” e, ao afirmar e implementar seu monopólio, entraria em conflito tanto com o socialismo quanto com a democracia — “associação contra a comunidade não tem mais relação com o socialismo do que a gestão oligárquica dos assuntos públicos”.</p>
+</section>
+<section id="a-definição-negativa-de-democracia" class="level3" data-number="15.3.3">
+<h3 data-number="15.3.3" class="anchored" data-anchor-id="a-definição-negativa-de-democracia"><span class="header-section-number">15.3.3</span> A definição negativa de democracia</h3>
+<p>Bernstein propõe uma definição de democracia que se tornaria célebre: em vez da definição formal — “governo pelo povo” —, propõe defini-la negativamente como <strong>ausência de governo de classe</strong>: um estado de sociedade em que nenhuma classe tem privilégio político oposto à comunidade como um todo. Essa definição negativa tem a vantagem, sobre “governo pelo povo”, de deixar menos espaço para a ideia de opressão do indivíduo pela maioria — hoje considerada “antidemocrática”, embora originalmente compatível com o “governo pelo povo” (Bernstein cita, em nota extensa, o blanquista Hyppolyte Castille, que glorificava o Terror e Robespierre exatamente nesses termos).</p>
+<p>Democracia, para Bernstein, não é ausência de lei, mas ausência de leis que criem ou sancionem exceções baseadas em propriedade, nascimento ou confissão religiosa. O conceito moderno de democracia inclui uma ideia de justiça — igualdade de direitos para todos os membros da comunidade — que limita a regra da maioria. Bernstein argumenta que, quanto mais a democracia se consolida, mais oferece garantia de que a maioria não fará leis que causem dano duradouro à liberdade pessoal, pois “a maioria de hoje pode facilmente se tornar a minoria de amanhã”.</p>
+</section>
+<section id="democracia-como-meio-e-fim" class="level3" data-number="15.3.4">
+<h3 data-number="15.3.4" class="anchored" data-anchor-id="democracia-como-meio-e-fim"><span class="header-section-number">15.3.4</span> Democracia como meio e fim</h3>
+<p>A formulação central e mais citada do capítulo: “Democracia é tanto meio quanto fim. É uma arma na luta pelo socialismo, e é a forma na qual o socialismo será realizado.” Bernstein reconhece limites práticos (na Suíça, onde o proletariado industrial é minoria, a democracia não pode por si só dar-lhe o poder político; na Inglaterra, onde é maioria, não pode torná-lo senhor da indústria — em parte por falta de inclinação, em parte por falta de preparo), mas documenta, com dados ingleses desde a reforma eleitoral de 1867 (expansão do voto aos trabalhadores urbanos), avanços significativos “na direção do socialismo, senão no próprio socialismo”: criação de escolas estatais (frequência escolar de 4,38% da população em 1865 para 14,2% em 1896; gasto estatal com escolas elementares de 15 milhões de marcos em 1872 para 127 milhões em 1896), aumento dos impostos diretos (de 120 milhões de marcos em 1866 para 330 milhões em 1898), redução do absolutismo da propriedade agrária.</p>
+</section>
+<section id="o-caráter-conservador-no-sentido-moderado-e-a-crítica-à-ditadura-do-proletariado" class="level3" data-number="15.3.5">
+<h3 data-number="15.3.5" class="anchored" data-anchor-id="o-caráter-conservador-no-sentido-moderado-e-a-crítica-à-ditadura-do-proletariado"><span class="header-section-number">15.3.5</span> O caráter conservador (no sentido moderado) e a crítica à “ditadura do proletariado”</h3>
+<p>Bernstein observa que a democracia é, em certo sentido, “conservadora”: ao contrário do absolutismo, que engana tanto seus apoiadores quanto seus opositores sobre a extensão de suas capacidades, a democracia é “a escola do compromisso”, ensinando partidos e classes a reconhecer os limites de seu poder. O sufrágio universal torna seus membros “sócios virtuais” da comunidade, e essa parceria virtual acaba conduzindo à parceria real — mesmo quando, num primeiro momento, parece apenas “o direito de escolher o açougueiro”.</p>
+<p>Bernstein cita o próprio exemplo alemão: o sufrágio universal, que a princípio serviu a Bismarck para forjar a lei antissocialista de 1878, acabou por obrigá-lo a servi-lo — “o terror dos próprios junkers do leste do Elba”.</p>
+<p>Daí a crítica explícita ao termo “ditadura do proletariado”: “Faz sentido, por exemplo, manter a frase ‘ditadura do proletariado’ numa época em que os representantes da social-democracia se colocaram, sempre que possível, na arena do trabalho parlamentar, na luta por uma representação popular que reflita adequadamente seu número, e na luta pela participação popular na legislação — tudo isso inconsistente com ditadura?” A frase, para Bernstein, é tão obsoleta que só pode ser conciliada com a realidade “esvaziando a palavra ditadura de seu significado real”.</p>
+</section>
+<section id="a-crítica-ao-uso-do-termo-bürgerlich-burguêscivil" class="level3" data-number="15.3.6">
+<h3 data-number="15.3.6" class="anchored" data-anchor-id="a-crítica-ao-uso-do-termo-bürgerlich-burguêscivil"><span class="header-section-number">15.3.6</span> A crítica ao uso do termo “bürgerlich” (burguês/civil)</h3>
+<p>Bernstein dedica uma seção filológica e política à ambiguidade do termo alemão <em>bürgerlich</em>, propondo que se use o empréstimo <em>bourgeois</em> especificamente para o cidadão privilegiado, reservando <em>Bürger</em>/<em>bürgerlich</em> ao conceito de cidadão de direitos iguais. Argumenta que a social-democracia não quer “romper a sociedade civil e fazer de todos os seus membros proletários juntos”, mas sim “elevar o trabalhador da posição social de proletário à de cidadão” — substituindo não a “sociedade civil” (<em>bürgerliche Gesellschaft</em>), mas a ordem capitalista por uma ordem socialista.</p>
+</section>
+<section id="socialismo-como-herdeiro-do-liberalismo" class="level3" data-number="15.3.7">
+<h3 data-number="15.3.7" class="anchored" data-anchor-id="socialismo-como-herdeiro-do-liberalismo"><span class="header-section-number">15.3.7</span> Socialismo como herdeiro do liberalismo</h3>
+<p>Uma das teses mais controvertidas do trecho: “com respeito ao liberalismo como movimento histórico, o socialismo é seu herdeiro legítimo, não apenas cronologicamente, mas também intelectualmente.” Bernstein argumenta que a jornada máxima de trabalho legalmente imposta é, na verdade, “uma delimitação da liberdade mínima” — proibição de vender a própria liberdade por mais de um certo número de horas diárias —, situando-se no mesmo princípio da proibição liberal contra a servidão pessoal permanente. Rastreia essa linhagem até a soberania popular de Rousseau no <em>Contrato Social</em> e à Constituição francesa de 1793 (que Babeuf e os Iguais consideravam “excelente ponto de partida” para seus objetivos comunistas). Conclui que “não há pensamento liberal que não seja também parte do equipamento intelectual do socialismo” — inclusive o princípio da responsabilidade econômica individual, que, segundo Bernstein, o socialismo não pode negar nem em teoria nem na prática: “não há liberdade sem responsabilidade”. Daí sua fórmula: o socialismo pode ser chamado de <strong>“liberalismo organizado”</strong>.</p>
+</section>
+<section id="o-debate-marx-proudhon-sobre-a-comuna-e-o-autogoverno-local" class="level3" data-number="15.3.8">
+<h3 data-number="15.3.8" class="anchored" data-anchor-id="o-debate-marx-proudhon-sobre-a-comuna-e-o-autogoverno-local"><span class="header-section-number">15.3.8</span> O debate Marx-Proudhon sobre a Comuna e o autogoverno local</h3>
+<p>Bernstein desenvolve uma comparação extensa e provocativa entre o programa comunal de Marx em <em>A Guerra Civil na França</em> e o federalismo de Proudhon em <em>Capacité Politique des Classes Ouvrières</em>, citando longas passagens de ambos para demonstrar que, quanto à forma política (destruição do poder estatal centralizado, restauração da soberania comunal, sufrágio universal como instrumento de escolha de delegados responsáveis), “por mais diferenças que possa haver entre Marx e o ‘pequeno-burguês’ Proudhon, nesse ponto seu modo de pensar é o mais próximo possível.” Bernstein expressa reservas quanto à ideia de que a democracia deva necessariamente abolir o sistema estatal moderno em favor de uma federação de delegações comunais, defendendo a necessidade de um órgão representativo nacional, ao menos em período de transição — mas destaca a importância central que ambos os autores atribuem ao autogoverno local como precondição da emancipação social, mostrando como “os antagonistas Proudhon e Marx se reencontram — no liberalismo”.</p>
+</section>
+<section id="a-democracia-sindical-como-modelo-os-webb" class="level3" data-number="15.3.9">
+<h3 data-number="15.3.9" class="anchored" data-anchor-id="a-democracia-sindical-como-modelo-os-webb"><span class="header-section-number">15.3.9</span> A democracia sindical como modelo: os Webb</h3>
+<p>Bernstein remete extensamente à obra <em>Industrial Democracy</em> dos Webb para ilustrar quanto de experimentação foi necessário, ao longo de mais de setenta anos de liberdade evolutiva, para que os sindicatos ingleses encontrassem uma forma eficaz de governo — rejeitando ideias “doutrinárias” de democracia (mandato vinculado, funcionário não remunerado, corpo representativo central sem poder) em favor de uma democracia eficiente com assembleias representativas, funcionários remunerados e governo central pleno.</p>
+</section>
+<section id="conclusão-programática-da-seção-c" class="level3" data-number="15.3.10">
+<h3 data-number="15.3.10" class="anchored" data-anchor-id="conclusão-programática-da-seção-c"><span class="header-section-number">15.3.10</span> Conclusão programática da seção (c)</h3>
+<p>Bernstein encerra com a “conclusão bastante banal” de que a vitória da democracia — a criação de organizações sociais e políticas democráticas — é precondição indispensável para a realização do socialismo. Cita explicitamente periódicos socialistas suíços, espanhóis e ingleses (Basle <em>Vorwärts</em>, Pablo Iglesias, <em>Labour Leader</em>, <em>Clarion</em>) em apoio à tese de que a via para o socialismo passa pela “formação de uma verdadeira democracia” — “devemos construir uma nação de democratas antes que o socialismo seja possível.”</p>
+<hr>
+</section>
+</section>
+<section id="d-as-tarefas-mais-imediatas-da-social-democracia" class="level2" data-number="15.4">
+<h2 data-number="15.4" class="anchored" data-anchor-id="d-as-tarefas-mais-imediatas-da-social-democracia"><span class="header-section-number">15.4</span> (d) As tarefas mais imediatas da social-democracia</h2>
+<p><em>(Esta seção abre com epígrafe de Schiller, Maria Stuart: “E o que ela é, isso ela ousa parecer.”)</em></p>
+<section id="as-tarefas-variam-por-país-e-circunstância-histórica" class="level3" data-number="15.4.1">
+<h3 data-number="15.4.1" class="anchored" data-anchor-id="as-tarefas-variam-por-país-e-circunstância-histórica"><span class="header-section-number">15.4.1</span> As tarefas variam por país e circunstância histórica</h3>
+<p>Bernstein começa observando que as tarefas de um partido dependem de múltiplos fatores (desenvolvimento econômico, político, intelectual e moral; natureza dos partidos concorrentes; recursos disponíveis; e fatores ideológicos subjetivos), de modo que, embora seja possível estabelecer princípios políticos gerais de validade universal para a social-democracia, não se pode redigir um único programa de ação válido para todos os países.</p>
+</section>
+<section id="democracia-como-fundamento-histórico-do-movimento-socialista" class="level3" data-number="15.4.2">
+<h3 data-number="15.4.2" class="anchored" data-anchor-id="democracia-como-fundamento-histórico-do-movimento-socialista"><span class="header-section-number">15.4.2</span> Democracia como fundamento histórico do movimento socialista</h3>
+<p>Reafirma que a democracia é precondição do socialismo em grau maior do que geralmente se supõe: sem certo número de instituições ou tradições democráticas, a doutrina socialista contemporânea seria “completamente impossível” — poderia haver movimento operário, mas não social-democracia. O movimento socialista moderno é produto da Revolução Francesa e das concepções de direito por ela difundidas, distintas da tradição de comunismo popular ligada ao cristianismo primitivo, que existia independentemente, mas era “mal definida e semimística”.</p>
+</section>
+<section id="ressalvas-ao-programa-de-erfurt" class="level3" data-number="15.4.3">
+<h3 data-number="15.4.3" class="anchored" data-anchor-id="ressalvas-ao-programa-de-erfurt"><span class="header-section-number">15.4.3</span> Ressalvas ao Programa de Erfurt</h3>
+<p>Bernstein declara não pretender propor alterações às demandas imediatas do Programa de Erfurt da social-democracia alemã, mas expressa reservas pontuais — por exemplo, quanto à demanda de administração da justiça e assistência jurídica gratuita, que considera recomendável apenas dentro de limites. Cita trecho de artigo próprio de 1891 (coescrito com Kautsky) no qual já expressava ceticismo quanto a formulações programáticas, incluindo a distinção fundamental entre proletário “empobrecido” e “pauper”: “há um mundo inteiro nessa distinção; é a essência de nossa luta, a esperança de nossa vitória.”</p>
+</section>
+<section id="exército-permanente-versus-milícia-popular" class="level3" data-number="15.4.4">
+<h3 data-number="15.4.4" class="anchored" data-anchor-id="exército-permanente-versus-milícia-popular"><span class="header-section-number">15.4.4</span> Exército permanente versus milícia popular</h3>
+<p>Bernstein reformula a questão debatida no partido (“exército permanente ou milícia”) como “exército governamental ou exército popular” — a verdadeira questão política sendo se o exército deve ser instrumento do governo ou força de defesa armada da nação, subordinado à representação popular e não à coroa. Quanto ao aspecto técnico (duração do serviço, treinamento), confessa não ser suficientemente especialista para julgamento definitivo, mas defende que uma redução significativa do tempo de serviço militar seria possível sem prejuízo do potencial militar, desde que a juventude seja adequadamente treinada.</p>
+</section>
+<section id="a-questão-nacional-e-o-pátria-do-trabalhador" class="level3" data-number="15.4.5">
+<h3 data-number="15.4.5" class="anchored" data-anchor-id="a-questão-nacional-e-o-pátria-do-trabalhador"><span class="header-section-number">15.4.5</span> A questão nacional e o “pátria” do trabalhador</h3>
+<p>Bernstein questiona a validade contemporânea da proposição do <em>Manifesto Comunista</em> — “o proletário não tem pátria” — argumentando que ela pode ter se aplicado ao trabalhador destituído de direitos dos anos 1840, mas perde força à medida que o trabalhador deixa de ser proletário e se torna cidadão pela influência da social-democracia: o trabalhador com direito de voto igual, cujos filhos a comunidade educa, cuja saúde protege, terá uma pátria sem por isso deixar de ser cidadão do mundo. Bernstein defende que, em uma eventual conquista do poder político, a social-democracia seria forçada, como os Independentes na Revolução Inglesa e os Jacobinos na Revolução Francesa, a demonstrar visão tão clara dos interesses nacionais quanto dos interesses de classe.</p>
+</section>
+<section id="o-caso-de-kiaochow-e-a-política-colonial" class="level3" data-number="15.4.6">
+<h3 data-number="15.4.6" class="anchored" data-anchor-id="o-caso-de-kiaochow-e-a-política-colonial"><span class="header-section-number">15.4.6</span> O caso de Kiaochow e a política colonial</h3>
+<p>Como exemplo concreto de aplicação desses princípios, Bernstein discute o arrendamento alemão da baía de Kiaochow (1897) na China: critica as circunstâncias do arrendamento e a política de partilha da China, mas discorda da posição de que o partido devesse, por princípio, condenar a própria aquisição — pois a Alemanha tem interesse legítimo em que a China não se torne presa exclusiva de outra potência estrangeira ou coalizão.</p>
+<p>Quanto à questão colonial em geral, Bernstein argumenta que, atualmente, é “questão de completa indiferença” para o socialismo se novas colônias têm sucesso, rejeitando a noção de que a expansão colonial atrasaria a realização do socialismo — noção que, para ele, repousa na “ideia completamente ultrapassada” de que o socialismo depende do empobrecimento crescente das massas (teoria da imiserização, que Bernstein considera já abandonada, inclusive por Cunow, com quem debate longamente a interpretação correta da passagem de Marx em <em>O Capital</em> sobre a “massa crescente de miséria”). Defende que “não é a conquista, mas o cultivo da terra que confere direito histórico ao seu uso” — reconhecendo apenas um “direito condicional dos selvagens” à terra que ocupam.</p>
+</section>
+<section id="o-programa-agrário" class="level3" data-number="15.4.7">
+<h3 data-number="15.4.7" class="anchored" data-anchor-id="o-programa-agrário"><span class="header-section-number">15.4.7</span> O programa agrário</h3>
+<p>Bernstein discute longamente o debate interno do partido sobre política agrária, engajando-se criticamente com o programa de “neutralização do campesinato” que Kautsky expusera em <em>Die Agrarfrage</em> (1899). Concorda com Kautsky que não há razão para abolir a propriedade fundiária camponesa após uma vitória social-democrata, mas questiona a subestimação, por Kautsky, da influência do trabalhador agrícola no autogoverno municipal. Propõe três eixos de ação imediata para a população agrícola: (1) oposição aos remanescentes do feudalismo fundiário e luta pela democracia municipal e provincial; (2) proteção e alívio para as classes trabalhadoras agrícolas (incluindo revisão da proposta de Kautsky de proibir trabalho infantil noturno, que Bernstein considera impraticável no contexto rural sazonal); (3) oposição ao absolutismo da propriedade e incentivo à cooperação (limitação da concentração fundiária, redução de aluguéis excessivos, facilitação legal de fusões cooperativas).</p>
+</section>
+<section id="cooperativas-agrícolas-e-política-municipal" class="level3" data-number="15.4.8">
+<h3 data-number="15.4.8" class="anchored" data-anchor-id="cooperativas-agrícolas-e-política-municipal"><span class="header-section-number">15.4.8</span> Cooperativas agrícolas e política municipal</h3>
+<p>Bernstein observa que as cooperativas de crédito, compra, laticínios e trabalho fizeram progresso extraordinário entre as populações rurais, mas que, na Alemanha, são majoritariamente “cooperativas camponesas” — terreno de elementos anti-socialistas (liberais pequeno-burgueses, clericais, antissemitas) — de modo que caberia à social-democracia mostrar ao trabalhador agrícola um caminho próprio para aproveitar os métodos cooperativos, exigindo sobretudo terra suficiente e abertura de mercado, via extensão do direito de expropriação municipal.</p>
+<p>Na política municipal propriamente dita, Bernstein defende: extensão do direito de expropriação municipal (limitado por regras de direito comum contra ação arbitrária de maiorias ocasionais — “confiscação” só se justifica em casos de pressão extrema de circunstâncias, guerra ou epidemia); administração municipal independente do Estado; municipalização de empresas de caráter monopolista voltadas a necessidades gerais da comunidade; política trabalhista municipal exigindo salários e condições mínimas equivalentes aos acordados pelas organizações de trabalhadores relevantes, sem, contudo, criar uma “classe privilegiada” entre trabalhadores municipais que encareça desproporcionalmente a produção pública.</p>
+</section>
+<section id="o-sufrágio-como-instrumento-central-e-sua-vulnerabilidade" class="level3" data-number="15.4.9">
+<h3 data-number="15.4.9" class="anchored" data-anchor-id="o-sufrágio-como-instrumento-central-e-sua-vulnerabilidade"><span class="header-section-number">15.4.9</span> O sufrágio como instrumento central e sua vulnerabilidade</h3>
+<p>Bernstein reconhece que o sufrágio do Reichstag é o meio mais efetivo de que a social-democracia dispõe na Alemanha, mas alerta que não está imune a ataques — mudanças técnicas na lei eleitoral poderiam tornar excepcional a vitória de um candidato socialista independente, sem que isso exija necessariamente uma crise revolucionária. Apresenta dados sobre a desaceleração do crescimento eleitoral socialista (aumento de 87% entre 1887-1890, 25% entre 1890-1893, mas apenas 18% entre 1893-1898) como argumento contra expectativas de progresso automático e acelerado.</p>
+</section>
+<section id="a-conclusão-programática-um-partido-democrático-socialista-de-reforma" class="level3" data-number="15.4.10">
+<h3 data-number="15.4.10" class="anchored" data-anchor-id="a-conclusão-programática-um-partido-democrático-socialista-de-reforma"><span class="header-section-number">15.4.10</span> A conclusão programática: “um partido democrático-socialista de reforma”</h3>
+<p>O capítulo culmina na formulação mais célebre e polêmica de toda a obra: a social-democracia deveria ter “coragem de se emancipar da fraseologia que é, de fato, obsoleta, e decidir-se a aparecer como o que é, na realidade, hoje: <strong>um partido democrático-socialista de reforma</strong>”. Bernstein esclarece que isso não significa renunciar ao “assim chamado direito de revolução” — direito puramente especulativo que nenhuma constituição pode consagrar nem nenhum código pode proibir —, mas afirmar que a social-democracia já é, na prática, um partido que busca a transformação socialista da sociedade por meio da reforma democrática e econômica.</p>
+<p>Bernstein defende-se das acusações de blanquismo que lhe foram dirigidas na Conferência de Stuttgart (1898), citando como evidência de que suas teses já correspondem à prática efetiva do partido: os princípios de reforma democrática de Kautsky sobre a questão agrária, o programa municipal de Brandemburgo, o apoio parlamentar a tribunais industriais obrigatórios, a aliança eleitoral com a democracia burguesa em Stuttgart para as eleições municipais, a introdução de seguro-desemprego por sindicatos (abandonando seu caráter de “sindicato puro”), e o estabelecimento de cooperativas de consumo por socialistas e sindicalistas em Hamburgo e Elberfeld. Conclui com uma comparação histórica: os trabalhadores ingleses conquistaram o direito ao voto não quando o movimento cartista era mais revolucionário, mas quando abandonaram palavras de ordem revolucionárias e forjaram aliança com a burguesia radical para a conquista de reformas.</p>
+<hr>
+</section>
+</section>
+<section id="observações-conclusivas" class="level2" data-number="15.5">
+<h2 data-number="15.5" class="anchored" data-anchor-id="observações-conclusivas"><span class="header-section-number">15.5</span> Observações conclusivas</h2>
+<p>O trecho fichado constitui o núcleo programático de <em>As Precondições do Socialismo</em>, obra fundadora do que ficaria conhecido como “revisionismo” na história do marxismo e da social-democracia europeia. O movimento argumentativo de Bernstein é duplo: por um lado, uma crítica empírica às previsões econômicas do marxismo ortodoxo (concentração inexorável do capital, homogeneização e imiserização do proletariado, colapso catastrófico do capitalismo); por outro, uma reformulação normativa que desloca o centro de gravidade da teoria socialista da tomada revolucionária do poder estatal para a construção gradual, dentro das instituições democráticas existentes, das condições jurídicas, políticas e econômicas de uma ordem cooperativa. A tese “democracia é meio e fim” e a reivindicação de que o socialismo é “herdeiro legítimo” do liberalismo representam a ruptura mais explícita do texto com a ortodoxia marxista de sua época — ruptura que Bernstein, significativamente, não apresenta como abandono do objetivo socialista, mas como sua formulação mais honesta e consequente diante da prática já efetivamente seguida pela social-democracia alemã e internacional. O debate registrado no texto com Parvus, Cunow e (implicitamente) Kautsky documenta, em primeira mão, a polêmica que se seguiria à publicação da obra e que marcaria decisivamente as cisões futuras do movimento socialista entre reforma e revolução.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../notes/14_aula6.html" class="pagination-link" aria-label="Fichamento">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Fichamento</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../notes/16_aula7.html" class="pagination-link" aria-label="Fichamento">
+        <span class="nav-page-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Fichamento</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

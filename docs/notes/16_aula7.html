@@ -1,0 +1,1086 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.25">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>16&nbsp; Fichamento – Teoria Política II</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../notes/17_aula7.html" rel="next">
+<link href="../notes/15_aula7.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-707d8167ce6003fca903bfe2be84ab7f.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-70a47bd5681a7291082a5b9f83d58762.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-2c09ffef55b6bc6202b1c328d209c809.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-70a47bd5681a7291082a5b9f83d58762.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>
+body {
+  text-align: justify;
+}
+</style>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/15_aula7.html">Aula 7</a></li><li class="breadcrumb-item"><a href="../notes/16_aula7.html"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Fichamento</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="../index.html" class="sidebar-logo-link">
+      </a>
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Teoria Política II</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Prefácio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 1</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/01_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/02_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 2</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/03_aula2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/04_aula2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 3</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/05_aula3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/06_aula3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 4</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/07_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/08_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/09_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 5</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/10_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/11_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/12_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 6</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/13_aula6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/14_aula6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 7</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/15_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/16_aula7.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/17_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#síntese" id="toc-síntese" class="nav-link active" data-scroll-target="#síntese"><span class="header-section-number">16.1</span> Síntese</a></li>
+  <li><a href="#introdução-propósito-e-método-do-exame" id="toc-introdução-propósito-e-método-do-exame" class="nav-link" data-scroll-target="#introdução-propósito-e-método-do-exame"><span class="header-section-number">16.2</span> Introdução: propósito e método do exame</a></li>
+  <li><a href="#socialist-objections-to-the-present-order-of-society" id="toc-socialist-objections-to-the-present-order-of-society" class="nav-link" data-scroll-target="#socialist-objections-to-the-present-order-of-society"><span class="header-section-number">16.3</span> Socialist objections to the present order of society</a>
+  <ul class="collapse">
+  <li><a href="#a-crítica-de-louis-blanc-organisation-du-travail" id="toc-a-crítica-de-louis-blanc-organisation-du-travail" class="nav-link" data-scroll-target="#a-crítica-de-louis-blanc-organisation-du-travail"><span class="header-section-number">16.3.1</span> A crítica de Louis Blanc (Organisation du Travail)</a></li>
+  <li><a href="#victor-considérant-e-a-perspectiva-fourierista" id="toc-victor-considérant-e-a-perspectiva-fourierista" class="nav-link" data-scroll-target="#victor-considérant-e-a-perspectiva-fourierista"><span class="header-section-number">16.3.2</span> Victor Considérant e a perspectiva fourierista</a></li>
+  <li><a href="#robert-owen-e-o-book-of-the-new-moral-world" id="toc-robert-owen-e-o-book-of-the-new-moral-world" class="nav-link" data-scroll-target="#robert-owen-e-o-book-of-the-new-moral-world"><span class="header-section-number">16.3.3</span> Robert Owen e o Book of the New Moral World</a></li>
+  <li><a href="#balanço-do-capítulo-de-exposição" id="toc-balanço-do-capítulo-de-exposição" class="nav-link" data-scroll-target="#balanço-do-capítulo-de-exposição"><span class="header-section-number">16.3.4</span> Balanço do capítulo de exposição</a></li>
+  </ul></li>
+  <li><a href="#the-socialist-objections-to-the-present-order-of-society-examined" id="toc-the-socialist-objections-to-the-present-order-of-society-examined" class="nav-link" data-scroll-target="#the-socialist-objections-to-the-present-order-of-society-examined"><span class="header-section-number">16.4</span> The socialist objections to the present order of society examined</a>
+  <ul class="collapse">
+  <li><a href="#sobre-os-salários-e-a-pressão-populacional" id="toc-sobre-os-salários-e-a-pressão-populacional" class="nav-link" data-scroll-target="#sobre-os-salários-e-a-pressão-populacional"><span class="header-section-number">16.4.1</span> Sobre os salários e a pressão populacional</a></li>
+  <li><a href="#a-dupla-função-da-concorrência" id="toc-a-dupla-função-da-concorrência" class="nav-link" data-scroll-target="#a-dupla-função-da-concorrência"><span class="header-section-number">16.4.2</span> A dupla função da concorrência</a></li>
+  <li><a href="#qualidade-versus-barateamento-as-lojas-cooperativas-como-remédio" id="toc-qualidade-versus-barateamento-as-lojas-cooperativas-como-remédio" class="nav-link" data-scroll-target="#qualidade-versus-barateamento-as-lojas-cooperativas-como-remédio"><span class="header-section-number">16.4.3</span> Qualidade versus barateamento: as lojas cooperativas como remédio</a></li>
+  <li><a href="#desonestidade-comercial-e-falência" id="toc-desonestidade-comercial-e-falência" class="nav-link" data-scroll-target="#desonestidade-comercial-e-falência"><span class="header-section-number">16.4.4</span> Desonestidade comercial e falência</a></li>
+  <li><a href="#a-decomposição-do-lucro-do-capital" id="toc-a-decomposição-do-lucro-do-capital" class="nav-link" data-scroll-target="#a-decomposição-do-lucro-do-capital"><span class="header-section-number">16.4.5</span> A decomposição do lucro do capital</a></li>
+  </ul></li>
+  <li><a href="#the-difficulties-of-socialism" id="toc-the-difficulties-of-socialism" class="nav-link" data-scroll-target="#the-difficulties-of-socialism"><span class="header-section-number">16.5</span> The difficulties of Socialism</a>
+  <ul class="collapse">
+  <li><a href="#o-problema-motivacional-sob-o-comunismo" id="toc-o-problema-motivacional-sob-o-comunismo" class="nav-link" data-scroll-target="#o-problema-motivacional-sob-o-comunismo"><span class="header-section-number">16.5.1</span> O problema motivacional sob o Comunismo</a></li>
+  <li><a href="#comparação-com-a-parceria-industrial-existente" id="toc-comparação-com-a-parceria-industrial-existente" class="nav-link" data-scroll-target="#comparação-com-a-parceria-industrial-existente"><span class="header-section-number">16.5.2</span> Comparação com a parceria industrial existente</a></li>
+  <li><a href="#dificuldades-estruturais-alocação-de-tarefas-e-decisão-coletiva" id="toc-dificuldades-estruturais-alocação-de-tarefas-e-decisão-coletiva" class="nav-link" data-scroll-target="#dificuldades-estruturais-alocação-de-tarefas-e-decisão-coletiva"><span class="header-section-number">16.5.3</span> Dificuldades estruturais: alocação de tarefas e decisão coletiva</a></li>
+  <li><a href="#conclusão-sobre-o-comunismo-não-descartado-mas-prematuro" id="toc-conclusão-sobre-o-comunismo-não-descartado-mas-prematuro" class="nav-link" data-scroll-target="#conclusão-sobre-o-comunismo-não-descartado-mas-prematuro"><span class="header-section-number">16.5.4</span> Conclusão sobre o Comunismo: não descartado, mas prematuro</a></li>
+  <li><a href="#o-fourierismo-como-forma-superior-de-socialismo" id="toc-o-fourierismo-como-forma-superior-de-socialismo" class="nav-link" data-scroll-target="#o-fourierismo-como-forma-superior-de-socialismo"><span class="header-section-number">16.5.5</span> O Fourierismo como forma superior de Socialismo</a></li>
+  <li><a href="#a-crítica-ao-socialismo-revolucionário-centralizado" id="toc-a-crítica-ao-socialismo-revolucionário-centralizado" class="nav-link" data-scroll-target="#a-crítica-ao-socialismo-revolucionário-centralizado"><span class="header-section-number">16.5.6</span> A crítica ao Socialismo revolucionário centralizado</a></li>
+  </ul></li>
+  <li><a href="#the-idea-of-private-property-not-fixed-but-variable" id="toc-the-idea-of-private-property-not-fixed-but-variable" class="nav-link" data-scroll-target="#the-idea-of-private-property-not-fixed-but-variable"><span class="header-section-number">16.6</span> The idea of private property not fixed but variable</a>
+  <ul class="collapse">
+  <li><a href="#a-propriedade-privada-como-recurso-presente-não-solução-definitiva" id="toc-a-propriedade-privada-como-recurso-presente-não-solução-definitiva" class="nav-link" data-scroll-target="#a-propriedade-privada-como-recurso-presente-não-solução-definitiva"><span class="header-section-number">16.6.1</span> A propriedade privada como recurso presente, não solução definitiva</a></li>
+  <li><a href="#dever-de-revisão-impessoal-das-leis-de-propriedade" id="toc-dever-de-revisão-impessoal-das-leis-de-propriedade" class="nav-link" data-scroll-target="#dever-de-revisão-impessoal-das-leis-de-propriedade"><span class="header-section-number">16.6.2</span> Dever de revisão impessoal das leis de propriedade</a></li>
+  <li><a href="#a-variabilidade-histórica-do-conceito-de-propriedade" id="toc-a-variabilidade-histórica-do-conceito-de-propriedade" class="nav-link" data-scroll-target="#a-variabilidade-histórica-do-conceito-de-propriedade"><span class="header-section-number">16.6.3</span> A variabilidade histórica do conceito de propriedade</a></li>
+  <li><a href="#conclusão-a-propriedade-como-criação-revisável-da-mente-humana" id="toc-conclusão-a-propriedade-como-criação-revisável-da-mente-humana" class="nav-link" data-scroll-target="#conclusão-a-propriedade-como-criação-revisável-da-mente-humana"><span class="header-section-number">16.6.4</span> Conclusão: a propriedade como criação revisável da mente humana</a></li>
+  </ul></li>
+  <li><a href="#observações-conclusivas" id="toc-observações-conclusivas" class="nav-link" data-scroll-target="#observações-conclusivas"><span class="header-section-number">16.7</span> Observações conclusivas</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/15_aula7.html">Aula 7</a></li><li class="breadcrumb-item"><a href="../notes/16_aula7.html"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Fichamento</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Fichamento</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>MILL, John Stuart (1989). <em>On Liberty, with The Subjection of Women and Chapters on Socialism</em>. Cambridge: Cambridge University Press (“Chapters on Socialism”, pp.&nbsp;219–279).</p>
+<section id="síntese" class="level2" data-number="16.1">
+<h2 data-number="16.1" class="anchored" data-anchor-id="síntese"><span class="header-section-number">16.1</span> Síntese</h2>
+<p>“Chapters on Socialism” reúne os capítulos inacabados que John Stuart Mill escrevia à época de sua morte (1873), publicados postumamente por Helen Taylor em 1879 na <em>Fortnightly Review</em>, precedidos de uma “Preliminary Notice” em que a editora explica a origem fragmentária do texto e justifica sua publicação como testemunho do “amadurecimento final” do pensamento de Mill sobre a questão social. O texto examina o Socialismo não como doutrina única, mas como um conjunto de propostas que compartilham a crítica ao sistema de propriedade privada e concorrência e a proposta de substituí-lo por alguma forma de propriedade e gestão coletivas da produção.</p>
+<p>Mill organiza o exame em quatro movimentos. Primeiro, expõe longamente — por meio de citações extensas de autores socialistas franceses e ingleses (Louis Blanc, Victor Considérant/Fourier, Robert Owen) — as objeções socialistas à ordem econômica vigente: a desigualdade extrema na distribuição da riqueza, a insegurança da classe trabalhadora, a imoralidade do sistema competitivo, a ociosidade dos que vivem de renda e a “guerra” universal em que consistiria a concorrência. Segundo, submete essas objeções a exame crítico, reconhecendo parcial validade a muitas delas, mas refutando ou relativizando os exageros de diagnóstico: mostra que os salários não decrescem necessariamente com o aumento da população, que a concorrência tem efeitos duplos (baixa e sustenta preços), que a fraude comercial não é inerente ao sistema, e que o lucro do capital, decomposto, corresponde majoritariamente a prêmio de risco e a salário de superintendência, não a uma extração pura sobre o trabalho alheio. Terceiro, analisa as dificuldades específicas do Socialismo — distinguindo Socialismo de escala comunitária (Owen, Fourier) de Socialismo revolucionário e centralizado — quanto à motivação para o trabalho e a gestão sob um regime de igualdade de remuneração, à alocação de tarefas, à decisão coletiva sobre questões como educação, e à viabilidade de uma transição abrupta. Por fim, Mill fecha o fragmento com uma reflexão sobre a natureza histórica e variável da instituição da propriedade privada, argumentando que ela nunca foi um dado fixo e uniforme, mas uma construção social sujeita a revisão contínua, o que autoriza reformas graduais sem que isso implique aceitar o programa socialista revolucionário.</p>
+<p>A posição de Mill é de simpatia crítica: rejeita tanto o conservadorismo que trata a propriedade privada como intocável quanto o radicalismo que pretende suprimi-la de imediato por decreto ou revolução. Defende que o Socialismo, sobretudo em suas formas voluntárias e de pequena escala, deve ter “fair trial” (julgamento justo) por meio de experimentação, e que a humanidade ainda não amadureceu moral e intelectualmente para as formas mais exigentes de organização coletiva, ainda que isso não as torne definitivamente inviáveis.</p>
+</section>
+<section id="introdução-propósito-e-método-do-exame" class="level2" data-number="16.2">
+<h2 data-number="16.2" class="anchored" data-anchor-id="introdução-propósito-e-método-do-exame"><span class="header-section-number">16.2</span> Introdução: propósito e método do exame</h2>
+<p>Mill anuncia que pretende examinar o Socialismo “livre de exageros de qualquer dos lados”, nem como panaceia nem como quimera. Observa que os socialistas ingleses, mais cautelosos que seus correligionários continentais, não pretendem impor mudanças subitamente, mas prepará-las pela educação da opinião pública, o que os aproxima do método do próprio autor: submeter as instituições existentes e as propostas de substituição ao mesmo escrutínio racional, “como se a questão se colocasse agora pela primeira vez”. Mill insiste que nem o princípio da propriedade privada, nem os arranjos econômicos herdados devem ser tomados como pressupostos indiscutíveis: ambos os lados da controvérsia — a defesa da ordem atual e as propostas socialistas — devem ser examinados com a mesma isenção, “não prejulgados como absurdos”.</p>
+</section>
+<section id="socialist-objections-to-the-present-order-of-society" class="level2" data-number="16.3">
+<h2 data-number="16.3" class="anchored" data-anchor-id="socialist-objections-to-the-present-order-of-society"><span class="header-section-number">16.3</span> Socialist objections to the present order of society</h2>
+<p>Nesta seção, Mill assume o papel de “mero repórter” das teses socialistas, reproduzindo longos excertos de fontes primárias para apresentá-las com fidelidade antes de submetê-las à crítica.</p>
+<section id="a-crítica-de-louis-blanc-organisation-du-travail" class="level3" data-number="16.3.1">
+<h3 data-number="16.3.1" class="anchored" data-anchor-id="a-crítica-de-louis-blanc-organisation-du-travail"><span class="header-section-number">16.3.1</span> A crítica de Louis Blanc (Organisation du Travail)</h3>
+<p>Mill cita extensamente Louis Blanc, que descreve o sistema de concorrência (<em>la concurrence</em>) como uma guerra íntima e permanente que opõe todos os interesses, todas as classes, todos os indivíduos entre si: o rico contra o rico, o pobre contra o pobre, o operário contra o operário. Blanc denuncia que a concorrência conduz inevitavelmente à formação de monopólios, pois o mais forte sempre acaba por eliminar os mais fracos, e argumenta que ela reduz sistematicamente os salários ao mínimo de subsistência, ao mesmo tempo em que multiplica os capitais ociosos e a superprodução periódica, geradora de crises comerciais.</p>
+</section>
+<section id="victor-considérant-e-a-perspectiva-fourierista" class="level3" data-number="16.3.2">
+<h3 data-number="16.3.2" class="anchored" data-anchor-id="victor-considérant-e-a-perspectiva-fourierista"><span class="header-section-number">16.3.2</span> Victor Considérant e a perspectiva fourierista</h3>
+<p>A visão de Considérant (<em>Destinée Sociale</em>), representando o fourierismo, é apresentada com particular extensão. O argumento central é o de que a civilização atual, ao proclamar a liberdade individual sem garantir os meios materiais de exercê-la, condena a maioria da humanidade a uma liberdade puramente nominal: o trabalhador, destituído de propriedade, não é livre para recusar as condições que lhe são impostas pelo detentor do capital, de modo que o “contrato” de trabalho é, na prática, uma forma disfarçada de coação. Considérant insiste sobre a instabilidade e a incerteza da condição do trabalhador assalariado, a degradação moral produzida pela indústria fabril, e a necessidade de reorganizar o trabalho em associações (“falanges”) capazes de tornar o trabalho atraente e de garantir a cada membro um mínimo de subsistência, independentemente de sua contribuição produtiva.</p>
+</section>
+<section id="robert-owen-e-o-book-of-the-new-moral-world" class="level3" data-number="16.3.3">
+<h3 data-number="16.3.3" class="anchored" data-anchor-id="robert-owen-e-o-book-of-the-new-moral-world"><span class="header-section-number">16.3.3</span> Robert Owen e o Book of the New Moral World</h3>
+<p>Owen é citado para expor a crítica ao caráter competitivo e individualista da sociedade, que ele considera fonte de todos os vícios sociais — engano recíproco, hostilidade de classes, insegurança —, defendendo em seu lugar a “verdade” de um sistema cooperativo fundado na comunhão de bens e na formação do caráter pelas circunstâncias, e não pela livre escolha individual (tese central de sua filosofia necessitarista).</p>
+</section>
+<section id="balanço-do-capítulo-de-exposição" class="level3" data-number="16.3.4">
+<h3 data-number="16.3.4" class="anchored" data-anchor-id="balanço-do-capítulo-de-exposição"><span class="header-section-number">16.3.4</span> Balanço do capítulo de exposição</h3>
+<p>Mill nota que, apesar da diversidade de escolas — desde o comunismo estrito até formas mais moderadas de cooperativismo —, todas concordam essencialmente nos defeitos que apontam no sistema vigente: a distribuição desigual da riqueza, desproporcional ao mérito ou ao esforço; a dependência do trabalhador em relação ao capitalista; a insegurança da subsistência; e o desperdício de energia produtiva na concorrência mútua, em vez de na cooperação.</p>
+</section>
+</section>
+<section id="the-socialist-objections-to-the-present-order-of-society-examined" class="level2" data-number="16.4">
+<h2 data-number="16.4" class="anchored" data-anchor-id="the-socialist-objections-to-the-present-order-of-society-examined"><span class="header-section-number">16.4</span> The socialist objections to the present order of society examined</h2>
+<p>Mill reconhece que as considerações expostas constituem “um caso pavoroso” contra a ordem econômica presente, mas passa a examiná-las criticamente, distinguindo o que nelas é procedente do que é exagerado.</p>
+<section id="sobre-os-salários-e-a-pressão-populacional" class="level3" data-number="16.4.1">
+<h3 data-number="16.4.1" class="anchored" data-anchor-id="sobre-os-salários-e-a-pressão-populacional"><span class="header-section-number">16.4.1</span> Sobre os salários e a pressão populacional</h3>
+<p>Contesta a tese de que os salários tendem necessariamente à baixa: mostra, com base em dados de sua época, que os salários reais haviam de fato aumentado em diversas ocupações, e que a lei de Malthus sobre a população, embora relevante, não implica um empobrecimento fatal da classe trabalhadora, pois a prudência reprodutiva e a elevação do padrão de vida podem contrabalançar a pressão demográfica.</p>
+</section>
+<section id="a-dupla-função-da-concorrência" class="level3" data-number="16.4.2">
+<h3 data-number="16.4.2" class="anchored" data-anchor-id="a-dupla-função-da-concorrência"><span class="header-section-number">16.4.2</span> A dupla função da concorrência</h3>
+<p>Um dos pontos centrais do exame é a demonstração de que a concorrência tem um efeito duplo: ela tende a baixar os preços (e, portanto, os lucros) pela disputa entre vendedores, mas também tende a sustentar os preços e os salários pela disputa entre compradores e empregadores por trabalho e mercadorias escassos. Mill argumenta que os socialistas, ao denunciarem apenas o primeiro efeito, ignoram que a ausência de concorrência tenderia a manter salários e preços artificialmente baixos em benefício exclusivo de quem controla a oferta.</p>
+</section>
+<section id="qualidade-versus-barateamento-as-lojas-cooperativas-como-remédio" class="level3" data-number="16.4.3">
+<h3 data-number="16.4.3" class="anchored" data-anchor-id="qualidade-versus-barateamento-as-lojas-cooperativas-como-remédio"><span class="header-section-number">16.4.3</span> Qualidade versus barateamento: as lojas cooperativas como remédio</h3>
+<p>Reconhece que a concorrência, ao pressionar pelo barateamento, frequentemente sacrifica a qualidade das mercadorias — fenômeno que atribui não à concorrência em si, mas à ignorância e à passividade do consumidor. Propõe como remédio prático as sociedades cooperativas de consumo (<em>co-operative stores</em>), que, ao unir os consumidores como parte interessada na qualidade e não apenas no preço, corrigiriam essa distorção sem necessidade de abolir o mercado.</p>
+</section>
+<section id="desonestidade-comercial-e-falência" class="level3" data-number="16.4.4">
+<h3 data-number="16.4.4" class="anchored" data-anchor-id="desonestidade-comercial-e-falência"><span class="header-section-number">16.4.4</span> Desonestidade comercial e falência</h3>
+<p>Discute a fraude comercial e a legislação sobre falências, reconhecendo que o sistema vigente tolera práticas desonestas, mas nega que isso seja um vício necessário da propriedade privada ou da concorrência, atribuindo-o antes a falhas específicas de regulação e fiscalização, corrigíveis dentro do próprio sistema.</p>
+</section>
+<section id="a-decomposição-do-lucro-do-capital" class="level3" data-number="16.4.5">
+<h3 data-number="16.4.5" class="anchored" data-anchor-id="a-decomposição-do-lucro-do-capital"><span class="header-section-number">16.4.5</span> A decomposição do lucro do capital</h3>
+<p>Um dos argumentos mais elaborados do texto: Mill propõe uma análise quantitativa do lucro do capital, mostrando que a parcela correspondente à “remuneração pura” do capital enquanto tal (juro puro, isento de risco e de trabalho de gestão) é reduzida — da ordem de apenas cerca de 3% —, sendo o restante do lucro atribuível ao prêmio de seguro contra o risco do empreendimento e ao salário de superintendência (isto é, à remuneração do trabalho de direção e gestão exercido pelo capitalista ou empresário). Essa decomposição visa mostrar que a crítica socialista ao “lucro sem trabalho” incide, na realidade, sobre uma fração muito menor da renda do capital do que geralmente se supõe, e que boa parte do que é chamado de “exploração” corresponde a formas legítimas de remuneração por risco e trabalho.</p>
+</section>
+</section>
+<section id="the-difficulties-of-socialism" class="level2" data-number="16.5">
+<h2 data-number="16.5" class="anchored" data-anchor-id="the-difficulties-of-socialism"><span class="header-section-number">16.5</span> The difficulties of Socialism</h2>
+<p>Mill distingue, entre os que se autodenominam socialistas, duas espécies de projetos: os de escala comunitária ou de pequena associação (village community), como os de Owen e Fourier, que propõem substituir a propriedade privada e a concorrência por outros motivos de ação em comunidades voluntárias e experimentais; e os de escala revolucionária e centralizada, que pretendem reorganizar de uma só vez toda a produção e distribuição da sociedade sob administração unificada.</p>
+<section id="o-problema-motivacional-sob-o-comunismo" class="level3" data-number="16.5.1">
+<h3 data-number="16.5.1" class="anchored" data-anchor-id="o-problema-motivacional-sob-o-comunismo"><span class="header-section-number">16.5.1</span> O problema motivacional sob o Comunismo</h3>
+<p>Mill examina detidamente a questão do incentivo ao trabalho e à gestão eficiente sob um regime comunista de remuneração igualitária. Reconhece que, sob o Comunismo, poderia haver excelentes motivos morais — o senso de dever público, o desejo de aprovação social — capazes de suprir, em parte, o motivo do interesse pessoal direto. Mas observa que esse motivo dificilmente poderia, como regra geral, ser posto em ação de modo suficiente entre os gestores ordinários e, sobretudo, entre os trabalhadores comuns, que, recebendo salário fixo independentemente de seu empenho individual, não teriam estímulo direto para o esforço superior ao mínimo exigido — problema análogo ao da “ação coletiva” e da diluição de responsabilidade em grandes agregados.</p>
+</section>
+<section id="comparação-com-a-parceria-industrial-existente" class="level3" data-number="16.5.2">
+<h3 data-number="16.5.2" class="anchored" data-anchor-id="comparação-com-a-parceria-industrial-existente"><span class="header-section-number">16.5.2</span> Comparação com a parceria industrial existente</h3>
+<p>Mill contrapõe a essas dificuldades a experiência já em curso da parceria industrial e da participação nos lucros (<em>industrial partnership</em>, <em>profit-sharing</em>), que, sem abolir a propriedade privada nem a concorrência, associa os trabalhadores aos resultados da empresa, corrigindo parte dos defeitos apontados pelos socialistas sem incorrer nos riscos motivacionais do comunismo integral. Para Mill, esse é um caminho de reforma gradual e testável, superior à ruptura revolucionária.</p>
+</section>
+<section id="dificuldades-estruturais-alocação-de-tarefas-e-decisão-coletiva" class="level3" data-number="16.5.3">
+<h3 data-number="16.5.3" class="anchored" data-anchor-id="dificuldades-estruturais-alocação-de-tarefas-e-decisão-coletiva"><span class="header-section-number">16.5.3</span> Dificuldades estruturais: alocação de tarefas e decisão coletiva</h3>
+<p>Aponta ainda dificuldades práticas na organização de uma sociedade comunista: como alocar tarefas desiguais em penosidade e atratividade de forma justa; como decidir coletivamente sobre questões que hoje são de escolha privada, como a educação dos filhos — Mill nota que, sob um regime em que todos partilham dos recursos comuns, decisões desse tipo tenderiam a se tornar assuntos de deliberação coletiva, com risco de uniformização e perda da diversidade de escolhas individuais que ele valoriza (tema que ecoa suas preocupações de <em>On Liberty</em>).</p>
+</section>
+<section id="conclusão-sobre-o-comunismo-não-descartado-mas-prematuro" class="level3" data-number="16.5.4">
+<h3 data-number="16.5.4" class="anchored" data-anchor-id="conclusão-sobre-o-comunismo-não-descartado-mas-prematuro"><span class="header-section-number">16.5.4</span> Conclusão sobre o Comunismo: não descartado, mas prematuro</h3>
+<p>Mill não declara o Comunismo inviável em definitivo; reconhece que, mediante cultivo moral e intelectual prévio da humanidade, e por meio de experimentação voluntária em pequena escala, tais arranjos poderiam eventualmente ter sucesso. Mas insiste que não há, no estado presente, teste possível senão o da experimentação gradual — e que impor tal sistema por decreto ou revolução a uma população despreparada seria condená-lo ao fracasso.</p>
+</section>
+<section id="o-fourierismo-como-forma-superior-de-socialismo" class="level3" data-number="16.5.5">
+<h3 data-number="16.5.5" class="anchored" data-anchor-id="o-fourierismo-como-forma-superior-de-socialismo"><span class="header-section-number">16.5.5</span> O Fourierismo como forma superior de Socialismo</h3>
+<p>Entre as variantes examinadas, Mill reserva elogio comparativamente maior ao sistema de Fourier, que considera mais sofisticado por prever: (i) a organização do trabalho em grupos livremente constituídos segundo a afinidade e a atração recíproca (o “trabalho atraente”), de modo a mitigar o problema motivacional; (ii) a garantia de um mínimo de subsistência a todos os membros, independentemente de sua contribuição; e (iii) a divisão dos produtos em três partes, destinadas respectivamente ao trabalho, ao capital e ao talento — preservando, assim, algum papel para a propriedade e para a diferenciação de recompensas. Por essas razões, Mill defende que o fourierismo merece “fair trial”, isto é, uma oportunidade real de experimentação, antes de ser descartado.</p>
+</section>
+<section id="a-crítica-ao-socialismo-revolucionário-centralizado" class="level3" data-number="16.5.6">
+<h3 data-number="16.5.6" class="anchored" data-anchor-id="a-crítica-ao-socialismo-revolucionário-centralizado"><span class="header-section-number">16.5.6</span> A crítica ao Socialismo revolucionário centralizado</h3>
+<p>Mill encerra a seção com uma condenação enfática do projeto de Socialismo revolucionário que pretende apoderar-se de uma só vez de toda a terra e capital da sociedade e administrá-los centralizadamente — plano que qualifica de “quimérico”. Argumenta que, mesmo que tal apropriação fosse alcançada, os próprios socialistas revolucionários não teriam alternativa senão fragmentar a administração em pequenas comunidades; e que fazê-lo com a população geral, despreparada e moralmente não cultivada — em vez de com uma “população seleta” already disposta e educada para a cooperação —, redundaria em “fracasso desastroso”.</p>
+<p>Mill associa o ódio (<em>hate</em>) às injustiças existentes como o “princípio animador” de muitos socialistas revolucionários — ódio que classifica como “muito desculpável”, mas perigoso, pois levaria a pôr fim ao sistema presente a qualquer custo, inclusive à custa dos próprios que sofrem sob ele, na esperança de que do caos emergisse um “Kosmos” melhor. Cita longamente Hobbes (<em>Leviathan</em>, Parte I, cap. XIII) sobre o estado de natureza — onde não há indústria, cultivo, navegação, conhecimento nem sociedade, apenas “medo contínuo e perigo de morte violenta”, e a vida do homem é “solitária, pobre, sórdida, brutal e curta” — para advertir que o caos revolucionário é a pior condição possível de onde partir para construir uma nova ordem, exigindo “muitas eras de conflito, violência e opressão tirânica do fraco pelo forte” antes que uma nova organização estável pudesse emergir. Conclui que, mesmo que os mais pobres da sociedade civilizada estejam em condição tão má quanto a do estado de natureza, isso não implica que o remédio seja reduzir todos os demais à mesma miséria; ao contrário, é pela mesma via de organização progressiva que already beneficiou alguns que se deve buscar elevar os demais.</p>
+</section>
+</section>
+<section id="the-idea-of-private-property-not-fixed-but-variable" class="level2" data-number="16.6">
+<h2 data-number="16.6" class="anchored" data-anchor-id="the-idea-of-private-property-not-fixed-but-variable"><span class="header-section-number">16.6</span> The idea of private property not fixed but variable</h2>
+<p>O fragmento se encerra com uma reflexão de fundo sobre a natureza da propriedade privada, que serve de conclusão geral ao exame do Socialismo.</p>
+<section id="a-propriedade-privada-como-recurso-presente-não-solução-definitiva" class="level3" data-number="16.6.1">
+<h3 data-number="16.6.1" class="anchored" data-anchor-id="a-propriedade-privada-como-recurso-presente-não-solução-definitiva"><span class="header-section-number">16.6.1</span> A propriedade privada como recurso presente, não solução definitiva</h3>
+<p>Mill retoma que as considerações anteriores mostram que uma renovação completa da estrutura social, tal como contemplada pelo Socialismo — substituindo inteiramente a propriedade privada e a concorrência por outra base —, embora valiosa como ideal e mesmo como “profecia de possibilidades últimas”, não está disponível como recurso presente, pois exige de quem conduziria a nova ordem qualidades morais e intelectuais que precisam ser testadas e, na maioria dos casos, ainda criadas — o que não pode ser feito por “Ato do Parlamento”, mas apenas por obra de tempo considerável. Por um longo período, o princípio da propriedade individual manterá o campo; e mesmo que socialistas viessem a ocupar um governo revolucionário, a própria instituição da propriedade privada sobreviveria — seja porque os que detêm bens não a abandonariam voluntariamente, seja porque o povo, dependente dela para subsistência e segurança, não a abandonaria até que um substituto estivesse “em pleno funcionamento”.</p>
+</section>
+<section id="dever-de-revisão-impessoal-das-leis-de-propriedade" class="level3" data-number="16.6.2">
+<h3 data-number="16.6.2" class="anchored" data-anchor-id="dever-de-revisão-impessoal-das-leis-de-propriedade"><span class="header-section-number">16.6.2</span> Dever de revisão impessoal das leis de propriedade</h3>
+<p>Mill sustenta, no entanto, que, sendo a propriedade individual de existência apenas “provisória” (ainda que por um longo prazo), isso não significa que deva subsistir sem modificação durante todo esse prazo, nem que todos os direitos hoje associados a ela lhe pertençam inerentemente. Ao contrário, é dever e interesse daqueles que mais diretamente se beneficiam das leis de propriedade dar consideração imparcial a todas as propostas que as tornem menos onerosas para a maioria — obrigação tanto de justiça quanto de prudência, para que se coloquem “do lado certo” diante das tentativas, sempre prováveis, de trazer prematuramente formas socialistas de sociedade.</p>
+</section>
+<section id="a-variabilidade-histórica-do-conceito-de-propriedade" class="level3" data-number="16.6.3">
+<h3 data-number="16.6.3" class="anchored" data-anchor-id="a-variabilidade-histórica-do-conceito-de-propriedade"><span class="header-section-number">16.6.3</span> A variabilidade histórica do conceito de propriedade</h3>
+<p>Mill desenvolve, com apoio explícito em Sir Henry Maine (<em>Ancient Law</em>), uma demonstração histórica de que a “propriedade” nunca foi uma categoria fixa e uniforme, mas variou amplamente conforme o tempo e o lugar: - Em estádios primitivos, o direito de propriedade não incluía o direito de legado (bequest); a faculdade de dispor da propriedade por testamento foi instituição tardia na Europa, e por muito tempo limitada em favor dos “herdeiros naturais”. - A ideia primitiva de propriedade pertencia à família, não ao indivíduo: o chefe de família administrava, mas não podia dispor dos bens de modo a privar os coproprietários (outros membros) do gozo conjunto ou da sucessão. - Pelo direito judaico, a propriedade sobre imóveis era concessão temporária, revertendo ao estoque comum no ano sabático para redistribuição. - Em muitos países da Ásia, a propriedade da terra era fragmentada entre múltiplas partes — o Estado (com direito a uma renda pesada), cultivadores efetivos (com direito de posse enquanto pagassem a renda costumeira), coletores intermediários e comunidades de aldeia (cuja propriedade coletiva era inalienável sem consentimento comunitário). - Na Europa medieval, a terra era detida do soberano sob tenência de serviço; na Grã-Bretanha, mesmo o “freeholder” é, tecnicamente, apenas “tenant” da Coroa. - Na Rússia, mesmo sob a servidão, o direito do proprietário fundiário era limitado por direitos coletivos dos servos organizados em comunidade. - As reformas de Stein na Prússia aboliram tanto os direitos quanto as obrigações da servidão, dividindo a terra entre proprietário e camponês. - Na Toscana, o sistema de meação (<em>metayer</em>) faz do arrendatário virtual coproprietário, garantindo-lhe posse permanente e metade do produto bruto. - O próprio direito de propriedade já se estendeu, em diversas épocas e lugares, à posse de seres humanos (escravidão), a cargos públicos (ofícios venais na França pré-revolucionária, cargos de patente na Grã-Bretanha) e a postos militares — extensões hoje abolidas ou em vias de abolição.</p>
+</section>
+<section id="conclusão-a-propriedade-como-criação-revisável-da-mente-humana" class="level3" data-number="16.6.4">
+<h3 data-number="16.6.4" class="anchored" data-anchor-id="conclusão-a-propriedade-como-criação-revisável-da-mente-humana"><span class="header-section-number">16.6.4</span> Conclusão: a propriedade como criação revisável da mente humana</h3>
+<p>Dessa revisão histórica, Mill extrai a conclusão de que a ideia de propriedade “não é uma coisa única, idêntica ao longo da história e incapaz de alteração, mas é variável como todas as demais criações da mente humana”; em qualquer momento dado, é apenas uma expressão sucinta dos direitos sobre as coisas conferidos pela lei ou pelo costume de determinada sociedade naquele momento — sem que a lei e o costume de um dado tempo e lugar tenham direito a serem estereotipados para sempre. Consequentemente, não é resposta válida a uma proposta de reforma dizer simplesmente que ela conflita com “a ideia de propriedade”: a questão correta não é adaptar todos os assuntos humanos à ideia existente de propriedade, mas adaptar as ideias existentes de propriedade ao crescimento e aperfeiçoamento dos assuntos humanos. Mill ressalva que isso não prejudica a reivindicação equitativa dos proprietários a serem indenizados pelo Estado por direitos legais de que sejam despojados em benefício público — tema que anuncia tratar “adiante” (fora do fragmento disponível). Sob essa condição, contudo, a sociedade está plenamente autorizada a abrogar ou alterar qualquer direito de propriedade particular que, após consideração suficiente, julgue obstar ao bem público — e o “caso terrível” que os socialistas conseguem construir contra a ordem econômica presente exige consideração plena de todos os meios pelos quais a instituição possa ser feita funcionar de modo mais benéfico para a “larga porção da sociedade que atualmente desfruta a menor parcela de seus benefícios diretos”.</p>
+</section>
+</section>
+<section id="observações-conclusivas" class="level2" data-number="16.7">
+<h2 data-number="16.7" class="anchored" data-anchor-id="observações-conclusivas"><span class="header-section-number">16.7</span> Observações conclusivas</h2>
+<p>O fragmento de “Chapters on Socialism” revela um Mill maduro exercendo, sobre a questão social, o mesmo método de exame plural e experimental que caracteriza sua obra madura: nem apologia da ordem estabelecida, nem adesão ao programa revolucionário, mas um utilitarismo aberto à reforma institucional, condicionado à comprovação empírica e ao amadurecimento moral dos agentes envolvidos. A estrutura argumentativa do texto — expor com fidelidade as objeções socialistas antes de submetê-las a exame — é coerente com o compromisso metodológico explicitado na Introdução de tratar a controvérsia “como se surgisse agora pela primeira vez”, evitando o prejulgamento de qualquer das partes.</p>
+<p>Do ponto de vista analítico, dois movimentos merecem destaque. Primeiro, a distinção entre Socialismo de pequena escala e voluntário (Owen, Fourier) e Socialismo revolucionário e centralizado é o eixo que organiza todo o juízo de Mill: ele reserva simpatia e disposição à experimentação para o primeiro, e reserva sua crítica mais contundente — incluindo a comparação implícita com o Terror (a menção a Robespierre e Saint-Just, referida no material anteriormente lido) e a citação de Hobbes sobre o estado de natureza — para o segundo, cuja pretensão de reorganização abrupta e total da sociedade Mill considera “quimérica” e potencialmente catastrófica. Segundo, a tese final sobre a variabilidade histórica da propriedade funciona como o fecho lógico de todo o argumento: ao demonstrar, com extenso aparato histórico-comparativo (direito romano, judaico, asiático, europeu medieval, russo, prussiano, toscano), que a propriedade jamais foi uma instituição fixa e universal, Mill retira o terreno tanto do conservadorismo que a trata como sagrada e imutável quanto do radicalismo que pressupõe ser necessário aboli-la inteiramente para corrigir suas injustiças: se a propriedade é sempre uma construção social revisável, a reforma gradual das suas regras é não apenas possível, mas moralmente devida.</p>
+<p>O texto, embora inacabado — Mill morreu antes de completar os capítulos subsequentes sobre a questão da compensação aos proprietários desapropriados, explicitamente anunciados como tema “a ser discutido adiante” —, constitui um documento importante da recepção crítica do Socialismo pelo liberalismo utilitarista do século XIX: nem hostilidade doutrinária, nem endosso programático, mas convite ao “fair trial” experimental das propostas de reorganização econômica, subordinado à premissa de que nenhuma mudança institucional de tal magnitude deve ser imposta antes que a evidência e a maturação moral da sociedade a autorizem.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../notes/15_aula7.html" class="pagination-link" aria-label="Fichamento">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Fichamento</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../notes/17_aula7.html" class="pagination-link" aria-label="Fichamento">
+        <span class="nav-page-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Fichamento</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

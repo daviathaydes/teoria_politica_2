@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.25">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>17&nbsp; Fichamento – Teoria Política II</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../notes/16_aula7.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-707d8167ce6003fca903bfe2be84ab7f.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-70a47bd5681a7291082a5b9f83d58762.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-2c09ffef55b6bc6202b1c328d209c809.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-70a47bd5681a7291082a5b9f83d58762.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>
+body {
+  text-align: justify;
+}
+</style>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/15_aula7.html">Aula 7</a></li><li class="breadcrumb-item"><a href="../notes/17_aula7.html"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Fichamento</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="../index.html" class="sidebar-logo-link">
+      </a>
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Teoria Política II</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Prefácio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 1</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/01_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/02_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 2</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/03_aula2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/04_aula2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 3</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/05_aula3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/06_aula3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 4</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/07_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/08_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/09_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 5</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/10_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/11_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/12_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 6</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/13_aula6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/14_aula6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 7</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/15_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/16_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/17_aula7.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#síntese" id="toc-síntese" class="nav-link active" data-scroll-target="#síntese"><span class="header-section-number">17.1</span> Síntese</a></li>
+  <li><a href="#a-decisão-de-participar-entre-ação-direta-e-ação-política" id="toc-a-decisão-de-participar-entre-ação-direta-e-ação-política" class="nav-link" data-scroll-target="#a-decisão-de-participar-entre-ação-direta-e-ação-política"><span class="header-section-number">17.2</span> A decisão de participar: entre ação direta e ação política</a></li>
+  <li><a href="#capitalismo-democrático-e-participação-política" id="toc-capitalismo-democrático-e-participação-política" class="nav-link" data-scroll-target="#capitalismo-democrático-e-participação-política"><span class="header-section-number">17.3</span> Capitalismo democrático e participação política</a></li>
+  <li><a href="#participação-eleitoral-e-organização-de-classe" id="toc-participação-eleitoral-e-organização-de-classe" class="nav-link" data-scroll-target="#participação-eleitoral-e-organização-de-classe"><span class="header-section-number">17.4</span> Participação eleitoral e organização de classe</a></li>
+  <li><a href="#a-promessa-das-eleições-e-sua-base-teórica" id="toc-a-promessa-das-eleições-e-sua-base-teórica" class="nav-link" data-scroll-target="#a-promessa-das-eleições-e-sua-base-teórica"><span class="header-section-number">17.5</span> A promessa das eleições e sua base teórica</a></li>
+  <li><a href="#social-democracia-e-classe-trabalhadora" id="toc-social-democracia-e-classe-trabalhadora" class="nav-link" data-scroll-target="#social-democracia-e-classe-trabalhadora"><span class="header-section-number">17.6</span> Social-democracia e classe trabalhadora</a></li>
+  <li><a href="#o-dilema-eleitoral" id="toc-o-dilema-eleitoral" class="nav-link" data-scroll-target="#o-dilema-eleitoral"><span class="header-section-number">17.7</span> O dilema eleitoral</a></li>
+  <li><a href="#reforma-e-revolução" id="toc-reforma-e-revolução" class="nav-link" data-scroll-target="#reforma-e-revolução"><span class="header-section-number">17.8</span> Reforma e revolução</a></li>
+  <li><a href="#projetos-econômicos-e-realidades-políticas" id="toc-projetos-econômicos-e-realidades-políticas" class="nav-link" data-scroll-target="#projetos-econômicos-e-realidades-políticas"><span class="header-section-number">17.9</span> Projetos econômicos e realidades políticas</a></li>
+  <li><a href="#o-compromisso-keynesiano" id="toc-o-compromisso-keynesiano" class="nav-link" data-scroll-target="#o-compromisso-keynesiano"><span class="header-section-number">17.10</span> O compromisso keynesiano</a></li>
+  <li><a href="#o-abandono-do-reformismo" id="toc-o-abandono-do-reformismo" class="nav-link" data-scroll-target="#o-abandono-do-reformismo"><span class="header-section-number">17.11</span> O abandono do reformismo</a></li>
+  <li><a href="#bases-econômicas-do-compromisso-de-classe" id="toc-bases-econômicas-do-compromisso-de-classe" class="nav-link" data-scroll-target="#bases-econômicas-do-compromisso-de-classe"><span class="header-section-number">17.12</span> Bases econômicas do compromisso de classe</a></li>
+  <li><a href="#social-democracia-e-socialismo-por-que-a-transição-fracassa" id="toc-social-democracia-e-socialismo-por-que-a-transição-fracassa" class="nav-link" data-scroll-target="#social-democracia-e-socialismo-por-que-a-transição-fracassa"><span class="header-section-number">17.13</span> Social-democracia e socialismo: por que a transição fracassa</a></li>
+  <li><a href="#observações-conclusivas" id="toc-observações-conclusivas" class="nav-link" data-scroll-target="#observações-conclusivas"><span class="header-section-number">17.14</span> Observações conclusivas</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/15_aula7.html">Aula 7</a></li><li class="breadcrumb-item"><a href="../notes/17_aula7.html"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Fichamento</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Fichamento</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>PRZEWORSKI, Adam (1985). <em>Capitalism and Social Democracy</em>. Cambridge: Cambridge University Press (cap. 1, “Social Democracy as a Historical Phenomenon”).</p>
+<section id="síntese" class="level2" data-number="17.1">
+<h2 data-number="17.1" class="anchored" data-anchor-id="síntese"><span class="header-section-number">17.1</span> Síntese</h2>
+<p>No capítulo inaugural de <em>Capitalism and Social Democracy</em>, Adam Przeworski reconstrói a trajetória histórica da social-democracia como resultado de uma sequência de escolhas estratégicas — não de uma evolução natural nem de uma simples traição de ideais — impostas aos movimentos socialistas pela decisão original de participar das instituições eleitorais da democracia burguesa. A tese central é que essa decisão, tomada no final do século XIX contra a resistência anarquista e abstencionista, transformou irreversivelmente a lógica interna do projeto socialista: o que começou como um movimento de classe orientado à emancipação dos trabalhadores por seus próprios meios passou a depender da lógica eleitoral, que exige maiorias numéricas — e o proletariado, ao contrário do previsto por Marx e pelos primeiros teóricos socialistas, jamais se tornou maioria demográfica em nenhuma sociedade capitalista avançada.</p>
+<p>Dessa constatação empírica deriva o que Przeworski chama de “dilema eleitoral”: os partidos socialistas precisam escolher entre permanecer partidos de classe, puros porém condenados à derrota eleitoral perpétua, ou ampliar sua base de apoio para “aliados naturais” nas classes médias, diluindo com isso a identidade e a coesão de classe que constituíam sua força original. Esse dilema não foi resolvido: os partidos social-democratas oscilaram historicamente entre as duas estratégias, sem jamais atingir a maioria absoluta prometida.</p>
+<p>A segunda parte do capítulo mostra como o projeto de nacionalização dos meios de produção — instrumento originalmente concebido para realizar a “revolução social” pela via eleitoral — fracassou na prática em todos os países da Europa Ocidental durante o período entreguerras, por razões tanto teóricas (ambiguidade entre “socialização” e “nacionalização”) quanto estruturais (a condição minoritária dos governos socialistas, dependentes de coalizões). A adoção do keynesianismo nos anos 1930 forneceu à social-democracia um substituto: em vez de transformar a propriedade dos meios de produção, o Estado passou a regular a economia capitalista e mitigar seus efeitos distributivos, abandonando de fato — sem nunca formalmente renunciar — o projeto de transformação estrutural. Przeworski argumenta que esse compromisso histórico entre social-democracia e capital não é uma opção tática reversível, mas uma condição estrutural: qualquer governo em sociedade capitalista depende da lucratividade privada para viabilizar investimento, emprego e sua própria sobrevivência eleitoral. O capítulo se encerra examinando por que uma transição democrática ao socialismo — mesmo tentada de boa-fé por um governo social-democrata majoritário — tende a gerar uma crise econômica inevitável, dado que o aumento da demanda por redistribuição, sem controle privado sobre o investimento, provoca reação de capitalistas racionais que se recusam a investir diante da ameaça à propriedade privada.</p>
+</section>
+<section id="a-decisão-de-participar-entre-ação-direta-e-ação-política" class="level2" data-number="17.2">
+<h2 data-number="17.2" class="anchored" data-anchor-id="a-decisão-de-participar-entre-ação-direta-e-ação-política"><span class="header-section-number">17.2</span> A decisão de participar: entre ação direta e ação política</h2>
+<p>Przeworski abre reconstruindo o dilema tático que confrontou o socialismo nascente por volta de 1850: o projeto originário dos socialistas comunitários (utópicos) era construir “uma sociedade dentro da sociedade”, à margem das instituições burguesas. Com a consolidação da burocracia estatal, do exército permanente e do parlamento eleito, essa posição de independência altiva tornou-se insustentável. A questão passou a ser se os socialistas deveriam empunhar o “instrumento pronto” do sufrágio — conquistado pela própria burguesia em sua luta contra o absolutismo — como arma na transição “da emancipação política à social” (nos termos de Marx no Discurso Inaugural à Primeira Internacional, 1864).</p>
+<p>O autor detalha a resposta anarquista, resolutamente negativa: para os anarquistas, qualquer envolvimento em instituições burguesas destruiria o próprio movimento pelo socialismo, tese sustentada no Congresso Anarquista de Chaud-de-Fonds (1870) e ecoada por múltiplas vozes (Danielsson, Malatesta). Ainda assim, a corrente abstencionista perdeu força na Primeira Internacional após 1873, e os partidos socialistas fundados majoritariamente entre 1884 e 1892 abraçaram a ação política e a autonomia operária.</p>
+<p>Mesmo entre os que decidiram participar, a atitude era ambivalente: haveria a burguesia de respeitar seu próprio ordenamento legal em caso de vitória eleitoral socialista, ou recorreria a meios ilegais para defender seus interesses, como ocorrera na França em 1851? Przeworski documenta as posições contraditórias de líderes socialistas — Branting, Sterky, o Programa de Linz austríaco (1926), Bebel — que oscilavam entre confiança na legitimidade eleitoral e reserva quanto à necessidade eventual de recorrer à “revolução defensiva”. A postura inicial predominante foi cautelosa: usar o parlamento e as eleições sobretudo como fórum de propaganda e agitação, sem compromissos ou alianças, como estipulava a Resolução do Congresso de Eisenach (1870) do SPD.</p>
+</section>
+<section id="capitalismo-democrático-e-participação-política" class="level2" data-number="17.3">
+<h2 data-number="17.3" class="anchored" data-anchor-id="capitalismo-democrático-e-participação-política"><span class="header-section-number">17.3</span> Capitalismo democrático e participação política</h2>
+<p>Nesta seção, Przeworski oferece sua caracterização estrutural do capitalismo como forma de organização social da produção baseada na divisão avançada do trabalho, na propriedade privada dos meios de produção e na venda da força de trabalho pelos que não possuem tais meios. O produto é apropriado privadamente: os trabalhadores não têm reivindicação institucional sobre sua alocação ou distribuição enquanto produtores imediatos, ao passo que os capitalistas decidem — sob restrições da concorrência mútua e do sistema político — o que investir, onde e quando.</p>
+<p>Nessas condições, argumenta o autor, a democracia política constitui a única oportunidade institucionalizada para que os trabalhadores, enquanto cidadãos (e não enquanto produtores diretos), processem suas reivindicações. Os capitalistas podem buscar seus interesses cotidianamente, dentro do próprio processo produtivo, “votando” continuamente ao decidir investir, empregar ou demitir; os trabalhadores só podem processar seus interesses coletiva e indiretamente, por meio de organizações — sindicatos e partidos. Przeworski cita Schumpeter para reforçar que uma atitude de recusa total à participação teria reduzido o movimento operário a “um pequeno grupo de asceta políticos”, incapaz de oferecer benefícios imediatos.</p>
+<p>O autor identifica fatores adicionais que tornaram a participação eleitoral necessária: a inviabilidade tecnológica da insurreição armada (ponto enfatizado por Engels em 1895), a derrota recorrente de greves gerais de motivação econômica (Bélgica 1902, Suécia 1909, França 1920, Noruega 1921, Grã-Bretanha 1926) — que, ao contrário das greves por extensão do sufrágio, sempre resultaram em desastres políticos — e a necessidade de organizar os trabalhadores enquanto tais, dado que o sufrágio universal, por si só, tende a produzir efeitos políticos dispersos entre indivíduos não organizados por classe (que votam antes como católicos, bávaros, mulheres, francófonos etc.).</p>
+</section>
+<section id="participação-eleitoral-e-organização-de-classe" class="level2" data-number="17.4">
+<h2 data-number="17.4" class="anchored" data-anchor-id="participação-eleitoral-e-organização-de-classe"><span class="header-section-number">17.4</span> Participação eleitoral e organização de classe</h2>
+<p>Przeworski examina os efeitos estruturais que a participação nas instituições representativas impõe à organização da classe trabalhadora, apoiando-se centralmente em Rosa Luxemburg. Dois efeitos são destacados:</p>
+<ul>
+<li><strong>Fragmentação organizacional</strong>: a luta econômica torna-se fracionada em uma multiplicidade de disputas parciais (por empresa, por ramo produtivo), enquanto a luta política passa a ser conduzida não pela ação direta das massas, mas pela pressão representativa sobre o corpo legislativo — produzindo uma classe organizada em múltiplas organizações competitivas (sindicatos, partidos, cooperativas) que raramente coincidem entre si.</li>
+<li><strong>Relação de representação</strong>: o parlamento assenta indivíduos, não massas; a delegação da defesa dos interesses aos representantes “desmobiliza as massas”, fenômeno que Przeworski conecta à análise clássica de Roberto Michels sobre a burocratização e o “aburguesamento” inevitável do movimento socialista, à medida que este passa a exigir um aparato permanente, uma burocracia assalariada e atividades econômicas próprias.</li>
+</ul>
+<p>O capítulo também discute o “dilema tático” entre táticas insurrecionais e parlamentares: uma vez conquistado o sufrágio universal, a escolha entre legalidade e ação extraparlamentar tornou-se inevitável, ilustrada pela intervenção categórica de J. McGurk (Labour Party, 1919) sobre a incompatibilidade entre constitucionalismo e recurso à ação industrial paralela. Esse dilema se intensificou quando a democracia representativa deixou de ser mera tática para se tornar, para os social-democratas (Jaurès, Bernstein), o próprio conteúdo programático da sociedade socialista futura — “democracia levada à sua conclusão lógica”, na fórmula de Bernstein —, tornando ainda mais problemática qualquer eventual ruptura autoritária com o método democrático.</p>
+</section>
+<section id="a-promessa-das-eleições-e-sua-base-teórica" class="level2" data-number="17.5">
+<h2 data-number="17.5" class="anchored" data-anchor-id="a-promessa-das-eleições-e-sua-base-teórica"><span class="header-section-number">17.5</span> A promessa das eleições e sua base teórica</h2>
+<p>Przeworski reconstrói a convicção — teórica e prática — de que a democracia seria não apenas necessária, mas <em>suficiente</em> para alcançar o socialismo. Essa convicção repousava sobre a tese, formulada já no <em>Manifesto Comunista</em>, de que o socialismo era o movimento da “imensa maioria”: o desenvolvimento capitalista proletarizaria progressivamente artesãos, pequenos comerciantes, e mesmo profissionais liberais, de modo que a vitória eleitoral seria apenas questão de tempo. O autor documenta com dados eleitorais extensos (Alemanha, Finlândia, Áustria, Bélgica, Holanda, Dinamarca, Suécia, Noruega) o crescimento aparentemente inexorável dos partidos socialistas entre 1870 e a Primeira Guerra Mundial, que parecia confirmar empiricamente essa expectativa teórica — crescimento que alimentava declarações de confiança como a de Bebel no Congresso de Erfurt (“poucos nesta sala não viverão para ver o dia”).</p>
+</section>
+<section id="social-democracia-e-classe-trabalhadora" class="level2" data-number="17.6">
+<h2 data-number="17.6" class="anchored" data-anchor-id="social-democracia-e-classe-trabalhadora"><span class="header-section-number">17.6</span> Social-democracia e classe trabalhadora</h2>
+<p>Przeworski recupera a fundamentação marxiana para a organização exclusivamente proletária dos primeiros partidos socialistas, mas insiste em que as razões práticas eram mais imediatas que a “relação orgânica” entre socialismo e classe trabalhadora postulada pela teoria da história. Primeiro, sob o capitalismo os trabalhadores competem entre si a menos que se organizem como classe — o interesse de classe é “de grupo”, não “serial” (Sartre): uma organização (sindicato, partido, Estado) precisa impor disciplina coletiva para impedir que trabalhadores individuais corroam a solidariedade da classe. Segundo, era necessário impedir a integração ideológica dos trabalhadores, enquanto indivíduos, na sociedade burguesa, cuja ideologia universalista (o parlamento como fórum de deliberação racional acima das divisões de classe) os socialistas contrapunham com a “realidade” do conflito de classes. Isso explica a insistência inicial — Guesde, o Programa de Gotha (1875), o programa sueco de 1889 — em tratar todas as demais classes como “massa reacionária uniforme”, e a resistência inicial dos próprios trabalhadores a se identificarem com uma ideologia socialista percebida como abstrata e alheia à experiência cotidiana (casos documentados na França, Bélgica, Grã-Bretanha e Suécia).</p>
+</section>
+<section id="o-dilema-eleitoral" class="level2" data-number="17.7">
+<h2 data-number="17.7" class="anchored" data-anchor-id="o-dilema-eleitoral"><span class="header-section-number">17.7</span> O dilema eleitoral</h2>
+<p>Esta é uma das seções analiticamente centrais do capítulo. Przeworski demonstra, com extensa série de dados comparativos (Bélgica, Dinamarca, Finlândia, França, Alemanha, Noruega, Suécia, cobrindo 1871–1980), que o proletariado jamais constituiu maioria numérica do eleitorado em nenhum país da Europa Ocidental — a Bélgica chegou a 50,1% apenas em 1912, para depois declinar sistematicamente. A previsão de proletarização generalizada das antigas classes médias não se realizou: educação compulsória estendida, aposentadoria forçada, exércitos permanentes e barreiras à participação econômica feminina reduziram a entrada no proletariado, enquanto os filhos da antiga pequena burguesia agrícola tenderam a ocupações de escritório ou comércio.</p>
+<p>Dessa combinação entre status minoritário da classe operária e regra da maioria decorre o dilema estrutural: um partido de classe homogêneo está condenado à derrota eleitoral perpétua; um partido que busca apoio além da classe operária dilui seu caráter de classe. Przeworski rejeita a interpretação corrente de que a busca de aliados nas classes médias seria um fenômeno recente de “desradicalização” (a Mittelklassenstrategie associada a Kurt Schumacher): demonstra, com evidência histórica desde o próprio Engels (1895) e o Programa de Erfurt (1891), que a busca de alianças com a pequena burguesia e o campesinato é inerente ao eleitoralismo desde sua origem, apenas se intensificando conforme mudava a composição de classe do eleitorado ao longo do século XX.</p>
+<p>O autor analisa ainda o efeito organizacional dessa ampliação de apoio: ao apelar às “massas” ou ao “povo” em vez de aos “trabalhadores”, os partidos social-democratas passam a mobilizar-se em torno de interesses que os trabalhadores partilham <em>individualmente</em> com outros grupos (tributação, transporte público, proteção ao consumidor), não em torno de bens públicos específicos da classe enquanto coletividade — comprometendo, com isso, o próprio princípio do conflito de classes e reinstaurando uma visão “sem classes” da política. O resultado é uma oscilação histórica permanente entre ênfase de classe e apelo nacional, sem solução estável — Przeworski cita o retorno do SPD à ênfase de classe em 1905, e recuos análogos na Suécia (1926, 1953) e na Noruega (1918).</p>
+</section>
+<section id="reforma-e-revolução" class="level2" data-number="17.8">
+<h2 data-number="17.8" class="anchored" data-anchor-id="reforma-e-revolução"><span class="header-section-number">17.8</span> Reforma e revolução</h2>
+<p>Przeworski examina como os socialistas conciliaram, sem sentir contradição consciente, a busca de reformas imediatas com a persecução de objetivos últimos. A crença comum era de que, sendo o socialismo historicamente inevitável, reformas não poderiam retardar a revolução social — pelo contrário, seriam “degraus” cumulativos e irreversíveis rumo à transformação completa (a imagem de Jaurès da travessia gradual entre hemisférios; a formulação de Von Vollmar no Congresso de Erfurt). O autor cita a fórmula de Benjamin Barber — “em algum ponto a mitigação se torna transformação” — como síntese dessa lógica de acumulação gradual que os social-democratas sustentavam sem jamais demonstrar quando ou como esse ponto seria efetivamente alcançado.</p>
+</section>
+<section id="projetos-econômicos-e-realidades-políticas" class="level2" data-number="17.9">
+<h2 data-number="17.9" class="anchored" data-anchor-id="projetos-econômicos-e-realidades-políticas"><span class="header-section-number">17.9</span> Projetos econômicos e realidades políticas</h2>
+<p>Przeworski reconstrói o diagnóstico teórico que fundamentava o projeto de socialização: a propriedade privada dos meios de produção era responsabilizada tanto pela irracionalidade sistêmica do capitalismo (a contradição entre racionalização interna à firma e anarquia da produção social, já apontada por Engels em <em>Socialismo Utópico e Científico</em>) quanto pela injustiça distributiva. A nacionalização era, consequentemente, o método principal para realizar os objetivos socialistas após a conquista do poder.</p>
+<p>O autor narra o fracasso histórico e uniforme desse projeto: até a Primeira Guerra, os partidos socialistas dedicaram pouco pensamento concreto aos meios efetivos de socialização; a onda de ocupações fabris espontâneas (Áustria, Alemanha, Finlândia, Itália, Suécia) no pós-guerra pegou os próprios partidos de surpresa, sendo percebida como ameaça tanto à ordem capitalista quanto à autoridade das organizações socialistas estabelecidas. “Comitês de socialização” foram formados em vários países (Alemanha, Grã-Bretanha, Suécia) e sistematicamente fracassaram ou se dissolveram sem resultados práticos — com a exceção isolada da indústria bélica francesa em 1936, nenhuma empresa foi nacionalizada por um governo social-democrata na Europa Ocidental durante todo o período entreguerras.</p>
+<p>Przeworski atribui esse fracasso a causas teóricas (a ambiguidade entre “socialização” — controle pelos próprios trabalhadores — e “nacionalização” — direção estatal centralizada, com o risco da autoridade burocrática substituir a autoridade privada do capital, tendo a experiência soviética como referência negativa) e, sobretudo, estruturais: os partidos socialistas nunca obtiveram maioria parlamentar suficiente para legislar sem apoio de outros partidos, sendo frequentemente convidados a formar governos minoritários ou de coalizão. Isso gerou o dilema entre a estratégia “maximalista” (perseguir objetivos socialistas e ser derrotado rapidamente, como ocorreu na Noruega em 1928, cujo governo durou três dias) e a estratégia “minimalista” (comportar-se como qualquer partido, introduzindo apenas as reformas para as quais pudesse obter maioria parlamentar) — dilema formalizado por Léon Blum na distinção entre “exercício do poder” e “conquista do poder”.</p>
+</section>
+<section id="o-compromisso-keynesiano" class="level2" data-number="17.10">
+<h2 data-number="17.10" class="anchored" data-anchor-id="o-compromisso-keynesiano"><span class="header-section-number">17.10</span> O compromisso keynesiano</h2>
+<p>Na ausência de um programa próprio de política econômica — os social-democratas, até os anos 1930, seguiam a ortodoxia do orçamento equilibrado e do padrão-ouro tanto quanto qualquer outro partido —, a Grande Depressão produziu uma alternativa genuína: as políticas anticíclicas adotadas pelos governos socialistas da Suécia e da Noruega (e, em menor grau, da França). Przeworski mostra como a descoberta (ou redescoberta, no caso sueco, de Wicksell via Marx) do instrumental keynesiano forneceu à social-democracia, simultaneamente, uma justificativa para seu papel governamental e uma transformação ideológica decisiva: salários mais altos deixaram de ser vistos como ameaça ao investimento (por reduzirem lucros) e passaram a ser vistos como estímulo à demanda agregada e, portanto, ao próprio investimento futuro — inversão que Przeworski identifica como central para conferir status “universalista” aos interesses particulares dos trabalhadores.</p>
+<p>Dessa guinada nasceu a ideologia plena do Estado de bem-estar social: em vez de transformar a propriedade dos meios de produção, o Estado passou a regular indiretamente a economia (a distinção entre propriedade como “autoridade de gestão” e propriedade como “posse legal”, já presente em Bernstein e explicitada por Henri de Man) e a mitigar, ex post, os efeitos distributivos do mercado. Przeworski cita a formulação do próprio Keynes — não é a propriedade dos instrumentos de produção que importa ao Estado assumir, mas a determinação do volume agregado de recursos e da taxa básica de remuneração — como síntese teórica desse abandono, na prática, do projeto de nacionalização, sem que ele fosse jamais formalmente renunciado.</p>
+</section>
+<section id="o-abandono-do-reformismo" class="level2" data-number="17.11">
+<h2 data-number="17.11" class="anchored" data-anchor-id="o-abandono-do-reformismo"><span class="header-section-number">17.11</span> O abandono do reformismo</h2>
+<p>Przeworski examina a estrutura resultante dos sistemas capitalistas construídos pela social-democracia: (1) o Estado opera atividades não lucrativas para o capital privado mas necessárias à economia como um todo (crédito, carvão, energia, transporte); (2) o Estado regula o setor privado por políticas anticíclicas; (3) o Estado mitiga, por medidas de bem-estar, os efeitos distributivos do mercado. Essa estrutura assenta-se na “teoria dos bens públicos” do Estado (Samuelson, Musgrave), que toma o mercado capitalista como forma natural de atividade econômica e reserva ao Estado apenas a provisão daquilo que é indivisível e não lucrativo para o empreendedor privado.</p>
+<p>O ponto mais original desta seção é a tese de que essa configuração implica, por sua própria lógica, o <strong>abandono do reformismo</strong> enquanto projeto cumulativo: como o Estado se envolveu quase exclusivamente em setores deficitários (por não serem lucrativos para o capital privado), ele foi privado dos recursos financeiros necessários para prosseguir o processo de nacionalização por acumulação sucessiva — e o setor público, tendo herdado justamente as indústrias inviáveis sob critérios capitalistas, passou a ser visto (circularmente) como ineficiente “porque público”, alimentando reação política contra a expansão do Estado. Simultaneamente, ao fortalecer o mercado, a social-democracia perpetuou a necessidade eterna de mitigar seus efeitos distributivos — Przeworski cita o caso britânico (Martin) em que bastou a inação dos governos conservadores, sem qualquer desmonte ativo, para corroer o Estado de bem-estar. “A mitigação não se torna transformação”: sem transformação estrutural, a necessidade de mitigar se torna permanente.</p>
+</section>
+<section id="bases-econômicas-do-compromisso-de-classe" class="level2" data-number="17.12">
+<h2 data-number="17.12" class="anchored" data-anchor-id="bases-econômicas-do-compromisso-de-classe"><span class="header-section-number">17.12</span> Bases econômicas do compromisso de classe</h2>
+<p>Przeworski oferece aqui a formulação teórica mais explícita da sua tese sobre a natureza estrutural (não meramente tática ou eleitoral) do compromisso social-democrata com o capital. Sem a nacionalização dos meios de produção, o aumento de produtividade — necessário para que exista algo a distribuir, na fórmula de Wigforss — depende da lucratividade da empresa privada. Toda a sociedade, e não apenas o governo em exercício, torna-se dependente da manutenção dos lucros privados e das decisões de capitalistas sobre a alocação desses lucros. Isso significa que qualquer governo em sociedade capitalista — independentemente de sua orientação política — depende estruturalmente do capital para recursos fiscais, informação, capacidade de planejamento e mesmo para sua sobrevivência eleitoral, já que o eleitorado vota retrospectivamente conforme sua renda pessoal e o nível de desemprego (Kramer, Stigler).</p>
+<p>Dessa dependência estrutural deriva o consentimento social-democrata ao capitalismo: os lucros de hoje são a condição do investimento, do emprego e do consumo de amanhã (citação do chanceler Schmidt), e por isso os próprios trabalhadores têm interesse material em que os capitalistas se apropriem de lucros suficientes. Políticas redistributivas radicais não estão, portanto, no interesse imediato dos assalariados, pois geram crises que recaem inevitavelmente sobre seus ombros. Przeworski resume: a social-democracia não apenas reproduz o capitalismo, mas luta para aperfeiçoá-lo, mesmo contra a resistência dos próprios capitalistas — trocando a abolição da propriedade privada pela cooperação capitalista no aumento da produtividade e na distribuição de seus ganhos.</p>
+</section>
+<section id="social-democracia-e-socialismo-por-que-a-transição-fracassa" class="level2" data-number="17.13">
+<h2 data-number="17.13" class="anchored" data-anchor-id="social-democracia-e-socialismo-por-que-a-transição-fracassa"><span class="header-section-number">17.13</span> Social-democracia e socialismo: por que a transição fracassa</h2>
+<p>O capítulo se encerra com uma análise das razões estruturais pelas quais a social-democracia não pode conduzir as sociedades europeias ao socialismo por via democrática, mesmo que os trabalhadores preferissem viver sob o socialismo. Para vencer eleições, um partido socialista precisa do apoio de múltiplos grupos (operários industriais, empregados não manuais, pequena burguesia, agricultores, donas de casa, aposentados, estudantes), o que gera pressões simultâneas por aumento de salários mínimos, redução do desemprego e ampliação de transferências — demandas financiáveis apenas por redistribuição de renda pessoal, utilização de capacidade ociosa, reservas cambiais/endividamento ou redução da taxa de lucro (tipologia de Kolm). Przeworski argumenta que as três primeiras fontes são insuficientes por si sós, restando a pressão sobre a taxa de lucro.</p>
+<p>Forçados a pagar salários mais altos e manter emprego acima do nível eficiente, os capitalistas respondem elevando preços de bens salariais, desencadeando dinâmica inflacionária ou, sob controle de preços, escassez e mercado negro — erosão dos ganhos salariais nominais, como ocorreu na França em 1936, no Chile e em Portugal. Diferentemente de um cenário “normal” em que o aumento de demanda estimularia investimento e emprego (a lógica, razoável em circunstâncias normais, do programa Vuskovic no Chile), quando as demandas econômicas crescem espontaneamente e são acompanhadas de transformações estruturais que ameaçam a própria instituição da propriedade privada, capitalistas racionais simplesmente não investem — não por conspiração organizada, mas porque o retorno esperado do investimento se torna nulo ou negativo sob risco elevado.</p>
+<p>Przeworski cita Kautsky para mostrar que mesmo os teóricos clássicos reconheciam que “se a produção não continuar, a sociedade inteira perecerá, o proletariado incluído” — e, portanto, que o proletariado vitorioso teria interesse em não desencadear crise econômica. Mas cita também Oskar Lange para expor o dilema irresolúvel: um governo socialista realmente decidido precisa escolher entre executar a socialização “de um só golpe” (arriscando pânico financeiro e colapso econômico imediato) ou garantir a imunidade da propriedade privada (abandonando, com isso, seus objetivos socialistas). Mesmo que o governo seja resoluto e tome todas as precauções recomendadas por Lange para tranquilizar pequenos proprietários, a transformação das relações de produção necessariamente desencadeia uma crise econômica — ponto em que o trecho disponível se interrompe, na descrição dos mecanismos concretos (rigidez física da reconversão produtiva, problemas de nacionalização, perda de capacidade organizativa da classe trabalhadora após a repressão dos movimentos de conselhos) que tornam essa crise praticamente inevitável, culminando na formulação do dilema atribuído por Przeworski a Olof Palme: “ou retornar a Stálin e Lênin, ou seguir o caminho que se junta à tradição da social-democracia”.</p>
+</section>
+<section id="observações-conclusivas" class="level2" data-number="17.14">
+<h2 data-number="17.14" class="anchored" data-anchor-id="observações-conclusivas"><span class="header-section-number">17.14</span> Observações conclusivas</h2>
+<p>O capítulo de Przeworski constrói um argumento estrutural, não meramente narrativo, sobre a trajetória da social-democracia europeia: cada etapa da sua história — a decisão de participar, a busca de alianças de classe, o abandono da nacionalização, a adesão ao keynesianismo — é apresentada não como desvio moral ou “traição” de um programa original, mas como consequência lógica de escolhas anteriores dentro de um sistema institucional (a democracia representativa capitalista) cujas regras — sobretudo a exigência de maiorias eleitorais em sociedades onde o proletariado nunca foi maioria — tornam certos resultados estruturalmente impossíveis e outros estruturalmente necessários. A erudição empírica do capítulo, sustentada em fontes primárias de dirigentes e teóricos de múltiplos partidos (alemão, sueco, belga, francês, britânico, austríaco, norueguês, finlandês) ao longo de quase um século (1850–1980), confere à tese um caráter comparativo robusto, e não apenas ilustrativo de um único caso nacional.</p>
+<p>O núcleo teórico do capítulo — explicitado sobretudo nas seções finais sobre as “bases econômicas do compromisso de classe” — antecipa o argumento central da obra: a dependência estrutural de qualquer governo, socialista ou não, em relação à lucratividade privada sob o capitalismo, o que faz do compromisso social-democrata não uma opção reversível por vontade política, mas uma condição sistêmica enquanto a propriedade dos meios de produção permanecer privada. Przeworski, contudo, não trata essa conclusão como fim da história: ao mostrar como a lógica da acumulação de reformas se esgota (a “abolição do reformismo” que decorre, paradoxalmente, do próprio sucesso parcial das reformas realizadas) e ao esboçar os mecanismos pelos quais uma tentativa genuína de transição teria de gerar crise econômica, o capítulo estabelece o problema analítico central que orientará o restante do livro: sob quais condições, se é que existem, uma transição democrática ao socialismo seria de fato viável — questão que o texto disponível deixa em aberto no momento em que se interrompe.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../notes/16_aula7.html" class="pagination-link" aria-label="Fichamento">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Fichamento</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

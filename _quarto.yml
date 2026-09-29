@@ -33,6 +33,11 @@ book:
       chapters:    
         - notes/13_aula6.qmd
         - notes/14_aula6.qmd
+    - part: "Aula 7"
+      chapters:    
+        - notes/15_aula7.qmd
+        - notes/16_aula7.qmd
+        - notes/17_aula7.qmd
 format:
   html:
     theme: 
