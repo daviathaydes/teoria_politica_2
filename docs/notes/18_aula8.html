@@ -1,0 +1,1111 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>18&nbsp; Síntese – Teoria Política II</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../notes/19_aula8.html" rel="next">
+<link href="../notes/17_aula7.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-266323079f2d76098f96f1d29db6e11e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-ddc865fa1c3e85cab640adee34b817e5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-266323079f2d76098f96f1d29db6e11e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>
+body {
+  text-align: justify;
+}
+</style>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/18_aula8.html">Aula 8</a></li><li class="breadcrumb-item"><a href="../notes/18_aula8.html"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Síntese</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Teoria Política II</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Prefácio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 1</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/01_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/02_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 2</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/03_aula2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/04_aula2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 3</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/05_aula3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/06_aula3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 4</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/07_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/08_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/09_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 5</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/10_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/11_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/12_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 6</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/13_aula6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/14_aula6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 7</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/15_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/16_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/17_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 8</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-8" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/18_aula8.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Síntese</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/19_aula8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Síntese</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#as-descrições-errôneas-da-constituição-inglesa" id="toc-as-descrições-errôneas-da-constituição-inglesa" class="nav-link active" data-scroll-target="#as-descrições-errôneas-da-constituição-inglesa"><span class="header-section-number">18.1</span> As descrições errôneas da Constituição inglesa</a></li>
+  <li><a href="#partes-dignificadas-e-partes-eficientes" id="toc-partes-dignificadas-e-partes-eficientes" class="nav-link" data-scroll-target="#partes-dignificadas-e-partes-eficientes"><span class="header-section-number">18.2</span> Partes dignificadas e partes eficientes</a></li>
+  <li><a href="#os-fundamentos-sociológicos-das-partes-dignificadas" id="toc-os-fundamentos-sociológicos-das-partes-dignificadas" class="nav-link" data-scroll-target="#os-fundamentos-sociológicos-das-partes-dignificadas"><span class="header-section-number">18.3</span> Os fundamentos sociológicos das partes dignificadas</a>
+  <ul class="collapse">
+  <li><a href="#o-desenvolvimento-desigual-do-gênero-humano" id="toc-o-desenvolvimento-desigual-do-gênero-humano" class="nav-link" data-scroll-target="#o-desenvolvimento-desigual-do-gênero-humano"><span class="header-section-number">18.3.1</span> O desenvolvimento desigual do gênero humano</a></li>
+  <li><a href="#o-peso-do-hábito" id="toc-o-peso-do-hábito" class="nav-link" data-scroll-target="#o-peso-do-hábito"><span class="header-section-number">18.3.2</span> O peso do hábito</a></li>
+  <li><a href="#o-mérito-característico-da-constituição-inglesa" id="toc-o-mérito-característico-da-constituição-inglesa" class="nav-link" data-scroll-target="#o-mérito-característico-da-constituição-inglesa"><span class="header-section-number">18.3.3</span> O mérito característico da Constituição inglesa</a></li>
+  </ul></li>
+  <li><a href="#o-gabinete-o-segredo-eficiente-da-constituição" id="toc-o-gabinete-o-segredo-eficiente-da-constituição" class="nav-link" data-scroll-target="#o-gabinete-o-segredo-eficiente-da-constituição"><span class="header-section-number">18.4</span> O gabinete: o segredo eficiente da Constituição</a>
+  <ul class="collapse">
+  <li><a href="#fusão-não-separação-dos-poderes" id="toc-fusão-não-separação-dos-poderes" class="nav-link" data-scroll-target="#fusão-não-separação-dos-poderes"><span class="header-section-number">18.4.1</span> Fusão, não separação, dos poderes</a></li>
+  <li><a href="#a-escolha-dos-ministros-e-o-primeiro-ministro-como-magistrado-eletivo" id="toc-a-escolha-dos-ministros-e-o-primeiro-ministro-como-magistrado-eletivo" class="nav-link" data-scroll-target="#a-escolha-dos-ministros-e-o-primeiro-ministro-como-magistrado-eletivo"><span class="header-section-number">18.4.2</span> A escolha dos ministros e o primeiro-ministro como magistrado eletivo</a></li>
+  <li><a href="#essência-e-acidentes-do-gabinete" id="toc-essência-e-acidentes-do-gabinete" class="nav-link" data-scroll-target="#essência-e-acidentes-do-gabinete"><span class="header-section-number">18.4.3</span> Essência e acidentes do gabinete</a></li>
+  <li><a href="#o-segredo-das-deliberações" id="toc-o-segredo-das-deliberações" class="nav-link" data-scroll-target="#o-segredo-das-deliberações"><span class="header-section-number">18.4.4</span> O segredo das deliberações</a></li>
+  <li><a href="#o-poder-de-dissolução-uma-criatura-que-pode-destruir-seus-criadores" id="toc-o-poder-de-dissolução-uma-criatura-que-pode-destruir-seus-criadores" class="nav-link" data-scroll-target="#o-poder-de-dissolução-uma-criatura-que-pode-destruir-seus-criadores"><span class="header-section-number">18.4.5</span> O poder de dissolução: uma criatura que pode destruir seus criadores</a></li>
+  </ul></li>
+  <li><a href="#governo-de-gabinete-versus-governo-presidencial" id="toc-governo-de-gabinete-versus-governo-presidencial" class="nav-link" data-scroll-target="#governo-de-gabinete-versus-governo-presidencial"><span class="header-section-number">18.5</span> Governo de gabinete versus governo presidencial</a>
+  <ul class="collapse">
+  <li><a href="#em-tempos-tranquilos-legislação-tributação-e-responsabilidade" id="toc-em-tempos-tranquilos-legislação-tributação-e-responsabilidade" class="nav-link" data-scroll-target="#em-tempos-tranquilos-legislação-tributação-e-responsabilidade"><span class="header-section-number">18.5.1</span> Em tempos tranquilos: legislação, tributação e responsabilidade</a></li>
+  <li><a href="#a-educação-política-da-nação" id="toc-a-educação-política-da-nação" class="nav-link" data-scroll-target="#a-educação-política-da-nação"><span class="header-section-number">18.5.2</span> A educação política da nação</a></li>
+  <li><a href="#o-enfraquecimento-do-executivo" id="toc-o-enfraquecimento-do-executivo" class="nav-link" data-scroll-target="#o-enfraquecimento-do-executivo"><span class="header-section-number">18.5.3</span> O enfraquecimento do Executivo</a></li>
+  <li><a href="#a-qualidade-da-escolha-eleição-secundária-e-o-parlamento-como-colégio-eleitoral" id="toc-a-qualidade-da-escolha-eleição-secundária-e-o-parlamento-como-colégio-eleitoral" class="nav-link" data-scroll-target="#a-qualidade-da-escolha-eleição-secundária-e-o-parlamento-como-colégio-eleitoral"><span class="header-section-number">18.5.4</span> A qualidade da escolha: eleição secundária e o Parlamento como colégio eleitoral</a></li>
+  <li><a href="#a-degradação-da-vida-pública" id="toc-a-degradação-da-vida-pública" class="nav-link" data-scroll-target="#a-degradação-da-vida-pública"><span class="header-section-number">18.5.5</span> A degradação da vida pública</a></li>
+  </ul></li>
+  <li><a href="#em-tempos-de-crise-a-reserva-de-poder-do-governo-de-gabinete" id="toc-em-tempos-de-crise-a-reserva-de-poder-do-governo-de-gabinete" class="nav-link" data-scroll-target="#em-tempos-de-crise-a-reserva-de-poder-do-governo-de-gabinete"><span class="header-section-number">18.6</span> Em tempos de crise: a reserva de poder do governo de gabinete</a>
+  <ul class="collapse">
+  <li><a href="#a-guerra-civil-norte-americana-e-o-governo-por-uma-quantidade-desconhecida" id="toc-a-guerra-civil-norte-americana-e-o-governo-por-uma-quantidade-desconhecida" class="nav-link" data-scroll-target="#a-guerra-civil-norte-americana-e-o-governo-por-uma-quantidade-desconhecida"><span class="header-section-number">18.6.1</span> A guerra civil norte-americana e o “governo por uma quantidade desconhecida”</a></li>
+  </ul></li>
+  <li><a href="#observações-conclusivas" id="toc-observações-conclusivas" class="nav-link" data-scroll-target="#observações-conclusivas"><span class="header-section-number">18.7</span> Observações conclusivas</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/18_aula8.html">Aula 8</a></li><li class="breadcrumb-item"><a href="../notes/18_aula8.html"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Síntese</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Síntese</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>BAGEHOT, Walter (2001). <em>The English Constitution</em>. Cambridge: Cambridge University Press (cap. 1, “The Cabinet”, pp.&nbsp;3–22).</p>
+<p>No capítulo de abertura de <em>The English Constitution</em>, Walter Bagehot propõe desmontar as duas descrições canônicas da Constituição inglesa — a da separação dos poderes legislativo, executivo e judiciário, e a da “balança” entre os elementos monárquico, aristocrático e democrático (a teoria dos <em>checks and balances</em>) — e substituí-las por uma análise da “realidade viva” do regime. O argumento parte de uma constatação sobre a linguagem política: uma constituição histórica que conserva sua “mesmice exterior” enquanto sofre uma “mudança interior oculta” transmite a cada geração palavras e máximas que já deixaram de ser verdadeiras. A Constituição inglesa é como um velho que ainda veste, com apego, as roupas da moda de sua juventude: o que se vê dele é o mesmo; o que não se vê está inteiramente alterado.</p>
+<p>Para compreendê-la, Bagehot introduz a distinção que estrutura toda a obra: as constituições antigas têm partes <strong>dignificadas</strong> (<em>dignified</em>), que suscitam e preservam a reverência da população, e partes <strong>eficientes</strong> (<em>efficient</em>), pelas quais o governo de fato funciona e governa. As primeiras conquistam a autoridade; as segundas a empregam. A excelência característica da Constituição inglesa estaria em combinar partes dignificadas muito complexas, antigas e veneráveis com uma parte eficiente simples e relativamente moderna.</p>
+<p>O “segredo eficiente” da Constituição é a <strong>fusão quase completa dos poderes executivo e legislativo</strong>, e o elo dessa fusão é o <strong>gabinete</strong> — “um comitê do corpo legislativo selecionado para ser o corpo executivo”. Bagehot define o gabinete por sua essência (ser escolhido pelo Legislativo entre pessoas de sua confiança), distingue-a dos seus “acidentes” históricos, e enfatiza dois traços: o segredo absoluto de suas deliberações e o poder de dissolver a assembleia que o criou. A segunda metade do capítulo compara sistematicamente o governo de gabinete com seu “grande competidor”, o sistema presidencial norte-americano, sustentando a superioridade do primeiro tanto em tempos tranquilos (cooperação entre Executivo e Legislativo, educação política da nação, qualidade dos estadistas e do mecanismo de seleção) quanto, sobretudo, em tempos de crise, quando o governo de gabinete dispõe de uma “reserva de poder” — a capacidade de trocar o governante conforme a ocasião — que a rigidez de mandatos fixos do presidencialismo nega.</p>
+<section id="as-descrições-errôneas-da-constituição-inglesa" class="level2" data-number="18.1">
+<h2 data-number="18.1" class="anchored" data-anchor-id="as-descrições-errôneas-da-constituição-inglesa"><span class="header-section-number">18.1</span> As descrições errôneas da Constituição inglesa</h2>
+<p>Bagehot parte de uma citação de Mill (“sobre todos os grandes assuntos, muito resta a dizer”) para afirmar que nenhum tema confirma tanto a máxima quanto a Constituição inglesa: a literatura acumulada é enorme, mas o observador da prática encontrará na vida muito que não está nos livros, e não encontrará na prática rude muitos dos refinamentos da teoria literária.</p>
+<p>Duas descrições, “de imensa influência”, são declaradas erradas:</p>
+<ul>
+<li><strong>Separação dos poderes</strong>: a tese de que os poderes legislativo, executivo e judiciário estão inteiramente divididos, confiados a pessoas distintas, sem que um interfira no trabalho do outro — com a eloquência que atribui ao “gênio rude” inglês, já na Idade Média, a realização prática daquilo que os filósofos apenas haviam proposto no papel.</li>
+<li><strong>Equilíbrio dos três poderes</strong>: a tese de que a excelência da Constituição reside na união balanceada dos elementos monárquico, aristocrático e democrático, cada um com participação na soberania suprema e cujo assentimento conjunto seria necessário à ação dela. Rei, Lordes e Comuns seriam não só a forma exterior, mas a “essência motora” do regime, e a Inglaterra teria mostrado que os defeitos de cada forma pura podem neutralizar-se mutuamente, produzindo um bom todo <em>por meio</em> dos defeitos das partes.</li>
+</ul>
+<p>Bagehot extrai da segunda tese uma consequência que pretende refutar: se ela fosse verdadeira, a Constituição inglesa só poderia ser construída a partir de materiais medievais — monarquia e aristocracia — que são “acidentes de um período e de uma região”. Os Estados Unidos não poderiam ter-se tornado monárquicos ainda que a convenção constituinte o decretasse: a “reverência mística” e a “lealdade religiosa” essenciais a uma verdadeira monarquia são sentimentos imaginativos que nenhuma legislatura pode fabricar. “Seria tão fácil adotar um pai quanto fazer uma monarquia.” Se a parte prática da Constituição dependesse dessa acumulação curiosa de materiais medievais, seu interesse seria apenas histórico e sua imitabilidade, muito restrita.</p>
+</section>
+<section id="partes-dignificadas-e-partes-eficientes" class="level2" data-number="18.2">
+<h2 data-number="18.2" class="anchored" data-anchor-id="partes-dignificadas-e-partes-eficientes"><span class="header-section-number">18.2</span> Partes dignificadas e partes eficientes</h2>
+<p>A distinção central do capítulo é apresentada como chave de compreensão de qualquer instituição de longa formação histórica que governe populações heterogêneas. Há:</p>
+<ul>
+<li><strong>partes dignificadas</strong>: as que excitam e preservam a reverência da população;</li>
+<li><strong>partes eficientes</strong>: aquelas pelas quais o governo de fato trabalha e governa.</li>
+</ul>
+<p>Bagehot ressalva que as duas não são separáveis “com exatidão microscópica”, pois “o gênio dos grandes negócios abomina a minúcia da divisão”. Toda constituição bem-sucedida precisa cumprir dois objetivos sucessivos: primeiro <strong>ganhar autoridade</strong>, depois <strong>usá-la</strong> — conquistar a lealdade e a confiança dos homens e, em seguida, empregar essa homenagem no trabalho de governo.</p>
+<p>O autor rejeita duas escolas opostas. Os “homens práticos” que desprezam as partes dignificadas por não “fazerem negócio” erram; mas também erram os que, desconfiando dessa filosofia nua, fabricam argumentos sutis para provar que as partes dignificadas seriam peças de utilidade substantiva. A posição de Bagehot é outra: as partes dignificadas <strong>trazem a força</strong> ao governo, atraem sua força motriz; as eficientes apenas <strong>empregam</strong> essa força. Elas podem não fazer nada que um regime mais simples não fizesse melhor, mas são “os preliminares, os pré-requisitos necessários de todo trabalho”: “erguem o exército, embora não vençam a batalha”. Se todos os súditos pensassem apenas no útil, concordassem sobre o que é útil e sobre como alcançá-lo, as partes eficientes bastariam — mas o mundo está organizado de outra forma.</p>
+</section>
+<section id="os-fundamentos-sociológicos-das-partes-dignificadas" class="level2" data-number="18.3">
+<h2 data-number="18.3" class="anchored" data-anchor-id="os-fundamentos-sociológicos-das-partes-dignificadas"><span class="header-section-number">18.3</span> Os fundamentos sociológicos das partes dignificadas</h2>
+<p>Bagehot justifica a necessidade das partes dignificadas com dois argumentos.</p>
+<section id="o-desenvolvimento-desigual-do-gênero-humano" class="level3" data-number="18.3.1">
+<h3 data-number="18.3.1" class="anchored" data-anchor-id="o-desenvolvimento-desigual-do-gênero-humano"><span class="header-section-number">18.3.1</span> O desenvolvimento desigual do gênero humano</h3>
+<p>O primeiro é o “fato mais estranho, embora o mais certo da natureza”: o desenvolvimento desigual da espécie humana. Contrastando as tribos primitivas — que mal satisfaziam necessidades materiais, sem cultura, ócio, poesia, moralidade, com uma espécie de magia por religião — com a Europa atual, Bagehot rejeita a noção, latente na filosofia política, de que em pouco tempo todos os seres humanos poderiam ser levados ao mesmo nível. Numa grande comunidade como a Inglaterra coexistem multidões “pouco mais civilizadas que a maioria de dois mil anos atrás” e outras, ainda mais numerosas, equivalentes aos melhores de mil anos antes. As classes baixas e médias, julgadas pelo padrão dos “dez mil” educados, seriam “estreitas, ininteligentes, sem curiosidade” — e o autor propõe o teste da cozinha: o que parece óbvio a um homem culto soará ininteligível e desvairado à criada e ao lacaio. As grandes comunidades são como grandes montanhas, com estratos primários, secundários e terciários de progresso; uma filosofia política que esqueça essas diferenças será “radicalmente falsa”, pois levará a esperar o que não existe.</p>
+<p>A consequência política é que as classes baixas não se absorvem no útil — “não gostam de nada tão pobre”. Nenhum orador impressionou apelando às necessidades físicas mais simples, salvo quando podia imputá-las à tirania de outra classe; milhares impressionaram apelando a sonhos vagos de glória, império ou nacionalidade. Essas camadas sacrificam tudo por uma “ideia” que parece transcender a realidade, mas não se interessam pelos fins palpáveis do governo nem compreendem como alcançá-los. Daí que os elementos que mais facilmente excitam reverência sejam os <strong>teatrais</strong>: o que apela aos sentidos, o que é místico em suas pretensões e oculto em seu modo de ação, o que é brilhante aos olhos, visto vivamente por um instante e depois não mais. Longe de serem as partes mais úteis, as partes dignificadas tendem a ser as menos úteis, por estarem ajustadas às camadas que menos se importam e pior julgam sobre a utilidade.</p>
+</section>
+<section id="o-peso-do-hábito" class="level3" data-number="18.3.2">
+<h3 data-number="18.3.2" class="anchored" data-anchor-id="o-peso-do-hábito"><span class="header-section-number">18.3.2</span> O peso do hábito</h3>
+<p>O segundo argumento, “dificilmente menos importante” numa constituição antiga, é o papel do hábito. Mesmo os homens mais intelectuais são movidos tanto pelo que lhes é costumeiro quanto pelo que escolhem; a parte ativa e voluntária do homem é muito pequena e seria nula se não fosse economizada por “uma espécie sonolenta de hábito”. Sem ele, as energias se dissipariam em pequenas tentativas de melhoria, e numa crise que exigisse ação combinada nenhum par de homens estaria próximo o bastante para agir em conjunto. A parte tradicional da natureza humana é, <em>ex vi termini</em>, mais facilmente impressionada pelo que é transmitido: “as instituições de ontem são de longe as melhores para hoje” quanto à prontidão, influência e obediência. Mas Bagehot introduz a tensão decisiva: as instituições mais imponentes são as mais antigas, e o mundo muda tanto que não se deve esperar que elas sejam também as mais eficientes. O venerável adquire influência por sua dignidade inerente, mas não a usa tão bem quanto criações novas, aptas ao mundo moderno.</p>
+</section>
+<section id="o-mérito-característico-da-constituição-inglesa" class="level3" data-number="18.3.3">
+<h3 data-number="18.3.3" class="anchored" data-anchor-id="o-mérito-característico-da-constituição-inglesa"><span class="header-section-number">18.3.3</span> O mérito característico da Constituição inglesa</h3>
+<p>Disso resulta a fórmula sintética: as partes dignificadas da Constituição inglesa são muito complicadas e algo imponentes, muito antigas e bastante veneráveis; sua parte eficiente, ao menos em ação crítica, é decididamente simples e bastante moderna. A Inglaterra “tropeçou” numa constituição que, embora cheia de defeitos incidentais e da “pior execução” em assuntos secundários, tem dois méritos capitais: uma parte eficiente simples que, quando necessário, funciona melhor que qualquer instrumento de governo já testado; e partes históricas, complexas, augustas e teatrais que “conquistam a multidão” e guiam, por uma influência “insensível mas onipotente”, as associações dos súditos. “Sua essência é forte com a força da simplicidade moderna; seu exterior é augusto com a grandeza gótica de uma era mais imponente.” A essência simples pode ser transplantada, <em>mutatis mutandis</em>, para países muito variados; o exterior augusto — “o que a maioria dos homens pensa que ela é” — restringe-se a nações com história análoga e relíquias políticas semelhantes. Com isso Bagehot inverte a conclusão da teoria do equilíbrio: o que é inimitável na Constituição inglesa é justamente o acessório, não o essencial.</p>
+</section>
+</section>
+<section id="o-gabinete-o-segredo-eficiente-da-constituição" class="level2" data-number="18.4">
+<h2 data-number="18.4" class="anchored" data-anchor-id="o-gabinete-o-segredo-eficiente-da-constituição"><span class="header-section-number">18.4</span> O gabinete: o segredo eficiente da Constituição</h2>
+<section id="fusão-não-separação-dos-poderes" class="level3" data-number="18.4.1">
+<h3 data-number="18.4.1" class="anchored" data-anchor-id="fusão-não-separação-dos-poderes"><span class="header-section-number">18.4.1</span> Fusão, não separação, dos poderes</h3>
+<p>O “segredo eficiente” da Constituição inglesa é a união estreita, a “fusão quase completa” dos poderes executivo e legislativo. Contra a teoria dos livros, que atribui a excelência do regime à separação inteira desses poderes, Bagehot afirma que seu mérito está em sua “singular aproximação”. O elo é o <strong>gabinete</strong>: “um comitê do corpo legislativo selecionado para ser o corpo executivo” — o maior dos comitês do Legislativo, composto pelos homens em quem este mais confia.</p>
+</section>
+<section id="a-escolha-dos-ministros-e-o-primeiro-ministro-como-magistrado-eletivo" class="level3" data-number="18.4.2">
+<h3 data-number="18.4.2" class="anchored" data-anchor-id="a-escolha-dos-ministros-e-o-primeiro-ministro-como-magistrado-eletivo"><span class="header-section-number">18.4.2</span> A escolha dos ministros e o primeiro-ministro como magistrado eletivo</h3>
+<p>O Legislativo não escolhe os ministros diretamente, mas é “quase onipotente” em escolhê-los indiretamente. Bagehot historiciza a transformação: um século antes, a Coroa ainda tinha escolha real dos ministros, embora não mais da política; Walpole precisava administrar não só o Parlamento, mas também o palácio, para que uma intriga de corte não o expulsasse. A nação escolhia a política, a Coroa os ministros. Restam “remanescentes importantes” dessa prerrogativa — o favor de Guilherme IV fez de Lord Melbourne chefe dos <em>whigs</em> quando era apenas um entre vários rivais, e à morte de Palmerston a Rainha talvez possa escolher livremente entre dois ou três estadistas. Mas, como regra, o primeiro-ministro nominal é escolhido pelo Legislativo, e o primeiro-ministro real, para a maioria dos fins — o líder da Câmara dos Comuns —, quase sem exceção.</p>
+<p>Daí a tese de que a Inglaterra tem um <strong>primeiro magistrado eletivo</strong> tão verdadeiramente quanto os norte-americanos. A Rainha encabeça apenas a parte dignificada; o primeiro-ministro, a parte eficiente. “A Coroa é a ‘fonte da honra’; mas o Tesouro é a fonte dos negócios.” A diferença em relação ao presidente norte-americano é que o primeiro-ministro inglês não é eleito diretamente pelo povo, mas pelos representantes do povo — um caso de “dupla eleição”. O Legislativo, eleito nominalmente para fazer leis, encontra de fato sua principal ocupação em <strong>fazer e manter um Executivo</strong>.</p>
+<p>O primeiro-ministro, por sua vez, escolhe seus associados apenas dentro de um “círculo encantado”: a posição da maioria dos parlamentares impede seu convite ao gabinete, e a de alguns poucos o torna obrigatório. Entre a lista compulsória e a lista impossível, sua escolha independente é pequena e se estende mais à <strong>distribuição das pastas</strong> do que à escolha dos ministros. Seu alto patronato é um poder considerável, mas exercido sob restrições estreitas e muito menor do que parece em teoria.</p>
+</section>
+<section id="essência-e-acidentes-do-gabinete" class="level3" data-number="18.4.3">
+<h3 data-number="18.4.3" class="anchored" data-anchor-id="essência-e-acidentes-do-gabinete"><span class="header-section-number">18.4.3</span> Essência e acidentes do gabinete</h3>
+<p>Bagehot oferece uma definição: o gabinete é “um conselho de controle escolhido pelo Legislativo, entre pessoas que ele conhece e em quem confia, para governar a nação”. São <strong>acidentes inessenciais</strong> o modo particular de seleção dos ministros ingleses, a ficção de que sejam, em sentido político, “servidores da Rainha” e a regra que limita a escolha a membros do Legislativo. A essência é apenas ser escolhido pelo Legislativo entre pessoas agradáveis a ele e de sua confiança — naturalmente, sobretudo seus membros, mas não necessariamente. Um gabinete com não membros do Legislativo poderia cumprir todas as funções úteis; aliás, os pares, que compõem grande parte dos gabinetes, são hoje membros apenas de uma <strong>assembleia subordinada</strong>. A influência governante passou para a chamada câmara baixa, “inferior como instituição dignificada, superior como instituição eficiente”. Uma vantagem principal da Câmara dos Lordes na época seria justamente servir de <strong>reservatório de ministros</strong>: sem ela, a menos que a composição dos Comuns melhorasse ou a exigência de que ministros pertençam ao Legislativo fosse relaxada, seria difícil encontrar ministros suficientes.</p>
+<p>A fórmula final da definição condensa o argumento: o gabinete é um “comitê de combinação — um hífen que une, uma fivela que prende, a parte legislativa do Estado à parte executiva. Em sua origem pertence a uma; em sua função, à outra”.</p>
+</section>
+<section id="o-segredo-das-deliberações" class="level3" data-number="18.4.4">
+<h3 data-number="18.4.4" class="anchored" data-anchor-id="o-segredo-das-deliberações"><span class="header-section-number">18.4.4</span> O segredo das deliberações</h3>
+<p>O ponto “mais curioso” sobre o gabinete é quão pouco se sabe dele. Suas reuniões são secretas não só em teoria, mas de fato: pela prática vigente, nenhuma ata oficial é mantida (a segunda edição, registra a nota editorial, acrescenta “em todos os casos ordinários”, depois que Bagehot recebeu do terceiro Earl Grey atas feitas pelo segundo Earl como primeiro-ministro em 1830–4), até notas privadas são desencorajadas, e nem a Câmara dos Comuns em seus momentos mais turbulentos permitiria a leitura de uma nota de reunião. O comitê que une o poder de fazer leis ao de executá-las — e que, enquanto dura e se mantém unido, é “o corpo mais poderoso do Estado” — é inteiramente secreto. Diz-se que se assemelha a um conselho de diretores desordenado, “onde muitos falam e poucos escutam — mas ninguém sabe”. Em nota, Bagehot relata a anedota (cuja veracidade não garante) de Lord Melbourne, ao fim da reunião que decidiu propor um imposto fixo sobre o trigo, encostado à porta: “Não importa muito o que dizemos, mas lembrem-se: temos todos de dizer a mesma coisa.”</p>
+</section>
+<section id="o-poder-de-dissolução-uma-criatura-que-pode-destruir-seus-criadores" class="level3" data-number="18.4.5">
+<h3 data-number="18.4.5" class="anchored" data-anchor-id="o-poder-de-dissolução-uma-criatura-que-pode-destruir-seus-criadores"><span class="header-section-number">18.4.5</span> O poder de dissolução: uma criatura que pode destruir seus criadores</h3>
+<p>O gabinete é um comitê dotado de um poder que nenhuma assembleia, salvo por acidentes históricos e após experiência feliz, teria confiado a um comitê: <strong>o poder de dissolver a assembleia que o nomeou</strong>. É um comitê com “veto suspensivo” e “poder de apelação”: nomeado por um Parlamento, pode apelar ao seguinte. Em teoria, a dissolução cabe apenas ao soberano, e restam “vestígios de dúvida” sobre se este é sempre obrigado a dissolver quando o gabinete o pede; mas, negligenciadas essas exceções pequenas e duvidosas, o gabinete escolhido por uma Câmara dos Comuns pode apelar à próxima. Por isso o sistema inglês não é uma absorção do Executivo pelo Legislativo, mas <strong>uma fusão</strong> dos dois: ou o gabinete legisla e age, ou pode dissolver. “É uma criatura, mas tem o poder de destruir seus criadores”; “derivado em sua origem, mas destrutivo em sua ação”.</p>
+</section>
+</section>
+<section id="governo-de-gabinete-versus-governo-presidencial" class="level2" data-number="18.5">
+<h2 data-number="18.5" class="anchored" data-anchor-id="governo-de-gabinete-versus-governo-presidencial"><span class="header-section-number">18.5</span> Governo de gabinete versus governo presidencial</h2>
+<p>Para medir a importância dessa fusão, que poderia parecer “assunto seco e pequeno”, Bagehot a compara com seu “grande competidor”, que, “a menos que se tome cuidado”, parece destinado a ultrapassá-la no progresso do mundo: o <strong>sistema presidencial</strong>, cuja característica é que o presidente é eleito pelo povo por um processo e a Câmara dos Representantes por outro. A independência entre Legislativo e Executivo é a qualidade específica do governo presidencial, assim como sua fusão é o princípio do governo de gabinete.</p>
+<section id="em-tempos-tranquilos-legislação-tributação-e-responsabilidade" class="level3" data-number="18.5.1">
+<h3 data-number="18.5.1" class="anchored" data-anchor-id="em-tempos-tranquilos-legislação-tributação-e-responsabilidade"><span class="header-section-number">18.5.1</span> Em tempos tranquilos: legislação, tributação e responsabilidade</h3>
+<p>A essência de uma era civilizada é que a administração exige o apoio contínuo da legislação, e a tributação é sua forma principal. As despesas de um governo civilizado variam continuamente — educação, disciplina prisional, arte, ciência, defesa — e, se quem executa não é quem legisla, haverá controvérsia: “os que impõem tributos certamente brigarão com os que os requerem”. O Executivo fica mutilado por não obter as leis de que precisa; o Legislativo é “estragado” por agir sem responsabilidade, “desmoralizado pela liberdade” de tomar decisões cujos efeitos outros sofrerão.</p>
+<p>Nos Estados Unidos, essa dificuldade gerou uma semiconexão: o Secretário do Tesouro, que não pode ir ao Congresso propor o que deseja, apenas escrever cartas, tenta obter um presidente da comissão de finanças favorável ao imposto, que tente persuadir a comissão, que tente persuadir a Câmara. Essa cadeia, sujeita a interrupções contínuas, pode bastar para um único imposto em ocasião afortunada, mas dificilmente aprovará um orçamento complexo em tempos de dificuldade financeira. Bagehot ilustra a fricção inevitável com o caso anglo-indiano — um “Chanceler do Tesouro indiano” falando de finanças inglesas em Calcutá e um inglês falando de finanças indianas na Inglaterra, cujos números e políticas nunca coincidem — e, em nota, com a correspondência financeira irritada do Congresso confederado de Richmond com Jefferson Davis. O problema decisivo é a <strong>responsabilidade</strong>: quando os impostos não rendem o esperado, a quem punir? Talvez o secretário não tenha persuadido o presidente da comissão, este a comissão, a comissão a assembleia. Resta apenas o Legislativo, “um vasto corpo heterogêneo difícil de punir”, que é justamente quem deveria punir.</p>
+<p>O mesmo vale para toda administração. Na Inglaterra, numa ocasião vital, o gabinete pode forçar a legislação com a ameaça de renúncia e a de dissolução; nenhuma delas existe num Estado presidencial, onde o Legislativo não pode ser dissolvido e não se importa com uma renúncia, pois não precisa encontrar o sucessor. Assim, diante de divergência, Legislativo e Executivo lutam até o fim de seus mandatos. Bagehot admite uma exceção aproximada: quando não há nada pelo que lutar, como nos Estados Unidos antes da guerra civil, graças à distância de outros Estados e às condições econômicas favoráveis; mas, submetido à legislação inglesa dos últimos trinta anos, aquele governo teria revelado muito mais claramente a discordância entre os dois poderes. (Nota do autor: a passagem foi escrita logo após o assassinato de Lincoln, quando todos esperavam que Johnson fosse hostil ao Sul.)</p>
+</section>
+<section id="a-educação-política-da-nação" class="level3" data-number="18.5.2">
+<h3 data-number="18.5.2" class="anchored" data-anchor-id="a-educação-política-da-nação"><span class="header-section-number">18.5.2</span> A educação política da nação</h3>
+<p>“Pior ainda”: o governo de gabinete <strong>educa a nação</strong>; o presidencial não a educa e pode corrompê-la. A Inglaterra teria inventado a expressão “Oposição de Sua Majestade”, sendo o primeiro governo a tornar a crítica da administração tão parte do regime quanto a própria administração — consequência direta do governo de gabinete. A assembleia legislativa é “o grande motor de instrução popular e controvérsia política”; o sistema de gabinete garante debates porque eles são o meio pelo qual estadistas se anunciam para governos futuros e se confirmam nos presentes. As “catástrofes decisivas” desse governo são votações críticas precedidas de belas discussões: tudo o que vale a pena dizer será dito, e a nação é forçada a ouvir todos os lados. A natureza humana despreza longos argumentos que nada produzem, mas atende a grandes resultados — e uma mudança de governo é um grande resultado, com “uma centena de ramificações”, que dá esperança a muitos e a tira de muitos. Debates que podem terminar nessa catástrofe são ouvidos e penetram fundo na mente nacional.</p>
+<p>Viajantes notaram que mesmo os estados do Norte norte-americano “não são especialmente dados à política” e não possuem uma opinião pública “acabada e castigada” como a inglesa. Bagehot recusa a explicação pela “raça ianque”: os ingleses também não se interessariam por política sem motivo. Na Inglaterra, a nação participa da crise decisiva; a opinião “de fora” influencia a votação no Parlamento, e a nação, sentindo que seu julgamento importa, esforça-se por julgar. Sob o presidencialismo, salvo no momento eleitoral, a nação “não tem a urna diante de si; sua virtude se foi, e ela tem de esperar até que seu instante de despotismo retorne”. Os debates no Legislativo são “prólogos sem peça”: não se pode derrubar o governo, o prêmio do poder não está nas mãos do Legislativo, e ninguém se importa com ele.</p>
+<p>O mesmo vale para a imprensa, que poderia parecer capaz de suprir essa deficiência. Ela também nada pode fazer, pois não pode mudar a administração eleita por prazo fixo. Isso explicaria o paradoxo de um povo que lê mais jornais do que qualquer outro ter jornais ruins: eles não têm o mesmo motivo para serem bons. Na Inglaterra, em momentos de crise, artigos eficazes são decisivos — “o <em>Times</em> fez muitos ministérios”, sobretudo num período de parlamentos divididos e governos sem “poder bruto de voto”. “Se um jornal de Washington pudesse ter derrubado o Sr.&nbsp;Lincoln, haveria boa escrita e belos argumentos nos jornais de Washington”; mas eles não podem remover um presidente, assim como o <em>Times</em> não pode remover um <em>lord mayor</em> durante seu ano de ofício.</p>
+</section>
+<section id="o-enfraquecimento-do-executivo" class="level3" data-number="18.5.3">
+<h3 data-number="18.5.3" class="anchored" data-anchor-id="o-enfraquecimento-do-executivo"><span class="header-section-number">18.5.3</span> O enfraquecimento do Executivo</h3>
+<p>Pode parecer contraditório dizer que a divisão dos poderes enfraquece também o Executivo, mas não é: ela enfraquece a força agregada do governo e, portanto, ambas as metades. Na Inglaterra, um gabinete forte obtém a concordância do Legislativo para tudo que facilite sua administração — ele é, por assim dizer, o próprio Legislativo. Um presidente tende a ser tolhido pelo Parlamento, porque a tendência natural dos legisladores é tornar-se conspícuos: ao apoiar, servem aos propósitos alheios; ao derrotar, impõem suas próprias opiniões; “são os primeiros se vencem, auxiliares se apoiam”. A fraqueza do Executivo norte-americano era o grande tema dos críticos antes da rebelião confederada.</p>
+</section>
+<section id="a-qualidade-da-escolha-eleição-secundária-e-o-parlamento-como-colégio-eleitoral" class="level3" data-number="18.5.4">
+<h3 data-number="18.5.4" class="anchored" data-anchor-id="a-qualidade-da-escolha-eleição-secundária-e-o-parlamento-como-colégio-eleitoral"><span class="header-section-number">18.5.4</span> A qualidade da escolha: eleição secundária e o Parlamento como colégio eleitoral</h3>
+<p>O presidencialismo também enfraquece o Executivo em sua <strong>qualidade intrínseca</strong>. O gabinete resulta de uma eleição secundária, e Bagehot sustenta que esta só é preferível à primária sob condições específicas. Num país eleitoralmente ativo, “a eleição de candidatos para eleger candidatos é uma farsa”: o Colégio Eleitoral norte-americano, concebido para exercer discrição real, tornou-se mero mensageiro; o delegado eleito para votar em Lincoln ou Breckenridge “apenas pega uma cédula e a deposita na urna”.</p>
+<p>A Câmara dos Comuns sofre influências semelhantes — seus membros são eleitos sobretudo para apoiar um ministério —, mas há uma “distinção capital”: suas funções são importantes e <strong>contínuas</strong>. Ela não se dissolve após eleger seu governante; vigia, legisla, instala e derruba ministérios dia a dia, sendo por isso um corpo eleitoral <strong>real</strong>. O Parlamento de 1857, eleito como nenhum outro para apoiar um premiê — sobre a “chapa Palmerston”, como diriam os norte-americanos —, derrubou Lord Palmerston antes de completar dois anos.</p>
+<p>Um <strong>bom</strong> Parlamento é, além disso, um excelente órgão de escolha: sua maioria deve representar a inteligência média do país, e seus membros os interesses, opiniões e preconceitos especiais da comunidade — “um advogado para cada seita particular e um vasto corpo neutro de nenhuma seita, homogêneo e judicial, como a própria nação”. Próximo da vida política e sentindo a responsabilidade dos negócios, ele é aquilo que Washington e Hamilton tentaram criar: “um colégio eleitoral dos homens seletos da nação”.</p>
+<p>A alternativa é a própria nação como eleitorado, que, “segundo a teoria e a experiência”, é em quase todos os casos um mau eleitorado. A segunda eleição de Lincoln, quando os estados federais estavam unidos num único objetivo, teria sido uma das raras escolhas efetivas da nação. Em quase todos os casos, o presidente é escolhido por uma maquinaria de <em>caucuses</em> e combinações: “não é a escolha da nação, é a escolha dos manipuladores” (<em>wire-pullers</em>). Num eleitorado muito grande, em tempos tranquilos, o eleitor só evita desperdiçar o voto integrando uma grande organização e, com isso, abdica de sua função eleitoral em favor dos gestores. A nação que escolhe sob a direção de agitadores é como “um homem grande e preguiçoso, com uma mente pequena e viciosa”: move-se lentamente, mas ao comando de uma má intenção; “pretende pouco, mas pretende esse pouco mal”.</p>
+</section>
+<section id="a-degradação-da-vida-pública" class="level3" data-number="18.5.5">
+<h3 data-number="18.5.5" class="anchored" data-anchor-id="a-degradação-da-vida-pública"><span class="header-section-number">18.5.5</span> A degradação da vida pública</h3>
+<p>Além de escolher pior, a nação escolhe entre pessoas piores. Os constituintes norte-americanos foram criticados por excluírem os ministros do presidente do Congresso, mas, segundo seus próprios fins, decidiram com sabedoria: queriam manter o Legislativo absolutamente distinto do Executivo, acreditando — erroneamente — que tal separação existia na Constituição inglesa. Se os ministros não fossem excluídos, eles se tornariam o Executivo e eclipsariam o próprio presidente, pois uma câmara legislativa é “gananciosa e cobiçosa” e tomará a administração se puder.</p>
+<p>Mas essa exclusão, essencial ao presidencialismo, causa a <strong>degradação da vida pública</strong>. Sem a esperança de ação e a possibilidade de responsabilidade, um homem de primeira ordem não buscará o posto, e pouco fará se o ocupar; pertencer a “uma sociedade de debates aderida a um Executivo” — descrição não inapta de um Congresso presidencial — não estimula uma ambição nobre e encoraja a ociosidade. Ao dividir a vida política em uma metade executiva e uma legislativa, o presidencialismo torna nenhuma das metades digna de uma carreira contínua capaz de absorver “toda a alma” de um homem, como o governo de gabinete absorve. Os estadistas entre os quais a nação escolhe são muito inferiores, e o mecanismo de seleção, muito menos perspicaz.</p>
+</section>
+</section>
+<section id="em-tempos-de-crise-a-reserva-de-poder-do-governo-de-gabinete" class="level2" data-number="18.6">
+<h2 data-number="18.6" class="anchored" data-anchor-id="em-tempos-de-crise-a-reserva-de-poder-do-governo-de-gabinete"><span class="header-section-number">18.6</span> Em tempos de crise: a reserva de poder do governo de gabinete</h2>
+<p>Todas essas vantagens pesam mais em períodos críticos, quando o governo importa mais. Mas o governo parlamentar possui ainda uma vantagem especial em tempos muito perigosos: uma <strong>reserva de poder</strong> adequada a exigências extremas.</p>
+<p>O princípio do governo popular é que o poder supremo reside no povo — não necessariamente na maioria numérica, mas num “povo escolhido, seleto”. Sob uma constituição de gabinete, numa emergência súbita, esse povo pode escolher um governante para a ocasião, provavelmente alguém que não governaria antes dela. As qualidades próprias das grandes crises — vontade imperiosa, energia rápida, natureza ávida — são impedimentos em tempos comuns: “um Lord Liverpool é melhor na política cotidiana que um Chatham; um Luís Filipe, muito melhor que um Napoleão”. Diante da tempestade, é preciso trocar o “piloto da calmaria” pelo “piloto da tormenta”. A Inglaterra teve poucas catástrofes desde a maturidade de sua Constituição, mas usou esse poder na crise da Crimeia: derrubou o gabinete Aberdeen (coalizão no poder desde 1852, caída em janeiro de 1855, segundo a nota editorial), talvez o mais capaz desde a Reforma, abundante em discrição pacífica, mas carente do “elemento demoníaco”, e escolheu um estadista (Palmerston) que avançaria sem relutância e golpearia sem contenção. “Tiramos o quacre e pusemos o pugilista.”</p>
+<p>Sob o governo presidencial, nada disso é possível. O governo norte-americano diz-se do “povo supremo”, mas numa crise rápida, quando o poder soberano é mais necessário, “não se pode encontrar o povo supremo”. Congresso e presidente têm mandatos fixos; “não há elemento elástico, tudo é rígido, especificado, datado”; o governo foi “encomendado com antecedência” e, funcione bem ou mal, deve ser mantido por lei. Num país de relações externas complexas, o primeiro e mais crítico ano de cada guerra seria administrado por um premiê de paz, e os primeiros anos da paz por um premiê de guerra — escolhido pela política que deveria abandonar, não pela que deveria administrar.</p>
+<section id="a-guerra-civil-norte-americana-e-o-governo-por-uma-quantidade-desconhecida" class="level3" data-number="18.6.1">
+<h3 data-number="18.6.1" class="anchored" data-anchor-id="a-guerra-civil-norte-americana-e-o-governo-por-uma-quantidade-desconhecida"><span class="header-section-number">18.6.1</span> A guerra civil norte-americana e o “governo por uma quantidade desconhecida”</h3>
+<p>A história da guerra civil seria um “vasto comentário contínuo” sobre essas reflexões. Bagehot considera absurdo imputar ao presidencialismo como tal o defeito pelo qual o vice-presidente Johnson, eleito para uma sinecura, tornou-se presidente — acidente do caso particular, ainda que característico das expectativas dos constituintes (em nota: esperava-se que o Colégio Eleitoral escolhesse como vice o “segundo homem mais sábio do país”, mas, sendo o cargo uma sinecura, os manipuladores sempre introduzem um homem de segunda ordem). A primeira eleição de Lincoln, porém, foi um exemplo característico do funcionamento natural do sistema numa grande ocasião: <strong>governo por uma quantidade desconhecida</strong>. Quase ninguém nos Estados Unidos tinha ideia de como era Lincoln ou do que faria, ao passo que, no governo de gabinete, os principais estadistas — Gladstone, Palmerston — são “não só palavras domésticas, mas ideias domésticas”. Empregar “um homem de pequenez desconhecida numa crise de grandeza desconhecida” é, para os ingleses, simplesmente ridículo. Lincoln revelou-se, se não de habilidade eminente, de “eminente retidão”, com uma profundidade puritana que emergiu no sofrimento; mas “o sucesso numa loteria não é argumento a favor de loterias”.</p>
+<p>Esse incidente é natural ao presidencialismo, cujos processos impedem a eleição de homens conhecidos, salvo em conjunturas peculiares de opinião excitada e despótica. Se uma crise vem logo após a eleição, tem-se a direção da crise por um “Estadista X”, na expressão que o “grande satirista” Thackeray teria usado. As deficiências comparativas do presidencialismo em tempos comuns são muito menores que em tempos de perturbação súbita: “a falta de elasticidade, a impossibilidade de uma ditadura, a ausência total de uma reserva revolucionária”.</p>
+<p>O capítulo termina reafirmando que esse contraste explica a importância cardinal da qualidade característica do governo de gabinete — a fusão dos poderes executivo e legislativo — e anunciando os próximos passos: mostrar que nações podem tê-lo e sob que forma ele existe na Inglaterra.</p>
+</section>
+</section>
+<section id="observações-conclusivas" class="level2" data-number="18.7">
+<h2 data-number="18.7" class="anchored" data-anchor-id="observações-conclusivas"><span class="header-section-number">18.7</span> Observações conclusivas</h2>
+<p>O capítulo opera em dois registros complementares. No primeiro, de teoria constitucional, Bagehot desloca o foco da forma jurídica para o funcionamento efetivo, e sua distinção entre partes dignificadas e eficientes permite reinterpretar a Constituição inglesa: a monarquia, os Lordes e as fórmulas tradicionais não são a engrenagem do governo, mas a fonte da reverência que a sustenta; a engrenagem real é o gabinete, cuja essência — escolha pelo Legislativo, fusão com ele, poder de dissolução — é simples, moderna e transplantável. Essa inversão retira da teoria da separação dos poderes e da teoria do equilíbrio sua pretensão descritiva e, ao mesmo tempo, retira do modelo inglês sua aparente dependência de materiais medievais.</p>
+<p>No segundo registro, de política comparada, a contraposição ao presidencialismo norte-americano organiza-se em critérios explícitos: cooperação entre os poderes e atribuição de responsabilidade, educação da opinião pública (Parlamento e imprensa), força do Executivo, qualidade do órgão de seleção e dos candidatos, e flexibilidade em crises. Em todos, a fusão produz vantagem, e o argumento ganha força pela recorrência do mesmo mecanismo: onde o poder pode mudar de mãos por decisão do Parlamento, debate, imprensa e carreira política adquirem consequência; onde o poder está fixado por prazo, tornam-se “prólogos sem peça”.</p>
+<p>Duas tensões merecem registro. Primeiro, a justificação das partes dignificadas assenta numa sociologia explicitamente hierárquica — a desigualdade do desenvolvimento humano e a incapacidade das classes baixas de valorizar o útil —, de modo que a defesa da eficiência do gabinete depende de uma teoria da deferência das massas. Segundo, a superioridade do Parlamento como colégio eleitoral é condicional: Bagehot fala de um <strong>bom</strong> Parlamento, que represente a inteligência média e os interesses especiais do país, e define o povo soberano como um “povo seleto”. A excelência do governo de gabinete, portanto, não é apresentada como propriedade incondicional de um desenho institucional, mas como resultado da conjunção entre esse desenho e uma determinada composição do corpo representativo — questão que o capítulo anuncia, mas reserva para a continuação da obra.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../notes/17_aula7.html" class="pagination-link" aria-label="Fichamento">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Fichamento</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../notes/19_aula8.html" class="pagination-link" aria-label="Síntese">
+        <span class="nav-page-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Síntese</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

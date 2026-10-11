@@ -1,0 +1,1164 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>19&nbsp; Síntese – Teoria Política II</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../notes/18_aula8.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-266323079f2d76098f96f1d29db6e11e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-ddc865fa1c3e85cab640adee34b817e5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-266323079f2d76098f96f1d29db6e11e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>
+body {
+  text-align: justify;
+}
+</style>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/18_aula8.html">Aula 8</a></li><li class="breadcrumb-item"><a href="../notes/19_aula8.html"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Síntese</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Teoria Política II</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Prefácio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 1</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/01_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/02_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 2</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/03_aula2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/04_aula2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 3</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/05_aula3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/06_aula3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 4</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/07_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/08_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/09_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 5</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/10_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/11_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/12_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 6</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/13_aula6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/14_aula6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 7</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/15_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/16_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/17_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 8</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-8" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/18_aula8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Síntese</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/19_aula8.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Síntese</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#o-cenário-histórico-cap.-2" id="toc-o-cenário-histórico-cap.-2" class="nav-link active" data-scroll-target="#o-cenário-histórico-cap.-2"><span class="header-section-number">19.1</span> O cenário histórico (cap. 2)</a>
+  <ul class="collapse">
+  <li><a href="#a-sequência-das-reformas-eleitorais" id="toc-a-sequência-das-reformas-eleitorais" class="nav-link" data-scroll-target="#a-sequência-das-reformas-eleitorais"><span class="header-section-number">19.1.1</span> A sequência das Reformas eleitorais</a></li>
+  <li><a href="#economia-e-população" id="toc-economia-e-população" class="nav-link" data-scroll-target="#economia-e-população"><span class="header-section-number">19.1.2</span> Economia e população</a></li>
+  <li><a href="#a-expansão-da-imprensa" id="toc-a-expansão-da-imprensa" class="nav-link" data-scroll-target="#a-expansão-da-imprensa"><span class="header-section-number">19.1.3</span> A expansão da imprensa</a></li>
+  <li><a href="#a-ferrovia-e-a-transformação-dos-procedimentos-legislativos" id="toc-a-ferrovia-e-a-transformação-dos-procedimentos-legislativos" class="nav-link" data-scroll-target="#a-ferrovia-e-a-transformação-dos-procedimentos-legislativos"><span class="header-section-number">19.1.4</span> A ferrovia e a transformação dos procedimentos legislativos</a></li>
+  </ul></li>
+  <li><a href="#a-origem-do-segredo-eficiente-cap.-6" id="toc-a-origem-do-segredo-eficiente-cap.-6" class="nav-link" data-scroll-target="#a-origem-do-segredo-eficiente-cap.-6"><span class="header-section-number">19.2</span> A origem do segredo eficiente (cap. 6)</a>
+  <ul class="collapse">
+  <li><a href="#a-centralização-da-iniciativa-legislativa" id="toc-a-centralização-da-iniciativa-legislativa" class="nav-link" data-scroll-target="#a-centralização-da-iniciativa-legislativa"><span class="header-section-number">19.2.1</span> A centralização da iniciativa legislativa</a></li>
+  <li><a href="#as-causas-da-mudança-procedimental" id="toc-as-causas-da-mudança-procedimental" class="nav-link" data-scroll-target="#as-causas-da-mudança-procedimental"><span class="header-section-number">19.2.2</span> As causas da mudança procedimental</a></li>
+  <li><a href="#a-tragédia-dos-comuns-parlamentar" id="toc-a-tragédia-dos-comuns-parlamentar" class="nav-link" data-scroll-target="#a-tragédia-dos-comuns-parlamentar"><span class="header-section-number">19.2.3</span> A tragédia dos comuns parlamentar</a></li>
+  <li><a href="#resistências-e-poderes-residuais-dos-backbenchers" id="toc-resistências-e-poderes-residuais-dos-backbenchers" class="nav-link" data-scroll-target="#resistências-e-poderes-residuais-dos-backbenchers"><span class="header-section-number">19.2.4</span> Resistências e poderes residuais dos backbenchers</a></li>
+  <li><a href="#consequências-da-mudança-procedimental" id="toc-consequências-da-mudança-procedimental" class="nav-link" data-scroll-target="#consequências-da-mudança-procedimental"><span class="header-section-number">19.2.5</span> Consequências da mudança procedimental</a></li>
+  </ul></li>
+  <li><a href="#o-desenvolvimento-de-um-eleitorado-orientado-por-partidos-cap.-9" id="toc-o-desenvolvimento-de-um-eleitorado-orientado-por-partidos-cap.-9" class="nav-link" data-scroll-target="#o-desenvolvimento-de-um-eleitorado-orientado-por-partidos-cap.-9"><span class="header-section-number">19.3</span> O desenvolvimento de um eleitorado orientado por partidos (cap. 9)</a>
+  <ul class="collapse">
+  <li><a href="#o-problema-e-o-argumento" id="toc-o-problema-e-o-argumento" class="nav-link" data-scroll-target="#o-problema-e-o-argumento"><span class="header-section-number">19.3.1</span> O problema e o argumento</a></li>
+  <li><a href="#a-literatura-anterior" id="toc-a-literatura-anterior" class="nav-link" data-scroll-target="#a-literatura-anterior"><span class="header-section-number">19.3.2</span> A literatura anterior</a></li>
+  <li><a href="#distritos-binominais-e-as-medidas-de-voto-não-partidário" id="toc-distritos-binominais-e-as-medidas-de-voto-não-partidário" class="nav-link" data-scroll-target="#distritos-binominais-e-as-medidas-de-voto-não-partidário"><span class="header-section-number">19.3.3</span> Distritos binominais e as medidas de voto não partidário</a></li>
+  <li><a href="#os-dados" id="toc-os-dados" class="nav-link" data-scroll-target="#os-dados"><span class="header-section-number">19.3.4</span> Os dados</a></li>
+  <li><a href="#os-resultados" id="toc-os-resultados" class="nav-link" data-scroll-target="#os-resultados"><span class="header-section-number">19.3.5</span> Os resultados</a></li>
+  </ul></li>
+  <li><a href="#as-consequências-legislativas-de-um-eleitorado-partidário-cap.-11" id="toc-as-consequências-legislativas-de-um-eleitorado-partidário-cap.-11" class="nav-link" data-scroll-target="#as-consequências-legislativas-de-um-eleitorado-partidário-cap.-11"><span class="header-section-number">19.4</span> As consequências legislativas de um eleitorado partidário (cap. 11)</a>
+  <ul class="collapse">
+  <li><a href="#a-percepção-do-eleitorado-pelos-contemporâneos" id="toc-a-percepção-do-eleitorado-pelos-contemporâneos" class="nav-link" data-scroll-target="#a-percepção-do-eleitorado-pelos-contemporâneos"><span class="header-section-number">19.4.1</span> A percepção do eleitorado pelos contemporâneos</a></li>
+  <li><a href="#a-analogia-com-o-colégio-eleitoral-norte-americano" id="toc-a-analogia-com-o-colégio-eleitoral-norte-americano" class="nav-link" data-scroll-target="#a-analogia-com-o-colégio-eleitoral-norte-americano"><span class="header-section-number">19.4.2</span> A analogia com o colégio eleitoral norte-americano</a></li>
+  <li><a href="#consequências-para-a-coesão-partidária" id="toc-consequências-para-a-coesão-partidária" class="nav-link" data-scroll-target="#consequências-para-a-coesão-partidária"><span class="header-section-number">19.4.3</span> Consequências para a coesão partidária</a></li>
+  </ul></li>
+  <li><a href="#observações-conclusivas" id="toc-observações-conclusivas" class="nav-link" data-scroll-target="#observações-conclusivas"><span class="header-section-number">19.5</span> Observações conclusivas</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/18_aula8.html">Aula 8</a></li><li class="breadcrumb-item"><a href="../notes/19_aula8.html"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Síntese</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Síntese</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>COX, Gary W. (1987). <em>The Efficient Secret: The Cabinet and the Development of Political Parties in Victorian England</em>. Cambridge: Cambridge University Press (cap. 2, “The historical setting”, pp.&nbsp;9–18; cap. 6, “The origin of the efficient secret”, pp.&nbsp;45–66; cap. 9, “The development of a party-oriented electorate”, pp.&nbsp;91–112; cap. 11, “The legislative consequences of a party-oriented electorate”, pp.&nbsp;137–147).</p>
+<p>Os quatro capítulos reconstroem um único argumento causal sobre a formação do governo de partido na Inglaterra vitoriana. O ponto de partida é o “segredo eficiente” de Bagehot — a fusão dos poderes executivo e legislativo no gabinete —, que Cox trata não como dado constitucional, mas como um resultado histórico a ser explicado. A sequência proposta é a seguinte:</p>
+<ul>
+<li>as Reformas eleitorais (sobretudo a de 1832) ampliaram os distritos e tornaram a “política de opinião” mais vantajosa que o suborno, a influência e o patronato; com isso, os deputados passaram a participar muito mais dos trabalhos da Câmara;</li>
+<li>o aumento da demanda individual por tempo legislativo gerou uma “tragédia dos comuns” parlamentar: cada deputado usava seus direitos de iniciativa e obstrução, e o resultado coletivo era o caos procedimental;</li>
+<li>para sair do impasse, a Câmara aboliu sucessivamente os direitos dos deputados avulsos (<em>private members</em>), e o beneficiário “mais ou menos involuntário” dessas reformas foi o ministério, que concentrou o controle da agenda legislativa — a origem do segredo eficiente;</li>
+<li>com o gabinete tornando-se o verdadeiro centro do poder legislativo, os eleitores passaram a usar o voto para decidir quem controlaria o Executivo, e não quem seria seu deputado; os dados de voto dividido em distritos binominais mostram que essa mudança ocorreu de forma permanente entre 1857 e 1868;</li>
+<li>um eleitorado orientado por partidos reduziu as pressões locais sobre o deputado para dissentir de seu partido, tornou a coesão partidária um bem coletivo, valorizou os rótulos partidários e preparou o controle partidário das candidaturas — explicando parte do aumento da disciplina parlamentar nas décadas de 1860 e 1870.</li>
+</ul>
+<p>O capítulo 2 fornece o pano de fundo político e econômico (Reformas, expansão demográfica e econômica, imprensa, ferrovias, mudanças nos procedimentos legislativos). O capítulo 6 explica a centralização da iniciativa legislativa no gabinete. O capítulo 9 mede quando o eleitorado se tornou partidário. O capítulo 11 mostra que os contemporâneos perceberam a mudança e deduz suas consequências para a coesão partidária no Parlamento.</p>
+<section id="o-cenário-histórico-cap.-2" class="level2" data-number="19.1">
+<h2 data-number="19.1" class="anchored" data-anchor-id="o-cenário-histórico-cap.-2"><span class="header-section-number">19.1</span> O cenário histórico (cap. 2)</h2>
+<section id="a-sequência-das-reformas-eleitorais" class="level3" data-number="19.1.1">
+<h3 data-number="19.1.1" class="anchored" data-anchor-id="a-sequência-das-reformas-eleitorais"><span class="header-section-number">19.1.1</span> A sequência das Reformas eleitorais</h3>
+<p>Cox abre o capítulo afirmando que seria difícil exagerar a magnitude da mudança no século XIX britânico: um país orgulhoso de evitar revoluções passou por alterações fundamentais em todas as suas instituições, e uma população que, segundo os melhores economistas do início do século, só poderia crescer à custa da fome, quadruplicou enquanto a renda real <em>per capita</em> também quadruplicava.</p>
+<p>Na narrativa <em>whig</em>, as três Reformas marcam a passagem de uma política aristocrática e facciosa para uma política democrática e partidária:</p>
+<ul>
+<li><strong>Primeira Reforma (1832)</strong>: o sistema anterior se baseava na representação de comunidades (condados e <em>boroughs</em>, em geral com dois membros cada), com franquias definidas por costumes locais — quase sufrágio masculino universal em alguns lugares, um único eleitor nos <em>rotten boroughs</em> de Old Sarum e Gatton. A Reforma retirou total ou parcialmente a representação de 86 dos menores <em>boroughs</em>, redistribuiu as cadeiras para novas divisões de condado e grandes cidades (Birmingham, Manchester, Leeds), uniformizou parcialmente a franquia (o voto para ocupantes de casas de 10 libras anuais, com aumento de 50–80% do eleitorado) e criou registros de eleitores. Ainda assim, muitos traços do sistema antigo sobreviveram: 39% dos <em>boroughs</em> ingleses tinham menos de 500 eleitores registrados, o norte industrial e Londres continuavam sub-representados, os <em>pocket boroughs</em> persistiam, e influência, corrupção e violência seguiam determinando eleições.</li>
+<li><strong>Segunda Reforma (1867)</strong>: eliminou outros <em>boroughs</em> pequenos, ampliou a franquia dos condados e estendeu o voto a todos os chefes de domicílio nos <em>boroughs</em>; o eleitorado registrado inglês quase dobrou entre 1865 e 1868.</li>
+<li><strong>Ballot Act (1872)</strong> e <strong>Corrupt and Illegal Practices Act (1883)</strong>: depois que o Comitê Hartington (1870) revelou a sobrevivência da corrupção, foi adotado o voto secreto; após a eleição de 1880, considerada particularmente corrupta, a lei de 1883 aboliu os cabos eleitorais pagos e impôs limites de gastos, obrigando ao recrutamento de voluntários em grande escala — o que, segundo McKenzie, estimulou o partido de massas.</li>
+<li><strong>Terceira Reforma (1884) e redistritamento (1885)</strong>: o eleitorado de Inglaterra e País de Gales cresceu cerca de 76%, ultrapassando quatro milhões; 79 distritos perderam toda a representação e 36 parte dela. Antes de 1885, 57% dos distritos (70% antes de 1867) elegiam dois membros; depois, apenas 8%. Pela primeira vez, quase todos os distritos eram uninominais e Londres e o norte industrial tinham representação proporcional à população.</li>
+</ul>
+</section>
+<section id="economia-e-população" class="level3" data-number="19.1.2">
+<h3 data-number="19.1.2" class="anchored" data-anchor-id="economia-e-população"><span class="header-section-number">19.1.2</span> Economia e população</h3>
+<p>Entre 1780 e 1860 a população quase triplicou e se deslocou para as cidades e o norte: a população urbana de Inglaterra e País de Gales passou de 33,8% para 65,2% entre 1801 e 1871, e os quatro condados mais industriais subiram de 17% para 26% da população entre 1781 e 1861. Contra as previsões de Ricardo e Malthus sobre rendimentos decrescentes — que estavam “espetacularmente errados” —, melhores terras, máquinas e pessoas superaram esses limites. Inovações reduziram em oito vezes o custo de produzir tecido de algodão entre 1780 e 1860; têxteis, ferro, canais e ferrovias e navegação responderam por quase metade do crescimento da produtividade. As patentes passaram de 22 (1700–09) para 4.581 (1840–49). A estrutura ocupacional mudou: até 1830 agricultura e indústria trocaram de posição (a agricultura caiu de 36% para 25% da força de trabalho, a indústria subiu de 30% para 41%); depois, o setor que mais cresceu foi comércio e transporte (de 12,4% em 1831 para 22,6% em 1891). A Grã-Bretanha controlava em 1850 mais de 40% do comércio mundial de manufaturados.</p>
+</section>
+<section id="a-expansão-da-imprensa" class="level3" data-number="19.1.3">
+<h3 data-number="19.1.3" class="anchored" data-anchor-id="a-expansão-da-imprensa"><span class="header-section-number">19.1.3</span> A expansão da imprensa</h3>
+<p>Os jornais provinciais ingleses passaram de 135 em 1824 para 1.225 sessenta anos depois. As causas foram a demanda (população, alfabetização, publicidade), a remoção das “taxas sobre o conhecimento” (redução e abolição dos impostos sobre anúncios, selo e papel entre 1833 e 1861) e a revolução técnica: ferrovias e telégrafo (a partir do fim da década de 1840) transformaram a coleta de notícias, e a impressão a vapor e rotativa elevou a produção de 200–250 impressões por hora para 10.000–12.000 folhas por hora em 1846. Na segunda metade da década de 1850, o preço dos jornais caiu geralmente para um <em>penny</em>. O <em>Times</em> observou em 1859 que as eleições, antes arrastadas por meses, sucediam-se agora com “rapidez assombrosa”, e que os eleitores podiam comparar dezenas de manifestos de candidatos de todo o país. A opinião provincial podia passar a afetar a Câmara dos Comuns quase diariamente.</p>
+</section>
+<section id="a-ferrovia-e-a-transformação-dos-procedimentos-legislativos" class="level3" data-number="19.1.4">
+<h3 data-number="19.1.4" class="anchored" data-anchor-id="a-ferrovia-e-a-transformação-dos-procedimentos-legislativos"><span class="header-section-number">19.1.4</span> A ferrovia e a transformação dos procedimentos legislativos</h3>
+<p>A ferrovia ilustra como uma economia mais complexa ampliou o volume legislativo e forçou mudanças de procedimento. No caso da <strong>legislação privada</strong> (leis de interesse particular ou local — estradas com pedágio, canais, cercamentos, depois ferrovias, polícia e saneamento locais, água e gás), o procedimento do século XVIII presumia a liderança dos deputados locais: todos os deputados de constituências afetadas ou vizinhas integravam o comitê, o que gerava uma descentralização informal das decisões. No caso dos cercamentos, entendia-se que uma petição só passaria se os proprietários favoráveis detivessem três quartos ou quatro quintos do valor das terras. Esse sistema funcionava sem controvérsia local, mas era custoso quando havia disputa, pois o comitê funcionava como tribunal, com advogados. A onda de projetos ferroviários destruiu esse procedimento: em 1844, 45% das petições de projetos privados se referiam a ferrovias, e a Câmara passou a compor esses comitês exclusivamente com membros imparciais, prática estendida a todos os projetos privados em 1855 (cada membro deveria declarar não ter interesse local ou pessoal).</p>
+<p>A <strong>legislação pública</strong> também cresceu: os <em>Parliamentary Debates</em> ocupavam 4.638 páginas em 1820, 6.944 em 1840 e 10.786 em 1860. O projeto ferroviário de Gladstone de 1844 ilustra a crescente intervenção das empresas: diante da previsão de compra estatal das novas companhias, representantes de 29 das maiores ferrovias pressionaram o governo, a imprensa e os deputados, e metade das 48 cláusulas foi abandonada. Cox registra também a difusão de Câmaras de Comércio a partir de meados do século (que fundaram em 1860 uma Associação com escritório em Londres) e de organizações voltadas a objetivos políticos específicos, que se multiplicaram depois que a Anti-Corn Law League demonstrou, na década de 1840, a eficácia de uma estratégia eleitoral para objetivos legislativos.</p>
+</section>
+</section>
+<section id="a-origem-do-segredo-eficiente-cap.-6" class="level2" data-number="19.2">
+<h2 data-number="19.2" class="anchored" data-anchor-id="a-origem-do-segredo-eficiente-cap.-6"><span class="header-section-number">19.2</span> A origem do segredo eficiente (cap. 6)</h2>
+<p>Cox define o objeto do capítulo como a origem do “segredo eficiente”, entendido como um gabinete com predominância não apenas executiva, mas também legislativa, e a localiza no <strong>declínio do deputado avulso</strong> — inclusive no auge da chamada “idade de ouro” do <em>private member</em>.</p>
+<section id="a-centralização-da-iniciativa-legislativa" class="level3" data-number="19.2.1">
+<h3 data-number="19.2.1" class="anchored" data-anchor-id="a-centralização-da-iniciativa-legislativa"><span class="header-section-number">19.2.1</span> A centralização da iniciativa legislativa</h3>
+<p>No século XVIII, o gabinete era um corpo quase puramente executivo. Seus deveres legislativos se limitavam às medidas, sobretudo financeiras, necessárias à condução ordinária do governo; medidas gerais de política pública eram assunto do Parlamento como um todo e deviam ser introduzidas por membros avulsos. As regras davam pouca preferência aos ministros (só eles podiam propor novos impostos), e todos os membros dispunham de direitos formidáveis: abrir debates ao apresentar petições, repetir indefinidamente a moção de adiamento, obstruir sem limite de debate, apresentar moções sem aviso prévio.</p>
+<p>As regras mudaram lentamente no início do século XIX e rapidamente na década de 1830, em duas direções:</p>
+<ul>
+<li><strong>Separação entre negócios do governo e dos membros avulsos.</strong> Em 1811, com o acréscimo de cem membros irlandeses e o aumento dos trabalhos, foram criados os <em>Order Days</em> (segundas e sextas), nos quais as <em>Orders of the Day</em> — que incluíam boa parte dos negócios do governo — tinham precedência sobre as moções. A regra também beneficiava potencialmente os membros avulsos que tinham projetos em tramitação, mas o governo dominou esses dias desde o início: já em 1812 um deputado protestou contra a escolha das <em>Orders</em> pelos ministros, e sua emenda para que fossem tomadas “em rotação exata” foi derrotada por 15 a 58. Em 13 de julho de 1831, a quarta-feira foi transformada, “experimentalmente”, em <em>Order Day</em> sem preferência para o governo; uma semana depois, o Chanceler do Tesouro já antecipava uma <em>Order</em> governamental, e a história das quartas-feiras passou a ser de “contínua invasão governamental e queixas dos backbenchers”. A partir de 1835, segundas, quartas e sextas eram sempre <em>Order Days</em>. Cox corrige Fraser: a distinção entre negócios do governo e dos membros avulsos já estava implicada na moção de 1831, e não surgiu apenas em 1835. Pela década de 1830, a divisão havia se tornado, de fato, uma divisão entre “dias do governo” e “dias dos membros avulsos”.</li>
+<li><strong>Erosão dos direitos individuais.</strong> Como as terças e quintas (dias dos membros avulsos) caíram em descrédito — ordem do dia congestionada e sorteio de precedência, moções consideradas “lixo” por Lord Stanley, baixa presença, ausência de ministros —, os deputados que buscavam a atenção da Câmara, do governo ou da imprensa passaram a “invadir” os dias do governo com emendas às moções de rotina. Em 1837, um terço dos dias do governo era tomado assim; após comitê seleto, essas emendas foram proibidas, e os demais expedientes foram quase todos abolidos por resoluções de 1848 e 1849. A capacidade de legislar também se esvaiu: com muitos projetos disputando pouco tempo, qualquer projeto controverso podia ser derrubado por obstrução. Entre 1846 e 1868, apenas oito projetos de membros avulsos aos quais os ministros se opuseram em alguma etapa viraram lei.</li>
+</ul>
+<p>As atitudes acompanharam a mudança. Em 1836 Melbourne ainda dizia que o dever do governo “não é aprovar legislação, mas governar”; em 1844 Peel defendia o direito dos membros independentes de legislar. Em 1848, porém, Lord John Russell se queixava do “suposto dever, novo neste país”, de o governo introduzir e aprovar muitas medidas; um comitê sobre procedimentos aboliu manobras dos membros avulsos e reconheceu que o bom andamento dos trabalhos dependia “principalmente do governo de Sua Majestade”. Em 1855, Sir Charles Wood comparava: quando entrou no Parlamento, em 1825, as funções do governo eram sobretudo executivas e as leis eram propostas por membros independentes; agora, o membro independente apenas chamava a atenção do governo para um assunto. Em 1861 o <em>Illustrated London News</em> observava que toda a legislação passava às mãos do governo, e em 1869 Gladstone estimava que nove décimos dela passavam pelo governo. Em notas, Cox mostra que o governo aprovou 96 de 124 projetos em 1847–48 (77%), proporção semelhante à do início da década de 1870, quando apenas 25 a 30 dos cerca de 120 projetos anuais de membros avulsos eram aprovados.</p>
+<p>A declaração de Bagehot de 1865 sobre o segredo eficiente foi tão celebrada, segundo Cox, porque foi o primeiro a reconhecer e interpretar para um amplo público uma característica nova, cada vez mais óbvia e importante do governo inglês.</p>
+</section>
+<section id="as-causas-da-mudança-procedimental" class="level3" data-number="19.2.2">
+<h3 data-number="19.2.2" class="anchored" data-anchor-id="as-causas-da-mudança-procedimental"><span class="header-section-number">19.2.2</span> As causas da mudança procedimental</h3>
+<p>Cox faz duas perguntas: por que declinaram os direitos dos membros avulsos, e por que o gabinete foi o beneficiário? A literatura enfatiza o aumento do volume e da complexidade dos trabalhos (entre 1760 e 1808 os itens quadruplicaram). Cox aceita esse modelo de “pressão do tempo” como explicação das causas imediatas, mas aponta duas lacunas: ele não explica por que foram escolhidas essas regras específicas, e não explica por que a demanda por tempo legislativo aumentou. A resposta convencional — novos problemas criados pela expansão econômica — é verdadeira em nível geral, mas Cox propõe focalizar a <strong>demanda dos deputados</strong> por tempo legislativo.</p>
+<p>Os dados mostram participação crescente:</p>
+<ul>
+<li><strong>Discursos</strong> (Tabela 6.1): a proporção de deputados registrados no índice do <em>Hansard</em> (por discursar, perguntar, apresentar moções etc.) era de cerca de 30–37% na década de 1820, 60% em 1833, 57% em 1835, 67,5% em 1874 e 86,3% em 1896.</li>
+<li><strong>Votações</strong> (Tabela 6.2): o deputado médio votava em cerca de um quarto das divisões em 1836, 1850 e 1860; em cerca de 35% após a segunda Reforma; e em cerca de 40% na década de 1890.</li>
+</ul>
+<p>Uma explicação seria a expansão da imprensa: já em 1833 C. W. Wynn atribuía o alongamento dos debates à publicação, e depois do incêndio de 1834 a nova sede dos Comuns teve, pela primeira vez, uma galeria para repórteres; no fim do século, os deputados cortejavam assiduamente os jornalistas. Mas Cox observa que isso só funcionaria se os eleitores reagissem ao comportamento parlamentar e os deputados quisessem a reeleição. O fator mais evidente é a própria <strong>Reforma de 1832</strong>: os deputados dos <em>boroughs</em> novos tinham mais que o dobro de probabilidade de participar dos debates do que os dos <em>boroughs</em> extintos (em fevereiro de 1830, só 29 dos 162 deputados de <em>boroughs</em> depois extintos discursaram, cerca de 18%; em fevereiro de 1835, 25 dos 64 deputados de <em>boroughs</em> novos, mais de 39%).</p>
+<p>Mais geralmente, o aumento da participação decorre do <strong>tamanho maior dos distritos</strong>, por duas linhas de raciocínio:</p>
+<ul>
+<li><strong>Econômica</strong>: promover os interesses econômicos locais era parte do ofício do deputado, e esse dever pesava mais nos distritos maiores e industrializados.</li>
+<li><strong>Política</strong>: nos <em>boroughs</em> pequenos, influência, suborno e patronato eram eficazes; nos maiores, uma quantia fixa de dinheiro, empregos ou influência alcançava proporção menor dos votos e envolvia custos de transação e riscos maiores, enquanto uma promessa programática (desestabelecer a Igreja da Irlanda, por exemplo) atingia mais eleitores. Influência, suborno e patronato não exigiam atuação no plenário; a política de opinião sim. O próprio Parlamento combatia o suborno ampliando os limites do <em>borough</em> infrator.</li>
+</ul>
+<p>Os dados confirmam (Tabelas 6.3 a 6.5): entre fevereiro e março de 1835, 23,5% dos <em>backbenchers</em> de <em>boroughs</em> com até 2.000 eleitores discursaram, contra 51,5% nos <em>boroughs</em> maiores; em 1859, 42,2% contra 66,2%. Nos condados, os deputados de distritos grandes participavam quase o dobro. Na votação, os deputados de distritos grandes tinham taxas de 6 a 9 pontos maiores nos Parlamentos de 1841–47 e 1852–57. Decisivamente, a participação não oscilou com o produto nacional, mas por <strong>períodos delimitados pelas Reformas</strong>: antes de 1832 os números ficam entre 30,5% e 36,6%; entre 1832 e 1867 se agrupam no dobro desse nível; depois da segunda Reforma, ficam ainda mais altos. A demanda por tempo legislativo foi, portanto, um <strong>fenômeno eleitoral</strong>, impulsionado sobretudo pelo crescimento dos distritos.</p>
+</section>
+<section id="a-tragédia-dos-comuns-parlamentar" class="level3" data-number="19.2.3">
+<h3 data-number="19.2.3" class="anchored" data-anchor-id="a-tragédia-dos-comuns-parlamentar"><span class="header-section-number">19.2.3</span> A tragédia dos comuns parlamentar</h3>
+<p>A ironia é que os direitos dos membros avulsos começaram a desaparecer justamente quando aumentou seu desejo de participar — quando, nas palavras de Peel, havia “grande apetite por legislação”. A lógica é a de uma <strong>“tragédia dos comuns”</strong> (no sentido de Hardin e Schelling): as horas de sessão eram limitadas; com mais deputados ativos, o tempo disponível para cada um tinha de diminuir; mas, se todos mantivessem o poder extraordinário de tomar a atenção da Câmara a qualquer momento, o resultado seria o caos — sessões após a meia-noite e sessões estendidas até agosto. Cada deputado queria exercer seus direitos para ventilar suas queixas e as de seus eleitores, mas o efeito cumulativo prejudicava a todos. A Câmara adotou a saída mais óbvia: aboliu os direitos que estavam sendo abusados (além de medidas de eficiência, como a eliminação de etapas supérfluas dos projetos).</p>
+<p>O beneficiário “mais ou menos involuntário” dessa série de crises procedimentais foi o <strong>ministério</strong>: à medida que os direitos dos membros avulsos declinavam, o controle da agenda passava às mãos do governo.</p>
+</section>
+<section id="resistências-e-poderes-residuais-dos-backbenchers" class="level3" data-number="19.2.4">
+<h3 data-number="19.2.4" class="anchored" data-anchor-id="resistências-e-poderes-residuais-dos-backbenchers"><span class="header-section-number">19.2.4</span> Resistências e poderes residuais dos backbenchers</h3>
+<p>Houve luta. Em 1836 um deputado lamentava que só membros do governo pareciam poder apresentar medidas. Em 1838, os conservadores exploraram esse sentimento para derrotar a moção de Russell que daria precedência às <em>Orders</em> também às quintas-feiras (o verdadeiro objetivo era impedir que a Câmara dos Lordes, de maioria conservadora, rejeitasse projetos alegando chegarem tarde na sessão). Goulburn, Graham e Peel denunciaram a tentativa do governo de “monopolizar” as oportunidades dos membros independentes, e Russell retirou a moção.</p>
+<p>Os membros avulsos também não se tornaram imediatamente irrelevantes. Perderam nas décadas de 1830 e 1840 a <strong>iniciativa independente</strong>, mas mantiveram até a década de 1870 alguma <strong>iniciativa indireta</strong>:</p>
+<ul>
+<li>a Câmara escolhia e derrubava ministérios, sobretudo entre 1846 e 1868 (os governos derrotados geralmente renunciavam em vez de dissolver);</li>
+<li>podiam apresentar projetos para dar publicidade a temas e pressionar o gabinete;</li>
+<li>sobretudo, a iniciativa foi desviada para as <strong>perguntas</strong> (<em>questions</em>): de 212 no <em>Notice Paper</em> em 1850 para 1.546 em 1880; depois de 1869, ganharam tempo fixo antes dos trabalhos — o “período de perguntas”. Elas permitiam mostrar vigilância nos interesses locais e pressionar o governo a legislar, o que reforçava a própria centralização;</li>
+<li>podiam emendar os projetos do governo: de três a seis emendas por ano foram aprovadas contra os <em>whips</em> do governo até o Parlamento de 1874–79, quando a média caiu para 0,17 (Tabela 6.6).</li>
+</ul>
+<p>Por que os membros avulsos não buscaram outra solução, como um sistema de comitês ao modo norte-americano ou francês? Cox aponta quatro razões: o gabinete já existia; os especialistas em procedimento eram, em sua maioria, ministros ou ex-ministros (os principais membros dos dez grandes comitês seletos sobre procedimento do século haviam passado pelo gabinete) e tinham interesse no sistema; não havia organização natural para defender os <em>backbenchers</em>; e as mudanças eram incrementais e associadas a questões substantivas concretas — o deputado podia aceitar um precedente que o prejudicava no futuro para aprovar um projeto que lhe interessava agora.</p>
+</section>
+<section id="consequências-da-mudança-procedimental" class="level3" data-number="19.2.5">
+<h3 data-number="19.2.5" class="anchored" data-anchor-id="consequências-da-mudança-procedimental"><span class="header-section-number">19.2.5</span> Consequências da mudança procedimental</h3>
+<p>A centralização da autoridade legislativa no gabinete teve consequências decisivas para o sistema partidário, que explicam o aumento da coesão entre 1860 e 1880 não explicado pela teoria mais conhecida: com o ministério mais importante, mais homens queriam integrá-lo, e os primeiros-ministros podiam usar a promoção e a não promoção como disciplina (cap. 7); a ameaça de renúncia ou dissolução passou a afetar toda a legislação (cap. 8); e os eleitores passaram a votar para determinar o controle do ministério, não a identidade do deputado (Parte III).</p>
+<p>Uma consequência adicional foi a <strong>ignorância</strong> dos deputados. O deputado típico votava em cerca de 57 divisões na década de 1830 e 129 no fim do século, sobre matérias mais técnicas e cada vez menos escolhidas por iniciativa própria (na década de 1830 poucas votações eram objeto de <em>whip</em>; na de 1890 a organização dos <em>whips</em> estava plenamente desenvolvida). A indicação do partido tornou-se o atalho natural, e as “questões abertas” chegaram a ser impopulares porque obrigavam o deputado a pensar sozinho (Redlich). Os dados de Lowell mostram correlação entre presença e coesão, mas Cox conclui que, como o deputado típico da década de 1870 votava em apenas trinta divisões a mais que seus predecessores de 1830, os problemas de informação não explicam a maior parte do aumento da disciplina antes da década de 1880.</p>
+</section>
+</section>
+<section id="o-desenvolvimento-de-um-eleitorado-orientado-por-partidos-cap.-9" class="level2" data-number="19.3">
+<h2 data-number="19.3" class="anchored" data-anchor-id="o-desenvolvimento-de-um-eleitorado-orientado-por-partidos-cap.-9"><span class="header-section-number">19.3</span> O desenvolvimento de um eleitorado orientado por partidos (cap. 9)</h2>
+<section id="o-problema-e-o-argumento" class="level3" data-number="19.3.1">
+<h3 data-number="19.3.1" class="anchored" data-anchor-id="o-problema-e-o-argumento"><span class="header-section-number">19.3.1</span> O problema e o argumento</h3>
+<p>Cox recapitula que nenhuma explicação satisfatória do aumento da disciplina nas décadas de 1860 e 1870 havia sido encontrada até ali: a tese de Ostrogorski, de que as associações partidárias locais após 1867 produziram diretamente a disciplina, não funciona para a década de 1870; a complexidade das votações teve impacto marginal; o desejo de cargos atingia poucos deputados, dada a escassez de postos; e a ameaça de dissolução, o fator mais importante até então, é difícil de medir.</p>
+<p>A Parte III volta-se ao comportamento dos eleitores, com três perguntas: quando os eleitores ingleses passaram a votar em partidos, e não em homens? Por quê? Com que consequências? O voto partidário é ilustrado pela declaração de um inglês em 1951 de que votaria “num porco, se o partido indicasse um”. No Reino Unido, os cidadãos só podem expressar preferência sobre o Executivo pelo voto para os Comuns; como o gabinete é o centro efetivo do poder e o deputado individual tem poucos recursos, os eleitores tendem a usar o voto para afetar o controle partidário do Executivo.</p>
+<p>A tese do capítulo e do seguinte é que a mudança crucial foi o <strong>declínio da estatura parlamentar do deputado individual</strong>, e que não houve mudança real nas finanças ou na organização eleitoral antes de o eleitorado se tornar predominantemente partidário.</p>
+</section>
+<section id="a-literatura-anterior" class="level3" data-number="19.3.2">
+<h3 data-number="19.3.2" class="anchored" data-anchor-id="a-literatura-anterior"><span class="header-section-number">19.3.2</span> A literatura anterior</h3>
+<p>Há três respostas na historiografia: Beattie e Wald situam a consolidação do voto partidário nas décadas de 1880 (terceira Reforma); Feuchtwanger e Mackintosh, após 1867; Vincent, nos anos 1860, como efeito da explosão da imprensa partidária após a abolição do imposto do selo em 1855. Essas respostas se baseiam em evidências locais pouco comparáveis. A pesquisa quantitativa seguiu duas linhas: os <em>poll books</em> (registros nominais do voto aberto antes de 1872), úteis mas ainda em poucos estudos; e os dados dos distritos binominais, usados por Nossiter (que não encontrou declínio do voto dividido nos anos 1860, contra Vincent) e Mitchell (que encontrou uma “tendência secular” ao voto partidário mais firme, a favor de Vincent). Ambos param em 1868.</p>
+</section>
+<section id="distritos-binominais-e-as-medidas-de-voto-não-partidário" class="level3" data-number="19.3.3">
+<h3 data-number="19.3.3" class="anchored" data-anchor-id="distritos-binominais-e-as-medidas-de-voto-não-partidário"><span class="header-section-number">19.3.3</span> Distritos binominais e as medidas de voto não partidário</h3>
+<p>Quase todos os distritos ingleses eram binominais antes de 1832; entre 1832 e 1867, 76% elegiam dois membros; depois de 1867, 61%; após 1885, restaram 24. Os eleitores tinham dois votos e podiam usá-los de qualquer forma, exceto dar ambos ao mesmo candidato. O exemplo de Pontefract em 1874 (Childers, liberal; Waterhouse e Pollington, conservadores) mostra os seis padrões possíveis: três combinações de “votos duplos” e três “votos únicos” (<em>plumpers</em>). Desses registros (<em>vote counts</em>), publicados em jornais ou no verso dos <em>poll books</em> mesmo após o voto secreto, Cox extrai duas medidas:</p>
+<ul>
+<li><strong>Taxa de voto dividido (<em>split voting</em>, SV)</strong>: percentual de eleitores que votaram em candidatos de partidos diferentes. Em Pontefract, 182 votos Childers/Waterhouse e 53 Childers/Pollington, ou 14,2% dos 1.650 votantes.</li>
+<li><strong>Taxa de <em>plumping</em> não partidário (NPP)</strong>: percentual de eleitores que deram um voto único a um candidato quando havia outro do mesmo partido disponível (em Pontefract, os 60 votos só em Waterhouse, que “esnobaram” Pollington). Cox explica em nota que “não partidário” significa ter usado critério diferente do rótulo partidário, não ausência de militância.</li>
+</ul>
+</section>
+<section id="os-dados" class="level3" data-number="19.3.4">
+<h3 data-number="19.3.4" class="anchored" data-anchor-id="os-dados"><span class="header-section-number">19.3.4</span> Os dados</h3>
+<p>O banco de dados reúne 1.085 <em>vote counts</em> de 25 eleições gerais entre 1818 e 1918, a partir de cinco fontes principais (Smith; Bean; <em>poll books</em> de bibliotecas londrinas; jornais da coleção de Colindale; Craig). Cerca de 15% foram reconstruídos a partir de informações parciais; todos foram verificados quanto à consistência interna, e 13 com divergência acima de 3% foram excluídos. Entre 1832 e 1880 a média é de 73,5 registros por eleição, cobrindo em média mais de 60% dos distritos binominais disputados; antes de 1832, apenas 21%. A amostra não é aleatória, mas é amplamente representativa entre 1832 e 1880, com leve sobrerrepresentação dos <em>boroughs</em> (cerca de 55% dos disputados, contra 47% dos condados). Depois de 1885, restam apenas 23 <em>boroughs</em> provinciais binominais, mas suas médias até 1880 correlacionam-se a 0,92 com as da amostra completa.</p>
+<p>Cox utiliza médias ponderadas pelo número de votantes (como se cada ano fosse um único eleitorado), calcula separadamente <em>boroughs</em> e condados e restringe a análise a disputas de <strong>dois contra um</strong> e <strong>dois contra dois</strong> (901 disputas, 89,7% da amostra pós-1832). Essa distinção importa: na disputa dois contra um, os eleitores do partido com um único candidato tinham incentivo a dar o segundo voto ao “mal menor” do outro partido; a média de voto dividido foi de 17,1% nas 594 disputas com três candidatos e de 6,2% nas 307 com quatro.</p>
+</section>
+<section id="os-resultados" class="level3" data-number="19.3.5">
+<h3 data-number="19.3.5" class="anchored" data-anchor-id="os-resultados"><span class="header-section-number">19.3.5</span> Os resultados</h3>
+<p>As taxas de voto dividido (Tabela 9.4) podem ser lidas como testemunho da importância das Reformas: as eleições sob a primeira, a segunda e a terceira Reformas revelam três eleitorados sucessivamente mais partidários. As médias são de <strong>21,9%</strong> em 1818–31, <strong>13,9%</strong> em 1832–65, <strong>4,8%</strong> em 1868–80 e <strong>2,7%</strong> em 1885–1910; o valor mais alto de 1832–65 (22,9%) é quatro vezes o maior do segundo período e cinco vezes o do terceiro, e o menor de cada período supera o maior do seguinte.</p>
+<p>Cox descarta duas explicações:</p>
+<ul>
+<li><strong>Classe social dos novos eleitores</strong> (menos informados, recorreriam mais ao rótulo partidário): Mitchell não encontrou diferença entre o comportamento dos eleitores antigos e dos novos em 1868, e a maior parte da queda ocorre antes de 1885; também não há evidência de diferença tão grande após 1832.</li>
+<li><strong>Redistritamento</strong> (só os distritos mais partidários teriam sobrevivido): em 1865, a taxa total de voto não partidário (SV + NPP) foi de 19,9% nos distritos depois reduzidos a um membro e de 19,5% nos que mantiveram dois. A hipótese funciona melhor para 1885 (5,8% contra 9,4% em 1880), o que recomenda cautela nas comparações antes e depois de 1885.</li>
+</ul>
+<p>Em detalhe, os dados pós-1832 formam <strong>quatro períodos</strong>:</p>
+<ol type="1">
+<li>queda acentuada do voto dividido de 1832–35 até 1841 (7,3%, o menor sob a primeira Reforma, às vésperas do Parlamento muito partidário de 1841–47);</li>
+<li>taxas muito altas entre 1847 e 1857 (22,9% em 1847), após a ruptura conservadora com a revogação das <em>Corn Laws</em>;</li>
+<li>queda acentuada e monotônica de 19% em 1857 para 5,5% em 1868;</li>
+<li>declínio continuado mas pequeno até 1886, com flutuações depois, sempre abaixo de 1868.</li>
+</ol>
+<p>Esse padrão se repete em <em>boroughs</em> e condados (estes com queda abrupta entre 1857 e 1859), em todas as regiões (o norte com as taxas mais altas) e em <em>boroughs</em> de diferentes tamanhos: são <strong>tendências nacionais</strong>. As taxas de NPP (Tabela 9.5) seguem o mesmo desenho, com queda mais acentuada de 1857 para 1859; a alta após 1895 (7,8% em 1906) decorre do Partido Trabalhista e da decisão de classificar candidatos Lib/Lab e trabalhistas como liberais — os distritos binominais concentravam candidaturas trabalhistas (embora fossem só 5,1% dos distritos, produziram 28,7% dos deputados trabalhistas de 1900–10).</p>
+<p>Testes de robustez confirmam o padrão: reclassificar os partidos de forma estreita (preservando tories, <em>whigs</em>, radicais, protecionistas e peelitas como partidos separados) altera pouco os resultados (Tabela 9.6); as tendências se mantêm em cada tipo de disputa (Tabela 9.7); e a distribuição inteira das disputas — mediana e quartis — desloca-se de acordo com as médias (Figura 9.2), o que exclui a influência de casos excepcionais.</p>
+<p>A conclusão é que há uma <strong>redução grande e permanente do voto dividido no período 1857–68</strong>, e que o voto em partidos, e não em homens, é um traço permanente da política inglesa a partir de 1868. Esse desenho acompanha o da disciplina parlamentar: aumento da unidade partidária após 1835, baixa disciplina na década de 1850, retomada do voto partidário no eleitorado após 1857 e da disciplina parlamentar visível em 1871, com níveis sem precedentes no Parlamento de 1874–80. Cox antecipa que o capítulo 12 mostra uma relação distrito a distrito: quanto mais votos divididos um deputado recebia, mais divergia de seu partido no Parlamento.</p>
+</section>
+</section>
+<section id="as-consequências-legislativas-de-um-eleitorado-partidário-cap.-11" class="level2" data-number="19.4">
+<h2 data-number="19.4" class="anchored" data-anchor-id="as-consequências-legislativas-de-um-eleitorado-partidário-cap.-11"><span class="header-section-number">19.4</span> As consequências legislativas de um eleitorado partidário (cap. 11)</h2>
+<section id="a-percepção-do-eleitorado-pelos-contemporâneos" class="level3" data-number="19.4.1">
+<h3 data-number="19.4.1" class="anchored" data-anchor-id="a-percepção-do-eleitorado-pelos-contemporâneos"><span class="header-section-number">19.4.1</span> A percepção do eleitorado pelos contemporâneos</h3>
+<p>Para sustentar que a mudança eleitoral afetou o comportamento legislativo, Cox precisa mostrar que os deputados a perceberam. A epígrafe de Leonard Courtney (1880) — a inquietação com as grandes “maiorias de virada” e a instabilidade da opinião pública — introduz as evidências.</p>
+<ul>
+<li><strong>Estratégia de candidaturas</strong>: se as chances de um candidato dependessem mais do rótulo partidário, quando um membro de um partido considerasse um distrito binominal digno de disputa, outro do mesmo partido também consideraria; as disputas dois contra um deveriam diminuir e as dois contra dois aumentar. A Tabela 11.1 confirma: a razão entre disputas de quatro e de três candidatos nos <em>boroughs</em> provinciais binominais subiu de 1835 a 1841, caiu em 1847–57, recuperou-se em 1859 (com recuo em 1865) e atingiu máximos em 1868 (0,79), 1874 (1,96) e 1886 (2,80) — exatamente o padrão esperado se os contemporâneos previam corretamente os níveis de voto não partidário.</li>
+<li><strong>Eleições suplementares como referendos</strong>: em 1874, Gladstone justificou a dissolução pelos resultados das eleições suplementares (<em>by-elections</em>) desfavoráveis ao governo — o primeiro primeiro-ministro a fazê-lo —, pressupondo que elas refletiam a conduta do governo e não questões locais. W. S. Saunders explicou a vitória liberal de 1880 pela mesma premissa.</li>
+<li><strong>Renúncia antes de enfrentar o Parlamento</strong>: em 1868, Disraeli renunciou ao ver os resultados eleitorais, sem esperar a derrota nos Comuns; Gladstone em 1874 e Disraeli (Lord Beaconsfield) em 1880 seguiram o precedente, que a <em>Contemporary Review</em> registrou como regra: quando a eleição mostra uma nova Câmara desfavorável, o ministério deve renunciar “como se a própria Câmara tivesse falado”. A função das eleições passava a ser escolher um governo.</li>
+<li><strong>Doutrina do mandato</strong>: os programas liberais mais específicos após 1867 permitiram ao governo Gladstone reivindicar, após 1868, um mandato para o desestabelecimento da Igreja da Irlanda. Lord Salisbury aceitou essa pretensão por cálculo: reconhecer que “a nação é nosso senhor, embora a Câmara dos Comuns não seja”, doutrina que seria teoricamente sólida, popular, segura contra a agitação e tão raramente aplicável que pouco limitaria a independência dos Lordes.</li>
+<li><strong>Popularidade do governo como ativo eleitoral</strong>: após o sucesso de Beaconsfield no Congresso de Berlim (1878), o gabinete discutiu por três horas uma dissolução antecipada — a primeira vez que um governo considerou uma eleição precoce apenas para garantir maioria partidária, sem revés parlamentar, trocando mais de dois anos de mandato pela chance de uma renovação de sete.</li>
+<li><strong>Volatilidade eleitoral</strong>: a mudança na composição partidária dos Comuns em 1874 foi a maior desde 1835, e a de 1880 superou pela primeira vez cem cadeiras. Em 1874 e 1880, mais titulares de <em>boroughs</em> foram derrotados do que em qualquer eleição de 1835 a 1900 (quase um terço dos que enfrentaram disputa). A oscilação entre partidos tornou-se mais uniforme após 1867 (desvio-padrão menor, segundo Nossiter e Fraser) e maior em média: a variação média das cadeiras conservadoras foi de 43,6 entre 1835 e 1865, contra 83,2 entre 1868 e 1910.</li>
+</ul>
+<p>Em 1880, portanto, os deputados haviam visto três batalhas partidárias nítidas, primeiros-ministros renunciando sem enfrentar o Parlamento, marés eleitorais mais altas e uniformes do que nunca, eleições suplementares lidas como referendos — e, se olhassem os dados, menos eleitores votando de forma dividida.</p>
+</section>
+<section id="a-analogia-com-o-colégio-eleitoral-norte-americano" class="level3" data-number="19.4.2">
+<h3 data-number="19.4.2" class="anchored" data-anchor-id="a-analogia-com-o-colégio-eleitoral-norte-americano"><span class="header-section-number">19.4.2</span> A analogia com o colégio eleitoral norte-americano</h3>
+<p>Os constituintes norte-americanos imaginaram o colégio eleitoral como um corpo de homens experientes e independentes. Logo, porém, os candidatos ao colégio passaram a se comprometer com um presidenciável, os eleitores a votar em chapa e os delegados a cumprir a promessa, de modo que a “coesão partidária” no colégio é praticamente perfeita. O erro foi supor que os eleitores delegariam uma decisão que podiam tomar sozinhos: como o colégio só elegia presidente e vice, os delegados nada tinham a oferecer além de sua intenção de voto.</p>
+<p>O mesmo vale, em parte, para os Comuns: à medida que o poder do Executivo cresceu em relação ao dos membros avulsos, a função eleitoral da Câmara passou a ofuscar as demais. Bagehot reconheceu isso em 1865 ao dizer que a principal função da Câmara é ser “uma câmara eleitoral”, a assembleia “que escolhe nosso Presidente”, e que os membros são eleitos sobretudo porque votarão num determinado ministério. Candidatos sem vínculo com um dos grandes partidos não tinham compromisso na questão mais importante — o controle do gabinete — e perdiam terreno para os comprometidos. Por isso os candidatos passaram a se filiar mais abertamente aos partidos: o uso crescente dos rótulos decorreu não apenas do tamanho do eleitorado (cap. 10), mas também do <strong>engrandecimento do gabinete</strong>.</p>
+</section>
+<section id="consequências-para-a-coesão-partidária" class="level3" data-number="19.4.3">
+<h3 data-number="19.4.3" class="anchored" data-anchor-id="consequências-para-a-coesão-partidária"><span class="header-section-number">19.4.3</span> Consequências para a coesão partidária</h3>
+<p>Cox deriva várias consequências:</p>
+<ul>
+<li><strong>A coesão como bem coletivo</strong>: um eleitorado que avalia os partidos pela capacidade da liderança de aprovar um programa e manter forças unidas torna a coesão um bem coletivo — todos ganham quando a liderança parece competente e todos perdem quando parece desamparada. Dissidentes e líderes passam a ter incentivo para resolver divergências em privado. Berrington situa logo após a terceira Reforma o início de negociações intrapartidárias regulares, atribuindo-o à homogeneização dos partidos depois da questão do <em>Home Rule</em>; Cox acrescenta a importância coletiva que a disciplina havia adquirido.</li>
+<li><strong>Valorização dos rótulos e controle das candidaturas</strong>: os rótulos tornaram-se símbolos coletivos da reputação dos partidos, que podia ser depreciada pela indisciplina; daí o incentivo para selecionar os candidatos. Segundo Bryce, em 1868 e 1874 quase todos os candidatos se ofereciam diretamente ao distrito; em 1880 muitos candidatos liberais, provavelmente a maioria nos <em>boroughs</em>, foram escolhidos pelas associações locais. A nomeação também protegia o uso do rótulo: disputas com cinco ou mais candidatos nos <em>boroughs</em> provinciais passaram de uma média de 2,1% antes de 1867 para 5,6% em 1868 e 6,6% em 1874. Como a nomeação local começa apenas no fim da década de 1870, Cox a considera em grande parte fora do seu período, mas observa que, num eleitorado partidário, a ameaça de perder o direito de concorrer sob o rótulo já pesava antes.</li>
+<li><strong>Menor pressão das elites locais</strong>: quando a elite local discordava da liderança partidária, a dissidência do deputado deveria diminuir por três razões. A própria elite tinha de pesar uma questão específica contra os méritos gerais dos partidos, pois a questão poderia levar a dissolução ou renúncia. O deputado que desagradasse à elite local por lealdade ao partido sofria punição menor, pois, com um eleitorado partidário, os candidatos se tornavam “fungíveis”: os <em>whips</em> e agentes eleitorais, que desde a década de 1830 mantinham listas nos clubes londrinos, podiam realocá-lo em outro distrito com menos risco de rejeição por razões locais ou pessoais. E o deputado que desagradasse à liderança sofria punição maior — além da dissolução e da não promoção, a perda da ajuda do partido para encontrar outro distrito.</li>
+<li><strong>Menor pressão dos eleitores comuns</strong>: eleitores que votam sobretudo pelo partido julgam menos o histórico individual de seu deputado. Se os eleitores quisessem punir o partido, a dissidência do deputado pouco o ajudaria, pois a única punição possível era votar contra os candidatos do partido; se o histórico geral do partido os agradasse, o deputado podia votar com o partido mesmo contra a opinião local. “O que o deputado fazia simplesmente tinha menos impacto eleitoral em relação ao que o partido fazia como um todo”, e as pressões partidárias passavam a pesar relativamente mais.</li>
+</ul>
+<p>A expectativa teórica é que a dissidência provocada por pressões locais tenha declinado nas décadas de 1860 e 1870, com o reconhecimento da primazia do gabinete e a orientação partidária dos eleitores. Cox ressalva que isso só explica o aumento geral da coesão na medida em que essa dissidência era importante — o que o capítulo 12 testará.</p>
+</section>
+</section>
+<section id="observações-conclusivas" class="level2" data-number="19.5">
+<h2 data-number="19.5" class="anchored" data-anchor-id="observações-conclusivas"><span class="header-section-number">19.5</span> Observações conclusivas</h2>
+<p>O conjunto dos capítulos transforma a fórmula descritiva de Bagehot numa hipótese causal testável. Cox inverte a ordem habitual das explicações do governo de partido: em vez de partir da organização partidária extraparlamentar (Ostrogorski) ou da imprensa (Vincent), parte das regras internas da Câmara e de um dilema de ação coletiva entre os deputados. A centralização da agenda no gabinete aparece como subproduto não intencional da solução de uma “tragédia dos comuns” — e esse subproduto reorganiza os incentivos de eleitores e deputados. A cadeia causal liga, assim, a reforma eleitoral, a participação parlamentar, o procedimento, o poder do gabinete, o comportamento eleitoral e a coesão partidária.</p>
+<p>A força do argumento está na combinação de três tipos de evidência: fontes parlamentares qualitativas (debates, comitês, testemunhos de Melbourne, Peel, Russell, Wood e Gladstone), séries quantitativas originais (participação em debates e votações por tamanho de distrito; mais de mil registros de votação em distritos binominais) e indicadores indiretos da percepção dos contemporâneos (estratégia de candidaturas, precedentes de renúncia, doutrina do mandato). A periodização é o eixo comum: os níveis de participação e de voto dividido se agrupam por períodos de Reforma, e a virada do eleitorado (1857–68) antecede a da disciplina parlamentar (a partir de 1871) e a nomeação pelas associações locais (fim da década de 1870) — ordem que sustenta a afirmação de que mudanças nas finanças e na organização eleitoral vieram depois, e não antes, do eleitorado partidário.</p>
+<p>O próprio Cox delimita o alcance de suas conclusões: o efeito da ignorância dos deputados sobre a coesão é considerado marginal; as comparações antes e depois de 1885 são tratadas com cautela por causa do redistritamento; a amostra pós-1885 é pequena; e o mecanismo proposto no capítulo 11 explica o aumento da coesão apenas na medida em que a dissidência motivada por pressões locais era relevante — questão que os trechos selecionados deixam para verificação empírica no capítulo seguinte.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../notes/18_aula8.html" class="pagination-link" aria-label="Síntese">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Síntese</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

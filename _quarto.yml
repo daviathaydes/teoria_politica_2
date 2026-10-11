@@ -38,6 +38,10 @@ book:
         - notes/15_aula7.qmd
         - notes/16_aula7.qmd
         - notes/17_aula7.qmd
+    - part: "Aula 8"
+      chapters:    
+        - notes/18_aula8.qmd
+        - notes/19_aula8.qmd
 format:
   html:
     theme: 
