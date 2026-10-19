@@ -1,0 +1,1193 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.25">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>20&nbsp; Fichamento – Teoria Política II</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../notes/21_aula9.html" rel="next">
+<link href="../notes/19_aula8.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-707d8167ce6003fca903bfe2be84ab7f.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-70a47bd5681a7291082a5b9f83d58762.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-2c09ffef55b6bc6202b1c328d209c809.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-70a47bd5681a7291082a5b9f83d58762.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>
+body {
+  text-align: justify;
+}
+</style>
+
+
+</head>
+
+<body class="nav-sidebar floating fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/20_aula9.html">Aula 9</a></li><li class="breadcrumb-item"><a href="../notes/20_aula9.html"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Fichamento</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="../index.html" class="sidebar-logo-link">
+      </a>
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Teoria Política II</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Prefácio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 1</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/01_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/02_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 2</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/03_aula2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/04_aula2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 3</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/05_aula3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/06_aula3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 4</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/07_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/08_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/09_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 5</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/10_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/11_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/12_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 6</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/13_aula6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/14_aula6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 7</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/15_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/16_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/17_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 8</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-8" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/18_aula8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/19_aula8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 9</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-9" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/20_aula9.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/21_aula9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/20_aula9.html">Aula 9</a></li><li class="breadcrumb-item"><a href="../notes/20_aula9.html"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Fichamento</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Fichamento</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>LANDEMORE, Hélène (2013). <em>Democratic Reason: Politics, Collective Intelligence and the Rule of the Many</em>. Princeton: Princeton University Press (cap. 3, “A Selective Genealogy of the Epistemic Argument for Democracy”, pp.&nbsp;53–88).</p>
+<section id="síntese" class="level2" data-number="20.1">
+<h2 data-number="20.1" class="anchored" data-anchor-id="síntese"><span class="header-section-number">20.1</span> Síntese</h2>
+<p>O capítulo reconstrói, em ordem cronológica, a genealogia do argumento epistêmico em favor da democracia — a tese de que os muitos podem ser mais inteligentes que um ou que poucos na tomada de decisões coletivas. Landemore percorre nove autores ou tradições, dos sofistas gregos à primeira metade do século XX: o mito de Protágoras, Aristóteles, Maquiavel, Spinoza, Rousseau, Condorcet, John Stuart Mill, Dewey e Hayek.</p>
+<p>O capítulo tem três objetivos declarados: reforçar o apelo intuitivo da ideia de inteligência coletiva aplicada à democracia, mostrando que ela tem uma longa ascendência; identificar os principais mecanismos que a tradição apresentou como chave desse fenômeno; e mostrar a evolução e os limites dessas explicações, preparando a análise mais detalhada dos capítulos seguintes, baseada nas ciências sociais recentes.</p>
+<p>A conclusão central é que os precursores do argumento epistêmico se dividem, grosso modo, em dois campos, ambos com origem no mito de Protágoras, segundo o qual todo ser humano recebeu uma parcela de saber político:</p>
+<ul>
+<li>os <strong>“falantes”</strong> (<em>talkers</em>), de Aristóteles a Dewey, que desenvolvem a ideia numa direção deliberativa: a razão democrática reflete, no nível do grupo, o elemento de razão presente em cada cidadão — é “a razão individual em escala ampliada”. Seus herdeiros contemporâneos são os democratas epistêmicos deliberativos (Cohen, Estlund, Habermas);</li>
+<li>os <strong>“contadores”</strong> (<em>counters</em>), tradição posterior que começa possivelmente em Spinoza e ganha forma analítica no Teorema do Júri de Condorcet: o foco está nas propriedades epistêmicas da agregação de julgamentos quando grandes números estão envolvidos, e essa tradição depende do progresso da matemática, em especial da teoria das probabilidades.</li>
+</ul>
+<p>Mill e Hayek não se encaixam bem em nenhum dos dois campos. Por isso mesmo, ajudam a perceber como seria um argumento epistêmico genuíno em favor da democracia, e não do mercado.</p>
+</section>
+<section id="natureza-e-limites-da-genealogia" class="level2" data-number="20.2">
+<h2 data-number="20.2" class="anchored" data-anchor-id="natureza-e-limites-da-genealogia"><span class="header-section-number">20.2</span> Natureza e limites da genealogia</h2>
+<p>Landemore faz duas ressalvas de método. Primeiro, o capítulo não oferece exegese textual exaustiva: usa passagens selecionadas por sua relevância ou representatividade e extrai delas o que considera plausível para lê-las como argumentos “protoepistêmicos”. O interesse está em identificar a possível origem dos argumentos contemporâneos, mais do que no que os autores quiseram literalmente dizer, embora a autora procure respeitar a intenção original. Uma história cuidadosa do argumento epistêmico exigiria um livro inteiro, e o capítulo não pretende tecer os fios num padrão unificado. A ordem é cronológica, e não por mecanismo, justamente porque alguns autores não cabem nas categorias.</p>
+<p>Segundo, o levantamento se limita ao pensamento ocidental. Como aceno a outras tradições, a autora cita o pensador muçulmano contemporâneo Muhammad Asad, que encontra no Corão algo semelhante à inteligência coletiva. Comparando a regra da maioria com o governo do <em>amir</em>, Asad afirma que, quando uma assembleia de pessoas razoáveis discute um problema, a maioria tenderá a chegar a uma decisão provavelmente correta — razão pela qual o Profeta teria recomendado “seguir o grupo maior”. Para Asad, a maioria pode errar, mas a minoria também; a falibilidade humana obriga a aprender por tentativa, erro e correção. Landemore vê nisso um indício de que os argumentos em favor da deliberação e da regra da maioria têm sentido além da cultura ocidental e talvez valor universal, e interpreta a “correção subsequente” como o aprendizado dinâmico ao longo do tempo, parte da razão democrática, que o livro só discute brevemente na conclusão.</p>
+</section>
+<section id="o-mito-de-protágoras-sabedoria-política-universal" class="level2" data-number="20.3">
+<h2 data-number="20.3" class="anchored" data-anchor-id="o-mito-de-protágoras-sabedoria-política-universal"><span class="header-section-number">20.3</span> O mito de Protágoras: sabedoria política universal</h2>
+<section id="protágoras-como-primeiro-teórico-democrático" class="level3" data-number="20.3.1">
+<h3 data-number="20.3.1" class="anchored" data-anchor-id="protágoras-como-primeiro-teórico-democrático"><span class="header-section-number">20.3.1</span> Protágoras como primeiro teórico democrático</h3>
+<p>O primeiro argumento protoepistêmico em favor de algo como a democracia remonta aos sofistas e, especificamente, a Protágoras (485–420 a.C.). Segundo Finley, os gregos nunca produziram uma teoria da democracia, e Protágoras seria “uma exceção, possivelmente a única” — o que explicaria o tom agressivo dos ataques de Sócrates no diálogo de Platão. Cynthia Farrar afirma que Protágoras foi “o primeiro teórico político democrático da história do mundo”.</p>
+</section>
+<section id="o-desafio-socrático" class="level3" data-number="20.3.2">
+<h3 data-number="20.3.2" class="anchored" data-anchor-id="o-desafio-socrático"><span class="header-section-number">20.3.2</span> O desafio socrático</h3>
+<p>No diálogo, Sócrates contesta a pretensão de Protágoras de ensinar a arte da política com base nas práticas atenienses. Quando a assembleia precisa construir um edifício ou um navio, chama arquitetos e construtores navais e vaia quem não é competente. Mas, quando o assunto é de Estado, qualquer um — carpinteiro, funileiro, sapateiro, marinheiro, rico ou pobre — pode falar sem ser repreendido por não ter aprendido. Sócrates conclui que os atenienses supõem que esse saber “não pode ser ensinado”, e acrescenta que nem Péricles conseguiu transmitir sua sabedoria política aos filhos. Landemore observa aqui uma tensão entre o Sócrates histórico, que endossava as práticas democráticas, e Platão, que, como o sofista, acreditava que a política é uma ciência, mas reservada a uma elite. O Sócrates do diálogo justifica o direito de todos falarem pela tese de que a política não é conhecimento — se fosse, os especialistas decidiriam.</p>
+</section>
+<section id="o-mito-e-a-distribuição-universal-da-virtude-política" class="level3" data-number="20.3.3">
+<h3 data-number="20.3.3" class="anchored" data-anchor-id="o-mito-e-a-distribuição-universal-da-virtude-política"><span class="header-section-number">20.3.3</span> O mito e a distribuição universal da virtude política</h3>
+<p>Protágoras responde com um mito e um argumento. No mito, Epimeteu se esquece de distribuir aos homens meios de proteção; Zeus encarrega então Prometeu de dotá-los de reverência e justiça, os princípios das cidades, e dos laços de amizade e conciliação. Zeus insiste que essas virtudes sejam distribuídas igualmente a todos, e não a poucos, como as técnicas, “pois as cidades não podem existir se apenas poucos participarem das virtudes, como nas artes”. Ao contrário das habilidades técnicas, a arte política é comum a todos (“todos têm uma parte”), o que fundamenta a prática ateniense de deixar qualquer cidadão falar na assembleia. O argumento acrescenta que essa capacidade inata pode ser cultivada pela educação: todos a têm, mas nem todos a cultivam.</p>
+<p>Em nota, a autora observa que o potencial democrático do mito vai além do que Protágoras extrai para a Assembleia ateniense: o mito não restringe a sabedoria política a homens, atenienses ou homens livres, o que implicaria, em teoria, ao menos o igual direito de falar — embora, na prática, só homens livres falassem.</p>
+</section>
+<section id="a-leitura-em-termos-de-sabedoria-distribuída" class="level3" data-number="20.3.4">
+<h3 data-number="20.3.4" class="anchored" data-anchor-id="a-leitura-em-termos-de-sabedoria-distribuída"><span class="header-section-number">20.3.4</span> A leitura em termos de sabedoria distribuída</h3>
+<p>Protágoras não responde plenamente por que essa sabedoria inata se traduz em <em>isegoria</em>, o igual direito de falar. Se a sabedoria não é igual e nem todos a cultivam igualmente, por que a desigualdade não justificaria uma voz desigual? A resposta proposta por Landemore — que ela admite diferir provavelmente da intenção do personagem histórico — recorre à sabedoria coletiva. A sabedoria política seria menos uma propriedade dos indivíduos, que pouco poderiam fazer sozinhos com sua centelha, do que do grupo: sua utilidade vem de estar distribuída por todos e de ser mais útil quando os indivíduos se reúnem em cidades. A verdade em matéria política tem mais chance de ser encontrada pelo grupo do que por qualquer indivíduo, inclusive especialistas e filósofos. Essa leitura explica como o sofista pode afirmar que há algo a ensinar sobre política e, ao mesmo tempo, respeitar a <em>isegoria</em>: alguns desenvolvem mais sua capacidade, mas só incluindo todos a cidade acessa a sabedoria divina sob a forma de sabedoria coletiva.</p>
+<p>A autora reconhece o limite: a sabedoria política aparece como arte e virtude, só ambiguamente como conhecimento e menos ainda como ciência. O argumento epistêmico do mito permanece <strong>incipiente</strong>; ele só é articulado explicitamente em Aristóteles.</p>
+</section>
+</section>
+<section id="o-banquete-de-aristóteles-quanto-mais-mais-sábios" class="level2" data-number="20.4">
+<h2 data-number="20.4" class="anchored" data-anchor-id="o-banquete-de-aristóteles-quanto-mais-mais-sábios"><span class="header-section-number">20.4</span> O banquete de Aristóteles: quanto mais, mais sábios</h2>
+<section id="a-doutrina-da-sabedoria-da-multidão" class="level3" data-number="20.4.1">
+<h3 data-number="20.4.1" class="anchored" data-anchor-id="a-doutrina-da-sabedoria-da-multidão"><span class="header-section-number">20.4.1</span> A doutrina da sabedoria da multidão</h3>
+<p>No livro III, capítulo 11, da <em>Política</em>, Aristóteles afirma que os muitos, que individualmente não são homens excelentes, podem, reunidos, ser melhores que os poucos melhores — não individualmente, mas coletivamente —, assim como banquetes para os quais muitos contribuem são melhores que os custeados por uma só pessoa. Jeremy Waldron chamou esse argumento de “doutrina da sabedoria da multidão” (DWM) e distinguiu duas versões:</p>
+<ul>
+<li><strong>DWM1</strong> (mais fraca): o povo, agindo como corpo e reunindo conhecimento, experiência e discernimento, decide melhor que qualquer membro individual, por mais excelente — argumento contra a monarquia;</li>
+<li><strong>DWM2</strong> (mais forte): o povo decide melhor que qualquer subconjunto dele agindo como corpo — argumento também contra a aristocracia, mais difícil de sustentar, pois um grupo de aristocratas muito inteligentes pode ser tão inteligente quanto um grande grupo de pessoas comuns.</li>
+</ul>
+<p>O livro de Landemore defende a versão forte, e é tentador ler Aristóteles como seu precursor, mas as passagens são concisas demais para escolher entre as duas interpretações.</p>
+</section>
+<section id="deliberação-ou-agregação" class="level3" data-number="20.4.2">
+<h3 data-number="20.4.2" class="anchored" data-anchor-id="deliberação-ou-agregação"><span class="header-section-number">20.4.2</span> Deliberação ou agregação?</h3>
+<p>Também não está claro qual mecanismo Aristóteles tinha em mente:</p>
+<ul>
+<li><strong>Leitura deliberativa</strong> (Waldron, Risse): os membros discutem e planejam a festa, dividindo tarefas segundo seus talentos (o flautista cuida da música, o enólogo do vinho) ou decidindo tudo em comum.</li>
+<li><strong>Leitura estatística ou agregativa</strong> (Manin): cada convidado traz o que quiser; se o número for grande o suficiente, é improvável que todos tragam vinho e ninguém traga música, e a soma de contribuições não combinadas pode produzir uma boa festa sem planejamento — talvez melhor que a de um anfitrião de gostos idiossincráticos. Manin observa que Aristóteles não usa a noção de deliberação (<em>sumbouleuein</em>) na passagem famosa.</li>
+</ul>
+<p>A leitura deliberativa parece mais plausível, até porque a noção de probabilidade só estaria disponível a partir de meados do século XVIII, mas há evidência textual para ambas.</p>
+</section>
+<section id="outras-versões-do-argumento" class="level3" data-number="20.4.3">
+<h3 data-number="20.4.3" class="anchored" data-anchor-id="outras-versões-do-argumento"><span class="header-section-number">20.4.3</span> Outras versões do argumento</h3>
+<p>Landemore examina passagens negligenciadas por Waldron:</p>
+<ul>
+<li><strong>Segunda versão</strong> (III, 15): a cidade, composta de muitos como um banquete coletivo, é melhor que uma unidade simples, e por isso a multidão julga muitas coisas melhor que um indivíduo. O argumento se apoia na prática das assembleias atenienses, que se reúnem para “ouvir casos, deliberar e decidir”, o que sugere que o mecanismo é a deliberação.</li>
+<li><strong>Terceira versão</strong> (III, 11): após o argumento cínico de que algum elemento democrático é necessário para manter as massas satisfeitas, Aristóteles acrescenta uma vantagem epistêmica: reunidos e misturados aos melhores, os muitos beneficiam a cidade, como a mistura de alimento grosseiro e concentrado é mais útil que o concentrado sozinho. Aqui o objetivo é justificar o elemento democrático no regime misto (<em>politeia</em>); as capacidades cognitivas do elemento nobre são potencializadas pelas do vulgar, e a passagem quase soa como argumento sobre o efeito educativo da participação.</li>
+<li><strong>Quarta versão, negativa</strong> (III, 15): uma grande quantidade é mais incorruptível, como uma grande quantidade de água. A corrupção em causa é <strong>cognitiva, não moral</strong>: o julgamento individual é corrompido pela raiva ou por outras paixões, mas é difícil que todos os cidadãos se irritem e errem ao mesmo tempo. Landemore admite que o argumento soa estranho a quem conhece a “psicologia das multidões”, mas acha plausível contrastar a inércia dos grandes grupos com a impulsividade de certos indivíduos.</li>
+<li><strong>Quinta versão</strong> (III, 16): se é justo que o homem excelente governe por ser melhor, “dois bons são melhores que um” — e Agamêmnon pedia dez conselheiros. Onde a lei é omissa, deve haver muitos juízes: seria estranho que alguém com um par de olhos e ouvidos visse melhor que muitos com muitos pares, e os próprios monarcas se cercam de muitos olhos, ouvidos, mãos e pés. Aristóteles desliza da ideia de que muitos especialistas julgam melhor para a de que muitos, simplesmente, julgam melhor: a partir de certo limiar, o número compensa a falta de precisão individual.</li>
+</ul>
+</section>
+<section id="conclusão-aristotélica-e-recepção-medieval" class="level3" data-number="20.4.4">
+<h3 data-number="20.4.4" class="anchored" data-anchor-id="conclusão-aristotélica-e-recepção-medieval"><span class="header-section-number">20.4.4</span> Conclusão aristotélica e recepção medieval</h3>
+<p>No livro IV, capítulo 12, Aristóteles admite que, quando a superioridade numérica dos pobres compensa sua inferioridade em qualidade, é natural que exista uma democracia — e não o regime misto. Aristóteles foi assim o primeiro a expor um argumento claro para uma forma direta de democracia, mas não forneceu uma explicação completa de como a inteligência coletiva emerge da troca de argumentos e informações.</p>
+<p>Suas ideias permaneceram influentes: Tomás de Aquino as repetiu com pouca variação; Pedro de Auvérnia opôs a multidão inapta para governar à multidão na qual todos têm alguma parcela de razão e são acessíveis à persuasão racional, caso em que seu governo é melhor que o de poucos sábios; Marsílio de Pádua afirmou que a utilidade comum de uma lei é mais bem conhecida pela multidão inteira. Em nota, Landemore distingue desse argumento outro, também aristotélico: os cidadãos, mesmo incapazes de formular políticas, são os mais aptos a julgar seus efeitos, como o público julga a obra de arte ou o morador julga a casa — o “argumento do sapato que aperta”, na expressão de Dewey.</p>
+</section>
+</section>
+<section id="maquiavel-vox-populi-vox-dei" class="level2" data-number="20.5">
+<h2 data-number="20.5" class="anchored" data-anchor-id="maquiavel-vox-populi-vox-dei"><span class="header-section-number">20.5</span> Maquiavel: <em>vox populi, vox dei</em></h2>
+<p>Maquiavel pode parecer uma escolha estranha, por ser autor de um manual para monarcas que termina exortando os Médici a unificar a Itália. Mas nos <em>Discursos sobre Tito Lívio</em>, mais que em <em>O Príncipe</em>, há apreço explícito pela superioridade do julgamento do povo. Landemore concentra-se no capítulo 58 do livro I, intitulado “A multidão é mais sábia e mais constante que um príncipe”, em que Maquiavel responde a Lívio e a outras autoridades para quem nada é mais vão e inconstante que a multidão. Para ele, o povo é mais prudente, mais estável e de melhor juízo que o príncipe, e não sem razão a voz do povo é comparada à de Deus: uma opinião universal produz efeitos maravilhosos em suas previsões, como se previsse o próprio bem e mal por uma “virtude oculta”.</p>
+<p>O julgamento político é uma categoria distinta da prudência e da estabilidade, embora em parte dependa delas: é a capacidade de alcançá-las como fim. Maquiavel o define assim: se o povo ouve dois oradores de igual virtude defendendo lados opostos, raramente deixa de adotar a melhor opinião e de se persuadir da verdade que ouve. E, se o povo erra, o príncipe erra mais, porque suas paixões são muito mais numerosas.</p>
+<p>Landemore identifica três argumentos com traços epistêmicos:</p>
+<ul>
+<li><strong><em>Vox populi, vox dei</em></strong>: numa leitura, trata-se da força performativa da vontade coletiva — quando muitos querem a mesma coisa, sua vontade pode ser irresistível até para tiranos, ou pode definir o próprio interesse comum. Numa leitura epistêmica, é a capacidade misteriosa do povo de fazer julgamentos que acompanham um padrão de verdade independente do procedimento. Maquiavel não explica como as crenças populares se convertem em previsões acertadas, mas observa com espanto aparentemente genuíno um fenômeno de inteligência coletiva; onde ele via uma virtude “oculta”, as análises contemporâneas revelam mecanismos institucionais e leis psicológicas e sociais. Em nota, a autora registra a leitura straussiana: a frase é atribuída ao monge Alcuíno, que aconselhava Carlos Magno a não ouvir quem a repetisse, pois a turbulência da multidão está sempre próxima da loucura; nessa leitura, o povo seria performativo como Deus — faz acontecer aquilo em que acredita —, e não um bom previsor.</li>
+<li><strong>Melhor julgamento entre opções opostas</strong>: diante de dois lados defendidos por oradores de igual capacidade, o povo escolhe com mais frequência a melhor opinião, distinguindo verdade de mentira e identificando os melhores argumentos. Essa capacidade é <strong>passiva e reativa</strong>: o povo não propõe ideias, responde às que são apresentadas no fórum público.</li>
+<li><strong>Menor falibilidade</strong>: o povo, como grupo, é menos cegado pelas paixões. Como Aristóteles, Maquiavel não explica essa imunidade — se ela decorre de uma propriedade do grupo (humores que se anulam) ou de uma diferença de virtude (o caráter popular menos irascível). Outras passagens a atribuem à retidão moral e à constância do povo, comparadas à corruptibilidade e à volubilidade do príncipe: para Maquiavel, a competência política é uma mistura irredutível de cognitivo e moral, de inteligência e virtude.</li>
+</ul>
+<p>A discrepância com <em>O Príncipe</em> é explicada pelo próprio Maquiavel no fim do capítulo: todos falam mal do povo livremente e sem medo, mesmo quando ele governa, enquanto dos príncipes se fala com mil temores; para corrigir o povo bastam palavras, para o príncipe é preciso o ferro. Isso explica a falsa crença na superioridade dos príncipes e sugere onde está a verdadeira opinião de Maquiavel: os <em>Discursos</em> foram escritos para o povo, que podia ser elogiado ou criticado sem custo; <em>O Príncipe</em>, para um membro da família mais poderosa da Itália — e o elogio, num caso, vale muito mais que no outro.</p>
+</section>
+<section id="spinoza-a-maioria-racional" class="level2" data-number="20.6">
+<h2 data-number="20.6" class="anchored" data-anchor-id="spinoza-a-maioria-racional"><span class="header-section-number">20.6</span> Spinoza: a maioria racional</h2>
+<p>Spinoza representa continuidade e ruptura. Conhecia o argumento aristotélico, e o <em>Tratado Teológico-Político</em>, embora concebido para manter a multidão à distância (o prefácio descreve as massas como ignorantes, preconceituosas e obstinadas), contém uma celebração da “racionalidade” do povo: numa democracia, comandos irracionais são ainda menos temíveis, pois é quase impossível que a maioria de um povo, sobretudo se for grande, concorde num desígnio irracional; e o fundamento e o objetivo da democracia são evitar os desejos irracionais e submeter os homens à razão para que vivam em paz e harmonia. Em nota, Landemore observa que a definição spinozista de democracia é inquietante — uma sociedade que exerce todo o seu poder como um todo, cujo soberano não é limitado por leis e a quem todos devem obedecer em tudo —, mas que suas inclinações democráticas (a democracia como o regime mais natural e mais adequado à liberdade individual) tornam o argumento sincero.</p>
+<p>A ruptura está no mecanismo: Spinoza não fala de deliberação, mas do <strong>tamanho da maioria</strong>. É tentador ver aí uma protoversão do argumento probabilístico e agregativo de Condorcet; Malcolm Bull vê nas propriedades da agregação a justificativa de Spinoza para ampliar os conselhos (o domínio de um conselho grande o bastante é absoluto ou o que mais se aproxima do absoluto, pois o domínio absoluto é o de toda a multidão). Se essa leitura for correta, Spinoza rompe com a ideia de que a razão coletiva é a razão individual em escala ampliada: o argumento já não é que os elementos de razão de cada um se somam, mas que <strong>os erros de alguns são superados pelos acertos dos demais</strong>, de modo que, em média, o grupo escolhe bem.</p>
+<p>Outras passagens, porém, convidam à leitura tradicional: as capacidades naturais dos homens são embotadas demais para ver tudo de uma vez, mas, consultando, ouvindo e debatendo, eles se tornam mais perspicazes e acabam descobrindo meios que todos aprovam e que ninguém teria pensado de início. Bull vê aí a confirmação de que a razão prevalece pela agregação de julgamentos. Landemore conclui que, para Spinoza, a agregação não exclui elementos deliberativos e só é eficaz na medida em que envolve atividades como consultar, ouvir e debater.</p>
+</section>
+<section id="rousseau-a-vontade-geral-está-sempre-certa" class="level2" data-number="20.7">
+<h2 data-number="20.7" class="anchored" data-anchor-id="rousseau-a-vontade-geral-está-sempre-certa"><span class="header-section-number">20.7</span> Rousseau: a vontade geral está sempre certa</h2>
+<p>A teoria rousseauniana da vontade geral admite uma leitura puramente procedimental (a vontade geral é o que o povo quer) e uma leitura epistêmica (a vontade geral é uma realidade independente, da qual a regra da maioria é um indicador); Landemore enfatiza a segunda. No <em>Contrato Social</em>, quando uma lei é proposta, os cidadãos não são consultados sobre se a aprovam, mas sobre se ela está conforme à vontade geral; cada um dá sua “opinião” — no francês do século XVIII, um julgamento — com o voto, e a contagem declara a vontade geral. Por isso, quando prevalece a opinião contrária à minha, isso apenas prova que me enganei sobre o que era a vontade geral.</p>
+<p>No capítulo “Se a vontade geral pode errar”, Rousseau distingue a <strong>vontade de todos</strong>, soma de vontades particulares voltadas ao interesse privado, da <strong>vontade geral</strong>, voltada ao interesse comum: retirando das vontades particulares os “mais” e os “menos” que se anulam, a soma das diferenças é a vontade geral. Landemore vê aí algo como o fenômeno emergente da inteligência coletiva, que o capítulo 6 analisará como o “Milagre da Agregação”, no qual a resposta certa emerge no nível coletivo do cancelamento dos erros individuais. Contra a crítica de que a vontade geral é abstrata demais, a autora aponta que Rousseau oferece um indicador empírico: o sinal de uma comunidade política saudável é o crescimento da população, evidência de que as decisões se aproximaram suficientemente do padrão independente de correção.</p>
+</section>
+<section id="condorcet-grandes-números-e-maiorias-inteligentes" class="level2" data-number="20.8">
+<h2 data-number="20.8" class="anchored" data-anchor-id="condorcet-grandes-números-e-maiorias-inteligentes"><span class="header-section-number">20.8</span> Condorcet: grandes números e maiorias inteligentes</h2>
+<section id="o-teorema-do-júri" class="level3" data-number="20.8.1">
+<h3 data-number="20.8.1" class="anchored" data-anchor-id="o-teorema-do-júri"><span class="header-section-number">20.8.1</span> O Teorema do Júri</h3>
+<p>Situado entre os probabilistas clássicos e os estatísticos do século XIX (a autora o considera mais plausivelmente o último dos primeiros, cabendo o segundo título a Laplace), Condorcet formulou um tipo novo de argumento, o <strong>Teorema do Júri de Condorcet (TJC)</strong>, que, baseado na “lei dos grandes números” de Bernoulli, deu rigor matemático ao argumento da sabedoria da multidão; para alguns, seu método se lê como um teste de hipótese estatístico. Publicado no <em>Ensaio sobre a aplicação da análise à probabilidade das decisões</em> (1785), só foi extraído e compreendido nos anos 1950 por Duncan Black. Em nota, Landemore observa que a denominação é enganosa: o termo “júri” foi dado por Black, que limitou indevidamente a concepção de Condorcet aos júris, e o próprio Condorcet chamava seus argumentos de “hipóteses”, não de teoremas.</p>
+<p>O TJC demonstra que, em grandes eleitorados votando uma questão de sim ou não, o resultado majoritário é praticamente certo de acompanhar a “verdade” se três condições forem satisfeitas: os eleitores são melhores que o acaso na escolha de proposições verdadeiras; votam independentemente uns dos outros; e votam sinceramente, e não estrategicamente. A propriedade epistêmica da regra da maioria é apenas a propriedade geral dos grandes números.</p>
+</section>
+<section id="ilustrações-numéricas" class="level3" data-number="20.8.2">
+<h3 data-number="20.8.2" class="anchored" data-anchor-id="ilustrações-numéricas"><span class="header-section-number">20.8.2</span> Ilustrações numéricas</h3>
+<p>Com dez eleitores, cada um com probabilidade de 0,51 de acertar, uma maioria de seis tem probabilidade de 0,52 de estar certa (cálculo por regra de Bayes apresentado em nota); com mil eleitores, a probabilidade da maioria aumenta mecanicamente (o texto principal fala em quase 0,73 para uma maioria de 501, e a nota apresenta o cálculo para uma maioria de 600, com resultado próximo de 1); à medida que o grupo cresce, a probabilidade tende a 1. Outros resultados de Condorcet, os “teoremas do júri”, mostram que:</p>
+<ul>
+<li>aumentar a maioria relativa aumenta sua chance de acerto (num grupo de dez, uma maioria de seis acerta com probabilidade de 0,52; uma de oito, quase 0,56) — o que não significa necessariamente que votos mais consensuais sejam mais corretos;</li>
+<li>aumentar a precisão individual aumenta a “competência” da maioria: se a probabilidade individual sobe de 0,51 para 0,52, a da maioria de seis sobe de 0,52 para 0,54. A lei dos grandes números transforma uma pequena melhora individual numa grande vantagem coletiva.</li>
+</ul>
+</section>
+<section id="as-três-suposições" class="level3" data-number="20.8.3">
+<h3 data-number="20.8.3" class="anchored" data-anchor-id="as-três-suposições"><span class="header-section-number">20.8.3</span> As três suposições</h3>
+<p>Condorcet formula as condições supondo assembleias de votantes com igual retidão de espírito e igual esclarecimento, nenhum dos quais influencia os votos dos outros e todos opinando de boa-fé:</p>
+<ul>
+<li><strong>Suposição de esclarecimento</strong>: a probabilidade de verdade do voto de cada eleitor é superior a 1/2. Condorcet a exigia de cada eleitor; versões modernas a exigem apenas do eleitor mediano, permitindo diversidade de capacidades. Ela foi formalmente estendida a escolhas múltiplas, com limiar abaixo de 0,5, mas a autora mantém o caso binário, pois o problema de confiar na razoabilidade do eleitor médio é o mesmo.</li>
+<li><strong>Suposição de independência</strong>: os votos devem ser como lançamentos de moeda, sem efeito causal uns sobre os outros.</li>
+<li><strong>Sinceridade</strong>: os eleitores votam segundo o que consideram a resposta certa (o jurado vota “culpado” se acredita na culpa), o que exclui o voto estratégico ou desonesto.</li>
+</ul>
+<p>Concebido para determinar o número ótimo de jurados, o TJC tem significado mais amplo: sustenta que a sabedoria coletiva expressa pela maioria pode superar a de qualquer indivíduo, inclusive especialistas e sábios. Ainda assim, em vez de conclusões otimistas, gerou perplexidade e ceticismo entre os teóricos da democracia; o capítulo 6 retomará o tema.</p>
+</section>
+<section id="rousseau-não-antecipa-condorcet" class="level3" data-number="20.8.4">
+<h3 data-number="20.8.4" class="anchored" data-anchor-id="rousseau-não-antecipa-condorcet"><span class="header-section-number">20.8.4</span> Rousseau não antecipa Condorcet</h3>
+<p>Grofman e Feld traçaram um paralelo entre os dois, lendo a exigência rousseauniana de votar “no silêncio do coração” como a suposição de independência. Landemore apresenta três razões contra essa leitura:</p>
+<ul>
+<li>o quadro probabilístico do TJC não se ajusta a Rousseau, pois noções básicas de probabilidade ainda não estavam conceitualizadas nos anos 1750;</li>
+<li>não está claro que Rousseau usasse conceitos matemáticos como mais que ferramentas retóricas para vestir sua teoria com as roupas científicas da época, como Platão ou Spinoza;</li>
+<li>sobretudo, o argumento de Rousseau pela regra da maioria <strong>não é verdadeiramente epistêmico</strong>, embora sua concepção de democracia o seja. Para Rousseau, a resposta certa em política é sempre óbvia; o risco de erro vem apenas da preferência pelo interesse privado ou das facções. Basta um coração puro e o desejo genuíno de descobrir o bem comum. Em Condorcet o problema é inverso: ele supõe que as pessoas têm a vontade certa, mas a verdade não é óbvia, e é preciso uma maioria com as capacidades cognitivas adequadas para descobri-la.</li>
+</ul>
+<p>Essa diferença leva a conclusões opostas. Como a vontade não pode ser delegada (“o poder pode ser transferido, mas não a vontade”), Rousseau prefere a democracia direta e detesta a representativa; Condorcet aceita a democracia representativa como divisão necessária e justa do trabalho cognitivo. Rousseau, se é democrata epistêmico, não é deliberativo: quer que os votantes “não tenham comunicação entre si”, porque demagogos e retóricos podem obscurecer uma verdade em si evidente. Condorcet nunca descartou a utilidade da deliberação. O TJC é assim uma forma inovadora de explicar a utilidade da regra da maioria: descreve com precisão sua lógica probabilística como mecanismo de agregação e permite distinguir as propriedades epistêmicas da regra da maioria das da deliberação.</p>
+</section>
+</section>
+<section id="john-stuart-mill-democrata-epistêmico-ou-liberal-epistêmico" class="level2" data-number="20.9">
+<h2 data-number="20.9" class="anchored" data-anchor-id="john-stuart-mill-democrata-epistêmico-ou-liberal-epistêmico"><span class="header-section-number">20.9</span> John Stuart Mill: democrata epistêmico ou liberal epistêmico?</h2>
+<section id="dois-elementos-protoepistêmicos" class="level3" data-number="20.9.1">
+<h3 data-number="20.9.1" class="anchored" data-anchor-id="dois-elementos-protoepistêmicos"><span class="header-section-number">20.9.1</span> Dois elementos protoepistêmicos</h3>
+<p>Mill oferece elementos de um argumento protoepistêmico por duas vias. A primeira é sua defesa do “governo representativo”, que é, de modo essencial e surpreendente, uma defesa das propriedades epistêmicas do governo por discussão e da participação popular: numa comparação direta entre o governo de um e o de muitos, ele favorece a democracia, e, onde só é viável um governo representativo mais elitista, promove instituições deliberativas como o “Congresso de Opiniões”. A segunda é a defesa de uma sociedade livre e diversa, baseada na ideia de que a livre troca de ideias favorece o surgimento de novas verdades e a preservação das antigas.</p>
+<p>Há, porém, tensões que fazem de Mill, no máximo, um democrata epistêmico com forte viés elitista. Mesmo aceitando a interpretação de Urbinati, que o lê como defensor de um governo representativo baseado no “julgamento da comunidade”, Mill seria mais um <strong>liberal epistêmico</strong> — que reconhece as propriedades epistêmicas da livre troca de ideias fora das estruturas formais do governo — do que um democrata epistêmico. Ainda assim, há elementos irredutivelmente democráticos: o governo se beneficia de ouvir uma assembleia representativa de todas as vozes, inclusive não elites e não especialistas, e a qualidade do debate na sociedade civil e a do governo dependem uma da outra. Mesmo sem acreditar que todos os votos devessem ter o mesmo valor, e tendo citado com aprovação a frase “uns são sábios, outros são outra coisa”, suas visões elitistas abrem espaço para conclusões democráticas surpreendentemente radicais. Em nota, a autora registra a controvérsia entre os que negam (Burns) e os que afirmam (Robson, Urbinati) que Mill tenha sido um democrata.</p>
+</section>
+<section id="o-argumento-epistêmico-das-considerações-sobre-o-governo-representativo" class="level3" data-number="20.9.2">
+<h3 data-number="20.9.2" class="anchored" data-anchor-id="o-argumento-epistêmico-das-considerações-sobre-o-governo-representativo"><span class="header-section-number">20.9.2</span> O argumento epistêmico das <em>Considerações sobre o governo representativo</em></h3>
+<p>No capítulo 3 das <em>Considerações</em>, Mill apresenta três argumentos em favor do que chama de governo representativo, mas descreve de fato as vantagens de uma democracia participativa, quase direta:</p>
+<ul>
+<li>o argumento <strong>educativo</strong>: o governo representativo forma cidadãos ativos, e não passivos;</li>
+<li>o argumento <strong>protetor</strong>: ele protege os interesses dos muitos contra os da minoria proprietária;</li>
+<li>o argumento propriamente <strong>epistêmico</strong>: sob o despotismo, mesmo que haja uma classe seleta de sábios e uma burocracia, o resto dos cidadãos fica com um “conhecimento diletante” e diminui em inteligência e em capacidades morais.</li>
+</ul>
+<p>Mill sugere que a deliberação entre os muitos é a chave do bom governo. O argumento, apresentado de forma negativa, diz que entregar as decisões a uma elite não cria incentivo para que o povo cultive o conhecimento necessário ao autogoverno; com incentivos e oportunidades, o povo é competente para governar-se, e seu conhecimento diletante é conhecimento político potencial que precisa ser usado para frutificar. O caso epistêmico de Mill é assim <strong>transformativo</strong>: o governo representativo transforma um povo passivo em ativo e, com isso, ativa sua capacidade adormecida de autogoverno. A democracia é, para ele, governo por discussão. Combinando os três argumentos, Mill conclui que a forma ideal de governo é aquela em que a soberania reside no agregado inteiro, cada cidadão tendo voz e sendo ao menos ocasionalmente chamado a exercer alguma função pública, local ou geral — como o júri e os deveres paroquiais.</p>
+<p>Mill não vê um dilema epistêmico entre quantidade e qualidade, ao menos na escolha entre o um e os muitos. Ele observa que o “bom déspota” teria de ser não apenas bom, mas onisciente: informado em detalhe sobre todos os ramos da administração em todos os distritos e capaz de supervisionar todos eles — quando os dias de um rei não são mais longos que os de um trabalhador pobre. Na falta da onisciência, precisaria ao menos saber escolher, entre os súditos, homens honestos e capazes para cada ramo e os poucos de virtude eminente aptos a supervisionar os demais — uma “metaonisciência”, o conhecimento perfeito de quem sabe. Sem um homem de “atividade mental sobre-humana”, a melhor alternativa é dividir o trabalho cognitivo entre muitos; e, mesmo que tal rei existisse, o governo dos muitos seria preferível, porque só ele desenvolve no povo uma natureza ativa, valiosa em si mesma.</p>
+<p>O utilitarismo de Mill torna relativamente fácil precisar o que significa “melhor”: o governo é julgado por quanto promove a boa gestão dos assuntos da sociedade com as faculdades morais, intelectuais e ativas existentes, e por seu efeito em melhorar ou deteriorar essas faculdades. O padrão é ao mesmo tempo quantitativo (o maior bem material do maior número) e qualitativo (o tipo de caráter que o regime forma). As opiniões sobre os meios são julgamentos situados num contínuo entre falsidade e verdade, o que justifica incluir a voz do trabalhador: Mill não diz que a visão dos trabalhadores esteja em geral mais próxima da verdade, mas que às vezes está tão próxima quanto a outra e deve ser ouvida com respeito, e não ignorada. Como qualquer opinião pode conter um elemento de verdade desprezado pelos outros, todos devem ser incluídos.</p>
+</section>
+<section id="o-argumento-de-sobre-a-liberdade" class="level3" data-number="20.9.3">
+<h3 data-number="20.9.3" class="anchored" data-anchor-id="o-argumento-de-sobre-a-liberdade"><span class="header-section-number">20.9.3</span> O argumento de <em>Sobre a liberdade</em></h3>
+<p>O segundo aspecto é a defesa utilitarista da liberdade de pensamento e expressão no capítulo 2 de <em>Sobre a liberdade</em>: mesmo que toda a humanidade menos um tivesse a mesma opinião, ela não teria mais direito de silenciar essa pessoa do que esta de silenciar a humanidade. Se defendesse esse direito apenas pelos interesses do indivíduo, Mill seria só um liberal; mas o defende pelos interesses do grupo em sua busca da verdade. Silenciar uma opinião “rouba a espécie humana”, os que divergem dela ainda mais que os que a sustentam: se a opinião é certa, perdem a chance de trocar o erro pela verdade; se errada, perdem a percepção mais clara e viva da verdade produzida por sua colisão com o erro. O argumento é utilitarista, instrumental e especificamente epistêmico: é pelo bem dos muitos que a liberdade de expressão importa.</p>
+</section>
+<section id="limites-da-leitura-democrática" class="level3" data-number="20.9.4">
+<h3 data-number="20.9.4" class="anchored" data-anchor-id="limites-da-leitura-democrática"><span class="header-section-number">20.9.4</span> Limites da leitura democrática</h3>
+<p>Landemore aponta duas limitações:</p>
+<ul>
+<li>as visões de Mill sobre nações “atrasadas” e “bárbaras”: crente no progresso, ele admite o despotismo de um governante “cheio do espírito de melhoria” para os bárbaros, desde que o fim seja sua melhoria. Algumas interpretações (Sullivan) veem aí não um deslize de um funcionário da Companhia das Índias Orientais, mas a preocupação de incorporar ao governo o máximo de competência epistêmica. Se for assim, Mill é um pensador epistêmico em geral, mas um democrata epistêmico apenas para as sociedades que considera avançadas;</li>
+<li>o recuo nos capítulos 4 e 5 das <em>Considerações</em>: depois de encerrar o capítulo 3 dizendo que envolver todos no governo seria impraticável e de examinar por que um povo pode não estar apto ao governo representativo, Mill propõe um esquema em que a legislatura eleita apenas aprova ou rejeita leis redigidas por um comitê de especialistas, podendo sugerir temas, mas não escrever as leis.</li>
+</ul>
+<p>Mesmo assim, Mill considera da maior importância a função deliberativa, para a qual uma assembleia é mais apta que qualquer indivíduo: não há uso mais útil para uma assembleia representativa que o “falar” sobre os grandes interesses do país, e um lugar onde cada interesse e matiz de opinião possa defender sua causa é uma das instituições políticas mais importantes e um dos maiores benefícios do governo livre. A assembleia aparece como um arco-íris de interesses e opiniões — um “Comitê de Queixas” e um “Congresso de Opiniões” —, que deveria ser “uma amostra justa de todos os graus de intelecto do povo”, e não uma seleção das maiores mentes políticas do país. Landemore observa que a <strong>diversidade cognitiva</strong> — a “diversidade de intelectos” de Mill — é, como se verá nos capítulos seguintes, um componente central da deliberação orientada à solução de problemas, e que Mill antecipa intuitivamente intuições muito posteriores das ciências sociais.</p>
+</section>
+</section>
+<section id="dewey-democracia-e-inteligência-social" class="level2" data-number="20.10">
+<h2 data-number="20.10" class="anchored" data-anchor-id="dewey-democracia-e-inteligência-social"><span class="header-section-number">20.10</span> Dewey: democracia e inteligência social</h2>
+<p>Dewey escreveu quando a democracia já havia passado de parlamentar a democracia de partidos, com a ampliação do sufrágio, os partidos e a mídia de massa. Em <em>The Public and Its Problems</em> (1927), analisou a dificuldade do público em encontrar-se e reconhecer-se na era da democracia de massa e da máquina. Compartilhava a preocupação com um público apático e inarticulado — o “público fantasma” de Lippmann —, mas via o fenômeno como um “eclipse” temporário. Recusou reduzir a política a tarefas administrativas e gerenciais e o caminho das teorias elitistas da democracia; levou a sério a competência epistêmica do povo e, ao mesmo tempo, defendeu reformas educativas para aprimorá-la.</p>
+<section id="discussão-interesses-comuns-e-especialistas" class="level3" data-number="20.10.1">
+<h3 data-number="20.10.1" class="anchored" data-anchor-id="discussão-interesses-comuns-e-especialistas"><span class="header-section-number">20.10.1</span> Discussão, interesses comuns e especialistas</h3>
+<p>Contra a corrente antidemocrática que via a democracia como transição entre o governo dos proprietários de terra e o dos capitães da indústria, e o governo como assunto de especialistas, Dewey recupera um argumento de Tocqueville: a democracia envolve uma consulta e uma discussão que revelam necessidades e problemas sociais, forçam o reconhecimento de que há interesses comuns, ainda que confusamente, e promovem alguma clarificação sobre quais são. Mesmo que o público não seja o melhor solucionador de problemas, é o melhor juiz de onde está o problema. Na interpretação de Landemore, esses interesses e objetivos comuns preexistentes funcionam como o padrão independente de correção na teoria epistêmica de Dewey. Os especialistas podem saber consertar problemas, mas, sem a informação vinda do povo, seu conhecimento será mal aplicado, pois os interesses de uma classe isolada se afastam dos do povo e o conhecimento privado em matéria social não é conhecimento. Em nota: nenhum governo de especialistas em que as massas não possam informá-los sobre suas necessidades pode ser mais que uma oligarquia no interesse de poucos, e “o mundo sofreu mais com líderes e autoridades do que com as massas”.</p>
+</section>
+<section id="o-valor-da-regra-da-maioria" class="level3" data-number="20.10.2">
+<h3 data-number="20.10.2" class="anchored" data-anchor-id="o-valor-da-regra-da-maioria"><span class="header-section-number">20.10.2</span> O valor da regra da maioria</h3>
+<p>O que importa no voto não é depositar a cédula, mas a discussão que o precede: “a regra da maioria, apenas como regra da maioria, é tão tola quanto seus críticos dizem; mas ela nunca é apenas regra da maioria”. Seu valor está nos debates prévios, na modificação de posições para atender às minorias e na satisfação destas por terem tido sua chance e poderem vencer da próxima vez. Longe de uma visão populista, Dewey reconhece que todas as ideias valiosas e novas começam com minorias, até uma minoria de um, mas exige que tenham oportunidade de se difundir e se tornar posse da multidão. Ele é, assim, um <strong>democrata deliberativo epistêmico</strong>: as soluções vêm de um debate democrático em que quem sabe comunica seu conhecimento aos demais, o que pressupõe um cidadão médio educável e a tendência de a verdade triunfar sobre a mentira, a desinformação e a má-fé. “A necessidade essencial é a melhoria dos métodos e condições do debate, da discussão e da persuasão. Esse é o problema do público.”</p>
+<p>Dewey não eleva demais a exigência: não é preciso que os muitos tenham conhecimento e habilidade para conduzir as investigações, mas que sejam capazes de julgar a relevância do conhecimento fornecido por outros para os interesses comuns, e é fácil exagerar a inteligência necessária para isso. Pode parecer que ele defende um cidadão passivo, que julga e sanciona mais do que inventa e propõe; mas, num contexto de apatia e ceticismo, essa capacidade já era exigente. Dewey admite que faltam dados para saber quão apta é a inteligência atual das massas, mas sustenta que ela pode ser elevada pela educação, pois a inteligência efetiva não é um dom inato, e sim dependente das condições sociais.</p>
+</section>
+<section id="inteligência-incorporada-e-deliberação-face-a-face" class="level3" data-number="20.10.3">
+<h3 data-number="20.10.3" class="anchored" data-anchor-id="inteligência-incorporada-e-deliberação-face-a-face"><span class="header-section-number">20.10.3</span> Inteligência incorporada e deliberação face a face</h3>
+<p>A inteligência coletiva, para Dewey, depende menos da inteligência individual (a existência de gênios) do que da <strong>“inteligência incorporada”</strong>: o conhecimento contribuído por muitos, em pequenas quantidades, cristalizado no conhecimento público. Por isso um mecânico fala de ohms e ampères como Newton em sua época, e quem mexe com rádios julga coisas com que Faraday nem sonhava. O que importa é “a diferença feita por diferentes objetos de pensamento e diferentes significados em circulação”; elevar o nível em que opera a inteligência de todos importa mais que as diferenças de quociente de inteligência.</p>
+<p>Essa dimensão coletiva da própria inteligência individual sustenta a filosofia educacional de Dewey e sua preferência pela deliberação direta: uma comunidade, inclusive política, deve permanecer uma questão de relações face a face, e a Grande Sociedade deve se apoiar em comunidades locais, cujo modelo são a família e a vizinhança — “a democracia deve começar em casa, e sua casa é a comunidade de vizinhança”. A deliberação deve ser, em última instância, oral: as “palavras aladas” da conversa têm uma vitalidade que falta às palavras fixas e congeladas da escrita. A investigação social e a difusão de seus resultados podem ocorrer na imprensa, mas sua realização final se dá nas trocas diretas. Contra a ideia de cidadãos como meros espectadores ou leitores de notícias, Dewey insiste que eles se engajem fisicamente no debate; no diálogo local, não há limite para a expansão do dote intelectual pessoal pelo “fluxo da inteligência social”. Ele conclui com Emerson: “jazemos no colo de uma imensa inteligência”. O eclipse do público decorre da incapacidade de indivíduos dispersos se reconhecerem como comunidade de propósito e destino, e a democracia só se realiza quando o público desenvolve as habilidades para aproveitar seu direito de participação.</p>
+</section>
+</section>
+<section id="hayek-o-conhecimento-distribuído-da-sociedade" class="level2" data-number="20.11">
+<h2 data-number="20.11" class="anchored" data-anchor-id="hayek-o-conhecimento-distribuído-da-sociedade"><span class="header-section-number">20.11</span> Hayek: o conhecimento distribuído da sociedade</h2>
+<p>A teoria de Hayek sobre como o conhecimento disperso e local dos indivíduos se agrega pelos mecanismos de mercado em preços precisos pareceria parte importante da história da razão democrática, mas, examinada de perto, não é. Diferentemente da deliberação e da regra da maioria, os dois mecanismos tratados no livro, os mercados não produzem decisões coletivas apropriáveis pelo público como tal. A mão invisível tem relação com a lei dos grandes números e com o “Milagre da Agregação”, mas o mercado não é um procedimento de decisão política nem uma alternativa ao governo dos muitos comparável ao governo de um ou de poucos. Hayek importa por desenvolver intuições de Mill sobre as condições de emergência da verdade e por permitir distinguir a esfera da razão democrática da do mercado.</p>
+<section id="duas-ordens" class="level3" data-number="20.11.1">
+<h3 data-number="20.11.1" class="anchored" data-anchor-id="duas-ordens"><span class="header-section-number">20.11.1</span> Duas ordens</h3>
+<p>Hayek distingue a ordem obtida por planejamento intencional e racional (<em>taxis</em>) da ordem “espontânea”, no sentido de auto-organizada (<em>cosmos</em>), e define ordem como um estado de coisas em que múltiplos elementos estão relacionados de tal modo que o conhecimento de uma parte permite formar expectativas corretas, ou com boa chance de acerto, sobre o resto. Escrevia contra as concepções socialistas que fundiam a ordem política e a econômica, submetendo a decisões políticas o que produzir, a que preço e assim por diante — uma confusão impraticável e perigosa.</p>
+<ul>
+<li><strong>Impraticável</strong>: o planejamento central pressupõe uma capacidade de cálculo maior do que a reunida nas melhores equipes governamentais, por dois motivos — a enormidade da informação a processar e o fato de que, mesmo com informação completa num momento dado, a ordem evolui de forma imprevisível. Não há ordem econômica fora das transações reais de indivíduos livres (leitura de James Buchanan, citada em nota); daí ser melhor deixar esse cálculo infinitamente complexo ao mecanismo “irrefletido” do mercado, em que cada transação contém informação imediatamente agregada nos preços.</li>
+<li><strong>Perigosa</strong>: a ordem construída não só empobrece as interações humanas pelo excesso de regulação, como é facilmente ameaçada pela dissidência, abrindo caminho para mais controle e para a transformação do governo em organização autoritária e potencialmente totalitária.</li>
+</ul>
+<p>Landemore concorda com a visão do mercado como ordem espontânea, embora a extensão em que ele pode ser corrigido por decisões racionais seja controversa e dependa de questões empíricas sobre as imperfeições dos mercados. A intuição original lhe parece verdadeira: em alguns domínios, incluindo as interações econômicas, a “verdade” (o resultado socialmente ótimo) é melhor alcançada por ações e trocas horizontais e livres do que por uma ordem racional imposta de cima, mesmo que construída por deliberação democrática.</p>
+</section>
+<section id="o-mercado-de-ideias-e-a-razão-democrática" class="level3" data-number="20.11.2">
+<h3 data-number="20.11.2" class="anchored" data-anchor-id="o-mercado-de-ideias-e-a-razão-democrática"><span class="header-section-number">20.11.2</span> O mercado de ideias e a razão democrática</h3>
+<p>O que Hayek oferece não é uma teoria da razão democrática, mas a distinção entre as propriedades epistêmicas do mercado — arracionais e apolíticas — e as dos procedimentos políticos. Isso esclarece retrospectivamente o estatuto do “mercado de ideias” de Mill: ele não busca um consenso racional como nos contextos deliberativos nem produz um resultado determinado, como a agregação de julgamentos pela regra da maioria. Produz uma “verdade” difusa e em constante movimento, que emerge do choque entre pontos de vista e talvez só seja plenamente acessível a um observador imparcial distante, como um historiador ou um estrangeiro. Essa verdade pode ser vista como uma variedade da ordem espontânea: é a mesma descentralização resultante de trocas privadas entre indivíduos não monitorados que explica o triunfo das ideias “verdadeiras” em Mill e a emergência de preços “precisos” em Hayek.</p>
+<p>Mas um mercado livre, de ideias ou de bens e serviços, não é um mecanismo político. A problemática hayekiana e, em parte, a milliana são <strong>ortogonais</strong> ao problema da razão democrática: Hayek ajuda a definir a divisão do trabalho cognitivo entre a comunidade política (o público como cidadãos ou seus representantes) e o mercado (o público como consumidores), mas, resolvida essa questão — que o livro supõe resolvida —, nada diz sobre quem, entre muitos ou poucos, deve governar a comunidade política.</p>
+</section>
+</section>
+<section id="conclusão-do-capítulo" class="level2" data-number="20.12">
+<h2 data-number="20.12" class="anchored" data-anchor-id="conclusão-do-capítulo"><span class="header-section-number">20.12</span> Conclusão do capítulo</h2>
+<p>O balanço final reafirma a divisão entre “falantes” e “contadores”, ou entre defensores da deliberação democrática e defensores da agregação não deliberativa de julgamentos. Mill e Hayek, por não se encaixarem nessas categorias, ajudam a perceber como seria um argumento epistêmico genuíno em favor da democracia, e não do mercado. O capítulo prepara a passagem da história e da genealogia para a análise dos mecanismos da razão democrática.</p>
+</section>
+<section id="observações-conclusivas" class="level2" data-number="20.13">
+<h2 data-number="20.13" class="anchored" data-anchor-id="observações-conclusivas"><span class="header-section-number">20.13</span> Observações conclusivas</h2>
+<p>O capítulo é declaradamente uma genealogia seletiva e reconstrutiva, e não uma história das ideias em sentido estrito: Landemore lê os autores à procura de antecedentes dos mecanismos que pretende analisar depois, admitindo várias vezes que suas interpretações — de Protágoras, de Maquiavel, de Rousseau — se afastam do sentido histórico mais provável. Essa franqueza metodológica é coerente com o propósito do livro: a tradição serve menos como autoridade do que como inventário de intuições sobre a inteligência coletiva.</p>
+<p>O eixo analítico mais produtivo é a distinção entre deliberação e agregação. Ela permite ler a história como a progressiva explicitação dos mecanismos: em Protágoras, a sabedoria distribuída é apenas sugerida; em Aristóteles, o mecanismo é ambíguo; em Maquiavel, a “virtude oculta” do povo é observada mas não explicada; em Spinoza, o tamanho da maioria aparece pela primeira vez, embora ainda associado à deliberação; em Rousseau, o cancelamento dos erros prefigura o “Milagre da Agregação”; e só em Condorcet a lógica probabilística da regra da maioria é formulada com precisão, permitindo separar suas propriedades das da deliberação. Do lado deliberativo, Mill e Dewey acrescentam elementos que serão centrais no livro: a diversidade cognitiva, a divisão do trabalho cognitivo, a inclusão de perspectivas não representadas, a inteligência “incorporada” e o caráter educável da competência cívica.</p>
+<p>Três temas recorrentes merecem registro. Primeiro, a ideia de que a vantagem dos muitos é, em parte, negativa: menos sujeitos à corrupção cognitiva pelas paixões (Aristóteles, Maquiavel) e menos dependentes da onisciência de um governante (Mill, Hayek). Segundo, a necessidade de um padrão de correção independente do procedimento — a vontade geral em Rousseau, os interesses comuns preexistentes em Dewey, a utilidade em Mill —, sem o qual o argumento epistêmico perde sentido. Terceiro, a tensão entre o reconhecimento da sabedoria coletiva e as reservas elitistas que atravessam vários desses autores (Spinoza, Mill), o que mostra que a defesa da versão forte da tese — a de que os muitos superam também os poucos melhores — não está resolvida pela tradição e precisa ser sustentada pelos capítulos analíticos seguintes. O tratamento de Hayek fecha o percurso delimitando o objeto do livro: a razão democrática diz respeito a procedimentos de decisão política, e não às propriedades epistêmicas dos mercados.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../notes/19_aula8.html" class="pagination-link" aria-label="Fichamento">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Fichamento</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../notes/21_aula9.html" class="pagination-link" aria-label="Fichamento">
+        <span class="nav-page-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Fichamento</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

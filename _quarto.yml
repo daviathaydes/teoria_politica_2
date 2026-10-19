@@ -42,12 +42,16 @@ book:
       chapters:    
         - notes/18_aula8.qmd
         - notes/19_aula8.qmd
+    - part: "Aula 9"
+      chapters:    
+        - notes/20_aula9.qmd
+        - notes/21_aula9.qmd
 format:
   html:
     theme: 
       light: cosmo
       dark: [cosmo, theme-dark.scss]
-    toc: true
+    toc: false
     include-in-header:
       text: |
         <style>
