@@ -46,6 +46,7 @@ book:
       chapters:    
         - notes/20_aula9.qmd
         - notes/21_aula9.qmd
+        - notes/22_aula9.qmd
 format:
   html:
     theme: 

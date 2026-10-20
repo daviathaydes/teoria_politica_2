@@ -1,0 +1,1155 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.25">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>22&nbsp; Fichamento – Teoria Política II</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../notes/21_aula9.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-707d8167ce6003fca903bfe2be84ab7f.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-70a47bd5681a7291082a5b9f83d58762.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-2c09ffef55b6bc6202b1c328d209c809.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-70a47bd5681a7291082a5b9f83d58762.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>
+body {
+  text-align: justify;
+}
+</style>
+
+
+</head>
+
+<body class="nav-sidebar floating fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/20_aula9.html">Aula 9</a></li><li class="breadcrumb-item"><a href="../notes/22_aula9.html"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Fichamento</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="../index.html" class="sidebar-logo-link">
+      </a>
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Teoria Política II</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Prefácio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 1</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/01_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/02_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 2</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/03_aula2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/04_aula2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 3</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/05_aula3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/06_aula3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 4</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/07_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/08_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/09_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 5</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/10_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/11_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/12_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 6</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/13_aula6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/14_aula6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 7</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/15_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/16_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/17_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 8</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-8" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/18_aula8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/19_aula8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 9</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-9" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/20_aula9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/21_aula9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/22_aula9.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/20_aula9.html">Aula 9</a></li><li class="breadcrumb-item"><a href="../notes/22_aula9.html"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Fichamento</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Fichamento</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>MILL, John Stuart (2009). <em>Considerations on Representative Government</em>. London: The Floating Press (cap. 5, “Of the Proper Functions of Representative Bodies”, pp.&nbsp;87–107; cap. 7, “Of True and False Democracy; Representation of All, and Representation of the Majority only”, pp.&nbsp;129–158).</p>
+<section id="síntese" class="level2" data-number="22.1">
+<h2 data-number="22.1" class="anchored" data-anchor-id="síntese"><span class="header-section-number">22.1</span> Síntese</h2>
+<p>Os dois capítulos tratam de problemas complementares do governo representativo. O capítulo 5 pergunta <strong>o que</strong> a assembleia representativa deve fazer; o capítulo 7 pergunta <strong>como</strong> ela deve ser composta para que a democracia seja verdadeira, e não uma contrafação.</p>
+<p>No capítulo 5, Mill distingue entre a essência do governo representativo — o povo, ou uma parte numerosa dele, exerce por meio de deputados eleitos periodicamente o <strong>poder último de controle</strong> sobre todas as operações do governo — e as funções que a assembleia deve exercer diretamente. A tese central é que há uma “distinção radical entre controlar os negócios do governo e efetivamente realizá-los”. Uma assembleia numerosa é apta para deliberar, mas inapta para administrar e para redigir leis, tarefas que exigem conhecimento especializado, responsabilidade individual e coerência técnica. Mill propõe que a administração fique com ministros responsáveis e que a redação das leis caiba a uma <strong>Comissão de Legislação</strong> pequena e qualificada, cabendo ao Parlamento aprovar, rejeitar ou devolver os projetos, sem emendá-los. A função própria da assembleia é vigiar e controlar o governo, dar publicidade a seus atos, censurá-lo e destituí-lo, e ser ao mesmo tempo o <strong>“Comitê de Queixas”</strong> e o <strong>“Congresso de Opiniões”</strong> da nação. A fórmula final é a separação entre o controle e a crítica, entregues aos representantes dos Muitos, e a condução efetiva dos negócios, confiada, sob estrita responsabilidade perante a nação, ao conhecimento de “Poucos especialmente treinados”.</p>
+<p>No capítulo 7, Mill retoma os dois perigos da democracia representativa — o baixo nível de inteligência do corpo representativo e da opinião que o controla, e a legislação de classe da maioria numérica — e argumenta que eles são agravados por uma confusão conceitual: chama-se de democracia o que é, na verdade, o governo de todo o povo por uma mera maioria exclusivamente representada. A <strong>verdadeira democracia</strong> é o governo de todo o povo por todo o povo, igualmente representado, o que exige a <strong>representação proporcional das minorias</strong>. O sistema majoritário por distritos não só exclui as minorias, como pode entregar o poder à “maioria da maioria”, ou seja, a uma minoria do todo, e submete os partidos aos candidatos sem traços distintivos impostos por suas parcelas mais tenazes e estreitas. Como remédio, Mill expõe e defende o plano de <strong>representação pessoal de Thomas Hare</strong> (quociente nacional, voto preferencial e transferência de votos excedentes), que considera um dos maiores aperfeiçoamentos já feitos na teoria e na prática do governo. O plano asseguraria representação proporcional a todas as minorias, laços fortes entre eleitor e representante, elevação intelectual da Câmara e, sobretudo, um órgão para a <strong>minoria instruída</strong>, que exerceria a “função de antagonismo” indispensável para evitar que a maioria democrática, como todo poder dominante, conduza a sociedade à estagnação. O capítulo termina respondendo às objeções ao plano e notando, em nota de edição posterior, sua adoção na Constituição dinamarquesa (plano de Andrae).</p>
+</section>
+<section id="das-funções-próprias-dos-corpos-representativos-cap.-5" class="level2" data-number="22.2">
+<h2 data-number="22.2" class="anchored" data-anchor-id="das-funções-próprias-dos-corpos-representativos-cap.-5"><span class="header-section-number">22.2</span> Das funções próprias dos corpos representativos (cap. 5)</h2>
+<section id="a-essência-do-governo-representativo-e-o-poder-último" class="level3" data-number="22.2.1">
+<h3 data-number="22.2.1" class="anchored" data-anchor-id="a-essência-do-governo-representativo-e-o-poder-último"><span class="header-section-number">22.2.1</span> A essência do governo representativo e o poder último</h3>
+<p>Mill começa distinguindo a ideia ou essência do governo representativo das formas que acidentes históricos ou noções de época lhe deram. Seu sentido é que todo o povo, ou uma parte numerosa dele, exerce por deputados eleitos periodicamente o <strong>poder último de controle</strong> que, em toda constituição, deve residir em algum lugar. Esse poder deve ser completo: os representantes devem ser senhores, quando quiserem, de todas as operações do governo. Não é preciso que a lei constitucional o diga expressamente — a britânica não o diz —, mas o que ela concede deve equivaler a isso na prática.</p>
+<p>O poder de controle final é tão único num governo misto e equilibrado quanto numa monarquia ou democracia pura. Por isso há verdade na opinião dos antigos, retomada por autores contemporâneos, de que uma constituição equilibrada é impossível: quase sempre há equilíbrio, mas os pratos nunca ficam exatamente nivelados, e qual deles pesa mais nem sempre aparece nas instituições. Na Constituição britânica, cada um dos três membros da soberania tem poderes que, plenamente usados, paralisariam o governo; o que os impede de usá-los de forma agressiva são as <strong>máximas não escritas da Constituição</strong>, isto é, a moralidade política positiva do país, que deve ser examinada para saber onde reside o poder supremo. Pela lei, a Coroa pode recusar sanção a qualquer lei e manter um ministro contra o Parlamento; a moralidade constitucional anula esses poderes e, ao exigir que o chefe da administração seja virtualmente nomeado pela Câmara dos Comuns, faz desta o verdadeiro soberano.</p>
+<p>Essas regras não escritas só se mantêm se estiverem em harmonia com a <strong>distribuição real da força política</strong>. Em toda constituição há um poder mais forte, que venceria se os compromissos fossem suspensos e houvesse uma prova de força; as máximas constitucionais funcionam enquanto dão predominância ao poder que tem a preponderância ativa “fora de portas” — na Inglaterra, o poder popular. Se as leis e as máximas não dessem ao elemento popular a supremacia que corresponde a seu poder real, a Constituição perderia a estabilidade que a caracteriza. O governo britânico é, assim, representativo no sentido correto, e os poderes deixados a mãos não diretamente responsáveis perante o povo são precauções que o poder dominante aceita contra seus próprios erros, como as que existiam na Constituição ateniense e existem na dos Estados Unidos.</p>
+</section>
+<section id="controlar-não-é-fazer" class="level3" data-number="22.2.2">
+<h3 data-number="22.2.2" class="anchored" data-anchor-id="controlar-não-é-fazer"><span class="header-section-number">22.2.2</span> Controlar não é fazer</h3>
+<p>Se é essencial que a supremacia prática resida nos representantes do povo, fica em aberto que funções a assembleia deve exercer diretamente. Há uma “distinção radical entre controlar os negócios do governo e efetivamente realizá-los”: quem controla tudo não pode fazer tudo, e seu controle é muitas vezes mais perfeito quanto menos tenta fazer pessoalmente, como o comandante que não pode dirigir o exército se luta nas fileiras. Algumas coisas só podem ser feitas por corpos coletivos, outras não podem ser bem feitas por eles. A assembleia deve fazer pessoalmente apenas o que pode fazer bem; quanto ao resto, cabe-lhe providenciar que seja bem feito por outros.</p>
+<p>O exemplo é a votação dos impostos, a função mais tipicamente atribuída à assembleia popular. Em nenhum país ela prepara o orçamento: a Câmara dos Comuns vota os fundos e aprova sua aplicação, mas, por máxima constitucional, o dinheiro só pode ser concedido por proposta da Coroa, pois só se pode esperar moderação e cuidado na despesa se o Executivo, por cujas mãos o dinheiro passa, for responsável pelos planos e cálculos. O Parlamento não pode originar tributos nem despesas; só lhe pedem consentimento, e seu único poder é o de recusar. Esse princípio, levado às últimas consequências, orienta a definição das funções das assembleias representativas.</p>
+</section>
+<section id="a-assembleia-não-deve-administrar" class="level3" data-number="22.2.3">
+<h3 data-number="22.2.3" class="anchored" data-anchor-id="a-assembleia-não-deve-administrar"><span class="header-section-number">22.2.3</span> A assembleia não deve administrar</h3>
+<p>Em todos os países em que o sistema representativo é bem compreendido, admite-se que <strong>corpos representativos numerosos não devem administrar</strong>. A máxima se funda nos princípios do bom governo e da boa condução de qualquer negócio: nenhum grupo de homens não organizado e sem comando é apto para a ação. Mesmo uma junta pequena de especialistas é inferior a um indivíduo escolhido entre eles e posto à frente dos demais. O que um corpo coletivo faz melhor que um indivíduo é <strong>deliberar</strong>, e quando é preciso ouvir muitas opiniões conflitantes um corpo deliberativo é indispensável; mas, na administração, ele serve em geral como conselheiro, sendo os negócios mais bem conduzidos sob a responsabilidade de um só. Mesmo uma sociedade por ações tem um diretor-gerente; os demais diretores são úteis por suas sugestões e pelo poder de vigiá-lo e destituí-lo, e a igualdade aparente na gestão enfraquece a responsabilidade individual.</p>
+<p>Uma assembleia popular é ainda menos apta a administrar ou a ditar em detalhe aos administradores. Toda administração pública é um <strong>ofício especializado</strong>, com princípios e regras tradicionais conhecidos efetivamente apenas por quem a praticou. Não há mistérios esotéricos: os princípios são inteligíveis a qualquer pessoa sensata que conheça as circunstâncias, mas esse conhecimento não vem por intuição. Muitas regras existem para prevenir perigos que nunca ocorreram ao novato; Mill conta ter visto ministros capazes provocarem o riso dos subordinados ao anunciar como descoberta o que todos pensaram primeiro e abandonaram em seguida. O grande estadista sabe quando se afastar das tradições, mas não o fará melhor por ignorá-las.</p>
+<p>Uma assembleia que decide atos específicos de administração é, na melhor das hipóteses, “a inexperiência julgando a experiência, a ignorância julgando o conhecimento” — ignorância que, sem suspeitar do que não sabe, é descuidada e arrogante. Quando entram interesses particulares, o resultado é um favoritismo mais descarado que a pior corrupção possível num cargo público sob publicidade: bastam dois ou três membros interessados para enganar uma maioria que, mesmo honesta, não consegue manter-se vigilante em matérias que desconhece — “uma maioria indolente, como um indivíduo indolente, pertence a quem mais se esforça com ela”. Os erros de um ministro podem ser corrigidos pelo Parlamento, mas <em>quis custodiet custodes?</em> O ministro sente responsabilidade; a assembleia, nenhuma — nenhum deputado perdeu a cadeira por um voto sobre um detalhe administrativo. O ministro se preocupa com o que se pensará de sua conduta no futuro; a assembleia se considera inocentada se acompanhou o clamor do momento, e só sente os inconvenientes de suas más medidas quando já são males nacionais.</p>
+</section>
+<section id="nomeações" class="level3" data-number="22.2.4">
+<h3 data-number="22.2.4" class="anchored" data-anchor-id="nomeações"><span class="header-section-number">22.2.4</span> Nomeações</h3>
+<p>O dever próprio da assembleia em matéria administrativa não é decidir, mas assegurar que quem decide seja a pessoa adequada — e nem isso ela pode fazer bem nomeando diretamente. Nenhum ato exige mais responsabilidade individual que a nomeação para cargos, e em nenhum a consciência do homem comum é menos sensível. Mesmo o ministro honesto não escolhe o mais qualificado, mas alguém de mérito qualquer, ainda que de natureza oposta à exigida — “precisava-se de um calculista, e quem conseguiu o cargo foi um dançarino”, como em <em>As bodas de Fígaro</em>. As qualificações específicas só são reconhecidas por quem conhece os indivíduos ou os examina. Se os altos funcionários, que podem ser responsabilizados, dão tão pouca atenção a isso, as assembleias, que não podem, darão ainda menos: as piores nomeações já são as feitas para ganhar apoio no corpo representativo, e corpos numerosos nunca consideram qualificações especiais — “a menos que alguém mereça a forca, é considerado tão apto quanto qualquer outro” —, nomeando por ligação partidária, favoritismo, reputação imerecida de capacidade geral ou popularidade.</p>
+<p>Nem o gabinete o Parlamento deve nomear: basta que decida virtualmente quem será o primeiro-ministro ou entre quem ele será escolhido. Na prática, o Parlamento decide apenas qual de dois ou três partidos fornecerá o governo, e a opinião do partido decide qual de seus membros o chefiará. A prática britânica parece a melhor possível: a Coroa nomeia o chefe da administração conforme os desejos manifestados pelo Parlamento, os demais ministros por recomendação dele, e cada ministro tem a responsabilidade moral exclusiva de nomear pessoas aptas para os cargos não permanentes. Numa república, ou o chefe do Executivo é eleito por um órgão independente do corpo representativo, como nos Estados Unidos, ou o corpo nomeia o primeiro-ministro e o torna responsável pela escolha de seus associados. Mill prevê assentimento teórico, mas adverte que há forte tendência prática de os corpos representativos interferirem cada vez mais na administração, pela lei geral de que quem tem o poder mais forte é tentado a usá-lo em excesso — um dos perigos futuros do governo representativo.</p>
+</section>
+<section id="a-assembleia-não-deve-redigir-leis" class="level3" data-number="22.2.5">
+<h3 data-number="22.2.5" class="anchored" data-anchor-id="a-assembleia-não-deve-redigir-leis"><span class="header-section-number">22.2.5</span> A assembleia não deve redigir leis</h3>
+<p>Começa a ser reconhecido que uma assembleia numerosa é tão pouco apta para a legislação direta quanto para a administração. Fazer leis é uma das tarefas intelectuais que mais exigem mentes experientes e treinadas por estudo longo, razão suficiente para que só sejam bem feitas por um comitê de poucas pessoas. Além disso, cada dispositivo deve ser redigido com percepção precisa de seus efeitos sobre os demais e encaixar-se num todo coerente com as leis existentes, o que é impossível quando as leis são votadas cláusula por cláusula numa assembleia heterogênea. A incongruência só não chama atenção porque as leis inglesas já são um “caos” de forma e construção.</p>
+<p>A inaptidão é cada vez mais sentida. O tempo exigido para aprovar projetos torna o Parlamento incapaz de passar qualquer coisa além de pontos isolados; um projeto que trate de um assunto inteiro arrasta-se de sessão em sessão, ainda que redigido pela autoridade mais qualificada ou por comissão que levou anos estudando-o, porque a Câmara não abre mão do privilégio de “remendá-lo com suas mãos desajeitadas”. O envio a comitês seletos após a segunda leitura não economiza tempo depois, no Comitê de toda a Câmara, onde as opiniões e manias derrotadas pelo conhecimento exigem uma segunda chance “perante o tribunal da ignorância”. Os projetos saem do comitê mutilados: cláusulas essenciais omitidas, cláusulas incongruentes inseridas para agradar interesses privados ou deputados obstinados, artigos introduzidos por quem tem um verniz do assunto, exigindo uma lei corretiva na sessão seguinte. Além disso, quem explica e defende um projeto raramente é quem o concebeu, mas um ministro ou deputado que depende de lições decoradas e não sabe responder a objeções imprevistas — mal remediável, para projetos do governo, permitindo que pessoas de sua confiança falem nas Casas, sem voto.</p>
+</section>
+<section id="a-comissão-de-legislação" class="level3" data-number="22.2.6">
+<h3 data-number="22.2.6" class="anchored" data-anchor-id="a-comissão-de-legislação"><span class="header-section-number">22.2.6</span> A Comissão de Legislação</h3>
+<p>Se a maioria silenciosa da Câmara deixasse de entregar a condução dos trabalhos aos que falam e percebesse que há qualificações para legislar melhores que a eloquência e a capacidade de se eleger, reconheceria que, tanto na legislação quanto na administração, a única tarefa para a qual a assembleia é competente é <strong>fazer com que o trabalho seja feito</strong>: decidir a quem confiá-lo e dar ou negar a sanção nacional ao resultado.</p>
+<p>Todo governo adequado a uma civilização elevada teria como elemento fundamental um pequeno corpo, não maior que um gabinete, atuando como <strong>Comissão de Legislação</strong>, encarregada de redigir as leis. Se as leis inglesas fossem codificadas, a comissão de codificação deveria tornar-se permanente para preservar e aperfeiçoar o código. Suas características:</p>
+<ul>
+<li><strong>não teria poder de promulgar leis</strong>: representaria o elemento de <strong>inteligência</strong> na elaboração das leis, e o Parlamento, o de <strong>vontade</strong>;</li>
+<li>nenhuma medida viraria lei sem aprovação expressa do Parlamento, que poderia rejeitá-la ou devolvê-la para reconsideração;</li>
+<li>qualquer das Casas poderia exercer a iniciativa, remetendo um assunto à Comissão com instruções para preparar uma lei; a Comissão não poderia recusar-se a legislar sobre o que o país desejasse, e as instruções das duas Casas seriam obrigatórias, salvo renúncia dos comissários;</li>
+<li>uma vez redigida a medida, o Parlamento <strong>não poderia alterá-la</strong>, apenas aprová-la, rejeitá-la ou devolvê-la;</li>
+<li>os comissários seriam nomeados pela Coroa por prazo certo (por exemplo, cinco anos), removíveis por requerimento das duas Casas por má conduta pessoal ou por recusa em redigir um projeto exigido, e só continuariam se reconduzidos, para afastar os incapazes e renovar o corpo.</li>
+</ul>
+<p>Mill encontra precedente na democracia ateniense: no auge de seu domínio, a <em>Ecclesia</em> podia votar <em>psephismata</em> (decretos sobre questões isoladas), mas as leis só podiam ser feitas ou alteradas pelos <em>Nomothetae</em>, corpo menor renovado anualmente, que também revia o conjunto das leis para mantê-las coerentes.</p>
+<p>Como a Constituição inglesa aceita mal inovações de forma e de substância, mas aceita novos fins por adaptação de formas existentes, Mill sugere integrar a Comissão pela <strong>Câmara dos Lordes</strong>: uma comissão para preparar projetos não seria mais inovadora que o Poor Law Board ou a Inclosure Commission, e seus membros poderiam ser feitos pares vitalícios. O mesmo bom senso que deixa as funções judiciais dos Lordes aos <em>law lords</em> deixaria a legislação, salvo em questões de princípio político, aos legisladores profissionais: os projetos da Câmara alta seriam redigidos por eles, o governo lhes confiaria seus projetos, e os deputados descobririam que é mais fácil aprovar suas medidas remetendo-as à Comissão (que receberia também minutas, emendas e objeções escritas como material). A alteração de projetos pelo Comitê de toda a Câmara cairia em desuso, sem abolição formal, guardada “no mesmo arsenal” do veto real e da recusa de fundos. Assim, a legislação ocuparia seu lugar como trabalho especializado, preservando-se a liberdade mais importante da nação — ser governada apenas por leis aprovadas por seus representantes eleitos — e livrando-a da legislação ignorante e irrefletida.</p>
+</section>
+<section id="a-função-própria-controle-publicidade-e-congresso-de-opiniões" class="level3" data-number="22.2.7">
+<h3 data-number="22.2.7" class="anchored" data-anchor-id="a-função-própria-controle-publicidade-e-congresso-de-opiniões"><span class="header-section-number">22.2.7</span> A função própria: controle, publicidade e “Congresso de Opiniões”</h3>
+<p>Em vez de governar, para o que é “radicalmente inapta”, a assembleia representativa deve <strong>vigiar e controlar o governo</strong>: lançar a luz da publicidade sobre seus atos, exigir exposição e justificação dos questionáveis, censurá-los se condenáveis e, se os governantes abusarem da confiança ou agirem contra o sentimento deliberado da nação, expulsá-los e nomear, expressa ou virtualmente, seus sucessores — poder amplo e segurança suficiente para a liberdade da nação.</p>
+<p>O Parlamento tem ainda uma função igualmente importante: ser o <strong>“Comitê de Queixas”</strong> e o <strong>“Congresso de Opiniões”</strong> da nação, uma arena em que:</p>
+<ul>
+<li>a opinião geral da nação, a de cada uma de suas seções e, tanto quanto possível, a de cada indivíduo eminente possam se manifestar e desafiar a discussão;</li>
+<li>cada pessoa possa contar com alguém que fale por ela tão bem ou melhor do que ela mesma, diante dos adversários e submetida à controvérsia;</li>
+<li>aqueles cuja opinião é vencida se satisfaçam por ter sido ouvidos e superados por razões consideradas superiores, e não por mero ato de vontade;</li>
+<li>cada partido ou opinião possa medir suas forças e curar-se de ilusões sobre seu tamanho;</li>
+<li>a opinião predominante se mostre como tal diante do governo, que é levado a ceder pela mera manifestação de sua força, sem seu uso efetivo;</li>
+<li>os estadistas possam saber, melhor que por qualquer outro sinal, quais elementos de opinião e poder crescem e quais declinam, ajustando suas medidas às tendências em curso.</li>
+</ul>
+<p>Contra a zombaria de que as assembleias são lugares de “mera conversa”, Mill afirma: “não sei como uma assembleia representativa pode empregar-se mais utilmente do que em falar, quando o assunto são os grandes interesses públicos do país”, e cada frase representa a opinião de um corpo importante ou de alguém em quem ele confia. Um lugar onde todo interesse e matiz de opinião possam defender sua causa, mesmo apaixonadamente, diante do governo e dos demais, obrigando-os a ouvir e a ceder ou explicar por que não cedem, seria, ainda que não servisse a nenhum outro fim, uma das instituições políticas mais importantes e um dos primeiros benefícios do governo livre. O “falar” só seria desprezado se impedisse o “fazer”, e não impediria se as assembleias reconhecessem que falar e discutir são sua função, enquanto fazer, como resultado da discussão, cabe a indivíduos especialmente treinados; à assembleia cabe zelar para que sejam escolhidos com honestidade e inteligência, sem interferir senão por sugestão e crítica ilimitadas e pela concessão ou recusa do selo final do assentimento nacional.</p>
+<p>O mesmo fato que torna essas assembleias inaptas para legislar as qualifica para essa outra função: não são uma seleção das maiores mentes políticas do país, de cujas opiniões pouco se inferiria sobre as da nação, mas, quando bem constituídas, <strong>“uma amostra justa de todos os graus de intelecto do povo”</strong> com direito a voz nos assuntos públicos. Seu papel é indicar necessidades, ser órgão das demandas populares e lugar de discussão adversária de todas as opiniões, e controlar pela crítica, e por fim pela retirada de apoio, os altos funcionários que conduzem os negócios ou nomeiam quem os conduz.</p>
+</section>
+<section id="conclusão-do-capítulo" class="level3" data-number="22.2.8">
+<h3 data-number="22.2.8" class="anchored" data-anchor-id="conclusão-do-capítulo"><span class="header-section-number">22.2.8</span> Conclusão do capítulo</h3>
+<p>Só a restrição das funções dos corpos representativos a esses limites racionais permite combinar os benefícios do controle popular com os requisitos, cada vez mais importantes à medida que os assuntos humanos crescem em escala e complexidade, de uma legislação e uma administração qualificadas. A combinação só é possível separando as funções: <strong>o controle e a crítica, entregues aos representantes dos Muitos; a condução efetiva dos negócios, sob estrita responsabilidade perante a nação, confiada ao conhecimento adquirido e à inteligência exercitada de Poucos especialmente treinados e experientes.</strong> Mill anuncia que o exame das funções dos corpos representativos locais deve aguardar a discussão sobre a composição do grande corpo representativo nacional.</p>
+</section>
+</section>
+<section id="da-verdadeira-e-da-falsa-democracia-cap.-7" class="level2" data-number="22.3">
+<h2 data-number="22.3" class="anchored" data-anchor-id="da-verdadeira-e-da-falsa-democracia-cap.-7"><span class="header-section-number">22.3</span> Da verdadeira e da falsa democracia (cap. 7)</h2>
+<section id="os-dois-perigos-e-a-confusão-de-ideias" class="level3" data-number="22.3.1">
+<h3 data-number="22.3.1" class="anchored" data-anchor-id="os-dois-perigos-e-a-confusão-de-ideias"><span class="header-section-number">22.3.1</span> Os dois perigos e a confusão de ideias</h3>
+<p>Mill retoma os dois perigos da democracia representativa: o baixo nível de inteligência do corpo representativo e da opinião popular que o controla, e a <strong>legislação de classe</strong> pela maioria numérica, composta de uma mesma classe. Trata-se de saber como organizar a democracia de modo a eliminar ou reduzir esses males sem prejudicar seus benefícios característicos.</p>
+<p>O remédio comum é restringir o sufrágio. Mas há uma consideração prévia: os males de uma democracia completamente igual, numa nação em que uma única classe é a maioria, são muito agravados pelo fato de que as democracias existentes não são iguais, mas <strong>sistematicamente desiguais em favor da classe predominante</strong>. Duas ideias muito diferentes são confundidas sob o nome de democracia:</p>
+<ul>
+<li>a <strong>ideia pura de democracia</strong>: o governo de todo o povo por todo o povo, <strong>igualmente representado</strong> — sinônimo da igualdade de todos os cidadãos;</li>
+<li>a <strong>democracia como comumente concebida e praticada</strong>: o governo de todo o povo por uma mera maioria do povo, <strong>exclusivamente representada</strong> — um governo de privilégio em favor da maioria numérica, única a ter voz efetiva no Estado, consequência do modo de votar que priva completamente as minorias de representação.</li>
+</ul>
+<p>O hábito impede de ver a confusão: aceita-se que a minoria deve ceder à maioria e não se imagina meio-termo entre dar à minoria poder igual ao da maioria e apagá-la por completo. Num corpo deliberativo a minoria deve ser vencida, e numa democracia igual a maioria do povo prevalecerá por meio de seus representantes. Mas daí não se segue que a minoria não deva ter representantes nem ser ouvida. Numa democracia realmente igual, toda seção seria representada <strong>proporcionalmente</strong>: a maioria dos eleitores teria sempre a maioria dos representantes, e a minoria, uma minoria deles — “homem por homem, seriam tão plenamente representados quanto a maioria”. Do contrário, há governo de desigualdade e privilégio, contrário à justiça e, sobretudo, ao princípio da democracia, que tem a igualdade por fundamento. Não há sufrágio igual onde cada indivíduo não conta tanto quanto qualquer outro.</p>
+</section>
+<section id="a-maioria-da-maioria" class="level3" data-number="22.3.2">
+<h3 data-number="22.3.2" class="anchored" data-anchor-id="a-maioria-da-maioria"><span class="header-section-number">22.3.2</span> A “maioria da maioria”</h3>
+<p>Mas não são só as minorias que sofrem: a democracia assim constituída nem sequer cumpre seu objetivo declarado de dar o poder à maioria numérica — dá-o a uma <strong>maioria da maioria</strong>, que pode ser, e muitas vezes é, uma minoria do todo. Pelo caso extremo: com sufrágio universal e igual, se cada distrito for decidido por pequena margem, o Parlamento representará pouco mais que a metade do povo; se aprovar medidas por pequena maioria interna, quase metade dos eleitores não teve influência alguma, e quase metade dos restantes elegeu representantes que votaram contra. A opinião vencedora pode agradar apenas a uma minoria da nação, ainda que seja a maioria da parte erigida em classe dominante. Se democracia significa a ascendência certa da maioria, a única garantia é que cada indivíduo conte igualmente; qualquer minoria excluída dá o poder não à maioria, mas a uma minoria em outro ponto da escala.</p>
+<p>A única resposta possível é que opiniões minoritárias em alguns lugares são majoritárias em outros, de modo que, no conjunto, cada opinião obtém sua parte. Isso é aproximadamente verdadeiro no eleitorado restrito da época, mas deixaria de ser se ele fosse muito ampliado, e menos ainda com o sufrágio universal: a maioria em cada localidade seria de trabalhadores manuais, e em qualquer questão que os opusesse ao resto da comunidade nenhuma outra classe conseguiria representação em lugar algum.</p>
+</section>
+<section id="eleitores-não-representados-e-mal-representados" class="level3" data-number="22.3.3">
+<h3 data-number="22.3.3" class="anchored" data-anchor-id="eleitores-não-representados-e-mal-representados"><span class="header-section-number">22.3.3</span> Eleitores não representados e mal representados</h3>
+<p>Mesmo no sistema existente, é uma grande injustiça que muitos eleitores desejosos de representação não tenham na Câmara ninguém em quem votaram — que os eleitores de Marylebone sejam representados por dois indicados das juntas paroquiais e os de Finsbury ou Lambeth pelos dos taberneiros. Os eleitores das grandes cidades, onde estão a maioria das pessoas instruídas e de espírito público, estão em grande parte não representados ou mal representados: os do partido oposto à maioria local não têm representação; os do mesmo partido, muitas vezes, tiveram de aceitar o candidato com mais apoio partidário, ainda que discordem dele em tudo o mais. A situação é em parte pior do que se a minoria não votasse: a necessidade de não dividir o partido leva todos a votar no primeiro candidato que se apresenta com suas cores ou no indicado pelos líderes locais, que, para reunir todas as forças, escolhem alguém a quem ninguém do partido se oponha fortemente — <strong>“um homem sem nenhuma peculiaridade distintiva, sem opiniões conhecidas além do <em>shibboleth</em> do partido”</strong>.</p>
+<p>Os Estados Unidos ilustram isso nas eleições presidenciais: o partido mais forte nunca apresenta seus homens mais fortes, porque, por terem estado muito tempo em evidência, desagradam a alguma parte do partido; prefere alguém de quem ninguém ouviu falar. O eleito, mesmo pelo partido mais forte, representa talvez apenas a estreita margem pela qual este supera o outro. Qualquer seção cujo apoio seja necessário tem veto sobre o candidato, e a mais obstinada pode impor seu nome — obstinação mais provável entre os que defendem seus próprios interesses do que os públicos. A escolha da maioria tende a ser determinada pela parte mais tímida, estreita e preconceituosa, ou mais apegada ao interesse de classe, e os direitos eleitorais da minoria servem apenas para obrigar a maioria a aceitar o candidato de sua pior parte.</p>
+</section>
+<section id="o-hábito-de-considerar-o-mal-irremediável" class="level3" data-number="22.3.4">
+<h3 data-number="22.3.4" class="anchored" data-anchor-id="o-hábito-de-considerar-o-mal-irremediável"><span class="header-section-number">22.3.4</span> O hábito de considerar o mal irremediável</h3>
+<p>Que muitos aceitem esses males como preço da liberdade não surpreende: era a opinião de todos os amigos da liberdade até pouco antes. Mas, de tanto desesperar da cura, passou-se a negar a doença e a desconfiar de quem propõe remédio. Ora, a supressão virtual da minoria não é consequência natural da liberdade; é diametralmente oposta ao primeiro princípio da democracia, a <strong>representação proporcional ao número</strong>. “É parte essencial da democracia que as minorias sejam adequadamente representadas. Nenhuma democracia real, nada além de uma falsa aparência de democracia, é possível sem isso.”</p>
+</section>
+<section id="expedientes-parciais" class="level3" data-number="22.3.5">
+<h3 data-number="22.3.5" class="anchored" data-anchor-id="expedientes-parciais"><span class="header-section-number">22.3.5</span> Expedientes parciais</h3>
+<p>Mill registra propostas para mitigar o mal:</p>
+<ul>
+<li><strong>voto limitado</strong>: Lord John Russell propôs, num de seus projetos de reforma, que certos distritos elegessem três membros e cada eleitor votasse em apenas dois (Disraeli o censurou nos debates recentes; em nota, Mill vê nisso prova de que os líderes conservadores não entendem os princípios conservadores, e chama os conservadores de “o partido mais estúpido”, que bloquearia qualquer medida verdadeira e amplamente conservadora);</li>
+<li><strong>voto único</strong> em distritos de três membros;</li>
+<li><strong>voto cumulativo</strong>, proposto por James Garth Marshall: o eleitor mantém três votos, mas pode dá-los todos ao mesmo candidato.</li>
+</ul>
+<p>Por qualquer deles, uma minoria de um terço do distrito poderia eleger um de três membros. Mas são expedientes imperfeitos: minorias locais menores que um terço e minorias espalhadas por vários distritos continuariam sem representação. É lamentável que nenhum tenha sido adotado, pois reconheceriam o princípio correto. A <strong>igualdade real de representação</strong> exige que qualquer grupo de eleitores igual ao número médio de um distrito, onde quer que resida no país, possa se combinar para eleger um representante — o que parecia impraticável até que Thomas Hare o demonstrou possível num projeto de lei.</p>
+</section>
+<section id="o-plano-de-thomas-hare" class="level3" data-number="22.3.6">
+<h3 data-number="22.3.6" class="anchored" data-anchor-id="o-plano-de-thomas-hare"><span class="header-section-number">22.3.6</span> O plano de Thomas Hare</h3>
+<p>As disposições principais:</p>
+<ul>
+<li><strong>Quociente</strong>: a unidade de representação seria a média obtida dividindo o número de votantes pelo número de cadeiras; todo candidato que alcançasse esse quociente seria eleito, de quantos distritos viessem os votos.</li>
+<li><strong>Voto em qualquer candidato do país</strong>: os votos seriam dados localmente, mas cada eleitor poderia votar em qualquer candidato que se apresentasse em qualquer parte do país, permitindo aos que não quisessem os candidatos locais apoiar quem preferissem entre todos os candidatos nacionais.</li>
+<li><strong>Voto preferencial</strong>: o eleitor entregaria uma cédula com vários nomes em ordem de preferência; seu voto contaria para um só candidato, mas, se o primeiro não alcançasse o quociente, passaria ao segundo, e assim por diante, de modo que também os que votaram num candidato local derrotado encontrassem representação em outro lugar.</li>
+<li><strong>Transferência de excedentes</strong>: para completar a Câmara e impedir que candidatos muito populares absorvessem quase todos os votos, só o quociente seria contado para cada eleito; os demais votos passariam ao nome seguinte na lista de cada eleitor. Para decidir quais votos ficariam, se manteriam os dos eleitores que de outro modo não seriam representados e, quanto ao resto, na falta de método melhor, o sorteio seria aceitável.</li>
+<li><strong>Apuração central e publicidade</strong>: as cédulas iriam para um escritório central, onde seriam contados os primeiros, segundos e terceiros votos, atribuindo-se o quociente a cada um que pudesse completá-lo até preencher a Câmara, preferindo-se os primeiros votos aos segundos e assim por diante; cédulas e cálculos ficariam em repositórios públicos, permitindo a quem alcançasse o quociente provar facilmente que deveria ter sido eleito.</li>
+</ul>
+<p>Mill remete ao <em>Treatise on the Election of Representatives</em> de Hare (1859; segunda edição aperfeiçoada em 1861) e ao folheto de Henry Fawcett, <em>Mr.&nbsp;Hare’s Reform Bill simplified and explained</em> (1860), e coloca o plano “entre os maiores aperfeiçoamentos já feitos na teoria e na prática do governo”.</p>
+</section>
+<section id="vantagens-do-plano" class="level3" data-number="22.3.7">
+<h3 data-number="22.3.7" class="anchored" data-anchor-id="vantagens-do-plano"><span class="header-section-number">22.3.7</span> Vantagens do plano</h3>
+<ol type="1">
+<li><strong>Representação proporcional de todas as minorias</strong>: não apenas dos dois grandes partidos e de algumas minorias locais, mas de toda minoria nacional suficientemente numerosa para ter direito, por justiça igual, a um representante.</li>
+<li><strong>Representação efetiva e laço pessoal</strong>: nenhum eleitor seria representado por quem não escolheu. Cada membro seria o representante de um <strong>eleitorado unânime</strong> — mil, dois mil ou dez mil eleitores, conforme o quociente, que o escolheram em todo o país, e não entre “duas ou três laranjas talvez podres” do mercado local. O laço entre eleitor e representante teria uma força e um valor desconhecidos: cada eleitor o teria escolhido por ser quem melhor expressa suas opiniões ou aquele cujo caráter e capacidade mais respeita. O membro representaria pessoas, não “tijolos e argamassa” da cidade nem alguns notáveis da paróquia.</li>
+<li><strong>Preservação do que vale na representação local</strong>: as localidades capazes de reunir o quociente continuariam preferindo um representante local, com conhecimento e residência no lugar; seriam sobretudo as minorias que procurariam candidatos em outros lugares. O Parlamento deve ocupar-se o menos possível de assuntos locais, mas, enquanto o fizer, haverá membros encarregados de cada localidade importante.</li>
+<li><strong>Elevação intelectual da Câmara</strong>: o sistema é a melhor garantia das qualificações intelectuais dos representantes. Hoje é cada vez mais difícil entrar na Câmara apenas com talento e caráter; elegem-se os que têm influência local, gastam muito ou são enviados pelos clubes londrinos dos partidos como votos seguros. Com o plano de Hare, quem se distinguisse honrosamente, mesmo sem influência local nem filiação partidária, teria boa chance de reunir o quociente com os votos de poucas pessoas em quase todos os distritos que o conhecem por seus escritos ou serviços. Nenhum outro meio garantiria tão bem a presença da <strong>elite</strong> do país no Parlamento.</li>
+<li><strong>Melhoria dos candidatos da própria maioria</strong>: a maioria deixaria de estar reduzida à “escolha de Hobson” entre o indicado dos líderes locais e a abstenção; enfrentando a concorrência de todos os homens de reputação estabelecida, os líderes não poderiam impor o primeiro que aparecesse com os chavões do partido e três ou quatro mil libras no bolso. Acabaria “a escravidão da maioria à parte menos estimável de si mesma”, e os distritos competiriam pelos melhores candidatos.</li>
+</ol>
+</section>
+<section id="a-minoria-instruída-e-a-mediocridade-coletiva" class="level3" data-number="22.3.8">
+<h3 data-number="22.3.8" class="anchored" data-anchor-id="a-minoria-instruída-e-a-mediocridade-coletiva"><span class="header-section-number">22.3.8</span> A minoria instruída e a mediocridade coletiva</h3>
+<p>A tendência natural do governo representativo, como da civilização moderna, é a <strong>mediocridade coletiva</strong>, agravada pelas ampliações do sufrágio, que põem o poder em classes cada vez mais distantes do nível mais alto de instrução. Os intelectos e caracteres superiores serão necessariamente superados em número, mas faz grande diferença se são ou não ouvidos. Na <strong>falsa democracia</strong>, que só representa as maiorias locais, a minoria instruída pode não ter voz alguma. Nos Estados Unidos, construídos sobre esse modelo defeituoso, os cidadãos mais cultivados raramente se candidatam ao Congresso ou às legislaturas estaduais, salvo os dispostos a se tornarem porta-vozes servis de seus inferiores em conhecimento. Se os fundadores da república americana tivessem concebido algo como o plano de Hare, a democracia teria sido poupada de “sua maior censura e de um de seus males mais temíveis”.</p>
+<p>Contra esse mal, a representação pessoal é “quase um específico”: a minoria instruída espalhada pelos distritos se uniria para eleger, em proporção a seu número, os homens mais capazes do país, e teria o maior incentivo para isso, pois só assim sua pequena força numérica valeria algo. Os representantes da maioria, além de melhorados pelo sistema, não teriam mais o campo só para si: poderiam sempre vencer no voto, mas falariam e votariam diante da crítica da minoria, teriam de responder a seus argumentos com razões ao menos aparentemente tão fortes e, não podendo simplesmente presumir que têm razão, às vezes se convenceriam do contrário; sendo em geral bem-intencionados, suas mentes seriam elevadas pelo contato e até pelo conflito. Os defensores de doutrinas impopulares não falariam apenas em livros lidos por seus correligionários: os lados se enfrentariam diante do país, e se veria se a opinião que prevalece contando votos prevaleceria se os votos fossem também <strong>pesados</strong>.</p>
+<p>A multidão costuma ter instinto para reconhecer um homem capaz quando ele pode se mostrar em campo justo. Nas democracias antigas, nenhum homem capaz podia ser mantido fora de vista: a tribuna (<em>bema</em>) estava aberta a todos. No governo representativo, um Temístocles ou um Demóstenes cujos conselhos salvariam a nação pode nunca obter uma cadeira. Mas, se a presença de algumas das primeiras mentes do país for assegurada, ainda que o resto seja de mentes medianas, sua influência será sentida nas deliberações, mesmo contra o tom da opinião popular — e nenhum meio a assegura tão bem quanto o de Hare.</p>
+</section>
+<section id="a-função-de-antagonismo" class="level3" data-number="22.3.9">
+<h3 data-number="22.3.9" class="anchored" data-anchor-id="a-função-de-antagonismo"><span class="header-section-number">22.3.9</span> A função de antagonismo</h3>
+<p>Essa parte da assembleia seria o órgão de uma grande função social para a qual nenhuma democracia existente tem provisão, e sem a qual todo governo se condena à degeneração: a <strong>função de antagonismo</strong>. Em todo governo há um poder mais forte que tende a se tornar o único poder, buscando, intencional ou inconscientemente, submeter tudo a si e não tolerando nenhuma influência permanente que lhe resista. Se consegue suprimir todas as influências rivais e moldar tudo segundo seu modelo, o progresso cessa e começa o declínio. O aperfeiçoamento humano é produto de muitos fatores, e nenhum poder já constituído reúne todos; mesmo o mais benéfico contém apenas alguns requisitos do bem. <strong>Nenhuma comunidade permaneceu progressiva por muito tempo senão enquanto havia conflito entre o poder mais forte e algum poder rival</strong> — autoridades espirituais e temporais, classes militares ou territoriais e classes industriosas, rei e povo, ortodoxos e reformadores religiosos; quando a vitória de um lado encerrou a luta e nenhum outro conflito a substituiu, veio a estagnação e depois a decadência.</p>
+<p>A ascendência da maioria numérica é menos injusta e menos nociva que muitas outras, mas traz o mesmo tipo de perigo, e com mais certeza: quando o governo está nas mãos de um ou de poucos, os muitos existem sempre como poder rival, que, mesmo sem força para controlá-los, dá apoio moral e social a quem se opõe às tendências do poder dominante. Quando a democracia é suprema, não há um ou poucos fortes o bastante para servir de apoio às opiniões dissidentes e aos interesses ameaçados. A grande dificuldade do governo democrático é prover o que as circunstâncias proveram a todas as sociedades que se mantiveram à frente das outras: um <strong>ponto de apoio</strong> (<em>point d’appui</em>) social para a resistência individual às tendências do poder dominante, um ponto de reunião para opiniões e interesses malvistos pela opinião ascendente. Na falta dele, as sociedades antigas e quase todas as modernas se dissolveram ou se tornaram estacionárias — “o que significa lenta deterioração” — pela predominância exclusiva de apenas parte das condições do bem-estar social e mental.</p>
+<p>A representação pessoal supre essa necessidade da forma mais perfeita que a sociedade moderna admite. O único complemento ou corretivo aos instintos da maioria democrática é a <strong>minoria instruída</strong>, que, na democracia comum, não tem órgão; o sistema de Hare lhe dá um. Uma organização separada das classes instruídas seria odiosa e só deixaria de ser ofensiva por não ter influência; mas, se sua elite integrasse o Parlamento pelo mesmo título que qualquer outro membro — representando o mesmo número de cidadãos, a mesma fração da vontade nacional —, sua presença não ofenderia ninguém e lhe daria a melhor posição para fazer ouvir seus conselhos e participar dos negócios públicos. Sua capacidade provavelmente lhe daria mais que sua parte numérica na administração, como em Atenas, onde não se confiavam funções responsáveis a Cléon ou Hipérbolo (o emprego de Cléon em Pilos e Anfípolis foi excepcional), mas Nícias, Terâmenes e Alcibíades eram constantemente empregados, embora simpatizassem mais com a oligarquia. A minoria instruída contaria nas votações apenas por seu número, mas como <strong>poder moral</strong> contaria muito mais, por seu conhecimento e pela influência que ele lhe daria. Dificilmente se conceberia arranjo melhor para manter a opinião popular dentro da razão e da justiça e protegê-la das influências que atacam o lado fraco da democracia; um povo democrático teria líderes de nível intelectual e moral superior ao seu — “seu Péricles ocasional e seu grupo habitual de mentes superiores e orientadoras”.</p>
+</section>
+<section id="objeções-ao-plano" class="level3" data-number="22.3.10">
+<h3 data-number="22.3.10" class="anchored" data-anchor-id="objeções-ao-plano"><span class="header-section-number">22.3.10</span> Objeções ao plano</h3>
+<p>Do lado negativo, Mill não vê nada que resista ao exame:</p>
+<ul>
+<li><strong>Interesse de classe</strong>: os que, sob pretexto de justiça igual, quisessem apenas substituir a ascendência de classe dos ricos pela dos pobres se oporiam a um plano que põe ambos no mesmo nível. Mill não crê que tal desejo exista entre os trabalhadores ingleses, embora não responda pelo efeito futuro da oportunidade e da demagogia; nos Estados Unidos, onde a maioria numérica exerce há muito um “despotismo coletivo”, ela provavelmente resistiria a abrir mão dele.</li>
+<li><strong>Impraticabilidade</strong>: em geral afirmada por quem mal ouviu falar do plano.</li>
+<li><strong>Perda do caráter local da representação</strong>: para alguns, a nação não seria composta de pessoas, mas de unidades artificiais da geografia e da estatística. Ninguém quer abolir cidades e condados; eles são representados quando seus habitantes o são, pois não há sentimentos ou interesses locais sem pessoas que os sintam. Não há razão para que os interesses geográficos sejam os únicos dignos de representação, nem para restringir a eles quem valoriza mais outros interesses. A ideia de que Yorkshire ou Middlesex têm direitos separados dos de seus habitantes é “um curioso exemplo de ilusão produzida pelas palavras”.</li>
+<li><strong>“O povo inglês nunca aceitará”</strong>: quem o afirma sem examinar se a coisa é certa ou errada insulta a capacidade de julgamento do povo; os preconceitos só se tornam insuperáveis quando os que não os partilham os bajulam e os aceitam como leis naturais. A única hostilidade real é a desconfiança natural diante de novidades ainda não discutidas; o obstáculo sério é a <strong>falta de familiaridade</strong> — a imaginação aceita mais facilmente uma grande mudança de substância que uma pequena mudança de nomes e formas —, mas o tempo o remove, e numa época de discussão o que levava séculos pode levar anos.</li>
+</ul>
+</section>
+<section id="objeções-posteriores-e-respostas" class="level3" data-number="22.3.11">
+<h3 data-number="22.3.11" class="anchored" data-anchor-id="objeções-posteriores-e-respostas"><span class="header-section-number">22.3.11</span> Objeções posteriores e respostas</h3>
+<p>Após a primeira publicação, surgiram críticas mais cuidadosas — progresso natural da discussão de grandes melhorias: a princípio enfrentam preconceito cego; à medida que este enfraquece e o plano é mais bem entendido, os argumentos contrários ganham força, pois aparecem também seus inconvenientes. Mas nenhuma objeção razoável deixou de ser prevista e considerada pelos defensores do plano.</p>
+<ul>
+<li><strong>Fraude no escritório central</strong>: a garantia seria a publicidade e a liberdade de inspecionar as cédulas. Objeta-se que, para verificar, o eleitor teria de refazer todo o trabalho; mas ele só precisaria verificar o uso de sua própria cédula, que lhe seria devolvida, e o resto seria feito pelos candidatos derrotados e seus agentes, que, se encontrassem erro material, levariam o caso a um comitê da Câmara capaz de verificar toda a operação eleitoral nacional por uma fração do custo do exame de uma única eleição contestada no sistema vigente.</li>
+<li><strong>Poder indevido de grupos e seitas</strong> (associações como a Maine Law League, a Ballot Society ou a Liberation Society, interesses de classe, confissões religiosas) e <strong>uso partidário do sistema</strong> (cada partido enviaria a todo o país uma lista de 658 candidatos, e o sistema de “chapas”, como nos Estados Unidos, favoreceria apenas os grandes partidos). Resposta: nenhum plano elimina a vantagem da organização, mas hoje as influências organizadas são tudo e os eleitores dispersos não são nada; o plano lhes dá um meio, e o que obtiverem é ganho líquido. Se toda pequena causa se organizaria, por que só o grande interesse da inteligência e do caráter nacional ficaria desorganizado? Bastaria uma pessoa de espírito público para lançar uma chapa de “mérito pessoal” em seu bairro, ou alguns, reunidos em Londres, para publicar os nomes mais distintos sem considerar divisões partidárias. A influência dos grandes partidos, hoje ilimitada, ficaria limitada à proporção de seus adeptos. Nos Estados Unidos, vota-se na chapa porque a eleição é por maioria e o voto em quem não a obterá é desperdiçado; no plano de Hare, um voto dado a uma pessoa de valor conhecido tem quase tanta chance quanto um voto partidário. Espera-se que liberais e conservadores com preferências próprias riscassem os nomes partidários obscuros e inscrevessem homens que honram a nação, o que levaria os partidos a incluir em suas listas personalidades nacionais simpáticas a seu lado.</li>
+<li><strong>A dificuldade real</strong>: os eleitores independentes poderiam indicar alguns nomes de mérito e completar a lista com candidatos partidários, aumentando os votos contra quem preferem. Remédio fácil, se necessário: limitar o número de votos secundários a vinte, cinquenta ou o número em que o eleitor tenha preferência própria fundada em conhecimento. Mas o mal tenderia a se corrigir sozinho: os próprios grupos orientariam seus membros a votar apenas em seus candidatos ou a colocá-los em primeiro lugar, e os eleitores independentes aprenderiam a lição.</li>
+</ul>
+<p>Os grupos menores teriam exatamente o poder que lhes cabe, correspondente a seu número de eleitores, “nem uma partícula a mais”, e teriam incentivo a apresentar candidatos capazes de obter votos de fora de sua seita. Mill nota a inversão da defesa do sistema existente: antes, alegava-se que ele representava todos os “interesses” ou “classes”, e daí se concluía que os interesses parciais deviam ter não só advogados, mas o próprio tribunal; agora, o plano de Hare impede que interesses parciais dominem o tribunal, mas lhes assegura advogados, e por isso é atacado. Por unir as vantagens da representação de classe e da representação numérica, é atacado dos dois lados.</p>
+</section>
+<section id="complexidade-e-experimentação" class="level3" data-number="22.3.12">
+<h3 data-number="22.3.12" class="anchored" data-anchor-id="complexidade-e-experimentação"><span class="header-section-number">22.3.12</span> Complexidade e experimentação</h3>
+<p>A verdadeira dificuldade é a ideia exagerada da complexidade do plano, que só a experiência pode refutar. Mill sugere introduzi-lo experimentalmente num campo limitado, como a eleição municipal de uma grande cidade; perdeu-se uma oportunidade quando se dividiu o West Riding de Yorkshire para lhe dar quatro membros, em vez de mantê-lo indiviso e eleger quem obtivesse, com primeiros ou segundos votos, um quarto dos votos. Tais experiências seriam testes imperfeitos, mas mostrariam o funcionamento do sistema e se as dificuldades são reais ou imaginárias. O dia em que o Parlamento sancionar uma prova parcial inaugurará uma nova era de reforma parlamentar, dando ao governo representativo a forma de seu período maduro e triunfante, depois do estágio “militante” em que o mundo o conheceu até então.</p>
+<p>Em nota de edição posterior, Mill registra que o experimento já havia sido feito em escala maior: a <strong>Constituição dinamarquesa</strong> (a do reino inteiro, não só da Dinamarca propriamente dita) adotou um sistema de representação das minorias quase idêntico ao de Hare — o plano de Andrae —, exposto ao público britânico num relatório de Robert Lytton impresso pela Câmara dos Comuns em 1864. O caso mostraria que ideias que resolvem dificuldades de uma situação geral da mente humana surgem simultaneamente, sem comunicação, em várias mentes superiores. A ideia avançava rapidamente onde o sufrágio universal era tido como necessário — entre os democratas, como consequência lógica de seu princípio; entre os que aceitam a democracia sem preferi-la, como corretivo indispensável. Mill cita a Suíça, a França (dois autores influentes, um liberal moderado e outro democrata radical), a Alemanha (um pensador membro do gabinete liberal do Grão-Ducado de Baden), os Estados Unidos e duas colônias australianas, cujas legislaturas o haviam discutido. O trecho disponível se interrompe no meio dessa nota.</p>
+</section>
+</section>
+<section id="observações-conclusivas" class="level2" data-number="22.4">
+<h2 data-number="22.4" class="anchored" data-anchor-id="observações-conclusivas"><span class="header-section-number">22.4</span> Observações conclusivas</h2>
+<p>Os dois capítulos articulam as duas exigências que Mill busca conciliar no governo representativo: o <strong>controle popular</strong> e a <strong>competência</strong>. O capítulo 5 resolve a tensão pela divisão funcional — a assembleia controla, critica, publica, nomeia indiretamente e sanciona; especialistas responsáveis administram e redigem as leis. O capítulo 7 a resolve pela composição — a assembleia deve ser uma imagem proporcional do eleitorado, incluindo a minoria instruída, de modo que a deliberação não seja monopolizada pela maioria e pelos candidatos sem qualidades que o sistema majoritário produz. Em ambos os casos, o critério é o mesmo: a assembleia vale como “amostra justa de todos os graus de intelecto do povo” e como arena de discussão, não como corpo executivo nem como seleção das melhores mentes.</p>
+<p>Há coerência notável entre os dois argumentos. A função de “Congresso de Opiniões” do capítulo 5 só se realiza plenamente se todas as opiniões relevantes estiverem presentes, o que o sistema majoritário impede e o plano de Hare assegura. E a “função de antagonismo” do capítulo 7 retoma, no plano institucional, a tese de <em>On Liberty</em> de que o progresso depende da diversidade e do conflito entre poderes e opiniões, e de que o poder dominante tende a sufocar as influências rivais e conduzir à estagnação.</p>
+<p>O texto deixa também visíveis suas tensões. A defesa da representação proporcional é feita em nome da igualdade democrática (“homem por homem”), mas seu benefício mais enfatizado é a presença de uma elite instruída que, embora contando apenas por seu número nas votações, exerceria influência moral superior e corrigiria os “instintos da maioria democrática”. O temor declarado da legislação de classe dos trabalhadores manuais sob sufrágio universal e o juízo severo sobre a democracia americana mostram que o argumento é, ao mesmo tempo, uma radicalização do princípio democrático e uma salvaguarda contra seus riscos. Mill mantém essa ambivalência de modo explícito, como o próprio fecho do capítulo indica: o plano é apresentado aos democratas como consequência lógica de seu princípio e aos que apenas aceitam a democracia como corretivo indispensável de seus inconvenientes.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../notes/21_aula9.html" class="pagination-link" aria-label="Fichamento">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Fichamento</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
