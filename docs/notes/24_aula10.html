@@ -1,0 +1,1193 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>24&nbsp; Fichamento – Teoria Política II</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../notes/23_aula10.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-85c2f6e758f1acca4e1ef26736a78703.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-8d0181230274ac449e44302d08919aec.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-85c2f6e758f1acca4e1ef26736a78703.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>
+body {
+  text-align: justify;
+}
+</style>
+
+
+</head>
+
+<body class="nav-sidebar floating fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/23_aula10.html">Aula 10</a></li><li class="breadcrumb-item"><a href="../notes/24_aula10.html"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Fichamento</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Teoria Política II</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Prefácio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 1</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/01_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/02_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 2</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/03_aula2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/04_aula2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 3</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/05_aula3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/06_aula3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 4</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/07_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/08_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/09_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 5</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/10_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/11_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/12_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 6</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/13_aula6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/14_aula6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 7</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/15_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/16_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/17_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 8</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-8" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/18_aula8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/19_aula8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 9</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-9" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/20_aula9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/21_aula9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/22_aula9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 10</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-10" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/23_aula10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/24_aula10.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/23_aula10.html">Aula 10</a></li><li class="breadcrumb-item"><a href="../notes/24_aula10.html"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Fichamento</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Fichamento</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>MOSCA, Gaetano (1939). <em>The Ruling Class</em>. New York: McGraw-Hill Book Company (cap. 1, “Political Science”, pp.&nbsp;1–49; cap. 17, “Future of Representative Government”, pp.&nbsp;465–494).</p>
+<section id="síntese" class="level2" data-number="24.1">
+<h2 data-number="24.1" class="anchored" data-anchor-id="síntese"><span class="header-section-number">24.1</span> Síntese</h2>
+<p>Os dois capítulos selecionados abrem e fecham o livro e tratam, respectivamente, do <strong>método</strong> e do <strong>diagnóstico político</strong> de Mosca.</p>
+<p>O capítulo 1 é uma reflexão epistemológica sobre a possibilidade de uma <strong>ciência política</strong>, entendida como o estudo das “leis ou tendências psicológicas constantes” que determinam a organização política das sociedades humanas — distinta, como a economia política é distinta da arte de enriquecer, da arte maquiaveliana de conquistar e conservar o poder. Mosca constata que a ciência política ainda não entrou em seu período “verdadeiramente científico” e examina criticamente os dois sistemas de explicação que se pretendiam mais objetivos e universais: as teorias do <strong>ambiente físico</strong> (sobretudo o clima, de Hipócrates a Montesquieu) e as teorias <strong>raciais</strong> e <strong>evolucionistas</strong> (Gobineau, Lapouge, Spencer, Letourneau). Contra ambas, sustenta que as diferenças de organização social se explicam muito mais pela história, pelo contato entre povos e pelo <strong>mimetismo</strong> — a tendência de cada indivíduo a adotar as ideias e sentimentos de seu meio — do que pelo clima ou pelo sangue; que a “luta pela existência” darwiniana não se aplica às sociedades civilizadas, nas quais o fenômeno constante é a <strong>luta pela preeminência</strong>; e que a civilização progride “por herança científica, e não orgânica”. Conclui pela defesa do <strong>método histórico</strong>, agora viável graças ao enorme acúmulo de conhecimento histórico do século XIX, desde que aplicado aos fatos institucionais e não às anedotas, a sociedades diversas e não a um só período, e a grandes agregados políticos e não a tribos primitivas.</p>
+<p>O capítulo 17, escrito no período entre guerras, faz o “exame de consciência” do século XIX político (1815–1914). O programa do século — liberdade, igualdade, fraternidade — realizou-se de modo desigual: a <strong>liberdade</strong> foi institucionalizada pelo sistema representativo e pelas garantias individuais; a <strong>igualdade</strong> permaneceu formal, e o sufrágio universal não deu às maiorias o controle efetivo; a <strong>fraternidade</strong> ficou “mais oca ainda”. Mesmo assim, o século foi um dos mais grandiosos da história, e o <strong>sistema representativo</strong> é superior a todos os anteriores porque abriu o acesso à classe política, dividiu-a em um ramo eletivo e um burocrático e permitiu a limitação recíproca dos poderes. Mas ele contém “germes de dissolução”, agravados pela Primeira Guerra Mundial: a contradição entre o ideal de igualdade e a realidade, a propaganda socialista de ódio de classe, o <strong>“perigo sindicalista”</strong> (a possibilidade de que grupos funcionais imponham sua vontade ao Estado, como novas soberanias intermediárias, “um perigo maior que o feudalismo para o Estado medieval”), a perda de coesão moral e o empobrecimento da classe média. As três soluções radicais em discussão — a ditadura do proletariado, o retorno ao absolutismo burocrático (“cesarismo”) e a representação sindical — levariam todas a um sistema político “mais primitivo”. Mosca, que começara sua carreira criticando o parlamentarismo, conclama a nova geração a <strong>restaurar e conservar o sistema representativo</strong>, com reformas pontuais, e exige que a classe dirigente tome consciência de que é uma classe dirigente e eleve sua competência política.</p>
+</section>
+<section id="ciência-política-objeto-e-método-cap.-1" class="level2" data-number="24.2">
+<h2 data-number="24.2" class="anchored" data-anchor-id="ciência-política-objeto-e-método-cap.-1"><span class="header-section-number">24.2</span> Ciência política: objeto e método (cap. 1)</h2>
+<section id="ciência-política-e-arte-política" class="level3" data-number="24.2.1">
+<h3 data-number="24.2.1" class="anchored" data-anchor-id="ciência-política-e-arte-política"><span class="header-section-number">24.2.1</span> Ciência política e arte política</h3>
+<p>Mosca parte da ideia, recorrente entre os pensadores, de que os fenômenos sociais não são produto do acaso nem expressão de uma vontade sobrenatural, mas efeitos de <strong>tendências psicológicas constantes</strong> que determinam o comportamento das massas humanas. Já na época de Aristóteles se buscavam as leis dessas tendências, e a ciência dedicada a isso se chamava “política”. Nos séculos XVI e XVII, muitos escritores italianos, a começar por Maquiavel, ocuparam-se de “política”, mas interessavam-se menos pelas tendências constantes das sociedades do que pelas <strong>artes</strong> pelas quais um indivíduo ou classe conquista o poder supremo e impede que outros o suplantem. São coisas distintas, como mostra a analogia com a economia política: esta estuda as leis da produção e distribuição da riqueza, mas não é a arte de acumular riqueza — um economista competente pode ser incapaz de enriquecer, e um banqueiro pode prosperar ignorando as leis econômicas.</p>
+</section>
+<section id="as-ciências-políticas-e-o-lugar-da-economia" class="level3" data-number="24.2.2">
+<h3 data-number="24.2.2" class="anchored" data-anchor-id="as-ciências-políticas-e-o-lugar-da-economia"><span class="header-section-number">24.2.2</span> As ciências políticas e o lugar da economia</h3>
+<p>A ciência fundada por Aristóteles subdividiu-se em várias ciências políticas, e a tentativa de sintetizá-las deu origem à sociologia. Juristas, historiadores (Políbio, Tácito, Guicciardini, Macaulay, Taine), filósofos e teólogos — todos os que escreveram para melhorar a sociedade — trataram, de algum modo, de problemas de ciência política, que abrange assim “boa metade do campo do pensamento humano”. Entre as ciências sociais, só a <strong>economia política</strong> atingiu maturidade científica, porque, no fim do século XVIII, isolou os fenômenos da produção e distribuição da riqueza e determinou muitas de suas leis psicológicas. Esse isolamento explica seu progresso, mas também a persistência de controvérsias, que poderiam ser superadas se ela coordenasse suas observações com o conhecimento de outras fases da psicologia humana.</p>
+<p>Mosca critica a tendência das últimas décadas de explicar todos os acontecimentos políticos por fatores econômicos, que considera unilateral: o surgimento das grandes religiões, o renascimento de nacionalidades antigas ou a formação de poderosas monarquias militares não se explicam apenas pela distribuição da riqueza ou pelo conflito entre capital e trabalho. Ainda assim, o estudo das tendências que regulam a organização da autoridade política — objetivo da obra — não pode ignorar os resultados da economia. Ele adota o nome “ciência política” por ter sido o primeiro na história do pensamento, por não ter caído em desuso e porque “sociologia”, desde Comte, não tem significado preciso, abrangendo todas as ciências sociais.</p>
+</section>
+<section id="o-que-é-uma-ciência" class="level3" data-number="24.2.3">
+<h3 data-number="24.2.3" class="anchored" data-anchor-id="o-que-é-uma-ciência"><span class="header-section-number">24.2.3</span> O que é uma ciência</h3>
+<p>Uma ciência consiste em observações feitas com cuidado e métodos adequados sobre uma ordem de fenômenos, coordenadas de modo a revelar verdades incontestáveis que o homem comum não descobriria. Na matemática, axiomas evidentes a todos fundamentam teoremas cada vez mais difíceis; nas ciências naturais, o equivalente do axioma só se obtém por experimento ou observação prolongada, conduzidos por métodos especiais e pessoas treinadas. Antes do período científico, quase sempre houve longo empirismo e teorias errôneas — a astrologia e a alquimia precederam a astronomia e a química —, e a ciência real só surgiu quando o acúmulo de dados, melhores métodos e instrumentos e a paciência de grandes inteligências produziram hipóteses felizes.</p>
+<p>A mera observação e experiência não garantem resultados científicos: Francis Bacon se enganou ao comparar o método experimental a um compasso que permitiria a qualquer mão traçar círculos perfeitos. Mal utilizadas, observação e experiência levam a falsas descobertas ou dão aparência plausível ao absurdo. Astrologia e alquimia apoiavam-se em observações; Martín del Río distinguia magias do amor, do ódio e do sono; os economistas antes de Adam Smith julgavam que a riqueza estava só na moeda e na terra; e Don Ferrante, o cientista do século XVII de Manzoni, provava com lógica impecável que a peste não podia ser contagiosa (não sendo acidente nem substância terrosa, aquosa, ígnea ou aérea).</p>
+</section>
+<section id="a-ciência-política-ainda-não-é-científica" class="level3" data-number="24.2.4">
+<h3 data-number="24.2.4" class="anchored" data-anchor-id="a-ciência-política-ainda-não-é-científica"><span class="header-section-number">24.2.4</span> A ciência política ainda não é científica</h3>
+<p>A ciência política ainda não entrou em seu período verdadeiramente científico: não oferece um corpo de verdades incontestáveis aceitas por todos os especialistas nem um método de pesquisa universalmente aceito. As causas não estão na falta de talento, mas na complexidade dos fenômenos e, sobretudo, na impossibilidade, até poucas décadas antes, de obter informações precisas e completas sobre os fatos. Alguns sistemas foram pouco mais que justificações filosóficas, teológicas ou racionais de certos tipos de organização política: uma das tendências humanas mais constantes é <strong>justificar a forma de governo existente por alguma teoria racional ou crença sobrenatural</strong> — pela vontade de Deus ou dos deuses, nas sociedades dominadas pela crença no sobrenatural, ou pela vontade livre e espontânea do povo ou da maioria, em outras. Mosca concentra-se em dois métodos que se pretendem mais objetivos e universais: o que explica as diferenças políticas pelo ambiente externo, sobretudo o clima, e o que as explica pelas diferenças físicas, e portanto psicológicas, entre as raças.</p>
+</section>
+<section id="as-teorias-do-clima" class="level3" data-number="24.2.5">
+<h3 data-number="24.2.5" class="anchored" data-anchor-id="as-teorias-do-clima"><span class="header-section-number">24.2.5</span> As teorias do clima</h3>
+<p>De Heródoto e Hipócrates em diante, muitos atribuíram ao clima influência sobre os fenômenos políticos, com destaque para Montesquieu, para quem, quanto mais ao sul, mais longe da moralidade, e a liberdade nunca floresce onde cresce a laranjeira. Outros admitem que a civilização nasceu nos países quentes, mas que seu centro migrou para o norte.</p>
+<p>As objeções de Mosca:</p>
+<ul>
+<li><strong>O ambiente físico não se reduz ao clima</strong>: o clima depende de altitude, exposição e ventos, e o ambiente inclui a densidade populacional e o tipo de agricultura, que distinguem povos pastoris ou florestais de povos de cultivo intensivo.</li>
+<li><strong>A influência do clima diminui com a civilização</strong>: as plantas estão à mercê das condições atmosféricas; os animais, um pouco menos; o homem primitivo, menos ainda; o homem civilizado, rico em recursos, sente-a pouco.</li>
+<li><strong>Origem das civilizações</strong>: as primeiras civilizações surgiram onde a natureza oferecia mais facilidades — vales amplos, de clima ameno e bem irrigados, que permitiam o cultivo de cereais, condição de uma densidade populacional mínima (arroz na China; trigo, cevada e milhete no Egito e na Mesopotâmia; milho na América). Mas, uma vez domada a natureza num lugar favorável, o homem pode dominá-la em outros; hoje quase todas as terras podem abrigar populações civilizadas.</li>
+<li><strong>A civilização não migra do sul para o norte</strong>: essa fórmula se baseia num fragmento da história europeia, assim como quem estudasse o mapa do norte da Alemanha concluiria que todos os rios correm para o norte. Como os rios correm do alto para o baixo, <strong>a civilização flui na direção da menor resistência natural e social</strong> (sendo esta o choque com outras civilizações). A chinesa expandiu-se para o sul, barrada ao norte pelos planaltos; a hindu, do norte para o Decão; a egípcia, para o sul, ao encontrar os hititas ao norte; a persa, para o oeste, até a grega; a greco-romana, para o norte, barrada por desertos e pelos partas; a medieval europeia, para o norte, barrada pela árabe. As regiões de fronteira raramente são as mais avançadas; o distrito mais próspero de um país costuma ser o mais ligado ao centro irradiador de sua civilização (a costa oriental da Sicília no período grego, a ocidental no árabe, a setentrional no presente).</li>
+<li><strong>Moralidade</strong>: é temerário atribuir moralidade superior aos povos do norte. A moralidade é complexa demais, as estatísticas são insuficientes e as impressões pessoais subjetivas — tendemos a julgar pior a imoralidade que não nos é familiar. Ao sul se atribui a luxúria, ao norte a embriaguez; mas São Vladimir teve mais mulheres que Harun al-Rashid, Ivan, o Terrível superou os sultães em crueldade, há mais prostituição em Londres, Paris e Viena do que houve na Babilônia, e a Alemanha lidera os crimes sexuais na Europa, com Itália e Espanha no fim da lista. A predominância de crimes violentos no sul e contra a propriedade no norte (Estados Unidos, França, Itália) explica-se, como mostraram Tarde e Colajanni, por condições sociais — regiões mais pobres e isoladas versus mais industrializadas —, e os departamentos franceses e distritos italianos com mais crimes violentos são montanhosos e frios.</li>
+<li><strong>Liberdade</strong>: se a liberdade é a proteção dos governados contra o arbítrio dos governantes, instituições livres floresceram em países frios e temperados (Grécia, Roma), e o arbítrio em países frios (Rússia); o governo constitucional não começou com mais vigor na Inglaterra que em Aragão, Castela ou Sicília, onde, no tempo de Montesquieu, a autoridade real era mais limitada que na França; e os sistemas representativos funcionam tanto no Canadá quanto no Cabo da Boa Esperança.</li>
+<li><strong>Energia e capacidade de trabalho</strong>: as civilizações de clima quente deixaram monumentos que atestam enorme capacidade de trabalho; essa capacidade depende de hábitos formados pela história, não do clima. Povos de civilização antiga e agrícola, com sistemas políticos que garantem ao trabalhador parte do fruto de seu trabalho, são laboriosos; povos que vivem de guerra e pilhagem são indolentes, como os germanos de Tácito ou os índios norte-americanos e calmucos, em países frios. A Sicília, com cerca de 180 habitantes por milha quadrada, sem indústria nem capital, em solo montanhoso e seco, exige trabalho incansável.</li>
+<li><strong>Conquista militar</strong>: é difícil dizer se o norte conquistou mais o sul ou o contrário: egípcios, assírios, gregos, romanos, italianos medievais, conquistadores espanhóis, normandos e árabes eram “sulistas”.</li>
+</ul>
+</section>
+<section id="topografia-montanheses-e-planícies" class="level3" data-number="24.2.6">
+<h3 data-number="24.2.6" class="anchored" data-anchor-id="topografia-montanheses-e-planícies"><span class="header-section-number">24.2.6</span> Topografia: montanheses e planícies</h3>
+<p>As diferenças topográficas e a posição em relação às rotas de comunicação influem mais que alguns graus de temperatura, mas não constituem lei inexorável: a Grécia, favorecida na Idade do Bronze pela proximidade do Egito e da Ásia, ficou desfavorecida nos tempos modernos, longe das rotas comerciais, até a abertura de Suez. A tese da superioridade dos montanheses tem mais fundamento que a dos nortistas, pois as terras altas são mais salubres; mas a energia individual não equivale à <strong>força da estrutura social</strong>, que decide quem governa e quem é governado, e organismos políticos sólidos surgem mais facilmente nas planícies. Curdos, albaneses e circassianos tiveram importância individual (Saladino, Mehmet Ali, os mamelucos), e os suíços como mercenários, mas nenhum desses países formou um grande império; os exércitos organizados das planícies esmagaram mais vezes os montanheses (Roma e os samnitas, a Inglaterra e a Escócia), e povos de planície como holandeses, alemães do norte, russos e ingleses não carecem de energia.</p>
+</section>
+<section id="as-teorias-raciais" class="level3" data-number="24.2.7">
+<h3 data-number="24.2.7" class="anchored" data-anchor-id="as-teorias-raciais"><span class="header-section-number">24.2.7</span> As teorias raciais</h3>
+<p>O método que atribui o grau de civilização e o tipo de organização política à raça é mais recente, pois depende da antropologia e da filologia comparada do século XIX (Broca, Grimm), mas foi agressivo: no fim do século, tentou-se interpretar toda a história pelas diferenças raciais, distinguindo raças superiores, capazes de civilização e de grandes unidades políticas, e inferiores, destinadas a desaparecer ou ser conquistadas. Mosca expõe Renan (fé, liberdade e honra surgiram com arianos e semitas), Gobineau (o centro da história está onde vive o grupo branco mais puro), Lapouge (os arianos puros, altos, louros e dolicocéfalos, numerosos na Inglaterra e na América, raros no sul da Europa) e Morselli (superioridade dos louros). Uma segunda escola, ligada ao darwinismo social e cujo expoente é Spencer, atribui o progresso a uma evolução orgânica ou superorgânica pela luta pela existência entre indivíduos e entre sociedades. As duas diferem: para a primeira, os traços superiores estariam fixados desde a aurora da história (as figuras de negros, semitas e egípcios nos baixos-relevos egípcios já tinham os traços atuais); para a segunda, a luta pela existência explicaria a ascensão e queda das nações no período histórico.</p>
+<section id="a-noção-de-raça-e-o-critério-linguístico" class="level4" data-number="24.2.7.1">
+<h4 data-number="24.2.7.1" class="anchored" data-anchor-id="a-noção-de-raça-e-o-critério-linguístico"><span class="header-section-number">24.2.7.1</span> A noção de raça e o critério linguístico</h4>
+<p>O termo “raça” é usado em sentidos muito diferentes — para brancos, amarelos e negros, com diferenças anatômicas palpáveis; para arianos e semitas; para latinos, germanos e eslavos, cujas diferenças físicas são mínimas. A confusão terminológica gera confusão de ideias: o fator étnico é invocado tanto para explicar diferenças entre brancos e negros quanto entre latinos, germanos e eslavos, caso em que quase não tem significado. As misturas raciais foram frequentes, e as classificações se baseiam em critérios linguísticos pouco confiáveis, pois povos conquistados menos civilizados adotam a língua dos conquistadores: na França o substrato é celta, mas a língua é neolatina; os felás egípcios falam árabe; na Índia, dialetos de origem sânscrita são falados por populações de forte componente drávida; na Prússia, populações de origem eslava ou letã falam alemão. Em defesa do critério linguístico, porém, a língua comum, ao facilitar a troca de ideias, cria semelhanças intelectuais e morais mais fortes que o sangue.</p>
+</section>
+<section id="o-exame-das-raças-inferiores" class="level4" data-number="24.2.7.2">
+<h4 data-number="24.2.7.2" class="anchored" data-anchor-id="o-exame-das-raças-inferiores"><span class="header-section-number">24.2.7.2</span> O exame das “raças inferiores”</h4>
+<p>Mosca considera estabelecido que os povos que os antropólogos chamam “inferiores” (fueguinos, australianos, bosquímanos) são física e intelectualmente inferiores, mas deixa em aberto se isso é inato ou devido à pobreza de seu ambiente, observando que representam fração mínima da humanidade e que a prosperidade dos colonos em suas terras deve-se ao conhecimento e aos meios materiais que trazem (sementes, rebanhos), e não só a uma suposta superioridade orgânica. Quanto aos indígenas americanos e aos negros, admite uma “certa inferioridade <em>prima facie</em>” pela ausência de civilizações comparáveis às mais antigas, mas a relativiza fortemente:</p>
+<ul>
+<li>a antiguidade do homem se mede em centenas ou milhares de séculos; o fato de uma raça ter chegado à civilização trinta, quarenta ou cinquenta séculos antes de outra não prova superioridade orgânica, pois circunstâncias fortuitas — a descoberta de um metal, a disponibilidade de plantas e animais domesticáveis — aceleram ou retardam o progresso. Se os indígenas americanos conhecessem o ferro ou os europeus tivessem inventado a pólvora dois séculos depois, a conquista não teria sido tão rápida;</li>
+<li>o contato com uma civilização madura perturba ou interrompe o desenvolvimento original dos povos primitivos: os brancos exterminaram ou subjugaram os indígenas americanos e, com o álcool e o tráfico de escravos, <strong>“embruteceram e empobreceram”</strong> os negros por séculos, frustrando qualquer progresso autônomo;</li>
+<li>os povos primitivos não desaparecem por incapacidade de sobreviver ao contato, mas porque os brancos destroem seus meios de subsistência antes que possam adaptar-se à agricultura e lhes transmitem doenças contra as quais não têm meios de defesa;</li>
+<li>indivíduos notáveis surgiram entre indígenas e negros sempre que tiveram acesso à civilização, embora em número pequeno relativamente; Mosca reproduz a observação de um bispo negro a Henry George de que crianças negras se saem tão bem quanto as brancas até os dez ou doze anos, quando, percebendo que pertencem a uma raça considerada inferior e destinada a ofícios subalternos, perdem o interesse — e observa que, se os pobres brancos trouxessem no rosto a marca indelével de sua inferioridade social, poucos teriam energia para ascender.</li>
+</ul>
+<p>Quanto a arianos, semitas, mongóis e à raça escura asiática — mais de três quartos da humanidade —, não há dúvida sobre sua aptidão para a civilização: chineses, sumérios, elamitas, egípcios e semitas criaram civilizações antigas e originais.</p>
+</section>
+<section id="o-gênio-das-raças-e-o-mimetismo" class="level4" data-number="24.2.7.3">
+<h4 data-number="24.2.7.3" class="anchored" data-anchor-id="o-gênio-das-raças-e-o-mimetismo"><span class="header-section-number">24.2.7.3</span> O “gênio” das raças e o mimetismo</h4>
+<p>Muitos, sem afirmar superioridade absoluta, atribuem a cada raça qualidades que corresponderiam necessariamente a certos tipos de organização, dos quais seu “gênio” não permitiria afastar-se. Mosca admite que cada raça, nação, região e cidade tem um tipo especial — um conjunto de ideias, crenças, sentimentos, costumes e preconceitos, que é para o grupo o que as feições são para o indivíduo —, mas o explica por outro fato bem comprovado: o <strong>mimetismo</strong>, “a grande força psicológica pela qual cada indivíduo tende a adotar as ideias, crenças e sentimentos mais correntes no meio em que cresceu”. A unidade de tipo moral e intelectual é muito forte em grupos sem nenhum vínculo de sangue: o clero católico, as ordens religiosas (um jesuíta italiano se parece com um francês, alemão ou inglês), os exércitos, regimentos e escolas — qualquer ambiente que funcione como “molde psicológico”. Esses ambientes foram moldados por circunstâncias históricas e são modificados ou destruídos por novas circunstâncias.</p>
+<p>Os judeus, que conservaram seu tipo nacional por séculos, viveram espiritualmente separados (a Torá, o Talmude, o gueto, segundo Leroy-Beaulieu); os descendentes de convertidos raramente conservam seus traços, e o judeu da Pequena Rússia ou de Constantinopla é “mais judeu” que o da Itália ou da França. Os imigrantes chineses na América conservam seu tipo porque vivem num meio chinês; turcos, gregos, armênios e judeus convivem nas cidades turcas sem se fundir porque estão espiritualmente separados; a tenacidade do tipo inglês pode resultar da pouca sociabilidade dos colonos ingleses. A afinidade étnica pesa pouco diante da religião ou da história comum: o magiar é etnologicamente mais próximo do chinês ou do turco, mas moralmente mais próximo do francês ou do alemão; os arianos muçulmanos da Pérsia e do Indostão estão mais próximos dos árabes e turcos que dos europeus. O “gênio de uma raça” nada tem de predestinado: as diferenças de tipo social resultam dos contatos e das circunstâncias históricas.</p>
+</section>
+</section>
+<section id="as-teorias-evolucionistas" class="level3" data-number="24.2.8">
+<h3 data-number="24.2.8" class="anchored" data-anchor-id="as-teorias-evolucionistas"><span class="header-section-number">24.2.8</span> As teorias evolucionistas</h3>
+<section id="luta-pela-existência-e-luta-pela-preeminência" class="level4" data-number="24.2.8.1">
+<h4 data-number="24.2.8.1" class="anchored" data-anchor-id="luta-pela-existência-e-luta-pela-preeminência"><span class="header-section-number">24.2.8.1</span> Luta pela existência e luta pela preeminência</h4>
+<p>A escola que aplica Darwin às ciências sociais sustenta que os grupos humanos podem melhorar organicamente em períodos relativamente breves, daí a possibilidade de progresso social e político. Sem discutir as teorias de Darwin sobre as espécies, Mosca considera evidente que a luta pela existência e a seleção natural, descritas para plantas, animais e o homem selvagem, <strong>não aparecem nas sociedades que ultrapassaram um estágio muito elementar</strong>. A tendência a encontrá-las deve-se ao sucesso do darwinismo nas ciências naturais e a uma confusão entre a <strong>luta pela existência</strong> e a <strong>luta pela preeminência</strong>, “fenômeno constante que surge em todas as sociedades humanas, das mais civilizadas às que mal saíram da selvageria”.</p>
+<p>Entre sociedades, o vencedor em regra não aniquila o vencido, mas o subjuga, assimila e lhe impõe sua civilização; massacres sistemáticos (Sagunto, Numância, Tiro, Cartago, assírios, mongóis) são excepcionais e foram usados mais para aterrorizar que como fim; os povos dizimados (tasmanianos, australianos, indígenas norte-americanos) eram pequenos grupos de caçadores que perderam sua caça, enquanto no México, no Peru e na Argélia os nativos agrícolas sobreviveram e são maioria. Dentro de cada sociedade, a competição visa a posição, riqueza, autoridade e controle dos meios de dirigir as vontades alheias; os perdedores, a maioria, não são destruídos nem impedidos de se reproduzir — apenas têm menos satisfações materiais e, sobretudo, <strong>menos liberdade e independência</strong>. As classes baixas são mais prolíficas que as altas, e mesmo nelas cada um acaba tendo “um pão e um parceiro”. A poligamia das classes altas não prova a seleção natural, pois não implica maior fertilidade, e as sociedades polígamas são as que menos progrediram.</p>
+</section>
+<section id="progressos-rápidos-e-declínios-súbitos" class="level4" data-number="24.2.8.2">
+<h4 data-number="24.2.8.2" class="anchored" data-anchor-id="progressos-rápidos-e-declínios-súbitos"><span class="header-section-number">24.2.8.2</span> Progressos rápidos e declínios súbitos</h4>
+<p>Se o progresso dependesse de melhoria orgânica, ele seria lento e contínuo, cada geração avançando um passo. Mas a história mostra avanços e quedas vertiginosos em duas ou três gerações: os cento e vinte anos entre Pisístrato e Sócrates transformaram a Grécia; pouco mais de um século separa a Itália de Dante da do Renascimento; a França de 1650, que ainda lembrava a Noite de São Bartolomeu e queimava a mulher do marechal d’Ancre como bruxa, era a de Montesquieu, Voltaire e da Enciclopédia cem anos depois; a Escócia de 1748 e a de 1848, a Sicília de 1812 e a atual. Os declínios também são rápidos e muitas vezes espontâneos: antes de cair diante de bárbaros, uma civilização já está exausta e desorganizada por decadência moral e política. A mais antiga civilização egípcia desmoronou sozinha, após guerras civis, e houve 436 anos de silêncio até o surgimento de outra (Lenormant); a Babilônia decaiu sem ser destruída por Ciro, Dario ou Alexandre; os bárbaros “mataram um cadáver” no Império Romano do Ocidente, já em declínio entre Marco Aurélio e Diocleciano; a Espanha decaiu na segunda metade do século XVII sem invasão, e a expulsão dos mouriscos afetou poucas províncias, enquanto Portugal e Itália decaíam ao mesmo tempo.</p>
+</section>
+<section id="herança-científica-não-orgânica" class="level4" data-number="24.2.8.3">
+<h4 data-number="24.2.8.3" class="anchored" data-anchor-id="herança-científica-não-orgânica"><span class="header-section-number">24.2.8.3</span> Herança científica, não orgânica</h4>
+<p>Há um progresso geral da humanidade, mas cada novo povo civilizado percorre um caminho mais curto porque herda a experiência e o conhecimento das civilizações anteriores: os germanos de Tácito não teriam criado Londres, Berlim e Nova York em dezoito séculos se tivessem de inventar o alfabeto e a matemática, e gregos e romanos deveram o alfabeto e as ciências exatas ao Oriente Próximo. <strong>“A civilização humana progride por herança científica, e não orgânica.”</strong> Os anglo-saxões modernos não descendem de gregos, romanos, semitas ou árabes, mas herdaram suas realizações científicas e psicológicas. A ideia de que as raças “envelhecem” é uma analogia especiosa entre o indivíduo e a sociedade, que se renova a cada geração; nenhuma diferença orgânica foi encontrada entre os membros de sociedades em progresso e em declínio. As sociedades envelhecem por mudanças em sua estrutura social — crenças, costumes e tradições que fundam as instituições se desacreditam —, e seria difícil mostrar que o cérebro dos franceses do tempo de Voltaire era diferente do de seus bisavós. A ideia de que as civilizações não arianas (egípcia, babilônica, chinesa) foram estacionárias é uma “ilusão de ótica” causada pela distância, como as montanhas da Sicília vistas de longe; os monumentos mostram períodos de declínio e renascimento, e a China passou por feudalismo, burocracia por concursos e grandes mudanças religiosas e de propriedade.</p>
+</section>
+<section id="letourneau-e-a-escola-antropológica" class="level4" data-number="24.2.8.4">
+<h4 data-number="24.2.8.4" class="anchored" data-anchor-id="letourneau-e-a-escola-antropológica"><span class="header-section-number">24.2.8.4</span> Letourneau e a escola antropológica</h4>
+<p>Letourneau atribui o progresso a um processo orgânico pelo qual as ações úteis deixam marcas nas células nervosas, tornam-se hábitos e instintos e são transmitidas hereditariamente. Mosca pergunta por que as ações nocivas não deixariam marcas semelhantes e útil a quem — ao indivíduo ou à sociedade, utilidades “demasiado distintas”. Hipóteses só valem quando apoiadas em fatos cuidadosamente verificados, e a história mostra que o progresso não segue o curso que essas teorias preveem. Para aceitá-las, seria preciso admitir que o homem civilizado acumulou impressões tão variadas que pode adotar as tendências mais díspares, de progresso ou de ruína — e, assim qualificada, a teoria antropológica “não tem mais valor prático”. Fatores étnicos não são os únicos nem os mais importantes do caráter nacional; educação, formação e crenças comuns compensam diferenças raciais (Fouillée).</p>
+</section>
+</section>
+<section id="uma-hipótese-e-um-método" class="level3" data-number="24.2.9">
+<h3 data-number="24.2.9" class="anchored" data-anchor-id="uma-hipótese-e-um-método"><span class="header-section-number">24.2.9</span> Uma hipótese e um método</h3>
+<p>Nem o clima nem a raça forneceram uma lei geral; não se pode atribuir o progresso ou a ruína das nações a melhorias ou degenerações orgânicas. Quem viaja ou lê história conclui que, sob diferenças superficiais, os seres humanos são psicologicamente muito semelhantes em toda parte e em todas as épocas; a semelhança é maior entre povos de nível de civilização semelhante do que entre povos próximos no tempo ou na etnia — um italiano ou alemão moderno pensa mais como um grego da época de Platão do que como seu ancestral medieval.</p>
+<p>Daí a <strong>hipótese</strong> de Mosca: assim como os seres humanos, ou ao menos as grandes raças, têm uma tendência constante ao agrupamento social, têm também tendências psicológicas constantes que os impelem a níveis cada vez mais altos de cultura e progresso social; essas tendências operam com mais ou menos vigor, ou são sufocadas, conforme os ambientes físicos e o “acaso” (cadeias de circunstâncias fora do controle humano, como o desfecho de uma batalha — Plateias, Zama, Poitiers, Hastings) e conforme os ambientes sociais, isto é, outras tendências psicológicas igualmente universais. É um processo análogo ao do crescimento de uma planta ou da produção de riqueza, que tende a aumentar ilimitadamente, mas é contida por obstáculos físicos, pelo acaso e pela ignorância e cobiça humanas.</p>
+<p>O homem não cria nem destrói as forças naturais, mas pode estudá-las e usá-las em seu proveito, como na agricultura e na mecânica; o mesmo método vale para as ciências sociais, mas com dificuldades muito maiores: as leis psicológicas são mais complexas, e é mais difícil observar o que nós mesmos fazemos do que o que acontece ao nosso redor. O cientista político deve tratar nacionalidades, religiões, partidos e doutrinas como fenômenos da mente humana, mas essa <strong>objetividade</strong> será privilégio de poucos com aptidões e formação especiais, e é duvidoso que eles consigam modificar a conduta política das grandes sociedades — os economistas são unânimes a favor do livre-comércio, e as nações mais civilizadas adotam o protecionismo mais feroz.</p>
+</section>
+<section id="o-método-histórico-e-as-objeções-a-ele" class="level3" data-number="24.2.10">
+<h3 data-number="24.2.10" class="anchored" data-anchor-id="o-método-histórico-e-as-objeções-a-ele"><span class="header-section-number">24.2.10</span> O método histórico e as objeções a ele</h3>
+<p>O progresso da ciência política dependerá do estudo dos fatos sociais, que só se encontram na história das nações: é preciso <strong>voltar ao velho método histórico</strong>. Mosca responde a três objeções:</p>
+<ul>
+<li><strong>O método já foi usado sem produzir um sistema científico</strong> (Aristóteles, Maquiavel, Montesquieu): o método precisa ser bem aplicado, e isso exige conhecimento histórico amplo e preciso, inexistente até um século antes. Só no século XIX vieram a crítica documental, a epigrafia, a geografia física, a etnologia, a filologia comparada, a pré-história, a decifração dos hieróglifos, do cuneiforme e dos alfabetos indianos, o conhecimento da China, do Japão e das civilizações americanas e as estatísticas comparadas. Aristóteles conhecia apenas a cidade-Estado grega e mal as monarquias asiáticas — sua classificação em monarquias, aristocracias e democracias, hoje superficial, foi a melhor possível em seu tempo; Maquiavel tinha diante de si a comuna italiana do fim do século XV, de tirania e anarquia, onde o poder se ganhava pela violência e pela astúcia, o que explica <em>O Príncipe</em>; Montesquieu, conhecendo bem França, Inglaterra e Alemanha e pouco o resto, concluiu que a liberdade só seria possível em países frios.</li>
+<li><strong>A pouca confiabilidade dos materiais históricos</strong>: os fatos contemporâneos só ficam obscuros quando não há interesse ou meios de conhecê-los, ou quando interesses contrários o impedem; quanto mais antigos os fatos, menores os interesses que os deformam. Sobretudo, os fatos mais incertos são os <strong>anedóticos e biográficos</strong>, que envolvem a vaidade ou o proveito de pessoas, nações ou partidos — e esses interessam pouco ao cientista político. Os fatos que lhe interessam, sobre o tipo e a organização social dos povos, são relatados pelos historiadores espontaneamente e sem viés, e os documentos são ainda mais esclarecedores. Não se sabe quando nasceu Homero, a raça do cão de Alcibíades ou a vida de Quéops, mas não há dúvida sobre a organização das cidades gregas, a civilização do Nilo ou a existência e organização do Império Romano; pode-se duvidar dos vícios de Tibério ou Nero, mas não de que os imperadores tinham um poder que outras organizações não tolerariam; pode-se até supor que Buda e Jesus foram mitos, mas não se pode negar a existência e a duração do budismo e do cristianismo, que devem satisfazer necessidades psicológicas amplamente difundidas.</li>
+<li><strong>Conclusão sobre os fatos relevantes</strong>: as grandes leis psicológicas manifestam-se nas instituições administrativas e judiciais, nas religiões e nos costumes morais e políticos; é nesses fatos que se deve concentrar a atenção, vindos de qualquer povo politicamente organizado, em massas populosas e com algum grau de civilização. A recomendação é <strong>não tirar todas as observações de organismos políticos do mesmo período ou do mesmo tipo de civilização</strong>: quem estudasse só a Grécia de Péricles reduziria a história à luta entre helenismo e barbárie, ou entre democracia e aristocracia (na verdade, entre duas oligarquias); quem estudasse só a Europa de 1500 a 1600, à luta entre católicos e protestantes ou entre Europa e Islã. Spencer advertiu contra os “vieses” do juízo, mas não basta adverti-los: o antídoto real é saber elevar o juízo acima das crenças correntes do próprio tempo e grupo, o que só se obtém pelo estudo de muitos fatos sociais e pelo conhecimento amplo da história de toda a humanidade.</li>
+</ul>
+</section>
+<section id="contra-o-estudo-das-sociedades-primitivas" class="level3" data-number="24.2.11">
+<h3 data-number="24.2.11" class="anchored" data-anchor-id="contra-o-estudo-das-sociedades-primitivas"><span class="header-section-number">24.2.11</span> Contra o estudo das sociedades primitivas</h3>
+<p>Mosca critica a tendência de estudar as organizações mais simples — sociedades animais, colmeias e formigueiros, tribos selvagens descritas por viajantes. Sem negar toda utilidade, considera esses estudos inadequados à ciência política. Primeiro, os relatos de viajantes são mais subjetivos, contraditórios e incontroláveis que os dos historiadores: mesmo Heródoto, observador consciencioso, interpretou mal fenômenos orientais por estar imerso na cultura grega; um documento autêntico como as Leis de Manu, a Lei das Doze Tábuas ou o Édito de Rotário vale mais que muitos relatos de viajantes, que servem apenas como ilustração. Segundo, os fatos sociais só se colhem numa sociedade humana no sentido de nação, povo ou Estado: as forças psicológicas sociais só se desenvolvem em grandes organismos políticos, e no grupo primitivo de cinquenta ou cem indivíduos o problema político “mal existe”. É fácil entender a monarquia numa tribo onde o mais forte se impõe a um punhado de companheiros, mas não numa sociedade de milhões, onde ninguém se impõe pela força física e há centenas de indivíduos tão capazes quanto o chefe; é fácil entender a unidade de tipo de algumas centenas de pessoas isoladas, mas não o sentimento nacional de dezenas ou centenas de milhões que nunca se encontram. Contra o argumento de que as pequenas unidades mostram em embrião os órgãos das grandes, Mosca retruca que nenhum zoólogo estudaria a anatomia dos vertebrados superiores nas amebas e pólipos — não foi assim que se descobriu a circulação do sangue. O trecho disponível do capítulo termina nesse ponto.</p>
+</section>
+</section>
+<section id="o-futuro-do-governo-representativo-cap.-17" class="level2" data-number="24.3">
+<h2 data-number="24.3" class="anchored" data-anchor-id="o-futuro-do-governo-representativo-cap.-17"><span class="header-section-number">24.3</span> O futuro do governo representativo (cap. 17)</h2>
+<section id="o-século-xix-político-e-o-exame-de-consciência" class="level3" data-number="24.3.1">
+<h3 data-number="24.3.1" class="anchored" data-anchor-id="o-século-xix-político-e-o-exame-de-consciência"><span class="header-section-number">24.3.1</span> O século XIX político e o exame de consciência</h3>
+<p>Cem anos bastam para mudar a psicologia, os costumes e as instituições de um povo, mas as eras raramente coincidem com os séculos e são separadas por períodos de transição, às vezes violentos. A era do século XVIII terminaria em 1789; a do XIX iria de 1815 a 1914, sendo 1789–1815 um parêntese de crises, como já percebera Manzoni em sua ode à morte de Napoleão (“dois séculos, um contra o outro armado, voltaram-se para ele […] e ele se sentou entre eles como árbitro”). Em 1914 abriu-se novo parêntese. Diante de um momento talvez decisivo para a civilização, Mosca propõe à nova geração um “exame de consciência”: ainda que ela atribua seus males às gerações anteriores, recebeu uma herança à qual não pode renunciar, e deve ao menos fazer seu inventário.</p>
+</section>
+<section id="liberdade" class="level3" data-number="24.3.2">
+<h3 data-number="24.3.2" class="anchored" data-anchor-id="liberdade"><span class="header-section-number">24.3.2</span> Liberdade</h3>
+<p>O século XIX tentou realizar o programa do século XVIII: <strong>liberdade, igualdade, fraternidade</strong>. O conceito de liberdade política, herdado de gregos e romanos e popularizado por Rousseau, não podia ser aplicado ao Estado burocrático absolutista do século XVIII como numa cidade-Estado; adotou-se como modelo a constituição inglesa, exaltada por Montesquieu. Em vez das assembleias gregas e dos comícios romanos, surgiram <strong>parlamentos</strong>, quase sempre bicamerais, com ascendência moral da câmara mais diretamente popular, encarregados de legislar, votar impostos e orçamentos e controlar a administração. Diferentemente da Antiguidade, o sistema eletivo não se estendeu à administração nem à justiça: as funções do Estado exigiam conhecimento técnico e foram confiadas a <strong>funcionários profissionais permanentes</strong>, escolhidos por concurso ou nomeados. Nos Estados Unidos predomina a nomeação, com substituição dos funcionários a cada mudança de partido, sistema que não funcionaria na Europa, onde se exige mais preparo e é mais difícil conseguir novo emprego. A estrutura burocrática do absolutismo, longe de ser demolida, expandiu-se com as novas funções do Estado; o poder executivo e o judiciário ficaram nas mãos da burocracia, e para conter seus excessos bastou dar aos parlamentos o controle das receitas e despesas e o direito de criticar a administração, e, nos regimes parlamentares, pôr à frente dos departamentos homens saídos da câmara eletiva.</p>
+<p>Os <strong>exércitos</strong> foram os que mais conservaram os traços do absolutismo. O serviço militar obrigatório estendeu-se a todos, e os privilégios da nobreza nos postos superiores foram abolidos (embora a compra de patentes durasse até 1871 na Inglaterra e 1914 na Alemanha, onde certos regimentos só aceitavam nobres e os judeus não podiam ser oficiais). Mas a organização permaneceu autocrática: a promoção depende dos superiores, e persiste a distinção entre oficiais profissionais, de origem burguesa, e soldados recrutados nas classes operária e camponesa. Essa distinção, somada à melhor educação dos oficiais, faz dos soldados instrumentos confiáveis — e é a ela que se deve, mais que a tudo, o êxito da sociedade europeia em <strong>armar seus proletários sem que eles usassem as armas para tomar o poder</strong>, e o fato de o exército ter sido em toda parte força conservadora e de estabilidade. A opinião pública não percebe essa importância: na Guerra Mundial a disciplina afrouxou em quase todos os exércitos; na Rússia, a “burguesia supremamente idiota” destruiu seu próprio exército com a “Ordem nº 1”, que retirou dos oficiais a autoridade, enquanto o governo bolchevique, sabiamente, criou um exército de disciplina férrea e procura formar um corpo de oficiais ligado a ele.</p>
+<p>A liberdade política foi completada por <strong>garantias individuais</strong>: inviolabilidade da propriedade, garantias contra prisão e condenação arbitrárias, liberdade religiosa sem perda de direitos, imprensa livre e sem censura, liberdade de reunião e associação. São limitações que o Estado impõe a seu próprio poder, em grande parte imitadas das leis inglesas posteriores à Revolução Gloriosa. São complementos necessários do sistema representativo, que funcionaria mal sem atividade política livre e proteção contra o arbítrio; e encontram nele sua maior garantia, pois o poder legislativo, único que pode restringi-las, emana das forças interessadas em conservá-las.</p>
+</section>
+<section id="igualdade" class="level3" data-number="24.3.3">
+<h3 data-number="24.3.3" class="anchored" data-anchor-id="igualdade"><span class="header-section-number">24.3.3</span> Igualdade</h3>
+<p>A igualdade foi muito mais difícil de realizar, pois “é contrária à natureza das coisas” e é menos concreta que a liberdade. Os privilégios de classe foram abolidos, por interesse da burguesia, e todos foram declarados iguais perante a lei; mas pouco se pôde fazer contra as desigualdades naturais e as “artificiais” herdadas — riqueza, criação, educação. A igualdade deveria implicar o desaparecimento das classes, mas a distância entre elas em modos de pensar, sentir, gostos e inclinações talvez nunca tenha sido tão grande, e as classes nunca foram tão incompreensíveis umas para as outras. Isso não se deve só à riqueza: um homem da baixa classe média com diploma está mais próximo, psicologicamente, de um milionário que de um operário, embora economicamente esteja mais perto do operário — efeito do progresso da cultura, da “civilidade”, que diferencia cada vez mais os que se dedicam a atividades intelectuais dos que só fazem trabalho manual.</p>
+<p>Como garantia e prova da igualdade, as classes médias europeias e americanas concederam o <strong>sufrágio universal</strong>, inclusive aos analfabetos. Isso decorreu sobretudo das doutrinas herdadas do século XVIII, segundo as quais o único governo legítimo é o fundado na soberania popular, interpretada como soberania da maioria numérica: dar o voto a todos tornou-se indispensável para que a minoria que de fato detinha o controle político evitasse a acusação de incoerência e governasse “com a consciência tranquila”. Já Aristóteles via a dificuldade de conciliar a igualdade política, que dá predominância aos pobres, com a desigualdade econômica. As classes dirigentes superaram essa dificuldade até 1914 pelo despreparo político das massas, que se deixaram enquadrar em partidos burgueses, pela capacidade de resistência do Estado moderno e, sobretudo, pela <strong>prosperidade</strong> da segunda metade do século XIX, que permitiu concessões econômicas — jornada menor, seguros contra velhice, doença, desemprego e acidentes, restrições ao trabalho de mulheres e crianças — sem comprometer a poupança e a propriedade. Essas medidas são aceitáveis se não forem excessivas e se a economia puder suportá-las, mas quase sempre justificam grandes burocracias; a melhor concessão foi a rápida elevação dos salários, possibilitada pelo aumento da produção. Os agitadores puderam atribuir esses ganhos à organização operária e à ação parlamentar, alegação em que há “uma pequena dose de verdade e uma grande dose de falsidade”; mas a melhoria das condições tornou os operários menos propensos à violência.</p>
+</section>
+<section id="fraternidade" class="level3" data-number="24.3.4">
+<h3 data-number="24.3.4" class="anchored" data-anchor-id="fraternidade"><span class="header-section-number">24.3.4</span> Fraternidade</h3>
+<p>Ainda mais oca foi a realização da <strong>fraternidade</strong>. Os antigos a concebiam como virtude entre membros de uma nação ou cidade; só alguns, como Sêneca, a estendiam a toda a humanidade. As três grandes religiões universais — budismo, cristianismo e islamismo — pregaram o amor universal, mas tratavam como irmãos apenas os fiéis, e mesmo entre eles a prática foi imperfeita. Rivalidades e conflitos são inevitáveis na luta pela preeminência, e a necessidade humana de odiar nunca pareceu perto de desaparecer. A frustração da igualdade intensificou as rivalidades entre ricos e pobres, poderosos e impotentes; um materialismo grosseiro, contra o qual só recentemente houve reação nas classes cultas, estimulou o ódio entre nações, classes e indivíduos, inflamando a cobiça e negando consolo aos derrotados.</p>
+</section>
+<section id="a-superioridade-do-sistema-representativo" class="level3" data-number="24.3.5">
+<h3 data-number="24.3.5" class="anchored" data-anchor-id="a-superioridade-do-sistema-representativo"><span class="header-section-number">24.3.5</span> A superioridade do sistema representativo</h3>
+<p>Apesar disso, a posteridade verá o século XIX como <strong>um dos períodos mais grandiosos da humanidade</strong>. O pensamento humano superou largamente a herança anterior nas ciências naturais e sociais; nunca o homem teve tantos instrumentos de observação nem conheceu tão bem as leis do mundo e de sua própria conduta. O trabalho humano rende dez vezes mais que um século antes, e o progresso das comunicações, da agricultura e da indústria distribuiu entre todas as classes um bem-estar sem precedentes.</p>
+<p>O sistema político contribuiu para isso. O governo da maioria, a igualdade política absoluta e a fraternidade não foram alcançados “porque não podiam ser alcançados”, mas <strong>as fileiras das classes dirigentes foram mantidas abertas</strong>, as barreiras à ascensão dos indivíduos das classes inferiores foram removidas ou rebaixadas, e a passagem do Estado absolutista ao representativo permitiu que quase todas as forças políticas e valores sociais participassem da gestão política. Esse desenvolvimento <strong>dividiu a classe política em dois ramos</strong> — um saído do sufrágio popular, outro da nomeação burocrática —, o que permitiu melhor aproveitamento das capacidades e a distribuição das funções soberanas, a principal virtude dos sistemas representativos quando as condições sociais a tornam efetiva. Rousseau propôs um objetivo inalcançável ao considerar legítimo apenas o governo fundado no consentimento expresso da maioria; Montesquieu formulou uma ideia mais prática e profunda: para que uma nação seja livre, isto é, governada pela lei e não pelo arbítrio, é preciso que <strong>a autoridade detenha e limite a autoridade</strong>, e que ninguém tenha ao mesmo tempo o poder de fazer e de aplicar as leis. Mosca completa: <strong>uma instituição de controle só é eficaz quando representa uma parte da classe política diferente da parte representada pela instituição controlada</strong>.</p>
+<p>Somadas as liberdades individuais — sobretudo a de imprensa, que, com a liberdade do debate parlamentar, expõe os abusos dos governantes —, vê-se a grande superioridade do sistema representativo: permitiu um Estado forte, que canalizou imensas energias individuais para fins coletivos sem esmagá-las, deixando-lhes vitalidade para realizações científicas, literárias e econômicas. A primazia mundial das nações europeias deveu-se em grande parte a ele, embora seja mais exato falar de causas simultâneas: os sistemas representativos funcionaram porque as condições culturais e econômicas o permitiam, e o efeito torna-se causa. A superioridade militar e administrativa europeia sobre a Ásia já era visível no século XVIII (tratados de Carlowitz e Passarowitz; conquista inglesa da Índia pelo primeiro país a adotar o sistema representativo); a vitória do Japão sobre a Rússia em 1904, após adotar os sistemas militar e administrativo europeus, e o esgotamento europeu na guerra deram esperanças aos asiáticos. O centro de gravidade da civilização europeia tendia a deslocar-se para as Américas, ricas em território e recursos, mas carentes de capital e mão de obra — e a imigração asiática, que não se funde com as populações americanas, alarmava esses países. Mosca considera a ascendência do Novo Mundo ainda pouco iminente, pela superioridade cultural europeia e pela exploração da África equatorial e meridional, que poderia fornecer matérias-primas a uma Europa superpovoada.</p>
+</section>
+<section id="os-germes-de-dissolução" class="level3" data-number="24.3.6">
+<h3 data-number="24.3.6" class="anchored" data-anchor-id="os-germes-de-dissolução"><span class="header-section-number">24.3.6</span> Os germes de dissolução</h3>
+<p>Como todo sistema, o representativo desenvolveu no século XIX os germes de sua transformação gradual ou dissolução rápida — e só transformações lentas e contínuas evitam crises violentas que fazem retroceder a civilização.</p>
+<ul>
+<li><strong>A contradição entre o ideal e a realidade</strong>: a Europa ocidental e central teve governos que garantiram liberdade individual, limitação do arbítrio e grande prosperidade, mas não realizaram a igualdade nem deram às maiorias o controle efetivo. As massas foram seduzidas com promessas materiais nas eleições, e, quando cumpridas, essas promessas muitas vezes prejudicaram a economia e os próprios trabalhadores — como a jornada de oito horas, suportável num país rico, fatal num país pobre, aceita “por estupidez e covardia” pelas classes dirigentes no pós-guerra empobrecido. Compreende-se que tenha surgido na própria burguesia um movimento de idealistas e ambiciosos que buscam realizar a igualdade e a participação das massas, atraindo operários instruídos, e que seus pensadores tenham concluído que a justiça e a igualdade exigem a abolição da propriedade privada.</li>
+<li><strong>A fraqueza da burguesia diante do socialismo</strong>: a burguesia resistiu de modo débil e espasmódico, por deferência ao princípio liberal de que o bom senso público distingue o verdadeiro do falso e o realizável do irrealizável, por um otimismo generalizado na bondade humana e na educação das massas e porque ela mesma estava imbuída de muitos princípios socialistas; lutou “com a mão direita amarrada e a esquerda longe de livre” e aceitou compromissos indignos e nocivos.</li>
+<li><strong>O ódio de classe</strong>: a versão canonizada do socialismo promete o triunfo certo da doutrina e atiça deliberadamente o ódio de classe, o sentimento mais apto a destruir uma nação. Marx, no <em>Capital</em>, desenvolve uma propaganda “perniciosa e eficaz” desse ódio, e sua correspondência com Lassalle mostra o propósito (“instilar veneno onde for possível”); um catecismo simplificado difundiu a crença de que a riqueza dos patrões provém de salários subtraídos aos operários. Ao sofisma de que o ódio de classe decorre das desigualdades, Mosca responde que as desigualdades sempre existiram, mas o ódio de classe foi intermitente e nunca tão forte quanto sob a propaganda socialista.</li>
+<li><strong>O perigo sindicalista</strong>: mais grave ainda é um perigo inscrito na própria organização econômica moderna, da qual a sociedade não pode abrir mão sem perder a prosperidade. A divisão do trabalho e a especialização foram tão longe que nenhuma grande cidade sobreviveria um mês sem ferrovias, navios, correios, telefones e combustível; nunca a vida material de cada um dependeu tanto do funcionamento perfeito de todo o mecanismo social. Cada função está nas mãos de um grupo, e a vida normal da sociedade depende da boa vontade de cada um. Daí o <strong>perigo sindicalista</strong>: um pequeno grupo pode impor sua vontade ao resto da sociedade. Já não é preciso, como no apólogo de Menênio Agripa, que todos os membros se coliguem contra o estômago: basta que um órgão essencial pare para paralisar o cérebro. Cada grupo funcional tem homogeneidade de espírito, educação e interesses, organiza-se em sindicato e percebe seu poder. O sindicalismo é <strong>“um perigo maior para o Estado moderno do que o feudalismo foi para o Estado medieval”</strong>: na Idade Média, cada fração da sociedade era quase autossuficiente, e a oposição da parte ao todo era local (um barão, uma cidade); hoje é <strong>funcional</strong>, e um grande sindicato ou liga de sindicatos pode impor-se ao Estado. É preciso impedir a todo custo o surgimento de <strong>novas soberanias intermediárias entre o indivíduo e o Estado</strong>, como a do barão sobre o vassalo: os chefes de governo devem receber dos sindicalizados mais obediência que os chefes sindicais, e a devoção ao interesse nacional deve superar a devoção ao interesse de classe.</li>
+<li><strong>O relaxamento da coesão moral</strong>: as forças capazes de unir num consenso de sentimentos e ideias todos os “átomos” de um povo — o “cimento” de todo edifício político — se afrouxaram. A religião, que unia os cidadãos e as nações cristãs em fraternidade, perdeu prestígio, em parte pela irreligião das classes dirigentes, sobretudo nos países latinos, que percebem tarde demais que “emancipar” as classes baixas das “superstições antiquadas” as lançou num materialismo grosseiro e em superstições piores. A fé liberal na liberdade, igualdade e fraternidade, que deveria substituí-la, foi facilmente desmentida pela propaganda socialista, que mostrou que a democracia não impedia o poder de permanecer com a burguesia. Restou o <strong>patriotismo</strong> como principal fator de coesão, combatido pelo socialismo como invenção das classes dirigentes, mas mais enraizado que a religião, fundado em interesses comuns, língua, história, glórias e infortúnios partilhados e no desejo de amar o próprio grupo acima dos demais. Desde o início do século XX houve um despertar patriótico na juventude educada, mas o amor à pátria muitas vezes vem acompanhado de desconfiança e ódio a outros países, e sua exaltação ajudou a criar a atmosfera que levou à Guerra Mundial.</li>
+</ul>
+</section>
+<section id="as-consequências-da-guerra-mundial" class="level3" data-number="24.3.7">
+<h3 data-number="24.3.7" class="anchored" data-anchor-id="as-consequências-da-guerra-mundial"><span class="header-section-number">24.3.7</span> As consequências da Guerra Mundial</h3>
+<p>A guerra deixou dívidas públicas enormes e improdutivas, transferiu riqueza a países neutros e reduziu o capital privado, sucedendo à prosperidade de antes de 1914 um período de relativa pobreza, que chegou à miséria nos países mais pobres e nos derrotados. Ao desastre econômico somou-se o moral: ao lado do empobrecimento de muitos sem culpa, uma minoria enriqueceu sem mérito, espetáculo que ofende o senso de justiça e estimula inveja e cobiça, levando pessoas honestas a uma corrida desonesta pela riqueza. O que mais abalou a estabilidade política foi o <strong>empobrecimento da classe média</strong> — a parte da burguesia que vive de pequenas poupanças, propriedades modestas e trabalho intelectual —, cuja ascensão fora uma das condições do bom funcionamento do sistema representativo; seu declínio econômico dificulta esse funcionamento e, se continuar, levará a um declínio intelectual e moral. A máquina estatal, sobrecarregada pela guerra, mostrou sinais de desgaste em toda parte e se desfez onde era mais fraca, na Rússia. Daí a ideia, sobretudo nos países mais atingidos, de que a nova geração que fez a guerra deveria desmontar as estruturas herdadas e reconstruí-las segundo novos modelos.</p>
+</section>
+<section id="as-três-soluções-radicais" class="level3" data-number="24.3.8">
+<h3 data-number="24.3.8" class="anchored" data-anchor-id="as-três-soluções-radicais"><span class="header-section-number">24.3.8</span> As três soluções radicais</h3>
+<p>Examinando a situação europeia, Mosca vê apenas três soluções radicais:</p>
+<ol type="1">
+<li><strong>A “ditadura do proletariado” e o comunismo</strong>, já tentados na Rússia. Seus resultados são tais que muitos marxistas se opõem à realização imediata do programa. Mosca distingue comunistas (realização imediata e violenta) e socialistas (gradual) e, com Lenin, socialismo (pagamento conforme o trabalho) e comunismo (conforme as necessidades). É inevitável que surja na Rússia uma nova burguesia entre os próprios revolucionários e que a propriedade privada se restabeleça em substância; a tentativa inicial de comunismo puro desorganizou a produção e trouxe fome, e na Europa ocidental, superpovoada e dependente de matérias-primas importadas, os resultados seriam piores. Moralmente, as consequências são ainda mais desastrosas: na Rússia, a velha classe dirigente foi quase exterminada e substituída por outra “mais astuta e enérgica, talvez mais inteligente”, mas moralmente inferior, que governa pelo terror. Mosca afirma que essa nova classe foi recrutada em grande parte na pequena burguesia judaica e em outros elementos alógenos (letões, armênios, tártaros muçulmanos) unidos por laços de raça, língua, religião e pelas perseguições sofridas sob os czares, e que tais minorias quase não existem na Europa ocidental; ali, a nova classe dirigente teria de vir dos elementos mais violentos da plebe e das partes menos respeitáveis da burguesia, sem competência intelectual nem o “mínimo de moralidade” necessário. O comunismo na Europa ocidental se dissolveria em anarquia. Um “socialismo moderado”, que mantivesse a propriedade nominalmente mas a esvaziasse, teria ainda menos chance: atacado pelos comunistas sem força para reprimi-los e sem margem de riqueza para cobrir os desperdícios, degeneraria em comunismo ou numa ditadura burocrática e militar.</li>
+<li><strong>O retorno ao absolutismo burocrático</strong>: os elementos eletivos desapareceriam ou ficariam reduzidos a funções decorativas, deixando à burocracia civil e militar uma autoridade praticamente incontrolada. Seria uma espécie de <strong>“cesarismo”</strong>, como na França do Primeiro Império e do Segundo até 1868, talvez legitimado por plebiscito. Poderia ter vantagens momentâneas em alguns países, mas seria muito grave como solução permanente. A grande superioridade dos sistemas políticos modernos está no <strong>equilíbrio entre o princípio liberal</strong>, representado pelos parlamentos e conselhos locais, <strong>e o princípio autocrático</strong>, representado pelas burocracias permanentes; sem participação eletiva, a liberdade de imprensa e as garantias individuais ficariam desprotegidas, e se voltaria ao absolutismo “disfarçado talvez sob a máscara da soberania popular”. Os efeitos seriam piores que no passado, porque as prerrogativas do Estado e a riqueza que ele absorve e distribui cresceram enormemente: o absolutismo não encontraria mais o freio natural da escassez de meios, e uma burocracia de poder ilimitado poderia esmagar toda resistência, suprimir toda iniciativa externa e esgotar o corpo social.</li>
+<li><strong>A representação sindical</strong>: uma câmara soberana composta de representantes de sindicatos de classe seria a melhor base para organizar as soberanias intermediárias, “talvez a ameaça mais séria à sociedade”. Seria ingênuo crer que outras câmaras de representação individual a contrabalançariam: a eficácia de um órgão político não depende de seus poderes legais, mas de seu prestígio e do número e eficácia das forças sociais que nele se exprimem — por isso as câmaras de sufrágio popular sempre prevaleceram sobre as outras, mesmo com menos competência técnica. A câmara sindical prevaleceria, e os grandes sindicatos poderiam ainda controlar as eleições para as demais. Não predominariam magistrados, professores, advogados e engenheiros, mas ferroviários, marinheiros, estivadores e mineiros, pois a força de um sindicato está no número e na indispensabilidade material de sua função — o trabalho do ferroviário ou do padeiro é mais indispensável que o do professor ou do advogado. Os grandes sindicatos, imbuídos de marxismo, poderiam tomar o Estado e, depois, brigariam entre si, levando à desorganização econômica e à anarquia política.</li>
+</ol>
+</section>
+<section id="a-restauração-do-sistema-representativo" class="level3" data-number="24.3.9">
+<h3 data-number="24.3.9" class="anchored" data-anchor-id="a-restauração-do-sistema-representativo"><span class="header-section-number">24.3.9</span> A restauração do sistema representativo</h3>
+<p>As três soluções levariam a um sistema político menos perfeito, “mais primitivo”, sintoma de um declínio político que seria causa e efeito de um declínio geral da civilização. O sistema representativo pode ser aperfeiçoado e, em meio século ou um século, novas ideias e necessidades podem preparar sistemas melhores. Mas a guerra tornou virulentos germes que ele já continha, e eles ameaçam matá-lo antes que as forças curativas de toda sociedade não decrépita preparem uma organização melhor: <strong>“a velha casa ameaça cair antes que os materiais para construir a nova estejam prontos”</strong>, obrigando os povos a se abrigar nas ruínas de uma estrutura ainda mais antiga ou num barraco improvisado.</p>
+<p>Mosca recorda que, cinquenta anos antes, começara sua carreira com um livro de juventude (<em>Teorica dei governi</em>), que não renega, expondo as inverdades de certos pressupostos do sistema representativo e os defeitos do parlamentarismo. Hoje, mais cauteloso e equilibrado, depois de examinar a situação europeia e sobretudo italiana, <strong>exorta a nova geração a restaurar e conservar o sistema político herdado de seus pais</strong>.</p>
+<p>As condições e reformas que propõe:</p>
+<ul>
+<li><strong>Reabilitação econômica da Europa e melhoria da classe média</strong>, sem cuja cooperação nenhuma forma de governo representativo é possível a longo prazo; isso exige superar os ódios entre classes e entre nações e convencer os povos europeus de que têm interesses supremos comuns e afinidades tais que o sofrimento e a decadência de um significam os de todos.</li>
+<li><strong>Reforma da legislação de imprensa</strong>: manter a liberdade de investigação científica e de crítica honesta ao governo (inclusive a fundada em divergências de princípio, desde que sem injúria, mentira deliberada ou calúnia) e restringir a corrupção de “mentes que são e sempre serão mentes de crianças”. Primeiro passo: responsabilizar penalmente os autores, e não o “gerente responsável”, acabando com a “monstruosidade legal” do anonimato.</li>
+<li><strong>Reforma das leis de reunião e associação</strong>, vagas a ponto de permitir que um governo autoritário suprima qualquer associação e de não dar a um governo fraco defesa contra organizações que querem tomar o Estado pela violência.</li>
+<li><strong>Sufrágio universal</strong>: Mosca o considera um erro, mas voltar atrás seria um segundo erro de consequências imprevisíveis.</li>
+<li><strong>Governos fortes temporários</strong>: breves períodos de governo forte podem ser benéficos em alguns países para restaurar as condições de funcionamento normal do sistema representativo, como as ditaduras temporárias da república romana.</li>
+</ul>
+<p>Acima de tudo, a <strong>classe dirigente</strong> deve livrar-se de preconceitos e mudar de atitude: <strong>tornar-se consciente de que é uma classe dirigente</strong> e ter clara noção de seus direitos e deveres; elevar sua competência e compreensão política, até então “lamentavelmente deficientes” nos países mais civilizados; julgar corretamente seus líderes e recuperar o prestígio perdido diante das massas; olhar além dos interesses imediatos e não desperdiçar energias em vantagens de indivíduos ou camarilhas. Para merecer pertencer à <strong>minoria escolhida</strong> a que se confia o destino de cada país, não basta um diploma, o sucesso empresarial ou ter arriscado a vida nas trincheiras: são necessários “longo estudo e grande devoção”.</p>
+<p>Cada geração produz espíritos generosos que formam uma pequena <strong>aristocracia moral e intelectual</strong>, que impede a humanidade de apodrecer no egoísmo e nos apetites materiais e à qual se deve que muitas nações tenham saído da barbárie sem recair nela. Raramente ocupam posições políticas de destaque, mas moldam as mentes e os sentimentos de seus contemporâneos até impor seus programas aos governantes. Seus esforços nem sempre salvaram nações do declínio, sobretudo porque os “melhores” não tiveram percepção clara das necessidades de seu tempo e dos meios de salvação social. Mosca termina esperando que essa percepção não falte aos elementos mais nobres da juventude, para que “pensem e ajam na paz com a mesma resolução e coragem com que lutaram na guerra”.</p>
+</section>
+</section>
+<section id="observações-conclusivas" class="level2" data-number="24.4">
+<h2 data-number="24.4" class="anchored" data-anchor-id="observações-conclusivas"><span class="header-section-number">24.4</span> Observações conclusivas</h2>
+<p>Os dois capítulos mostram as duas faces do projeto de Mosca: a de <strong>metodólogo</strong>, que busca fundar a ciência política sobre a observação histórica comparada de tendências psicológicas constantes, e a de <strong>analista político</strong>, que aplica essa ciência ao diagnóstico de sua época.</p>
+<p>O capítulo 1 é sobretudo crítico. Sua principal contribuição é desmontar as explicações monocausais — climáticas, raciais, evolucionistas e economicistas — em favor de uma explicação histórica e sociopsicológica, centrada no <strong>mimetismo</strong>, na <strong>herança científica</strong> e na <strong>luta pela preeminência</strong>. Essa última noção, apenas esboçada no capítulo, antecipa a tese central do livro: em toda sociedade há uma competição pelo comando e pelo controle dos meios de dirigir as vontades alheias, cujos perdedores — a maioria — não são eliminados, mas ficam com menos liberdade. O capítulo também deixa claro o critério metodológico de Mosca: interessam as instituições, não as anedotas; as grandes sociedades políticas, não as tribos; e a comparação entre civilizações diversas, como antídoto contra os preconceitos do próprio tempo. Ao mesmo tempo, o texto carrega marcas de sua época: Mosca rejeita as teorias raciais deterministas e denuncia os efeitos da colonização sobre indígenas e africanos, mas admite uma “inferioridade <em>prima facie</em>” de certos povos, ainda que logo a relativize pelas circunstâncias históricas.</p>
+<p>O capítulo 17 é o mais explicitamente normativo. Sua defesa do sistema representativo não se apoia na soberania popular, que Mosca considera uma ficção — o governo da maioria e a igualdade política “não podiam ser alcançados” —, mas em três méritos funcionais: a <strong>abertura da classe dirigente</strong> à ascensão social, a <strong>divisão da classe política</strong> em um ramo eletivo e um burocrático e a <strong>limitação recíproca dos poderes</strong>, reformulada de modo próprio (a autoridade só limita a autoridade quando representam setores diferentes da classe política). Seu diagnóstico das ameaças combina elementos sociológicos originais — sobretudo o “perigo sindicalista”, a possibilidade de que grupos funcionais indispensáveis se tornem soberanias intermediárias num mundo de divisão extrema do trabalho — com juízos políticos fortemente marcados pela posição de um liberal conservador do entreguerras: hostilidade ao socialismo e à propaganda de classe, crítica ao sufrágio universal e à jornada de oito horas, generalizações sobre a composição étnica da nova classe dirigente russa e admissão de “breves períodos de governo forte”.</p>
+<p>A conclusão tem uma tensão significativa: o autor que começou sua carreira denunciando as ficções do parlamentarismo termina como seu defensor, não por ter abandonado a tese de que toda sociedade é governada por uma minoria, mas por considerar que, entre as formas possíveis de organizar essa minoria, o sistema representativo é a que melhor preserva a liberdade, a diversidade de forças sociais e a vitalidade da civilização. Por isso, o apelo final não se dirige às massas, mas à <strong>classe dirigente</strong>, chamada a tomar consciência de si mesma e a elevar sua competência e seu senso de responsabilidade.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../notes/23_aula10.html" class="pagination-link" aria-label="Fichamento">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">Fichamento</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

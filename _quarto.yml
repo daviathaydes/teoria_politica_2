@@ -47,6 +47,10 @@ book:
         - notes/20_aula9.qmd
         - notes/21_aula9.qmd
         - notes/22_aula9.qmd
+    - part: "Aula 10"
+      chapters:    
+        - notes/23_aula10.qmd
+        - notes/24_aula10.qmd
 format:
   html:
     theme: 

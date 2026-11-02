@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>23&nbsp; Fichamento – Teoria Política II</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../notes/24_aula10.html" rel="next">
+<link href="../notes/22_aula9.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-85c2f6e758f1acca4e1ef26736a78703.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-8d0181230274ac449e44302d08919aec.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-85c2f6e758f1acca4e1ef26736a78703.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>
+body {
+  text-align: justify;
+}
+</style>
+
+
+</head>
+
+<body class="nav-sidebar floating fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/23_aula10.html">Aula 10</a></li><li class="breadcrumb-item"><a href="../notes/23_aula10.html"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">Fichamento</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Teoria Política II</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Prefácio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 1</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/01_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/02_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 2</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/03_aula2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/04_aula2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 3</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/05_aula3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/06_aula3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 4</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/07_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/08_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/09_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 5</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/10_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/11_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/12_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 6</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/13_aula6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/14_aula6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 7</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/15_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/16_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/17_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 8</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-8" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/18_aula8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/19_aula8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 9</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-9" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/20_aula9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/21_aula9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/22_aula9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 10</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-10" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/23_aula10.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/24_aula10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/23_aula10.html">Aula 10</a></li><li class="breadcrumb-item"><a href="../notes/23_aula10.html"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">Fichamento</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">Fichamento</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>MICHELS, Robert (1911). <em>Political Parties: A Sociological Study of the Oligarchical Tendencies of Modern Democracies</em>. Kitchener: Batoche Books (Parte I, “Leadership in Democratic Organizations”, A, caps. 1 e 2, pp.&nbsp;20–31; Parte VI, “Synthesis: the Oligarchical Tendencies of Organization”, caps. 1 e 2, pp.&nbsp;219–235).</p>
+<section id="síntese" class="level2" data-number="23.1">
+<h2 data-number="23.1" class="anchored" data-anchor-id="síntese"><span class="header-section-number">23.1</span> Síntese</h2>
+<p>Os trechos selecionados apresentam o ponto de partida e o ponto de chegada do argumento de Michels sobre as tendências oligárquicas das democracias modernas, estudadas sobretudo nos partidos socialistas e nas organizações operárias — justamente as organizações que se proclamam democráticas por princípio e cuja oligarquização, por isso, constitui a prova mais forte da tese.</p>
+<p>Na <strong>Parte I</strong>, Michels estabelece as causas técnicas e administrativas da liderança. A democracia é inconcebível sem organização: para a classe trabalhadora, fraca e dispersa, a organização é “a arma dos fracos na luta contra os fortes”. Mas a organização traz consigo um perigo oposto: dela fluem as correntes conservadoras que inundam a “planície da democracia”. O governo direto das massas é mecânica e tecnicamente impossível — por razões de número, espaço, tempo, acústica e complexidade dos negócios —, e mesmo onde fosse praticável a multidão é sugestionável e sujeita a golpes de mão. Daí a necessidade da <strong>delegação</strong>. A crescente especialização exige liderança técnica e profissional; as escolas de partido criam uma elite operária; o controle das bases torna-se fictício; o poder passa das assembleias aos comitês e se forma uma burocracia hierárquica. “A organização implica a tendência à oligarquia”: todo partido se divide em uma minoria de dirigentes e uma maioria de dirigidos, e o poder dos líderes cresce na proporção direta da extensão da organização. Michels completa o argumento com a crítica, de Rousseau aos teóricos italianos, da <strong>impossibilidade lógica da representação</strong>: a representação permanente equivale sempre ao domínio dos representantes sobre os representados.</p>
+<p>Na <strong>Parte VI</strong>, Michels sintetiza as consequências. O capítulo 1 mostra a <strong>base conservadora da organização</strong>: a organização partidária, criada para derrubar o Estado, torna-se uma cópia em miniatura dele, um “partido governamental” cuja preocupação dominante é preservar a si mesma — seus quadros, fundos e empregos. “De meio, a organização torna-se fim”: o partido revolucionário conserva a linguagem revolucionária, mas na prática é apenas uma oposição constitucional que disputa votos e membros com os partidos burgueses, numa luta de concorrência e não de princípios. O capítulo 2, “Democracia e a lei de ferro da oligarquia”, confronta essa conclusão com a teoria da “classe política” de Mosca e Pareto, mostra que suas raízes estão nos próprios socialistas franceses (Saint-Simon, Fourier, Bakunin, Proudhon), examina a resposta marxista e conclui que uma sociedade socialista, com sua administração coletiva da riqueza e a “ditadura do proletariado”, tenderia também a criar uma nova minoria dominante. A lei de que a uma classe dominante sucede outra completaria, em vez de contradizer, a concepção materialista da história: “os socialistas podem vencer, mas não o socialismo, que pereceria no momento do triunfo de seus adeptos”.</p>
+</section>
+<section id="parte-i-a-liderança-nas-organizações-democráticas" class="level2" data-number="23.2">
+<h2 data-number="23.2" class="anchored" data-anchor-id="parte-i-a-liderança-nas-organizações-democráticas"><span class="header-section-number">23.2</span> Parte I — A liderança nas organizações democráticas</h2>
+<section id="a-necessidade-da-organização-cap.-1" class="level3" data-number="23.2.1">
+<h3 data-number="23.2.1" class="anchored" data-anchor-id="a-necessidade-da-organização-cap.-1"><span class="header-section-number">23.2.1</span> A necessidade da organização (cap. 1)</h3>
+<p>O capítulo abre com uma proposição: <strong>“a democracia é inconcebível sem organização”</strong>. Uma classe que levanta reivindicações definidas e aspira a fins ideais derivados de suas funções econômicas precisa de organização, pois esta é o único meio de criar uma <strong>vontade coletiva</strong>. Fundada no princípio do menor esforço — a maior economia possível de energia —, a organização é “a arma dos fracos na luta contra os fortes”.</p>
+<p>As chances de sucesso dependem da solidariedade entre indivíduos de interesses idênticos. Contra os anarquistas individualistas, os socialistas — “os mais fanáticos partidários da ideia de organização” — argumentam que nada agradaria mais aos patrões que a dispersão das forças operárias, argumento que Michels considera coerente com o estudo científico dos partidos. Numa época em que até os milionários percebem a necessidade da ação comum, a organização é princípio vital da classe trabalhadora, sem a qual seu sucesso é impossível <em>a priori</em>. O proletário é o elemento mais fraco da sociedade em cultura e em condições econômicas, físicas e fisiológicas; isolado, está indefeso diante dos economicamente mais fortes. Só combinando-se num agregado estrutural adquire capacidade de resistência política e dignidade social. Sua importância é proporcional a seu número, mas a representação desse número exige organização e coordenação: o princípio de organização é “condição absolutamente essencial da luta política das massas”.</p>
+<p>Esse princípio, porém, traz outros perigos: “escapamos de Cila apenas para nos lançarmos contra Caríbdis”. <strong>“A organização é, de fato, a fonte de onde as correntes conservadoras fluem sobre a planície da democracia”</strong>, provocando inundações desastrosas e tornando a planície irreconhecível.</p>
+</section>
+<section id="a-impossibilidade-mecânica-e-técnica-do-governo-direto-das-massas-cap.-2" class="level3" data-number="23.2.2">
+<h3 data-number="23.2.2" class="anchored" data-anchor-id="a-impossibilidade-mecânica-e-técnica-do-governo-direto-das-massas-cap.-2"><span class="header-section-number">23.2.2</span> A impossibilidade mecânica e técnica do governo direto das massas (cap. 2)</h3>
+<section id="o-projeto-de-rittinghausen-e-seus-limites" class="level4" data-number="23.2.2.1">
+<h4 data-number="23.2.2.1" class="anchored" data-anchor-id="o-projeto-de-rittinghausen-e-seus-limites"><span class="header-section-number">23.2.2.1</span> O projeto de Rittinghausen e seus limites</h4>
+<p>Michels examina a primeira tentativa séria de dar base real à legislação direta pelo povo, do democrata renano Moritz Rittinghausen. Toda a população seria dividida em seções de mil habitantes, como se fez temporariamente na Prússia nas eleições de 1848 e 1849. Cada seção se reuniria num prédio público, elegeria um presidente e discutiria com direito de palavra para todos; o resultado seria transmitido às autoridades, e a vontade da maioria decidiria. Nenhuma proposta viria de cima: o governo apenas marcaria o dia da discussão, e, sempre que certo número de cidadãos o pedisse, o ministério convocaria o povo a fazer a lei. Uma comissão especial redigiria o texto final de forma clara, sem as ambiguidades das leis parlamentares, que, segundo Rittinghausen, parecem feitas para favorecer os advogados.</p>
+<p>O sistema parece claro, mas falharia na prática. Ao limitar a delegação, ele não oferece garantia contra a formação de uma <strong>camarilha oligárquica</strong>: retira dos líderes naturais a qualidade de funcionários, mas a multidão é sempre sugestionável, influenciável pela eloquência dos grandes oradores, e o governo direto, sem discussão séria nem deliberação refletida, facilita <strong>golpes de mão</strong> de homens excepcionalmente ousados, enérgicos e hábeis.</p>
+</section>
+<section id="a-psicologia-da-multidão" class="level4" data-number="23.2.2.2">
+<h4 data-number="23.2.2.2" class="anchored" data-anchor-id="a-psicologia-da-multidão"><span class="header-section-number">23.2.2.2</span> A psicologia da multidão</h4>
+<p>“É mais fácil dominar uma grande multidão do que uma pequena plateia.” A adesão da multidão é tumultuosa, sumária e incondicional; uma vez sugestionada, ela não tolera contradição de minorias ou de indivíduos isolados, e é mais acessível ao pânico e ao entusiasmo irrefletido (Roscher). Grandes assembleias e congressos aprovam resoluções por aclamação que, divididas em grupos de cinquenta pessoas, seriam muito mais ponderadas. É uma manifestação da “patologia da multidão”: o indivíduo desaparece na massa e, com ele, a personalidade e o senso de responsabilidade.</p>
+</section>
+<section id="o-argumento-do-número" class="level4" data-number="23.2.2.3">
+<h4 data-number="23.2.2.3" class="anchored" data-anchor-id="o-argumento-do-número"><span class="header-section-number">23.2.2.3</span> O argumento do número</h4>
+<p>O argumento mais forte contra a soberania das massas é, porém, a <strong>impossibilidade mecânica e técnica de sua realização</strong>. “A impotência da democracia direta, como o poder da democracia indireta, é consequência direta da influência do número.” Louis Blanc, polemizando com Proudhon (1849), perguntava se trinta e quatro milhões de franceses poderiam conduzir seus assuntos sem intermediários, o que qualquer pequeno comerciante considera necessário; e respondia que quem afirmasse essa possibilidade seria um tolo. O mesmo vale para os partidos: a organização socialista de Berlim tinha mais de noventa mil membros, e é impossível fazer trabalho prático por discussão direta. Assembleias de mil membros enfrentam graves dificuldades de espaço e distância; de dez mil, seriam topograficamente impossíveis; e mesmo o orador mais poderoso não se faria ouvir por dez mil pessoas. Há ainda razões técnicas e administrativas: se Pedro lesa Paulo, é impensável que todos os cidadãos corram ao local para examinar o caso; do mesmo modo, a coletividade partidária não pode resolver diretamente todas as controvérsias.</p>
+<p>Daí a <strong>necessidade da delegação</strong>: mesmo em grupos sinceramente democráticos, os negócios correntes e a preparação e execução das ações mais importantes ficam nas mãos de indivíduos. Os democratas idealistas espanhóis, diante da impossibilidade da legislação direta, chegaram a exigir a representação popular e o parlamentarismo como o menor dos males.</p>
+</section>
+<section id="da-igualdade-inicial-à-seleção-por-competência" class="level4" data-number="23.2.2.4">
+<h4 data-number="23.2.2.4" class="anchored" data-anchor-id="da-igualdade-inicial-à-seleção-por-competência"><span class="header-section-number">23.2.2.4</span> Da igualdade inicial à seleção por competência</h4>
+<p>Originalmente, o chefe é <strong>servidor da massa</strong>. A organização se baseia na igualdade absoluta dos membros — na Itália e em regiões alemãs onde o movimento era incipiente, até o assalariado mais mal pago tratava por “tu” o intelectual mais distinto. Essa igualdade genérica é substituída pela igualdade entre camaradas com os mesmos direitos: todos são eleitores e elegíveis, todos os cargos são eletivos, e os funcionários, órgãos executivos da vontade geral, são subordinados, dependentes da coletividade e revogáveis a qualquer momento — “a massa do partido é onipotente”, aplicação teórica do postulado da <em>Declaração dos Direitos do Homem</em>.</p>
+<p>No início, tenta-se ficar o mais próximo possível da democracia pura, amarrando os delegados à vontade da massa. Nas primeiras ligas de trabalhadores agrícolas italianos, o chefe precisava de quatro quintos dos votos; antes de negociar salários, o representante precisava de autorização escrita assinada por todos os membros; as contas estavam sempre abertas ao exame. As razões eram evitar a desconfiança, “veneno que destrói até os organismos mais fortes”, e permitir que todos aprendessem contabilidade e o funcionamento da associação para poder assumir sua direção. Nos primeiros sindicatos ingleses, os delegados eram escolhidos por rodízio ou sorteio. Mas essa democracia só funciona em escala muito pequena: à medida que as funções se complicam, exigem capacidade individual, dom oratório e conhecimento objetivo, e não se pode mais confiar no acaso, na ordem alfabética ou na antiguidade.</p>
+</section>
+<section id="a-profissionalização-e-as-escolas-de-partido" class="level4" data-number="23.2.2.5">
+<h4 data-number="23.2.2.5" class="anchored" data-anchor-id="a-profissionalização-e-as-escolas-de-partido"><span class="header-section-number">23.2.2.5</span> A profissionalização e as escolas de partido</h4>
+<p>Esses métodos caem em desuso, e o processo que transforma o dirigido em dirigente tende a se encurtar e se estereotipar. Surgem vozes pedindo uma consagração oficial dos líderes, uma classe de políticos profissionais e peritos registrados: Ferdinand Tönnies propõe exames para candidatos parlamentares e secretários do partido; Heinrich Herkner prevê que os sindicatos terão de abandonar o “exclusivismo proletário” e preferir dirigentes com formação superior em economia, direito, técnica e comércio, como os sindicatos controlados pelos patrões. Os candidatos a secretário sindical já são examinados em direito e redação.</p>
+<p>Multiplicam-se “viveiros” de funcionários:</p>
+<ul>
+<li>a <strong>Escola do Partido</strong> em Berlim, desde 1906, financiada pelo partido e pelos sindicatos, com ajuda às famílias dos alunos e preferência para quem já ocupa cargos. Os que não pertencem à burocracia operária esperam entrar nela; os que voltam ao trabalho manual ficam descontentes. Dos 141 alunos de 1910–11, 52 eram funcionários antigos do movimento, 49 conseguiram emprego no partido ou nos sindicatos ao fim do curso e 40 voltaram ao trabalho manual;</li>
+<li>a <strong>Escola Prática de Legislação Social</strong> da Umanitaria, em Milão (1905), com curso de dois anos e diploma de “Perito do Trabalho”, depois restrito a quem trabalha ou pretende trabalhar em organizações operárias; uma escola semelhante fundada em Turim em 1909, que logo fracassou;</li>
+<li>na Inglaterra, o <strong>Ruskin College</strong>, em Oxford, para onde sindicatos e cooperativas enviam aspirantes a cargos; na Áustria, o projeto de uma escola segundo o modelo alemão.</li>
+</ul>
+<p>Essas instituições tendem à <strong>criação artificial de uma elite da classe operária</strong>, uma “casta de cadetes” que aspira ao comando da base proletária; sem querer, alargam continuamente o fosso entre líderes e massas.</p>
+</section>
+<section id="a-organização-implica-a-tendência-à-oligarquia" class="level4" data-number="23.2.2.6">
+<h4 data-number="23.2.2.6" class="anchored" data-anchor-id="a-organização-implica-a-tendência-à-oligarquia"><span class="header-section-number">23.2.2.6</span> “A organização implica a tendência à oligarquia”</h4>
+<p>A especialização técnica exige <strong>liderança especializada</strong>. O poder de decisão passa a ser visto como atributo próprio da liderança e é retirado das massas; os líderes, de órgãos executivos da vontade coletiva, emancipam-se e tornam-se independentes de seu controle. <strong>“A organização implica a tendência à oligarquia.”</strong> Em toda organização — partido, sindicato ou associação — a tendência aristocrática é evidente: o mecanismo que dá solidez à estrutura inverte as posições de líderes e liderados, e todo partido se divide numa minoria de dirigentes e numa maioria de dirigidos.</p>
+<p>Michels observa que, se nos estágios inferiores da civilização domina a tirania e a democracia só surge num estágio mais desenvolvido, com a extensão progressiva dos privilégios a círculos mais amplos, na esfera dos partidos dá-se o refluxo: <strong>“com o avanço da organização, a democracia tende a declinar”</strong>. A evolução democrática tem um curso <strong>parabólico</strong>, e na vida partidária a democracia está na fase descendente. Regra geral: <strong>o aumento do poder dos líderes é diretamente proporcional à extensão da organização</strong>; onde a organização é mais forte, há menos democracia aplicada.</p>
+<p>Quanto maior e mais ramificado o aparelho, mais numerosos os membros, mais cheio o caixa e mais difundida a imprensa, menos eficaz o controle direto das bases, substituído pelo poder crescente dos comitês. Os partidos adotam internamente o <strong>sistema eleitoral indireto</strong> que combatem na vida pública, com efeitos ainda mais desastrosos; até os congressos, que representam a vida partidária “sete vezes peneirada”, remetem as questões importantes a comitês que deliberam a portas fechadas.</p>
+<p>As tarefas administrativas tornam-se mais difíceis, numerosas e especializadas, impondo diferenciação de funções. Pela letra dos estatutos, todos os atos dos líderes estão sujeitos à crítica vigilante das bases, e o líder é um empregado vinculado às instruções. Na prática, à medida que a organização cresce, o controle torna-se <strong>fictício</strong>: os membros entregam a administração a funcionários assalariados e contentam-se com relatórios sumários e comissões de inquérito ocasionais. Sem mudança estatutária, “por pura necessidade”, o simples empregado torna-se “líder”, adquire uma liberdade de ação que não deveria ter e passa a decidir sem consultar as bases. O controle democrático se reduz a um “mínimo infinitesimal”; funções são transferidas das assembleias aos comitês executivos; a divisão do trabalho subdivide a autoridade executiva e forma uma <strong>burocracia hierárquica</strong> rigorosamente definida, na qual a observância da hierarquia se torna o primeiro artigo do “catecismo dos deveres partidários”.</p>
+<p>A tendência oligárquica e burocrática é uma <strong>necessidade técnica e prática</strong>, produto inevitável do próprio princípio de organização. Nem a ala mais radical dos partidos socialistas se opõe: argumenta que a democracia é apenas uma forma de organização e que, se não puder ser conciliada com a organização, é melhor abandonar a primeira, já que a organização, único meio para o socialismo, encerraria o conteúdo revolucionário do partido, que não deve ser sacrificado à forma.</p>
+</section>
+<section id="líderes-e-não-empregados" class="level4" data-number="23.2.2.7">
+<h4 data-number="23.2.2.7" class="anchored" data-anchor-id="líderes-e-não-empregados"><span class="header-section-number">23.2.2.7</span> Líderes, e não “empregados”</h4>
+<p>Sempre houve líderes. Alguns socialistas, sobretudo os marxistas ortodoxos alemães, afirmam que o partido democrático tem apenas “empregados”, não líderes; mas uma afirmação falsa não anula uma lei sociológica, e seu único efeito é <strong>fortalecer o domínio dos líderes</strong>, ocultando das massas o perigo real. Por razões técnicas, administrativas e táticas, uma organização forte exige liderança igualmente forte; só onde a organização é frouxa, como entre os anarquistas, não surge liderança profissional. Nos primórdios do socialismo alemão, o homem de confiança (<em>Vertrauensmann</em>) continuava em seu ofício e recebia, quando muito, uma ajuda modesta e temporária, partilhando a vida de seus companheiros; hoje foi substituído pelo <strong>político profissional</strong>, o chefe de distrito (o <em>ward-boss</em> americano). Quanto mais sólida a organização, mais o líder de emergência é substituído pelo líder profissional, e os delegados regulares tornam-se representantes permanentes da massa.</p>
+</section>
+<section id="a-impossibilidade-lógica-da-representação" class="level4" data-number="23.2.2.8">
+<h4 data-number="23.2.2.8" class="anchored" data-anchor-id="a-impossibilidade-lógica-da-representação"><span class="header-section-number">23.2.2.8</span> A impossibilidade lógica da representação</h4>
+<p>Para a democracia, o surgimento da liderança profissional marca “o começo do fim”, sobretudo pela <strong>impossibilidade lógica do sistema “representativo”</strong>, parlamentar ou partidário. Michels reconstrói essa crítica:</p>
+<ul>
+<li><strong>Rousseau</strong>, seu fundador: o governo popular é “o exercício da vontade geral”, que não pode ser alienada; o soberano só pode ser representado por si mesmo, e “no instante em que um povo se dá representantes, deixa de ser livre”. Uma massa que delega sua soberania a poucos abdica de suas funções soberanas. <strong>Robespierre</strong>, mesmo abandonando a doutrina na prática do Terror, distinguia o “representante do povo”, que não tem direito de existir porque a vontade não pode ser representada, do “agente” a quem o povo deu um poder primário.</li>
+<li><strong>Carlo Pisacane</strong>: os detentores do poder supremo, como seres humanos, estão sujeitos a paixões e imperfeições, e sua ação contrasta com a da massa, que representa “a média de todos os juízos individuais”; dizer que um governo representa a opinião pública é tomar a parte pelo todo. A delegação é um absurdo.</li>
+<li><strong>Victor Considerant</strong>: “se o povo delega sua soberania, renuncia a ela […]. Povo, delega tua soberania! Garanto-te um destino oposto ao de Saturno: tua soberania será devorada por tua filha, a Delegação”. Mesmo admitindo em abstrato que o parlamentarismo encarna o governo das massas, na prática ele é “uma fraude contínua da classe dominante”: democracia e monarquia, ambas representativas, diferem apenas na forma — o povo elege, em lugar de um rei, vários “reizinhos” — e o único direito que lhe resta é o “privilégio ridículo” de escolher periodicamente novos senhores.</li>
+<li><strong>Ledru-Rollin</strong>, pai do sufrágio universal na França, chegou a pedir a supressão de presidente e parlamento e a assembleia geral do povo como único órgão legislativo, notando que o povo perde muito tempo em festas e ociosidade que poderia dedicar à própria independência.</li>
+<li><strong>Proudhon</strong>: os representantes, mal chegam ao poder, consolidam sua influência e cercam-se de novas defesas até se emanciparem do controle popular; todo poder segue um ciclo natural — “saído do povo, acaba por se elevar acima do povo”.</li>
+<li><strong>Louis Veuillot</strong>, católico: “quando votei, minha igualdade caiu na urna com meu voto; desapareceram juntos”.</li>
+<li>Os <strong>anarquistas</strong> fazem dessa crítica o centro de sua teoria política. <strong>Marx</strong> e seus seguidores, que em teoria veem a ação parlamentar como uma arma entre outras, mas na prática usam apenas essa, reconhecem incidentalmente os perigos da representação, mesmo com sufrágio universal, mas apressam-se a dizer que o partido socialista está livre deles.</li>
+<li><strong>Gaetano Mosca</strong> e outros escritores italianos conservadores falam da “falsidade da lenda parlamentar”: a ideia de uma transferência livre e espontânea da soberania dos eleitores a uma minoria eleita supõe absurdamente que a minoria possa ficar presa à vontade coletiva por laços inquebráveis. Terminada a eleição, acaba o poder da massa sobre o delegado, que se considera, e é de fato, árbitro da situação; os poucos eleitores que o influenciam são os “figurões” do distrito ou da seção do partido, que, embora pertencendo socialmente aos governados, já fazem parte da oligarquia dominante.</li>
+</ul>
+<p>Essa crítica vale sobretudo para a época, em que a vida política se torna cada vez mais complexa: é cada vez mais absurdo pretender “representar” uma massa heterogênea em todos os problemas de uma vida política e econômica crescentemente diferenciada. Representar passa a significar que <strong>um desejo puramente individual se faz passar pela vontade da massa</strong>. A representação só é possível em casos isolados de questões muito simples e delegação breve; <strong>“a representação permanente equivalerá sempre ao exercício do domínio dos representantes sobre os representados”</strong>.</p>
+</section>
+</section>
+<section id="o-partido-como-partido-de-combate-cap.-3-início" class="level3" data-number="23.2.3">
+<h3 data-number="23.2.3" class="anchored" data-anchor-id="o-partido-como-partido-de-combate-cap.-3-início"><span class="header-section-number">23.2.3</span> O partido como partido de combate (cap. 3, início)</h3>
+<p>O trecho disponível inclui apenas o início do capítulo 3, “O partido democrático moderno como partido de combate, dominado por ideias e métodos militaristas”. Michels cita as regras que Luís XIV fixou em suas memórias de 1666 para a administração e a guerra — “resoluções prontas, disciplina exata, comandos absolutos, obediência pontual” — e afirma que elas se aplicam, <em>mutatis mutandis</em>, aos agregados políticos modernos, em estado de <strong>guerra latente</strong> permanente. O partido moderno é uma organização de combate e deve obedecer às leis da tática, cuja primeira é a <strong>facilidade de mobilização</strong>. Lassalle, fundador de um partido operário revolucionário, defendia como teoricamente justificada e praticamente indispensável a ditadura que de fato exercia em sua associação: as bases deviam seguir o chefe cegamente, e a organização devia ser “como um martelo nas mãos de seu presidente”. Isso correspondia à necessidade política da época, quando o movimento era incipiente e só pela disciplina rigorosa conseguiria respeito dos partidos burgueses. A centralização garante a rapidez das decisões; uma organização extensa é um mecanismo pesado, e consultar as bases dispersas sobre cada questão implicaria enorme perda de tempo. O texto se interrompe nesse ponto.</p>
+</section>
+</section>
+<section id="parte-vi-síntese-as-tendências-oligárquicas-da-organização" class="level2" data-number="23.3">
+<h2 data-number="23.3" class="anchored" data-anchor-id="parte-vi-síntese-as-tendências-oligárquicas-da-organização"><span class="header-section-number">23.3</span> Parte VI — Síntese: as tendências oligárquicas da organização</h2>
+<section id="a-base-conservadora-da-organização-cap.-1" class="level3" data-number="23.3.1">
+<h3 data-number="23.3.1" class="anchored" data-anchor-id="a-base-conservadora-da-organização-cap.-1"><span class="header-section-number">23.3.1</span> A base conservadora da organização (cap. 1)</h3>
+<section id="as-duas-perguntas" class="level4" data-number="23.3.1.1">
+<h4 data-number="23.3.1.1" class="anchored" data-anchor-id="as-duas-perguntas"><span class="header-section-number">23.3.1.1</span> As duas perguntas</h4>
+<p>Michels formula duas questões decisivas: se a “doença oligárquica” dos partidos democráticos é incurável (tema do capítulo 2) e se é impossível a um partido democrático praticar uma política democrática, e a um partido revolucionário uma política revolucionária — se não só o socialismo, mas até uma política socialista, seria utópica.</p>
+</section>
+<section id="efeitos-democráticos-limitados" class="level4" data-number="23.3.1.2">
+<h4 data-number="23.3.1.2" class="anchored" data-anchor-id="efeitos-democráticos-limitados"><span class="header-section-number">23.3.1.2</span> Efeitos democráticos limitados</h4>
+<p>Dentro de certos limites estreitos, o partido democrático, mesmo sob controle oligárquico, pode agir sobre o Estado no sentido democrático. A velha casta política e o próprio Estado são forçados a reavaliar muitos valores; a importância das massas cresce, mesmo quando os líderes são demagogos; legislativo e executivo se habituam a ceder a reivindicações vindas de baixo. Isso traz inconvenientes práticos visíveis em todos os regimes parlamentares, mas representa em teoria um progresso incalculável dos direitos públicos rumo à justiça social. Essa evolução se detém, porém, quando as classes dominantes conseguem atrair à órbita governamental seus inimigos da extrema esquerda e convertê-los em colaboradores. <strong>“A organização política conduz ao poder. Mas o poder é sempre conservador.”</strong> A influência de um partido de oposição enérgico sobre a máquina governamental é lenta, intermitente e sempre limitada pela natureza da oligarquia.</p>
+</section>
+<section id="política-interna-conservadora-política-externa-conservadora" class="level4" data-number="23.3.1.3">
+<h4 data-number="23.3.1.3" class="anchored" data-anchor-id="política-interna-conservadora-política-externa-conservadora"><span class="header-section-number">23.3.1.3</span> Política interna conservadora, política externa conservadora</h4>
+<p>A política interna das organizações partidárias é absolutamente conservadora, ou caminha para isso. Seria concebível que sua política externa fosse ousada e revolucionária — que a centralização antidemocrática fosse apenas um método tático para derrubar mais depressa o adversário e os oligarcas tivessem a função provisória de educar as massas para a revolução, numa concepção blanquista ampliada. Mas isso contraria a natureza do partido, que busca organizar as massas na maior escala possível. <strong>À medida que a organização cresce, a luta por grandes princípios torna-se impossível</strong>: os conflitos internos são travados cada vez menos no terreno das ideias e degeneram em lutas pessoais e invectivas, decididas por considerações superficiais. Os esforços para encobrir as dissensões são inevitáveis numa organização burocrática cujo objetivo principal é recrutar o maior número de membros, pois toda luta de ideias é vista como obstáculo.</p>
+<p>Essa tendência é reforçada pelo <strong>caráter parlamentar</strong> do partido: “organização partidária” significa aspirar ao maior número de membros; “parlamentarismo”, ao maior número de votos. O partido político moderno é <strong>“a organização metódica das massas eleitorais”</strong>. Como todo declínio de membros ou votos diminui seu prestígio, o partido socialista deve respeitar não só os novos membros, mas os simpatizantes (<em>Mitläufer</em>, <em>simpatizzanti</em>, <em>geestverwanten</em>, <em>sympathizers</em>); para não assustá-los, evita uma política de princípios estritos, sem se perguntar se o crescimento numérico não se faz à custa da qualidade.</p>
+</section>
+<section id="o-partido-e-o-estado" class="level4" data-number="23.3.1.4">
+<h4 data-number="23.3.1.4" class="anchored" data-anchor-id="o-partido-e-o-estado"><span class="header-section-number">23.3.1.4</span> O partido e o Estado</h4>
+<p>O último elo da cadeia que dá caráter conservador ao partido, mesmo ao que se diz revolucionário, está na relação entre partido e Estado. Criado para derrubar o poder centralizado do Estado, com a ideia de que bastaria à classe operária uma organização vasta e sólida para triunfar sobre a organização estatal, o partido acabou adquirindo uma centralização própria, baseada nos mesmos princípios de <strong>autoridade e disciplina</strong> do Estado. Torna-se um <strong>partido governamental</strong>: organizado como um governo em pequena escala, espera um dia governar em grande escala; é “um Estado dentro do Estado”. Para preparar a destruição do Estado, fortalece suas posições, amplia sua burocracia e acumula energias e fundos: cada novo funcionário é em teoria um agente da revolução, cada nova seção um batalhão, cada mil francos um reforço do “cofre de guerra”.</p>
+<p>Mas os dirigentes acabam percebendo que a organização partidária nunca será mais que <strong>“uma cópia ineficaz e em miniatura da organização do Estado”</strong>, e que, em circunstâncias normais, toda tentativa de medir forças com ele está condenada ao desastre. O resultado contraria as esperanças dos fundadores: em vez de ganhar energia revolucionária com a força e a solidez de sua estrutura, o partido torna-se, <em>pari passu</em> com seu crescimento, cada vez mais prudente e até tímido. Ameaçado pelo Estado do qual depende sua existência, evita, na maturidade, tudo o que possa irritá-lo; atenua e deforma suas doutrinas conforme as necessidades da organização. “A organização torna-se a essência vital do partido.” O partido que antes ostentava seu caráter revolucionário nos fins e nos meios passa a se declarar revolucionário apenas “no melhor sentido da palavra” — em teoria e no papel, não de modo que interesse à polícia. O mesmo partido que proclamou solidariedade aos <em>communards</em> repudia a propaganda antimilitarista que possa levar seus membros a conflito com o código penal; em nome de suas “graves responsabilidades”, reprime as correntes revolucionárias internas, renega o antimilitarismo e a greve geral e nega “todas as audácias lógicas de seu passado”.</p>
+</section>
+<section id="a-inércia-da-organização-madura" class="level4" data-number="23.3.1.5">
+<h4 data-number="23.3.1.5" class="anchored" data-anchor-id="a-inércia-da-organização-madura"><span class="header-section-number">23.3.1.5</span> A inércia da organização madura</h4>
+<p>A história do movimento operário internacional mostra que o partido se torna mais inerte à medida que sua organização cresce: perde o impulso revolucionário na ação e no pensamento, apega-se às “antigas e gloriosas táticas” que aumentaram o número de membros e desenvolve uma aversão invencível a toda ação agressiva. O medo da reação paralisa suas atividades, e ele justifica seu <strong>misoneísmo</strong> com a pretensão de guardar forças para a luta final. Manifestam-se no partido as tendências conservadoras inerentes a toda forma de posse: depois de meio século construindo uma organização modelo, com três milhões de operários organizados — mais do que se julgava necessário para a vitória completa —, uma burocracia que rivaliza com a do Estado em zelo e submissão hierárquica, caixas cheios e uma ramificação de interesses financeiros e morais por todo o país, uma tática ousada poria em risco o trabalho de décadas, a existência social de milhares de líderes e subliderados e o próprio partido. Opõem-se a ela tanto um “sentimentalismo injustificado” — o amor do artista pela obra que criou — quanto um “egoísmo justificado” — o interesse de milhares de trabalhadores honestos cuja subsistência depende do partido e que temem perder o emprego se o governo o dissolver, como poderia ocorrer em caso de guerra.</p>
+<p><strong>“Assim, de meio, a organização torna-se fim.”</strong> As instituições e qualidades destinadas a assegurar o bom funcionamento da máquina — subordinação, cooperação, hierarquia, discrição, decoro — tornam-se mais importantes que a produtividade da máquina; a única preocupação é evitar o que possa emperrá-la. Atacado, o partido abandona posições conquistadas e renuncia a direitos antigos em vez de responder com métodos que possam “comprometê-lo”. Naumann ironiza: com o dinheiro nos cofres e as forças do proletariado organizadas, “o sinal para o assalto final nunca será dado? […] O trabalho de organização preliminar continuará para sempre?”. À medida que cresce a necessidade de tranquilidade, “atrofiam-se as garras revolucionárias”: tem-se um partido “finamente conservador” que, “como o efeito sobrevive à causa”, continua a usar a terminologia revolucionária, mas na prática não exerce outra função senão a de <strong>oposição constitucional</strong>.</p>
+<p>Michels observa que isso se afasta muito das ideias de Marx, que deveria ser o primeiro a se revoltar contra tal degeneração — embora seja possível que, diante de um exército de três milhões agindo em seu nome, ele também nada dissesse, como fechou os olhos, ao menos em público, às faltas da social-democracia alemã em 1876.</p>
+</section>
+<section id="da-luta-de-princípios-à-concorrência" class="level4" data-number="23.3.1.6">
+<h4 data-number="23.3.1.6" class="anchored" data-anchor-id="da-luta-de-princípios-à-concorrência"><span class="header-section-number">23.3.1.6</span> Da luta de princípios à concorrência</h4>
+<p>Na “época dos epígonos de Marx”, o caráter do partido como organização ávida de novos membros e de maioria absoluta, somado à sua fraqueza diante do Estado, substitui gradualmente o velho objetivo de demolir o Estado pelo novo objetivo de <strong>impregná-lo com os homens e as ideias do partido</strong>. A luta contra os partidos das classes dominantes deixa de ser de princípio e torna-se de <strong>concorrência</strong>: o partido revolucionário é um rival dos partidos burgueses na conquista do poder e abre as portas a todos que possam ajudá-lo ou engrossar suas fileiras. Michels aplica ao partido a fala de um personagem de Maupassant sobre a maçonaria francesa: em vez de destruir, “vocês organizam a concorrência; isso baixa os preços, é tudo”; aceitam todos, até católicos; podem ser uma “fábrica de eleições”, mas não uma cidadela contra o clericalismo.</p>
+<p>O ódio do partido dirige-se, então, não principalmente aos adversários de sua visão de mundo, mas aos <strong>rivais</strong> que disputam o mesmo fim — o poder. Na agitação eleitoral dos partidos “maduros”, não se busca combater os adversários, mas superá-los em lances: “não os nacionalistas, mas nós somos os melhores patriotas”; “nós somos os melhores amigos dos pequenos funcionários” (na Itália) ou “dos camponeses” (na Alemanha) — afirmações que destoam dos princípios socialistas e muitas vezes não são verdadeiras. Nos sindicatos, cujo fim primário é recrutar membros, a concorrência é ainda mais acentuada: os “sindicatos livres” alemães, politicamente neutros, quase só se distinguem dos sindicatos cristãos pelo nome, e suas polêmicas não contêm declarações de princípio, mas críticas pessoais e acusações de traição — os meios vulgares de concorrentes que querem roubar a clientela uns dos outros.</p>
+<p>Com isso, o partido sacrifica sua “virgindade política” em relações promíscuas com elementos heterogêneos e corre o risco de perder seu caráter de partido. O termo pressupõe uma direção harmoniosa das vontades rumo a fins objetivos e práticos idênticos; sem ela, o partido torna-se uma mera <strong>“organização”</strong>.</p>
+</section>
+</section>
+<section id="democracia-e-a-lei-de-ferro-da-oligarquia-cap.-2" class="level3" data-number="23.3.2">
+<h3 data-number="23.3.2" class="anchored" data-anchor-id="democracia-e-a-lei-de-ferro-da-oligarquia-cap.-2"><span class="header-section-number">23.3.2</span> Democracia e a lei de ferro da oligarquia (cap. 2)</h3>
+<section id="a-tese-da-classe-política" class="level4" data-number="23.3.2.1">
+<h4 data-number="23.3.2.1" class="anchored" data-anchor-id="a-tese-da-classe-política"><span class="header-section-number">23.3.2.1</span> A tese da “classe política”</h4>
+<p>Enquanto a maioria das escolas socialistas crê numa ordem genuinamente democrática futura, e a maioria dos aristocratas considera a democracia perigosa mas realizável, há no mundo científico uma tendência conservadora que nega essa possibilidade de uma vez por todas, particularmente forte na Itália sob <strong>Gaetano Mosca</strong>, para quem nenhuma ordem social desenvolvida é possível sem uma <strong>“classe política”</strong>, isto é, uma classe politicamente dominante e minoritária. Para os que “não creem no deus da democracia”, expressões como Estado, direitos cívicos, representação popular e nação descrevem apenas princípios jurídicos, não fatos; as lutas entre aristocracia e democracia foram sempre lutas entre uma minoria antiga que defende sua predominância e uma nova minoria ambiciosa que quer fundir-se com ela ou substituí-la. As grandes lutas de classe, com raízes em antagonismos econômicos, seriam como dois grupos de dançarinos trocando de lugar numa quadrilha (<em>chassé-croisé</em>).</p>
+<p>A democracia tem <strong>preferência inerente pelas soluções autoritárias</strong> e sede de esplendor e poder: os burgueses ingleses, conquistadas as liberdades, quiseram possuir uma aristocracia (Gladstone dizia que o amor dos ingleses à liberdade só se igualava a seu amor pela nobreza); e os socialistas orgulham-se de manter uma disciplina que, embora voluntária, significa a submissão da maioria às ordens da minoria. <strong>Pareto</strong> chegou a recomendar o socialismo como meio de criar uma nova elite operária, vendo na coragem dos líderes socialistas diante da perseguição a primeira condição para formar uma nova “classe política”. Michels aceita a teoria da <strong>circulação das elites</strong> de Pareto com reservas: em geral não há simples substituição de uma elite por outra, mas um processo contínuo de <strong>mistura</strong>, em que os velhos elementos atraem, absorvem e assimilam os novos.</p>
+<p>Esse fenômeno é visível quando a circulação ocorre dentro de uma mesma classe e no plano político. Nos regimes representativos, a oposição constitucional visa apenas a essa circulação: na Inglaterra, ela tem a mesma estrutura simples e resistente do partido governante, programa prático e imediato, disciplina, um líder sem profundidade teórica mas com talento estratégico, e todas as suas energias voltadas a derrubar o governo e assumir o poder, deixando o resto como está — substituir uma camarilha das classes dominantes por outra. Cedo ou tarde, a concorrência entre camarilhas termina numa reconciliação instintiva para manter o domínio sobre as massas, partilhando-o. Também é errado crer que a Revolução Francesa ou a Terceira República suprimiram socialmente a velha ordem: a nobreza francesa está desproporcionalmente representada na cavalaria e na diplomacia republicana, e 61 dos 584 deputados pertencem à velha aristocracia (<em>noblesse d’épée</em> e <em>noblesse de robe</em>).</p>
+</section>
+<section id="as-raízes-socialistas-da-teoria" class="level4" data-number="23.3.2.2">
+<h4 data-number="23.3.2.2" class="anchored" data-anchor-id="as-raízes-socialistas-da-teoria"><span class="header-section-number">23.3.2.2</span> As raízes socialistas da teoria</h4>
+<p>A tese de que um grupo dirigente é indispensável não é nova. Mosca, seu mais distinto defensor, que disputa a prioridade com Pareto, reconhece como precursores Taine e Gumplowicz. Menos conhecido é que os principais progenitores intelectuais da teoria estão na escola que Mosca e Pareto atacam: os socialistas, sobretudo os primeiros socialistas franceses.</p>
+<ul>
+<li><strong>Saint-simonianos</strong>: esperavam que a classe deixasse de ter atributo econômico, mas não um futuro sem classes; sonhavam com uma nova hierarquia fundada em privilégios adquiridos, formada pelos “mais vitais, mais inteligentes e mais fortes”, com “homens gerais” à frente do Estado socialista prescrevendo a cada um seu quantum de trabalho social — dependendo, portanto, da discrição de “super-homens”. Um discípulo, acusado de abrir caminho ao despotismo, afirmou que a maioria deve obedecer aos mais capazes, por amor a Deus, por egoísmo e porque o homem sempre precisa de apoio externo, e que essa autoridade seria “uma transformação política do amor que une todos os homens em Deus”. O sistema era autoritário e hierárquico, e a maioria dos saint-simonianos aceitou com alegria o cesarismo de Napoleão III.</li>
+<li><strong>Fourier</strong> foi além: uma “hierarquia esférica” de mil graus, da “anarquia” à “omniarquia”, cada um com suas “altas dignidades” e “altas funções”. Sorel mostrou que o socialismo anterior a Louis Blanc estava ligado à era napoleônica e só podia florescer no solo da ideia de autoridade; segundo Berth, o sistema de Fourier pressupunha a ubiquidade invisível do próprio Fourier, “o Napoleão do socialismo”, único capaz de harmonizar as paixões humanas.</li>
+<li><strong>Bakunin</strong>, sem negar a possibilidade remota de um governo democrático da maioria, negava que ele pudesse existir no presente e opunha-se à participação operária nas eleições: numa sociedade em que os assalariados estão sob domínio econômico dos proprietários, o sistema eleitoral mais livre é uma ilusão; “quem fala de poder fala de dominação, e toda dominação pressupõe uma massa dominada”. A democracia chega a ser vista como o pior dos regimes burgueses.</li>
+<li><strong>Proudhon</strong> via na república o “zelo governamental” fanático que tudo ousa em nome do interesse geral, e na revolução política apenas “um deslocamento da autoridade”.</li>
+</ul>
+</section>
+<section id="a-resposta-marxista-e-seus-limites" class="level4" data-number="23.3.2.3">
+<h4 data-number="23.3.2.3" class="anchored" data-anchor-id="a-resposta-marxista-e-seus-limites"><span class="header-section-number">23.3.2.3</span> A resposta marxista e seus limites</h4>
+<p>A única doutrina científica capaz de responder às teorias sobre a necessidade perene da “classe política” é a <strong>marxista</strong>, que identifica o Estado com a classe dominante — o “comitê executivo da classe dominante” ou, segundo um neomarxista, um “sindicato formado para defender os interesses dos poderosos”. Bakunin extraiu dessa identificação as consequências extremas, e Aristide Briand, quando socialista e antes de ser primeiro-ministro do “Estado de classe”, recomendava aos operários abandonar as greves parciais e atacar o Estado com a greve geral. Michels observa que essa teoria se parece muito com a de Mosca, que, partindo dos mesmos sintomas, chega a prognóstico semelhante, mas sem lamentações, por considerar o fenômeno inevitável e até vantajoso.</p>
+<p>Combinada à fé na energia revolucionária do proletariado e nos efeitos democráticos da socialização, a teoria marxista leva à ideia de uma nova ordem que a escola de Mosca considera utópica: o capitalismo proletariza a maioria e “cava sua própria cova”; o proletariado maduro toma o poder, transforma a propriedade privada em propriedade do Estado e, pondo fim às diferenças sociais e aos antagonismos de classe, <strong>elimina a si mesmo e anula o Estado enquanto Estado</strong>. Mas a nova sociedade coletivista também precisará de elementos eletivos. Ainda que regras preventivas como as de Rousseau e da <em>Declaração dos Direitos do Homem</em> — sobretudo a revogabilidade de todos os cargos — limitem a atividade dos representantes, <strong>a riqueza social não pode ser administrada senão por uma extensa burocracia</strong>. Uma “lógica inevitável” leva, assim, à negação da possibilidade de um Estado sem classes: a administração de um capital imenso e coletivo confere ao administrador influência ao menos igual à do proprietário privado, e os críticos perguntam se o instinto que leva os possuidores a transmitir sua riqueza aos filhos não levará os administradores a garantir aos filhos a sucessão em seus cargos.</p>
+<p>A formação de uma nova minoria dominante seria ainda facilitada pelo modo como Marx concebe a revolução: a transição entre a sociedade capitalista e a comunista corresponderia a uma transição política em que “o Estado não poderia ser outra coisa senão a ditadura revolucionária do proletariado”. Menos eufemisticamente, haveria <strong>uma ditadura nas mãos dos líderes</strong> astutos e poderosos o bastante para tomar o cetro em nome do socialismo. Michels lembra que o programa mínimo de Mazzini também previa uma ditadura revolucionária, o que levou <strong>Buonarroti</strong> — amigo e biógrafo de Babeuf, que vira os revolucionários vitoriosos manterem a desigualdade e fundarem uma nova aristocracia — a se opor à concentração do poder dos carbonários num só homem (a ditadura individual seria um passo para a monarquia) e a proibir o apoio ao levante de 1833, cujo triunfo criaria “uma nova aristocracia ambiciosa”: a república de Mazzini diferiria da monarquia apenas por ter “uma dignidade a menos e um cargo eletivo a mais”.</p>
+<p>Na prática, há pouca diferença entre a ditadura individual e a de um grupo de oligarcas, e <strong>a ditadura é a antítese da democracia</strong>: usá-la a serviço da democracia é como usar a guerra para defender a paz ou o álcool contra o alcoolismo. Um grupo que controle os instrumentos do poder coletivo fará o possível para mantê-lo; Teofrasto já notava que o maior desejo dos líderes de um Estado popular não é a riqueza, mas estabelecer sua soberania à custa da soberania popular. O perigo é que a revolução social substitua as classes dominantes visíveis por <strong>“uma oligarquia demagógica clandestina, perseguindo seus fins sob o manto da igualdade”</strong>.</p>
+</section>
+<section id="socialismo-liberdade-e-o-problema-do-indivíduo" class="level4" data-number="23.3.2.4">
+<h4 data-number="23.3.2.4" class="anchored" data-anchor-id="socialismo-liberdade-e-o-problema-do-indivíduo"><span class="header-section-number">23.3.2.4</span> Socialismo, liberdade e o problema do indivíduo</h4>
+<p>A doutrina econômica e a filosofia da história marxistas atraem os pensadores, mas seus defeitos aparecem na administração e no direito público, além de erros psicológicos. Onde a teoria socialista tentou garantir a liberdade pessoal, caiu no anarquismo individualista ou fez propostas que escravizariam o indivíduo à massa. Exemplo: Bebel propôs uma comissão de peritos para decidir o que poderia ser impresso na sociedade socialista, excluindo livros licenciosos, com direito de apelação do autor à coletividade — o que exigiria imprimir aos milhões cada livro contestado para que o público decidisse se deveria ser publicado.</p>
+<p>O socialismo não é só um problema econômico de distribuição justa e produtiva da riqueza; é também um <strong>problema administrativo, de democracia</strong> e de psicologia, e o problema do indivíduo é o mais difícil de todos. Rudolf Goldscheid adverte que, se o socialismo não estudar os direitos, o conhecimento e a vontade individuais, naufragará por não compreender o significado da liberdade para a evolução da espécie.</p>
+</section>
+<section id="o-partido-não-é-uma-classe" class="level4" data-number="23.3.2.5">
+<h4 data-number="23.3.2.5" class="anchored" data-anchor-id="o-partido-não-é-uma-classe"><span class="header-section-number">23.3.2.5</span> O partido não é uma classe</h4>
+<p>Quando o jovem partido operário alemão se separava da democracia burguesa, Rodbertus advertiu o comitê da Associação Geral dos Operários Alemães: vocês deixam um partido que não representa seus interesses sociais para fundar outro; quem garante que nele os adversários de sua classe não prevalecerão? Para Michels, a observação toca a essência do partido. <strong>Um partido não é uma unidade social nem econômica; baseia-se em seu programa</strong>, que em teoria exprime os interesses de uma classe, mas ao qual qualquer um pode aderir. O partido socialista é o representante ideológico do proletariado, mas não um organismo de classe: socialmente é uma mistura de classes, embora a origem de classe do programa lhe dê uma unidade aparente. Supõe-se que os membros não proletários renunciem a seus interesses quando conflitarem com os do proletariado. Na prática, a adesão ao programa não abole o conflito entre capital e trabalho: alguns saberão “desclassificar-se”, mas a maioria continuará a perseguir interesses econômicos opostos aos do proletariado, e um conflito econômico entre membros burgueses e proletários pode culminar em dissensões políticas. “O antagonismo econômico sufoca a superestrutura ideológica”: o programa vira letra morta, e sob a bandeira do socialismo trava-se uma verdadeira luta de classes. Os industriais socialistas têm com seus empregados os mesmos conflitos que os patrões burgueses.</p>
+<p>Há outro perigo: a liderança pode cair nas mãos de pessoas cujas tendências práticas se opõem ao programa operário, pondo o movimento a serviço de interesses contrários aos do proletariado — perigo maior onde o partido não pode dispensar a ajuda de capitalistas que não dependem economicamente dele.</p>
+</section>
+<section id="a-burocracia-como-nova-classe" class="level4" data-number="23.3.2.6">
+<h4 data-number="23.3.2.6" class="anchored" data-anchor-id="a-burocracia-como-nova-classe"><span class="header-section-number">23.3.2.6</span> A burocracia como nova classe</h4>
+<p>Quando os líderes, de origem burguesa ou operária, são empregados do partido, seu interesse econômico coincide em regra com o do partido. Mas isso elimina apenas um aspecto do perigo. O mais grave e geral é a <strong>oposição inevitável entre líderes e bases</strong> à medida que o partido cresce. O partido, como mecanismo, não se identifica com a totalidade de seus membros, menos ainda com sua classe. Criado como meio, torna-se fim em si mesmo, com objetivos e interesses próprios, e se destaca, do ponto de vista teleológico, da classe que representa. Os interesses das massas não coincidem necessariamente com os da burocracia em que o partido se personifica: <strong>os interesses do corpo de empregados são sempre conservadores</strong> e podem ditar uma política defensiva ou mesmo reacionária quando os interesses operários exigem uma política ousada (o inverso é raríssimo). Por uma <strong>lei social universal</strong>, todo órgão da coletividade criado pela divisão do trabalho, uma vez consolidado, cria interesses próprios, que conflitam com os da coletividade; os estratos com funções peculiares tendem a se isolar, criar órgãos de defesa de seus interesses e, a longo prazo, <strong>transformar-se em classes distintas</strong>.</p>
+</section>
+<section id="a-lei-de-ferro-e-a-filosofia-da-história" class="level4" data-number="23.3.2.7">
+<h4 data-number="23.3.2.7" class="anchored" data-anchor-id="a-lei-de-ferro-e-a-filosofia-da-história"><span class="header-section-number">23.3.2.7</span> A lei de ferro e a filosofia da história</h4>
+<p>Esses fenômenos parecem dar razão aos adversários científicos da democracia: a sociedade não pode existir sem uma classe “dominante” ou “política”, que, embora renovada parcialmente, é o único fator de eficácia duradoura na história. O Estado seria apenas a organização de uma minoria que impõe ao resto da sociedade uma “ordem legal” derivada das exigências de dominação e exploração da “massa de hilotas”, nunca verdadeiramente representativa da maioria. A maioria é incapaz de se autogovernar; mesmo quando derruba a burguesia, isso é só aparência, pois das massas surge sempre uma nova minoria organizada que se eleva a classe governante (Mosca). A maioria, em “tutela eterna”, estaria predestinada “por trágica necessidade” a ser o pedestal de uma oligarquia.</p>
+<p>Michels sustenta que o princípio de que uma classe dominante sucede inevitavelmente a outra, e a lei dele deduzida de que a <strong>oligarquia é uma forma preordenada da vida comum dos grandes agregados sociais</strong>, longe de contradizer a concepção materialista da história, <strong>a completa e reforça</strong>. Não há contradição essencial entre a doutrina de que a história é uma série de lutas de classe e a de que essas lutas culminam na criação de novas oligarquias que se fundem com as antigas. A existência de uma classe política não conflita com o marxismo como filosofia da história, pois em cada caso a dominância de uma classe política resulta das relações entre as forças sociais em disputa, consideradas dinamicamente e não quantitativamente. Herzen dizia que, desde que o homem se tornou acessório da propriedade, os grupos políticos se dividiram entre os proprietários e os despossuídos que gostariam de expropriá-los, e a evolução histórica é uma série de “oposições” que chegam sucessivamente ao poder, passando “da esfera da inveja à esfera da avareza”.</p>
+<p>A revolução social não modificaria a estrutura interna da massa: <strong>“os socialistas poderiam vencer, mas não o socialismo, que pereceria no momento do triunfo de seus adeptos”</strong>. É uma “tragicomédia” em que as massas dedicam todas as energias a trocar de senhores, restando aos operários a honra de “participar do recrutamento do governo”. Além disso, mesmo o idealista mais puro que chega ao poder por alguns anos não escapa à corrupção do poder — nos meios operários franceses diz-se “<em>homme élu, homme foutu</em>”. A revolução social, como a política, equivale ao provérbio italiano: “muda-se o mestre de capela, mas a música é sempre a mesma”.</p>
+<p>Fourier definia a sociedade moderna como um mecanismo de licença individual extrema, sem garantia ao indivíduo contra as usurpações da massa nem à massa contra as do indivíduo. A história parece ensinar que nenhum movimento popular, por mais enérgico, produz mudanças profundas e permanentes no organismo social: seus líderes se destacam gradualmente das massas e são atraídos à órbita da “classe política”, à qual trazem talvez algumas ideias novas, mas sobretudo energia criativa e inteligência prática, dando-lhe “uma juventude sempre renovada”. A classe política tem um senso agudo de suas possibilidades e meios de defesa e uma notável força de atração e absorção, que raramente deixa de agir sobre seus adversários mais intransigentes. Os antirromânticos têm razão em seu ceticismo: numa revolução, “atira-se na rua, quebram-se muitas janelas, quase só os vidraceiros lucram […]; os que ficam em cima empurram os outros para baixo”. Na França, terra clássica das teorias e experiências sociais, esse pessimismo criou as raízes mais profundas.</p>
+</section>
+</section>
+<section id="a-vida-partidária-em-tempo-de-guerra-cap.-3-início" class="level3" data-number="23.3.3">
+<h3 data-number="23.3.3" class="anchored" data-anchor-id="a-vida-partidária-em-tempo-de-guerra-cap.-3-início"><span class="header-section-number">23.3.3</span> A vida partidária em tempo de guerra (cap. 3, início)</h3>
+<p>O trecho disponível contém ainda o início do capítulo 3 da Parte VI, escrito após a eclosão da Primeira Guerra Mundial. Michels afirma que nunca o poder do Estado é maior, nem as forças dos partidos de oposição menos eficazes, do que no início de uma guerra. Um dos pilares do materialismo histórico era que os operários de todo o mundo estariam unidos por uma comunidade de interesses diante da burguesia, uma estratificação horizontal de classes que atravessaria e superaria a estratificação vertical das nações; os nacionalistas punham a nação acima da classe, os marxistas a classe acima da nação, e estes acreditavam que a consciência de classe havia impregnado o proletariado socialista. A guerra destruiu essa teoria “de um só golpe terrível”: o partido socialista alemão, a seção mais forte, rica e organizada da Internacional, declarou-se inteiramente solidário com o Imperador, e não se registrou nenhuma revolta moral nas massas proletárias contra a luta a serviço do imperialismo alemão. Michels começa a afirmar que a tática dos socialistas alemães se deveu em grande parte às tendências oligárquicas — e o texto se interrompe nesse ponto.</p>
+</section>
+</section>
+<section id="observações-conclusivas" class="level2" data-number="23.4">
+<h2 data-number="23.4" class="anchored" data-anchor-id="observações-conclusivas"><span class="header-section-number">23.4</span> Observações conclusivas</h2>
+<p>Os trechos selecionados mostram a arquitetura do argumento de Michels: um ponto de partida técnico e um ponto de chegada sociológico e histórico. Na Parte I, a oligarquia nasce de necessidades que ninguém escolhe — o número, o espaço, o tempo, a complexidade dos negócios, a especialização, a psicologia das multidões. A tese é formulada como lei: o poder dos líderes cresce na razão direta da extensão da organização, e a democracia, que se expande no Estado, recua no partido, num movimento “parabólico”. Na Parte VI, essa lei técnica se converte em diagnóstico político: a organização, de meio, torna-se fim; o partido revolucionário se torna conservador, governamental e concorrencial; e a burocracia partidária, como todo órgão criado pela divisão do trabalho, desenvolve interesses próprios e tende a se transformar em classe.</p>
+<p>O núcleo da força persuasiva do argumento está na escolha do objeto. Michels não estuda partidos conservadores ou aristocráticos, mas aqueles que se fundam explicitamente na igualdade e na soberania das bases. Se mesmo neles a delegação se converte em domínio, a oligarquia não pode ser atribuída à má-fé ou a ideologias antidemocráticas, mas à própria organização. Daí sua ironia contra os marxistas que falam de “empregados”, e não de líderes: negar a liderança apenas a fortalece, ao ocultá-la.</p>
+<p>O capítulo 2 da Parte VI é o mais ambicioso teoricamente. Michels situa sua lei entre duas tradições: a teoria conservadora das elites (Mosca, Pareto), cuja ideia de circulação ele corrige pela noção de mistura e assimilação, e o marxismo, que ele não rejeita, mas reinterpreta. A lei de ferro da oligarquia é apresentada como complemento, e não como refutação, da concepção materialista da história: as lutas de classe são reais, mas sempre culminam na formação de novas minorias dirigentes. O alvo crítico é a promessa marxista de uma sociedade sem classes: a administração coletiva da riqueza exigiria uma burocracia poderosa, e a “ditadura do proletariado” seria, na prática, a ditadura de líderes. O socialismo é redefinido como problema não apenas econômico, mas administrativo, democrático e psicológico, centrado na questão do indivíduo e da liberdade.</p>
+<p>O tom é deliberadamente pessimista, como indicam os provérbios e citações finais sobre a troca de senhores. Mas os trechos também registram nuances: o partido democrático, mesmo oligárquico, produz efeitos democráticos limitados sobre o Estado, eleva a importância das massas e representa um progresso nos direitos públicos. A conclusão não é a irrelevância da democracia, mas a impossibilidade de realizá-la plenamente por meio da organização que ela mesma exige — uma tensão que o fragmento sobre a guerra, com a adesão da social-democracia alemã ao Imperador, apresenta como confirmação histórica imediata.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../notes/22_aula9.html" class="pagination-link" aria-label="Fichamento">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Fichamento</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../notes/24_aula10.html" class="pagination-link" aria-label="Fichamento">
+        <span class="nav-page-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Fichamento</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
