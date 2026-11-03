@@ -51,6 +51,7 @@ book:
       chapters:    
         - notes/23_aula10.qmd
         - notes/24_aula10.qmd
+        - notes/25_aula10.qmd
 format:
   html:
     theme: 

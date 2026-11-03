@@ -1,0 +1,1402 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.25">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>25&nbsp; Fichamento – Teoria Política II</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../notes/24_aula10.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-707d8167ce6003fca903bfe2be84ab7f.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-70a47bd5681a7291082a5b9f83d58762.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-2c09ffef55b6bc6202b1c328d209c809.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-70a47bd5681a7291082a5b9f83d58762.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>
+body {
+  text-align: justify;
+}
+</style>
+
+
+</head>
+
+<body class="nav-sidebar floating fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/23_aula10.html">Aula 10</a></li><li class="breadcrumb-item"><a href="../notes/25_aula10.html"><span class="chapter-number">25</span>&nbsp; <span class="chapter-title">Fichamento</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="../index.html" class="sidebar-logo-link">
+      </a>
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Teoria Política II</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Prefácio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 1</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/01_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/02_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 2</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/03_aula2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/04_aula2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 3</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/05_aula3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/06_aula3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 4</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/07_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/08_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/09_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 5</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/10_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/11_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/12_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 6</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/13_aula6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/14_aula6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 7</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/15_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/16_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/17_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 8</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-8" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/18_aula8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/19_aula8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 9</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-9" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/20_aula9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/21_aula9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/22_aula9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 10</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-10" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/23_aula10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/24_aula10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/25_aula10.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">25</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/23_aula10.html">Aula 10</a></li><li class="breadcrumb-item"><a href="../notes/25_aula10.html"><span class="chapter-number">25</span>&nbsp; <span class="chapter-title">Fichamento</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">25</span>&nbsp; <span class="chapter-title">Fichamento</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><strong>Referência:</strong> SCHUMPETER, Joseph (1975). <em>Capitalism, Socialism and Democracy</em>. New York: Harper Torchbooks. Cap. XXI, “The Classical Doctrine of Democracy” (pp.&nbsp;250–268); Cap. XXII, “Another Theory of Democracy” (pp.&nbsp;269–283); Cap. XXIII, “The Inference” (pp.&nbsp;284–302).</p>
+<section id="síntese" class="level2" data-number="25.1">
+<h2 data-number="25.1" class="anchored" data-anchor-id="síntese"><span class="header-section-number">25.1</span> Síntese</h2>
+<p>Os três capítulos formam um argumento contínuo, em três movimentos: demolição, reconstrução e aplicação.</p>
+<p>No <strong>cap. XXI</strong>, Schumpeter desmonta a “doutrina clássica” da democracia, herdada do século XVIII. Segundo essa doutrina, o povo decide as questões por meio de representantes que executam sua vontade, e assim se realiza o bem comum. A doutrina cai porque seus dois pilares não existem:</p>
+<ul>
+<li><strong>Não há bem comum único.</strong> Os valores últimos estão além da lógica e divergem.</li>
+<li><strong>Não há vontade popular racional e determinada.</strong> A psicologia do cidadão em política é infantilizada, associativa e afetiva. A vontade que aparece no processo político é em grande parte “fabricada” por grupos interessados e por líderes: é o produto, e não o motor, do processo político.</li>
+</ul>
+<p>A doutrina sobrevive por razões extrarracionais: o lastro religioso protestante, a associação com histórias nacionais, a adequação a sociedades pequenas e simples, e a conveniência retórica para os políticos.</p>
+<p>No <strong>cap. XXII</strong>, Schumpeter propõe “outra teoria”, invertendo os papéis: o povo não decide questões, mas <strong>produz um governo</strong>. A democracia é o arranjo institucional em que indivíduos adquirem o poder de decidir por meio de uma <strong>luta competitiva pelo voto popular</strong>. Essa definição tem vantagens:</p>
+<ul>
+<li>dá um critério operacional (o <em>modus procedendi</em>);</li>
+<li>reconhece o fato da liderança;</li>
+<li>admite que a competição é imperfeita, como na economia;</li>
+<li>esclarece a relação, limitada, com a liberdade individual;</li>
+<li>reduz o controle popular à possibilidade de não reeleger.</li>
+</ul>
+<p>Aplicada ao modelo inglês, a teoria explica as funções do primeiro-ministro, do gabinete e do parlamento. A legislação é subproduto da luta pelo poder, assim como a produção é subproduto do lucro. Os partidos são grupos organizados para essa competição, e não comunidades de princípio.</p>
+<p>No <strong>cap. XXIII</strong>, Schumpeter tira as consequências.</p>
+<ul>
+<li><strong>Relação entre socialismo e democracia.</strong> Entre eles não há relação necessária nem incompatibilidade.</li>
+<li><strong>Implicações da teoria.</strong> A democracia é o “governo do político profissional”. Ela é ineficiente, porque a energia dos governantes se gasta na luta e as políticas se distorcem para o curto prazo. A qualidade dos selecionados é questionável.</li>
+<li><strong>Condições de êxito do método democrático:</strong>
+<ol type="1">
+<li>material humano político de alta qualidade;</li>
+<li>esfera limitada de decisão política efetiva;</li>
+<li>burocracia forte e independente;</li>
+<li>autocontrole democrático, isto é, tolerância, disciplina parlamentar, não interferência do eleitor e consenso sobre os princípios estruturais da sociedade.</li>
+</ol></li>
+<li><strong>Capitalismo.</strong> A democracia moderna é produto do capitalismo, que se qualificou bem para ela no seu apogeu, mas vai perdendo essas vantagens.</li>
+<li><strong>Socialismo maduro.</strong> Pode restabelecer o consenso estrutural e reduzir os antagonismos. Em compensação, carece de limites automáticos à esfera política e concentra um poder imenso sobre os trabalhadores. A democracia socialista pode acabar sendo “mais uma farsa do que a democracia capitalista jamais foi”. Em nenhum caso ela trará mais liberdade pessoal nem a realização dos ideais clássicos.</li>
+</ul>
+</section>
+<section id="a-doutrina-clássica-da-democracia-cap.-xxi" class="level2" data-number="25.2">
+<h2 data-number="25.2" class="anchored" data-anchor-id="a-doutrina-clássica-da-democracia-cap.-xxi"><span class="header-section-number">25.2</span> A doutrina clássica da democracia (cap. XXI)</h2>
+<section id="o-bem-comum-e-a-vontade-do-povo" class="level3" data-number="25.2.1">
+<h3 data-number="25.2.1" class="anchored" data-anchor-id="o-bem-comum-e-a-vontade-do-povo"><span class="header-section-number">25.2.1</span> O bem comum e a vontade do povo</h3>
+<p>Schumpeter formula a definição clássica: “the democratic method is that institutional arrangement for arriving at political decisions which realizes the common good by making the people itself decide issues through the election of individuals who are to assemble in order to carry out its will.”</p>
+<p>A doutrina supõe que existe um bem comum, evidente para qualquer pessoa racional, e uma vontade comum correspondente. Quem discorda seria ignorante, estúpido ou antissocial. O autor opõe três refutações.</p>
+<ul>
+<li><strong>Não há bem comum unicamente determinado.</strong> Pessoas e grupos divergem não por falta de esclarecimento, mas porque os valores últimos estão “além do alcance da mera lógica”. Exemplo: há americanos que querem que o país se arme e combata pelo que considera justo no mundo inteiro, e há quem queira que o país cuide dos próprios problemas. Não há argumento racional que una essas posições.</li>
+<li><strong>Um bem comum aceito não resolve as questões concretas.</strong> Mesmo que se aceitasse um bem comum definido, como o máximo de satisfação econômica dos utilitaristas, ele não daria respostas para cada caso: presente versus futuro, socialismo versus capitalismo. Quem quer saúde pode divergir sobre vacinação e vasectomia. Os utilitaristas “saw little beyond the world of an eighteenth-century ironmonger”.</li>
+<li><strong>A vontade geral desaparece.</strong> Sem um bem comum único, a <em>volonté générale</em> rousseauniana “vanishes into thin air”. Os dois pilares da doutrina “crumble into dust”.</li>
+</ul>
+</section>
+<section id="a-vontade-do-povo-e-a-volição-individual" class="level3" data-number="25.2.2">
+<h3 data-number="25.2.2" class="anchored" data-anchor-id="a-vontade-do-povo-e-a-volição-individual"><span class="header-section-number">25.2.2</span> A vontade do povo e a volição individual</h3>
+<p>Mesmo que se fale de uma “vontade” resultante das vontades individuais, ela não teria <strong>unidade racional</strong> nem <strong>sanção racional</strong>. Não teria nem dignidade ética nem coerência que a credenciassem como expressão do “que o povo quer”.</p>
+<ul>
+<li><strong>Premissas irrealistas.</strong> A doutrina exige que cada cidadão tenha uma vontade definida sobre cada questão, observe e interprete os fatos corretamente e chegue a conclusões racionais de forma independente. As notas acrescentam:
+<ul>
+<li>a igualdade entre os cidadãos não pode ser factualmente verdadeira; o autor lembra o ostracismo;</li>
+<li>o sentido original de “propaganda” remete à <em>congregatio de propaganda fide</em>.</li>
+</ul></li>
+<li><strong>Maiorias e compromissos.</strong> Decisões majoritárias não correspondem necessariamente ao que o povo “realmente quer”.
+<ul>
+<li>Em questões quantitativas, o compromisso é possível.</li>
+<li>Em questões qualitativas (perseguir hereges, ir à guerra), o compromisso é inviável ou produz resultados que ninguém queria.</li>
+</ul></li>
+<li><strong>Resultados não democráticos que o povo aprova.</strong> O caso de Napoleão é ilustrativo. Com a Concordata (1801) e os Artigos Orgânicos (1802), ele obteve um arranjo religioso que satisfazia a maioria dos franceses. Um processo democrático, dividido entre clericais e anticlericais, jamais o teria produzido.</li>
+<li><strong>Conclusão da seção.</strong> Resultados que agradam ao povo podem vir de métodos não democráticos. Portanto, o valor da democracia não pode residir em sua capacidade de “realizar a vontade do povo”.</li>
+</ul>
+</section>
+<section id="a-natureza-humana-na-política" class="level3" data-number="25.2.3">
+<h3 data-number="25.2.3" class="anchored" data-anchor-id="a-natureza-humana-na-política"><span class="header-section-number">25.2.3</span> A natureza humana na política</h3>
+<p>Schumpeter apoia-se na crítica ao intelectualismo: Graham Wallas, Ribot, Freud e o <em>Mind and Society</em> de Pareto.</p>
+<ul>
+<li><strong>Psicologia das multidões.</strong> Le Bon mostrou a dissolução da responsabilidade e do controle moral nas aglomerações. O fenômeno não se restringe às multidões físicas: atinge parlamentos, conselhos de guerra, leitores de jornal e ouvintes de rádio.</li>
+<li><strong>O argumento da publicidade.</strong> O consumidor também é influenciável. Contudo, seus desejos são disciplinados pela experiência repetida e pelas consequências imediatas: a dona de casa sabe distinguir alimentos e o comprador conhece sapatos. Nos produtores, há ainda a pressão do lucro e a racionalização tayloriana.</li>
+<li><strong>O campo da realidade.</strong> O cidadão tem senso de realidade e responsabilidade nas coisas que o afetam diretamente: família, negócios, município e classe.
+<ul>
+<li>Os assuntos locais se assemelham à gestão de uma empresa.</li>
+<li>Nas questões nacionais de interesse pecuniário direto, há uma racionalidade pronta, mas de curto prazo e corruptível. A nota 13 lembra que os benthamitas ignoraram a corrupção de massas.</li>
+</ul></li>
+<li><strong>Perda do senso de realidade.</strong> Fora desse campo, nas grandes questões nacionais e internacionais, o senso de realidade se perde e não há vontade efetiva.
+<ul>
+<li>O cidadão é “a member of an unworkable committee, the committee of the whole nation”.</li>
+<li>Dedica à política menos esforço disciplinado do que a uma partida de bridge (nota 15).</li>
+<li>Exemplo: o advogado que estuda com rigor os autos de um caso, mas lê seu jornal sem esforço crítico algum.</li>
+<li>A educação não resolve: “people cannot be carried up the ladder”.</li>
+</ul></li>
+<li><strong>A tese central:</strong> “the typical citizen drops down to a lower level of mental performance as soon as he enters the political field. He argues and analyzes in a way which he would readily recognize as infantile within the sphere of his real interests. He becomes a primitive again. His thinking becomes associative and affective.”</li>
+</ul>
+</section>
+<section id="a-vontade-fabricada" class="level3" data-number="25.2.4">
+<h3 data-number="25.2.4" class="anchored" data-anchor-id="a-vontade-fabricada"><span class="header-section-number">25.2.4</span> A vontade fabricada</h3>
+<p>O autor tira daí duas consequências.</p>
+<ul>
+<li><strong>Impulsos extrarracionais e moral relaxada.</strong> Na esfera política, cedem-se os padrões morais e predominam impulsos extrarracionais ou irracionais.</li>
+<li><strong>A vontade é fabricada.</strong> Grupos com interesses a promover (“an ax to grind”), políticos profissionais e interesses econômicos “fashion and, within very wide limits, even create the will of the people”. Trata-se de uma “manufactured will”: “the will of the people is the product and not the motive power of the political process”.</li>
+</ul>
+<p>A fabricação segue a técnica publicitária, mas sem a salvaguarda da experiência do consumidor: “The picture of the prettiest girl that ever lived will in the long run prove powerless to maintain the sales of a bad cigarette”. Na política, não há esse teste. Decisões erradas têm efeitos remotos, difusos e difíceis de imputar.</p>
+<ul>
+<li>A informação política eficaz é adulterada ou seletiva. Nota 18: “Selective information… is an attempt to lie by speaking the truth.”</li>
+<li>A nota 19 registra a hostilidade dos políticos ao referendo.</li>
+<li>Jefferson e Lincoln, ao confiarem no povo, só têm razão no longo prazo. A história, porém, é uma sucessão de situações de curto prazo, em que as questões são “raised and decided for them”.</li>
+</ul>
+</section>
+<section id="razões-da-sobrevivência-da-doutrina-clássica" class="level3" data-number="25.2.5">
+<h3 data-number="25.2.5" class="anchored" data-anchor-id="razões-da-sobrevivência-da-doutrina-clássica"><span class="header-section-number">25.2.5</span> Razões da sobrevivência da doutrina clássica</h3>
+<p>Diante de tantas evidências, por que a doutrina persiste? Schumpeter aponta quatro razões.</p>
+<ol type="1">
+<li><strong>Associação com o cristianismo protestante.</strong> A doutrina funcionou como substituto ou complemento religioso: <em>vox populi, vox dei</em>. A ideia de que o Redentor morreu por todos sanciona o princípio “everyone to count for one”. Por isso a discordância é tratada como pecado e não como erro, e a democracia vira ideal, bandeira e fé, imune à refutação. Nota 21: o “created equal” de Lincoln.</li>
+<li><strong>Associação com histórias nacionais aprovadas.</strong> A independência americana foi apresentada como luta do “povo contra os governantes”. As oposições oitocentistas a governos decadentes, sobretudo na Itália, usaram a linguagem democrática. Nota 22: os assassinos de César também usaram fraseologia democrática.</li>
+<li><strong>Adequação a sociedades pequenas e indiferenciadas.</strong> A doutrina se ajusta razoavelmente à Suíça e aos EUA anteriores à Primeira Guerra. Isso, porém, só ocorre porque nesses casos não há grandes decisões a tomar. A exceção, quando houve uma questão de fundo, foi a Guerra Civil.</li>
+<li><strong>Conveniência para os políticos.</strong> A fraseologia lisonjeia as massas, permite evadir responsabilidades e esmagar adversários “em nome do povo”.</li>
+</ol>
+</section>
+</section>
+<section id="outra-teoria-da-democracia-cap.-xxii" class="level2" data-number="25.3">
+<h2 data-number="25.3" class="anchored" data-anchor-id="outra-teoria-da-democracia-cap.-xxii"><span class="header-section-number">25.3</span> Outra teoria da democracia (cap. XXII)</h2>
+<section id="competição-pela-liderança-política" class="level3" data-number="25.3.1">
+<h3 data-number="25.3.1" class="anchored" data-anchor-id="competição-pela-liderança-política"><span class="header-section-number">25.3.1</span> Competição pela liderança política</h3>
+<p>Schumpeter inverte a ordem da doutrina clássica. A seleção de representantes deixa de ser secundária em relação à decisão de questões e passa a ser o objetivo primário: “the role of the people is to produce a government, or else an intermediate body which in turn will produce a national executive”.</p>
+<p>A nova definição: “<strong>the democratic method is that institutional arrangement for arriving at political decisions in which individuals acquire the power to decide by means of a competitive struggle for the people’s vote</strong>.”</p>
+<p>Ele enumera sete vantagens.</p>
+<ol type="1">
+<li><strong>Critério de distinção.</strong> A definição permite distinguir governos democráticos dos demais pelo <em>modus procedendi</em>, verificável na maioria dos casos. A monarquia parlamentar inglesa é democrática. A monarquia “constitucional”, em que o monarca nomeia o gabinete livremente, não é.</li>
+<li><strong>Reconhecimento da liderança.</strong> “Collectives act almost exclusively by accepting leadership”. A doutrina clássica atribuía ao eleitorado uma iniciativa irreal. Na nova teoria, a vontade fabricada entra “on the ground floor”.</li>
+<li><strong>Volições de grupo genuínas.</strong> Elas existem, como o desejo de independência de um povo ou certos interesses econômicos, mas ficam latentes até que um líder as organize e transforme em fatores políticos.</li>
+<li><strong>Competição imperfeita.</strong> Como na economia, a competição política nunca é perfeita.
+<ul>
+<li>O critério é a “free competition for a free vote”.</li>
+<li>Exclui a insurreição militar, mas inclui formas “injustas” ou fraudulentas de competição.</li>
+<li>Há um contínuo de casos que vai da democracia à autocracia.</li>
+</ul></li>
+<li><strong>Liberdade individual.</strong> A democracia não garante mais liberdade individual do que outros métodos.
+<ul>
+<li>A liberdade de competir pela liderança pressupõe considerável liberdade de discussão e de imprensa, e “it is all there is to that relation”.</li>
+<li>Nota 6: cada um é livre para concorrer à liderança “in the same sense in which everyone is free to start another textile mill”.</li>
+</ul></li>
+<li><strong>Formar e destituir governos.</strong> Produzir um governo inclui destituí-lo. O controle popular reduz-se à recusa de reeleger. Revoltas espontâneas contra os governantes são contrárias ao espírito do método.</li>
+<li><strong>Representação proporcional.</strong> A vontade da maioria não é a vontade do povo, e a doutrina clássica não sabe resolver esse impasse.
+<ul>
+<li>Se a função do voto é aceitar uma liderança, caem as premissas da representação proporcional e o sistema majoritário passa a corresponder à lógica do método.</li>
+<li>A representação proporcional pode impedir governos eficientes. O autor remete a Hermens, <em>The Trojan Horse of Democracy</em>.</li>
+</ul></li>
+</ol>
+</section>
+<section id="o-princípio-aplicado" class="level3" data-number="25.3.2">
+<h3 data-number="25.3.2" class="anchored" data-anchor-id="o-princípio-aplicado"><span class="header-section-number">25.3.2</span> O princípio aplicado</h3>
+<p><strong>A eleição do líder.</strong> O voto decide, na prática, “who the leading man shall be”, isto é, o primeiro-ministro. No caso americano, o presidente é ao mesmo tempo primeiro-ministro e único ministro (nota 10).</p>
+<p><strong>O parlamento produz o governo.</strong> Na prática inglesa, o líder do partido vitorioso é designado pelo Parlamento e “kisses hands” ao ser nomeado pelo monarca.</p>
+<ul>
+<li><strong>Composição do gabinete.</strong> O premiê escolhe:
+<ul>
+<li>veteranos do partido;</li>
+<li>líderes de segunda linha que não podem ser ignorados;</li>
+<li>jovens em ascensão, para “extract the brains from below the gangway”;</li>
+<li>eventualmente, homens tecnicamente qualificados.</li>
+</ul></li>
+<li>Nota 13: “political values should count primarily and fitness only incidentally”.</li>
+<li>O poder de dissolução é uma arma do premiê. A França se desvia desse padrão, como mostra o caso Poincaré (nota 14).</li>
+</ul>
+<p><strong>Os três elementos da liderança do premiê.</strong> O exemplo da campanha de Midlothian (Gladstone contra Disraeli, 1879–80) mostra como o líder conquista o eleitorado diretamente. A posição do premiê tem três elementos:</p>
+<ul>
+<li>líder de seu partido no Parlamento;</li>
+<li>líder do Parlamento como um todo. Peel chegou a coagir o próprio partido com os votos do adversário;</li>
+<li>líder nacional da opinião pública.</li>
+</ul>
+<p>O Parlamento “decides by acceptance rather than by initiative”. Notas 16 e 17:</p>
+<ul>
+<li>O cargo de premiê tem uma história longa: Danby, Guilherme III, Walpole.</li>
+<li>“Sole minister” era usado como opróbrio.</li>
+<li>O jovem Pitt foi o primeiro espécime completo.</li>
+<li>Gladstone mantinha deferência para com a coroa.</li>
+</ul>
+<p><strong>O gabinete.</strong> É um órgão de “dupla face”: parlamento em miniatura e instância de liderança intermediária. O povo obtém “results they never thought of”. Nota 18: as origens do gabinete remontam à <em>cabal</em> e à <em>junta whig</em>.</p>
+<p><strong>Legislação e administração.</strong> O Parlamento legisla e administra (o orçamento, por exemplo). Decidir questões, porém, é a matéria da luta, como uma colina numa batalha.</p>
+<ul>
+<li>“Every vote is a vote of confidence.”</li>
+<li>O premiê escolhe as questões que melhor servem à luta. Peel: “Jamaica was a good horse to start.”</li>
+<li>Nota 21: a prática da segunda leitura.</li>
+</ul>
+<p><strong>Exceções.</strong> A liderança nunca é absoluta, e os seguidores conservam certa liberdade:</p>
+<ul>
+<li>Chamberlain rompeu com Gladstone na questão irlandesa;</li>
+<li>“only mediocrities can be counted on for loyalty”;</li>
+<li>Disraeli cercava-se de homens de segunda ordem.</li>
+</ul>
+<p>Algumas questões também escapam à máquina partidária e são levadas por outsiders e cruzados, como Cobden.</p>
+</section>
+<section id="a-função-social-como-subproduto" class="level3" data-number="25.3.3">
+<h3 data-number="25.3.3" class="anchored" data-anchor-id="a-função-social-como-subproduto"><span class="header-section-number">25.3.3</span> A função social como subproduto</h3>
+<p>A função social do parlamento, a legislação, é cumprida “incidentally — in the same sense as production is incidental to the making of profits”.</p>
+<ul>
+<li><strong>Os candidatos fazem ofertas e o eleitor aceita ou recusa.</strong> A escolha do eleitorado também é moldada: ele não inicia, apenas responde a essas ofertas.</li>
+<li><strong>O partido não é o que Burke dizia.</strong> Para Burke, o partido seria um grupo unido “upon some principle”. Para Schumpeter, “a party is a group whose members propose to act in concert in the competitive struggle for political power”. Os princípios funcionam como as marcas de uma loja de departamentos.</li>
+<li><strong>A máquina partidária responde à incapacidade do eleitorado.</strong> Partido e máquina são resposta a um eleitorado “incapable of action other than a stampede”, à maneira das associações comerciais.</li>
+<li>Conclusão do capítulo: “The psycho-technics of party management and party advertising, slogans and marching tunes, are not accessories. They are of the essence of politics. So is the political boss.”</li>
+</ul>
+</section>
+</section>
+<section id="a-inferência-cap.-xxiii" class="level2" data-number="25.4">
+<h2 data-number="25.4" class="anchored" data-anchor-id="a-inferência-cap.-xxiii"><span class="header-section-number">25.4</span> A inferência (cap. XXIII)</h2>
+<section id="socialismo-e-democracia-nem-implicação-nem-incompatibilidade" class="level3" data-number="25.4.1">
+<h3 data-number="25.4.1" class="anchored" data-anchor-id="socialismo-e-democracia-nem-implicação-nem-incompatibilidade"><span class="header-section-number">25.4.1</span> Socialismo e democracia: nem implicação nem incompatibilidade</h3>
+<p>O capítulo responde à questão de fundo. Os socialistas afirmam que a democracia implica o socialismo e que não há verdadeira democracia sem ele. Os críticos americanos afirmam que o planejamento, e mais ainda o socialismo, é incompatível com a democracia. As duas posições se explicam pelo desejo de conquistar um povo que crê fervorosamente na democracia.</p>
+<p>A resposta de Schumpeter, dados os seus conceitos de socialismo e de democracia: “there is no necessary relation: the one can exist without the other. At the same time there is no incompatibility: in appropriate states of the social environment the socialist engine can be run on democratic principles.”</p>
+<p>A questão relevante passa a ser se o método democrático funciona melhor ou pior no socialismo do que no capitalismo. Para respondê-la, é preciso formular as condições de êxito do método.</p>
+</section>
+<section id="implicações-da-teoria-da-liderança-competitiva" class="level3" data-number="25.4.2">
+<h3 data-number="25.4.2" class="anchored" data-anchor-id="implicações-da-teoria-da-liderança-competitiva"><span class="header-section-number">25.4.2</span> Implicações da teoria da liderança competitiva</h3>
+<p><strong>A democracia como governo do político profissional.</strong> A democracia “does not mean and cannot mean that the people actually rule”. Significa apenas que o povo pode aceitar ou recusar quem vai governá-lo, mediante livre competição. Daí: “democracy is the rule of the politician”.</p>
+<ul>
+<li>A ideia de que a política não deve ser profissão “is just ideology”. Fora da Suíça, a política moderna é inevitavelmente uma carreira, com um interesse profissional individual e um interesse de grupo da profissão política.</li>
+<li>Essa constatação resolve enigmas, como o fato de os políticos frequentemente não servirem aos interesses de sua classe. O autor cita a frase atribuída a um dos políticos mais bem-sucedidos da história: “What businessmen do not understand is that exactly as they are dealing in oil so I am dealing in votes.”</li>
+<li><strong>Notas.</strong>
+<ul>
+<li>A nota 1 trata dos advogados nas câmaras francesas (Waldeck-Rousseau, Poincaré): em regra, o sucesso no foro e o sucesso na política não andam juntos.</li>
+<li>A nota 3 recusa a acusação de cinismo. Cínico seria render culto a slogans dos quais se ri em privado. O esquema do lucro também não exclui ideais nem senso de dever no homem de negócios.</li>
+</ul></li>
+<li><strong>No socialismo, nada muda.</strong> O médico ou engenheiro que busca o sucesso na profissão continuará sendo um tipo distinto daquele que quer reformar as instituições do país.</li>
+</ul>
+<p><strong>Ineficiência administrativa.</strong> A eficiência do governo democrático é prejudicada por duas razões: a perda de energia na luta incessante e a necessidade de dobrar as políticas às exigências da guerra política. Ambas são corolários de a legislação e a administração serem subprodutos da luta pelo cargo.</p>
+<ul>
+<li><strong>A França (1871–1940).</strong> Governar ali era como “trying to build a pyramid from billiard balls”. Mesmo na Inglaterra, onde os governos duram cerca de cinco ou seis anos, o premiê precisa vigiar adversários, conduzir o rebanho e controlar o gabinete. Com o Parlamento em sessão, tem sorte se lhe sobram duas horas pela manhã para pensar.</li>
+<li><strong>A crise de 1914.</strong> A nota 4 dá um exemplo “portentoso”: a passividade do governo Asquith entre o assassinato do arquiduque e as declarações de guerra. O autor rejeita a tese de que esse governo queria a guerra e sugere que os ministros estavam absortos em seu jogo político.</li>
+<li><strong>Viés de curto prazo.</strong> O “dealing in votes” impõe uma visão de curto prazo e dificulta os interesses de longo prazo. A política externa ameaça degenerar em política doméstica, e a dosagem das medidas segue as chances eleitorais, não o interesse nacional.</li>
+<li><strong>Imagens.</strong> O premiê é como o cavaleiro tão ocupado em manter-se na sela que não pode planejar a cavalgada, ou como o general tão ocupado em garantir a obediência do exército que deixa a estratégia de lado. Na França e na Itália, essa é uma das fontes do sentimento antidemocrático.</li>
+</ul>
+<p><strong>Atenuantes da ineficiência.</strong></p>
+<ul>
+<li>Os casos insuportáveis se explicam muitas vezes por um padrão social inadequado ao método. Daí que a crítica se reduz à afirmação de que o êxito depende de condições.</li>
+<li>As alternativas não estão livres dos mesmos vícios. Abrir caminho numa corte também consome energia e distorce os juízos, embora menos publicamente.</li>
+<li>Uma eficiência governamental menor pode ser justamente o que se deseja: “We certainly do not want to be the objects of dictatorial efficiency, mere material for deep games”. Um Gosplan americano violaria o espírito e a estrutura orgânica da república.</li>
+<li>Arranjos institucionais podem aliviar a pressão. O “primeiro-ministro” americano não responde por cada medida nem tem assento no Congresso, e por isso pode poupar suas forças.</li>
+</ul>
+<p><strong>A qualidade dos selecionados.</strong> O argumento conhecido diz que o método cria políticos profissionais e os converte em administradores e “estadistas” amadores, os “judges without law and diplomatists without French” de Macaulay, que arruínam o serviço público. Há ainda um ponto mais grave: as qualidades de um bom candidato não são as de um bom administrador, e “the politician who is a good tactician can successfully survive any number of administrative miscarriages”.</p>
+<p>Os atenuantes:</p>
+<ul>
+<li>nenhum sistema de seleção, com a possível exceção do capitalismo competitivo, testa exclusivamente a capacidade de desempenho, como um haras seleciona seu campeão do Derby;</li>
+<li>o político conhece profissionalmente uma coisa muito importante, “the handling of men”;</li>
+<li>a conquista da liderança supõe força pessoal e aptidões úteis;</li>
+<li>há “many rocks in the stream” que barram “the moron or the windbag”.</li>
+</ul>
+<p>A evidência factual tampouco é conclusiva. É fácil listar fracassos democráticos, e é igualmente fácil listar sucessos. Todos os generais da república romana eram políticos que obtinham comando por cargos eletivos. Houve desastres por isso, mas no conjunto “these politician-soldiers did remarkably well”. A única explicação possível leva às condições de êxito.</p>
+</section>
+<section id="condições-de-êxito-do-método-democrático" class="level3" data-number="25.4.3">
+<h3 data-number="25.4.3" class="anchored" data-anchor-id="condições-de-êxito-do-método-democrático"><span class="header-section-number">25.4.3</span> Condições de êxito do método democrático</h3>
+<p>Se o mesmo mecanismo funciona diferentemente em lugares e tempos distintos, seu funcionamento depende de condições extrínsecas. Isso compromete o autor com uma visão <strong>estritamente relativista</strong>: assim como não há argumento geral a favor ou contra o socialismo, não há “absolutely general case for or against the democratic method”. O argumento <em>ceteris paribus</em> fica comprometido, porque as “outras coisas” não podem ser iguais entre situações em que a democracia é viável e situações em que não é.</p>
+<p>A nota 5 define “êxito”: que o processo se reproduza estavelmente sem forçar o recurso a métodos não democráticos, e que lide com os problemas correntes de modo aceitável, no longo prazo, para todos os interesses politicamente relevantes. As condições se restringem às grandes nações industriais modernas.</p>
+<p><strong>Primeira condição: material humano de alta qualidade.</strong> Quem opera as máquinas partidárias, se elege e chega ao gabinete precisa ter qualidade suficiente.</p>
+<ul>
+<li>O método seleciona apenas entre os que se oferecem à vocação política. A luta competitiva desperdiça pessoal e energia, e o processo pode criar no setor político condições que repelem os mais capazes. Por isso, “it is not true that in a democracy people always have the kind and quality of government they want or merit”.</li>
+<li>A única garantia efetiva, segundo a experiência, é a existência de um <strong>estrato social</strong>, ele próprio produto de seleção severa, que se dedique à política “as a matter of course”. Esse estrato:
+<ul>
+<li>não deve ser nem exclusivo demais nem acessível demais;</li>
+<li>fornece quadros que passaram por testes em outros campos;</li>
+<li>transmite tradições, um código profissional e um fundo comum de opiniões.</li>
+</ul></li>
+<li><strong>Inglaterra:</strong> é o único país que cumpre plenamente a condição, e o único com uma “sociedade política” nesse sentido.</li>
+<li><strong>Weimar (1918–1933):</strong> os políticos eram honestos, razoáveis e conscienciosos, mas em sua maioria “distinctly below par”. A capacidade nacional desprezava a carreira política, e nenhuma classe a via como seu destino. A derrota diante de um líder antidemocrático revela a falta de liderança democrática inspiradora.</li>
+</ul>
+<p><strong>Segunda condição: alcance limitado da decisão política efetiva.</strong> Não se exige, como na doutrina clássica, que só se tratem politicamente as matérias que o povo compreende. A exigência é menos rigorosa, mas da mesma natureza.</p>
+<ul>
+<li>Retomando Burke a propósito das colônias americanas, o parlamento onipotente deve impor limites a si mesmo. Muitas medidas devem receber decisão apenas formal ou supervisória, sob pena de “legislative freaks”.</li>
+<li><strong>Exemplo do código penal.</strong> O método democrático decide se haverá codificação e certas “questões” selecionadas, como a criminalização de práticas sindicais ou patronais. No resto, é preciso aceitar o parecer dos especialistas e proteger a legislação dos “fits of vindictiveness and the fits of sentimentality” dos leigos.</li>
+<li><strong>Isso não implica limitar o Estado.</strong> Qualquer função pode entrar na esfera estatal sem virar matéria de luta política. Exemplos:
+<ul>
+<li>a independência dos juízes;</li>
+<li>o Banco de Inglaterra até 1914, corporação privada com funções públicas;</li>
+<li>a Interstate Commerce Commission, que estende a autoridade pública sem estender a decisão política;</li>
+<li>universidades estaduais financiadas “without any strings”.</li>
+</ul></li>
+<li>O poder de nomeação, se usado sem escrúpulo, pode corromper essas agências, mas isso não afeta o princípio.</li>
+</ul>
+<p><strong>Terceira condição: burocracia bem treinada e independente.</strong> A burocracia deve ter boa reputação e tradição, forte senso de dever e <em>esprit de corps</em>.</p>
+<ul>
+<li><strong>É a principal resposta</strong> ao argumento do governo de amadores e à objeção de que a democracia nem administra bem as cidades e, portanto, não poderia gerir todo o processo produtivo. É também o meio de cumprir a segunda condição quando a esfera pública é ampla.</li>
+<li><strong>Deve ser um poder em si mesma.</strong> Precisa ser forte o bastante para orientar e até instruir os ministros, com princípios próprios e independência para afirmá-los. Nomeação, estabilidade e promoção devem depender, de fato, da opinião corporativa da própria burocracia.</li>
+<li><strong>Recrutamento.</strong> O material humano é decisivo, e o treinamento é secundário. O ideal é um estrato social de qualidade e prestígio: “not too rich, not too poor, not too exclusive, not too accessible”.</li>
+<li><strong>Origem histórica.</strong> As burocracias europeias vêm de uma longa evolução, desde os <em>ministeriales</em> medievais (servos selecionados para funções administrativas e militares que ascenderam à pequena nobreza). Ela “cannot be created in a hurry. It cannot be ‘hired’ with money”. Cresce sob qualquer método político, e “its expansion is the one certain thing about our future”.</li>
+<li>A nota 6 adverte que essa resposta não é ideal, mas é a única realista.</li>
+</ul>
+<p><strong>Quarta condição: autocontrole democrático.</strong> Não basta que todos os grupos acatem a legislação e as ordens legais. O autocontrole exige muito mais.</p>
+<ul>
+<li><strong>Eleitorados e parlamentos</strong> devem ter nível intelectual e moral para resistir “the offerings of the crook and the crank”. As propostas devem esperar “in an orderly breadline” e não “rush the shop”, o que implica muita subordinação voluntária.</li>
+<li><strong>Parlamentares</strong> devem resistir à tentação de derrubar ou embaraçar o governo a cada oportunidade.
+<ul>
+<li>Os governistas aceitam a liderança e o programa do governo.</li>
+<li>A oposição aceita a liderança do “shadow cabinet” e mantém a guerra política dentro de regras.</li>
+<li>A violação habitual dessa norma “spells the beginning of the end of a democracy”. Ela exige a dose certa de tradicionalismo, que as regras de procedimento e etiqueta parlamentar protegem.</li>
+</ul></li>
+<li><strong>Eleitores fora do parlamento</strong> devem respeitar a divisão do trabalho: não retirar a confiança facilmente entre eleições e reconhecer que, após a eleição, “political action is his business and not theirs”.
+<ul>
+<li>O princípio, reconhecido desde Burke, contraria a doutrina clássica e significa abandoná-la. Se o povo decidisse as questões, nada seria mais natural do que instruir os representantes, como nos <em>cahiers</em> dos Estados Gerais de 1789.</li>
+<li>Pela mesma lógica, deveria valer o veto ao bombardeio de parlamentares com cartas e telegramas.</li>
+<li>A prática democrática bem-sucedida tem sido hostil ao “political back-seat driving”, a ponto de recorrer à diplomacia secreta e a mentiras sobre intenções e compromissos.</li>
+</ul></li>
+<li><strong>Tolerância.</strong> É preciso grande tolerância à diferença de opinião, nunca absoluta. Todo aspirante não excluído legalmente deve poder apresentar seu caso sem provocar desordem. Isso exige respeito genuíno pela opinião alheia e disposição a subordinar a própria.</li>
+</ul>
+<p><strong>Síntese das condições.</strong> O autocontrole exige um caráter e hábitos nacionais que nem sempre puderam se desenvolver e que o próprio método não produz. A democracia funciona plenamente apenas se todos os interesses relevantes forem praticamente unânimes na lealdade ao país e aos “structural principles of the existing society”.</p>
+<ul>
+<li>Quando esses princípios são contestados e a nação se divide em dois campos, a democracia funciona em desvantagem.</li>
+<li>Quando estão em jogo interesses e ideais sobre os quais não se admite compromisso, ela pode deixar de funcionar.</li>
+<li><strong>Tempos turbulentos.</strong> Todas as democracias reconhecem situações em que é razoável trocar a liderança competitiva pela monopolística.
+<ul>
+<li>Na Roma antiga, a constituição previa o <em>magister populi</em>, ou <em>dictator</em>.</li>
+<li>O presidente dos EUA adquire, em certas condições, poderes de ditador no sentido romano.</li>
+<li>Se o monopólio é limitado no tempo ou a uma emergência, o princípio democrático fica apenas suspenso. Se não é limitado no tempo, tende a se tornar ilimitado em tudo o mais, e o princípio é abolido: é a ditadura no sentido atual.</li>
+<li>A nota 7 lembra que a autocracia imperial romana só usou o cargo de ditador no caso de César. A ditadura de Sula foi uma magistratura temporária para a reforma constitucional.</li>
+</ul></li>
+</ul>
+</section>
+<section id="democracia-no-capitalismo" class="level3" data-number="25.4.4">
+<h3 data-number="25.4.4" class="anchored" data-anchor-id="democracia-no-capitalismo"><span class="header-section-number">25.4.4</span> Democracia no capitalismo</h3>
+<p><strong>Origem burguesa.</strong> A ideologia democrática da doutrina clássica repousa num esquema racionalista da ação humana e dos valores, o que basta para sugerir sua origem burguesa (remissão ao cap. XI).</p>
+<ul>
+<li>A história confirma: a democracia moderna surgiu com o capitalismo e em conexão causal com ele.</li>
+<li>A prática também confirma: a democracia como liderança competitiva foi “the political tool” com que a burguesia reconstruiu e racionalizou a estrutura social anterior.</li>
+<li>O método também funciona em sociedades extra e pré-capitalistas, mas “modern democracy is a product of the capitalist process”.</li>
+</ul>
+<p><strong>Primeira vantagem do capitalismo: a limitação da esfera política.</strong> A burguesia tem uma solução própria para reduzir a esfera da decisão política a proporções manejáveis: limitar a autoridade pública.</p>
+<ul>
+<li>Seu ideal é o <strong>Estado parcimonioso</strong>, que garante a legalidade burguesa e uma moldura firme à iniciativa individual.</li>
+<li>Somadas as tendências pacifistas e livre-cambistas da sociedade burguesa, o papel da decisão política pode ser reduzido quase à vontade.</li>
+<li><strong>Avaliação.</strong> Esse Estado “has no doubt ceased to appeal to us”, mas é absurdo negar que é uma solução e que “bourgeois democracy is democracy”. Quanto mais suas cores esmaecem, mais importa reconhecer:
+<ul>
+<li>quão ampla e igual era a oportunidade que oferecia às famílias, se não aos indivíduos;</li>
+<li>quanta liberdade dava a quem passava em seus testes;</li>
+<li>quão bem resistiu, por décadas, a demandas hostis aos interesses burgueses.</li>
+</ul></li>
+</ul>
+<p><strong>Segunda vantagem: o autocontrole.</strong> É mais fácil praticar o autocontrole democrático para uma classe cujos interesses se atendem sendo deixada em paz do que para classes que tentam viver do Estado.</p>
+<ul>
+<li>O burguês absorto em seus negócios tende a tolerar diferenças e respeitar opiniões alheias enquanto seus interesses não são seriamente ameaçados, e essa atitude se difunde.</li>
+<li>A aristocracia fundiária inglesa aceitou a derrota de 1845 “with relatively good grace”. O trabalho inglês demorou a reivindicar privilégios.</li>
+<li>Em outros países houve desvios, chegando a uma política reduzida a luta de grupos de pressão. Ainda assim, dizer que “não pode” haver verdadeira democracia no capitalismo “is nevertheless an obvious over-statement”.</li>
+<li>A nota 8 corrige a afirmação: há desvios ligados a interesses capitalistas organizados. Pela doutrina clássica, os recursos privados frustram a vontade do povo. Pela teoria de Schumpeter, interferem no mecanismo da liderança competitiva.</li>
+</ul>
+<p><strong>Declínio dessas vantagens.</strong> O capitalismo vai perdendo rapidamente as duas vantagens. A democracia burguesa funciona com fricção crescente por dois motivos:</p>
+<ul>
+<li>a nação se divide sobre questões fundamentais da estrutura social;</li>
+<li>a burguesia falhou numa condição essencial. Produziu indivíduos bem-sucedidos que entraram numa classe política de origem não burguesa, mas não produziu um estrato político próprio, apesar das oportunidades das terceiras gerações industriais (remissão à Parte II).</li>
+</ul>
+<p>Daí um prognóstico pessimista para esse tipo de democracia e uma explicação para a aparente facilidade com que, em certos casos, ela se rendeu à ditadura.</p>
+</section>
+<section id="democracia-na-ordem-socialista" class="level3" data-number="25.4.5">
+<h3 data-number="25.4.5" class="anchored" data-anchor-id="democracia-na-ordem-socialista"><span class="header-section-number">25.4.5</span> Democracia na ordem socialista</h3>
+<p><strong>Herança ideológica.</strong> A ideologia do socialismo clássico é filha da ideologia burguesa, com o mesmo fundo racionalista e utilitarista. Os socialistas se apropriaram facilmente da doutrina clássica e descartaram como incoerentes os elementos inassimiláveis, como a proteção da propriedade. Esses credos podem sobreviver até em socialismos não democráticos, e “scribes and pharisees” cobrirão com frases qualquer distância entre credo e prática. Como o socialismo não democrático é perfeitamente possível, o que importa é a prática: quão bem o socialismo se qualifica para operar o método, caso tente.</p>
+<p><strong>Gestão pública não é gestão política.</strong> “No responsible person can view with equanimity the consequences of extending the democratic method, that is to say the sphere of ‘politics,’ to all economic affairs”. Mas o socialismo democrático não significa isso necessariamente: a extensão da gestão pública não implica a extensão correspondente da gestão política. A primeira pode absorver a economia enquanto a segunda permanece dentro dos limites do método.</p>
+<p><strong>O problema é mais grave no socialismo</strong>, por três razões:</p>
+<ul>
+<li>faltam as restrições automáticas que o esquema burguês impõe à esfera política;</li>
+<li>não se pode mais consolar-se com a ideia de que a ineficiência política garante a liberdade: “Lack of efficient management will spell lack of bread”;</li>
+<li>a solução é organizar o Conselho Central e os órgãos de gestão das indústrias de modo a isolá-los da interferência de políticos, de “fussing citizens’ committees” e dos próprios trabalhadores. Restariam apenas as ineficiências da burocracia, atenuáveis pela concentração de responsabilidade em indivíduos e por incentivos, penalidades, nomeações e promoções.</li>
+</ul>
+<p><strong>A Comissão de Socialização alemã (1919).</strong> Os socialistas sérios sabem que “democracia” não é a resposta. A comissão, presidida por Kautsky e com predomínio socialista, mostra isso:</p>
+<ul>
+<li>condenou unânime e francamente a eleição dos gerentes pelos trabalhadores das fábricas;</li>
+<li>tratou com desconfiança os conselhos operários;</li>
+<li>procurou afastar-se das ideias populares de “Democracia Industrial”;</li>
+<li>reforçou a autoridade e a independência do pessoal gerencial;</li>
+<li>preocupou-se em impedir que os gerentes perdessem a “vitalidade capitalista”.</li>
+</ul>
+<p>Os gerentes socialistas pouco difeririam dos capitalistas, e muitos seriam os mesmos indivíduos. A nota 9 observa que “Democracia Industrial” quer dizer, sobretudo, regra sindical sobre as relações de trabalho e representação operária na fábrica “monárquica”. Grande parte dela “will vanish into thin air in a socialist regime”, e isso não é tão ofensivo, porque muitos dos interesses que ela protege deixarão de existir.</p>
+<p><strong>As instituições democráticas podem sobreviver ao capitalismo.</strong> Eleições gerais, partidos, parlamentos, gabinetes e primeiros-ministros podem continuar sendo os instrumentos mais convenientes para a agenda que o socialismo reserve à decisão política.</p>
+<ul>
+<li>Sairiam da agenda os itens nascidos do choque de interesses privados.</li>
+<li>Entrariam novos itens: o volume do investimento e as regras de distribuição do produto social.</li>
+<li>Os debates sobre eficiência e as comissões de inquérito, como as Royal Commissions, continuariam.</li>
+<li>O Ministro da Produção não precisaria interferir mais nas indústrias do que os ministros ingleses da Saúde ou da Guerra interferem em seus departamentos.</li>
+</ul>
+<p><strong>Pré-requisito: a maturidade.</strong> Operar assim a democracia socialista seria “perfectly hopeless” fora de uma sociedade que preencha os requisitos de “maturidade” da Parte III, entre eles a capacidade de instaurar o socialismo democraticamente e uma burocracia experiente. Nessa sociedade, o socialismo teria vantagens.</p>
+<ul>
+<li><strong>Restabelecimento do consenso.</strong> A democracia exige acordo sobre os fundamentos institucionais, e essa condição falha hoje: muitos renunciaram e muitos mais renunciarão à lealdade aos padrões capitalistas. O socialismo poderia “reestablish agreement as to the tectonic principles of the social fabric”. Os antagonismos restantes seriam do tipo que o método sabe resolver.</li>
+<li><strong>Redução dos antagonismos.</strong> Eliminados os interesses capitalistas em conflito, as relações entre agricultura e indústria, entre pequena e grande indústria, entre produtores e consumidores de aço, entre protecionistas e exportadores poderiam virar questões técnicas, com respostas “unemotional and unequivocal”. Seria utópico esperar a ausência de conflitos, mas a soma das matérias controversas diminuiria: “There would, for instance, be no silver men. Political life would be purified.”</li>
+</ul>
+<p><strong>Os riscos.</strong></p>
+<ul>
+<li><strong>Classe política.</strong> O socialismo não tem solução evidente para o problema que outras sociedades resolvem com uma classe política de tradições estáveis. Haverá uma profissão política e talvez um <em>set</em> político, cuja qualidade “it is idle to speculate”.</li>
+<li><strong>Desvios.</strong> A exigência de maturidade afasta sacrifícios intergeracionais. Mesmo sem um Gosplan que esfole o povo, manter o curso democrático pode ser extremamente delicado. Diante de uma paralisia que se espalhe do setor político para a economia, os governantes podem ser tentados pelo enorme poder sobre o povo inerente à organização socialista.</li>
+<li><strong>A disciplina da fábrica.</strong> “Effective management of the socialist economy means dictatorship not of but over the proletariat in the factory.” Os trabalhadores rigidamente disciplinados seriam soberanos nas eleições. Podem usar a soberania para afrouxar a disciplina, e os governos, justamente os que têm o futuro da nação em mente, podem usar a disciplina para restringir a soberania.</li>
+</ul>
+<p>A conclusão é deliberadamente sóbria: “socialist democracy may eventually turn out to be more of a sham than capitalist democracy ever was”. Em todo caso, essa democracia não significará mais liberdade pessoal, nem “closer approximation to the ideals enshrined in the classical doctrine”.</p>
+</section>
+</section>
+<section id="observações-conclusivas" class="level2" data-number="25.5">
+<h2 data-number="25.5" class="anchored" data-anchor-id="observações-conclusivas"><span class="header-section-number">25.5</span> Observações conclusivas</h2>
+<ul>
+<li><strong>Uma inversão metodológica.</strong> O núcleo do argumento é tirar a democracia do terreno dos fins (bem comum, vontade popular) e colocá-la no terreno dos meios: um <em>método</em> de seleção de governantes, análogo à concorrência no mercado. A analogia econômica é constante e estruturante. O político “negocia votos” como o empresário negocia petróleo. A legislação é subproduto, como a produção em relação ao lucro. O partido é uma loja de departamentos, e a competição política é imperfeita como a econômica.</li>
+<li><strong>Realismo psicológico.</strong> A refutação da doutrina clássica não é principalmente normativa, mas empírica: o cidadão médio, fora de seu campo de experiência direta, não tem vontade definida nem racionalidade suficiente, e sua vontade é fabricada. Essa premissa sustenta tanto a nova definição quanto as condições de êxito, em especial a exigência de que o eleitor não interfira entre eleições.</li>
+<li><strong>Democracia elitista e condicionada.</strong> As quatro condições mostram que a democracia schumpeteriana depende de elementos não democráticos: um estrato político socialmente selecionado, uma burocracia autônoma e corporativa, a delegação de matérias a especialistas, a contenção do eleitor e até a tolerância à diplomacia secreta. A democracia funciona quando a esfera do que se decide democraticamente é restrita e o consenso sobre os fundamentos sociais é amplo.</li>
+<li><strong>Relativismo histórico.</strong> O autor recusa qualquer juízo absoluto a favor ou contra a democracia, como faz com o socialismo. O êxito depende do padrão social, e a democracia é tratada como produto histórico do capitalismo, cuja crise ela compartilha.</li>
+<li><strong>Um diagnóstico ambivalente sobre o socialismo.</strong> O socialismo maduro poderia “purificar” a vida política, ao eliminar conflitos de interesse privado e restaurar o consenso estrutural. Mas falta-lhe o freio automático do Estado mínimo, e ele concentra um poder disciplinar que pode corroer a soberania eleitoral. Nenhuma das ordens realiza os ideais da doutrina clássica, que fica definitivamente descartada como descrição e como promessa.</li>
+<li><strong>Remissões a outras partes da obra.</strong> O texto remete com frequência a outras partes do livro, que não constam do material: a Parte II e o cap. XIII sobre os intelectuais, a Parte III sobre a maturidade e o Conselho Central, o cap. XI sobre o racionalismo burguês, o cap. XVIII sobre a burocracia e a Parte V sobre Weimar. Este fichamento registra apenas o que os caps. XXI–XXIII dizem delas.</li>
+</ul>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../notes/24_aula10.html" class="pagination-link" aria-label="Fichamento">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Fichamento</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

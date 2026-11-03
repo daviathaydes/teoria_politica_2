@@ -1,0 +1,362 @@
+# Fichamento
+
+**Referência:** SCHUMPETER, Joseph (1975). *Capitalism, Socialism and Democracy*. New York: Harper Torchbooks. Cap. XXI, "The Classical Doctrine of Democracy" (pp. 250–268); Cap. XXII, "Another Theory of Democracy" (pp. 269–283); Cap. XXIII, "The Inference" (pp. 284–302).
+
+## Síntese
+
+Os três capítulos formam um argumento contínuo, em três movimentos: demolição, reconstrução e aplicação.
+
+No **cap. XXI**, Schumpeter desmonta a "doutrina clássica" da democracia, herdada do século XVIII. Segundo essa doutrina, o povo decide as questões por meio de representantes que executam sua vontade, e assim se realiza o bem comum. A doutrina cai porque seus dois pilares não existem:
+
+- **Não há bem comum único.** Os valores últimos estão além da lógica e divergem.
+- **Não há vontade popular racional e determinada.** A psicologia do cidadão em política é infantilizada, associativa e afetiva. A vontade que aparece no processo político é em grande parte "fabricada" por grupos interessados e por líderes: é o produto, e não o motor, do processo político.
+
+A doutrina sobrevive por razões extrarracionais: o lastro religioso protestante, a associação com histórias nacionais, a adequação a sociedades pequenas e simples, e a conveniência retórica para os políticos.
+
+No **cap. XXII**, Schumpeter propõe "outra teoria", invertendo os papéis: o povo não decide questões, mas **produz um governo**. A democracia é o arranjo institucional em que indivíduos adquirem o poder de decidir por meio de uma **luta competitiva pelo voto popular**. Essa definição tem vantagens:
+
+- dá um critério operacional (o *modus procedendi*);
+- reconhece o fato da liderança;
+- admite que a competição é imperfeita, como na economia;
+- esclarece a relação, limitada, com a liberdade individual;
+- reduz o controle popular à possibilidade de não reeleger.
+
+Aplicada ao modelo inglês, a teoria explica as funções do primeiro-ministro, do gabinete e do parlamento. A legislação é subproduto da luta pelo poder, assim como a produção é subproduto do lucro. Os partidos são grupos organizados para essa competição, e não comunidades de princípio.
+
+No **cap. XXIII**, Schumpeter tira as consequências.
+
+- **Relação entre socialismo e democracia.** Entre eles não há relação necessária nem incompatibilidade.
+- **Implicações da teoria.** A democracia é o "governo do político profissional". Ela é ineficiente, porque a energia dos governantes se gasta na luta e as políticas se distorcem para o curto prazo. A qualidade dos selecionados é questionável.
+- **Condições de êxito do método democrático:**
+  1. material humano político de alta qualidade;
+  2. esfera limitada de decisão política efetiva;
+  3. burocracia forte e independente;
+  4. autocontrole democrático, isto é, tolerância, disciplina parlamentar, não interferência do eleitor e consenso sobre os princípios estruturais da sociedade.
+- **Capitalismo.** A democracia moderna é produto do capitalismo, que se qualificou bem para ela no seu apogeu, mas vai perdendo essas vantagens.
+- **Socialismo maduro.** Pode restabelecer o consenso estrutural e reduzir os antagonismos. Em compensação, carece de limites automáticos à esfera política e concentra um poder imenso sobre os trabalhadores. A democracia socialista pode acabar sendo "mais uma farsa do que a democracia capitalista jamais foi". Em nenhum caso ela trará mais liberdade pessoal nem a realização dos ideais clássicos.
+
+## A doutrina clássica da democracia (cap. XXI)
+
+### O bem comum e a vontade do povo
+
+Schumpeter formula a definição clássica: "the democratic method is that institutional arrangement for arriving at political decisions which realizes the common good by making the people itself decide issues through the election of individuals who are to assemble in order to carry out its will."
+
+A doutrina supõe que existe um bem comum, evidente para qualquer pessoa racional, e uma vontade comum correspondente. Quem discorda seria ignorante, estúpido ou antissocial. O autor opõe três refutações.
+
+- **Não há bem comum unicamente determinado.** Pessoas e grupos divergem não por falta de esclarecimento, mas porque os valores últimos estão "além do alcance da mera lógica". Exemplo: há americanos que querem que o país se arme e combata pelo que considera justo no mundo inteiro, e há quem queira que o país cuide dos próprios problemas. Não há argumento racional que una essas posições.
+- **Um bem comum aceito não resolve as questões concretas.** Mesmo que se aceitasse um bem comum definido, como o máximo de satisfação econômica dos utilitaristas, ele não daria respostas para cada caso: presente versus futuro, socialismo versus capitalismo. Quem quer saúde pode divergir sobre vacinação e vasectomia. Os utilitaristas "saw little beyond the world of an eighteenth-century ironmonger".
+- **A vontade geral desaparece.** Sem um bem comum único, a *volonté générale* rousseauniana "vanishes into thin air". Os dois pilares da doutrina "crumble into dust".
+
+### A vontade do povo e a volição individual
+
+Mesmo que se fale de uma "vontade" resultante das vontades individuais, ela não teria **unidade racional** nem **sanção racional**. Não teria nem dignidade ética nem coerência que a credenciassem como expressão do "que o povo quer".
+
+- **Premissas irrealistas.** A doutrina exige que cada cidadão tenha uma vontade definida sobre cada questão, observe e interprete os fatos corretamente e chegue a conclusões racionais de forma independente. As notas acrescentam:
+  - a igualdade entre os cidadãos não pode ser factualmente verdadeira; o autor lembra o ostracismo;
+  - o sentido original de "propaganda" remete à *congregatio de propaganda fide*.
+- **Maiorias e compromissos.** Decisões majoritárias não correspondem necessariamente ao que o povo "realmente quer".
+  - Em questões quantitativas, o compromisso é possível.
+  - Em questões qualitativas (perseguir hereges, ir à guerra), o compromisso é inviável ou produz resultados que ninguém queria.
+- **Resultados não democráticos que o povo aprova.** O caso de Napoleão é ilustrativo. Com a Concordata (1801) e os Artigos Orgânicos (1802), ele obteve um arranjo religioso que satisfazia a maioria dos franceses. Um processo democrático, dividido entre clericais e anticlericais, jamais o teria produzido.
+- **Conclusão da seção.** Resultados que agradam ao povo podem vir de métodos não democráticos. Portanto, o valor da democracia não pode residir em sua capacidade de "realizar a vontade do povo".
+
+### A natureza humana na política
+
+Schumpeter apoia-se na crítica ao intelectualismo: Graham Wallas, Ribot, Freud e o *Mind and Society* de Pareto.
+
+- **Psicologia das multidões.** Le Bon mostrou a dissolução da responsabilidade e do controle moral nas aglomerações. O fenômeno não se restringe às multidões físicas: atinge parlamentos, conselhos de guerra, leitores de jornal e ouvintes de rádio.
+- **O argumento da publicidade.** O consumidor também é influenciável. Contudo, seus desejos são disciplinados pela experiência repetida e pelas consequências imediatas: a dona de casa sabe distinguir alimentos e o comprador conhece sapatos. Nos produtores, há ainda a pressão do lucro e a racionalização tayloriana.
+- **O campo da realidade.** O cidadão tem senso de realidade e responsabilidade nas coisas que o afetam diretamente: família, negócios, município e classe.
+  - Os assuntos locais se assemelham à gestão de uma empresa.
+  - Nas questões nacionais de interesse pecuniário direto, há uma racionalidade pronta, mas de curto prazo e corruptível. A nota 13 lembra que os benthamitas ignoraram a corrupção de massas.
+- **Perda do senso de realidade.** Fora desse campo, nas grandes questões nacionais e internacionais, o senso de realidade se perde e não há vontade efetiva.
+  - O cidadão é "a member of an unworkable committee, the committee of the whole nation".
+  - Dedica à política menos esforço disciplinado do que a uma partida de bridge (nota 15).
+  - Exemplo: o advogado que estuda com rigor os autos de um caso, mas lê seu jornal sem esforço crítico algum.
+  - A educação não resolve: "people cannot be carried up the ladder".
+- **A tese central:** "the typical citizen drops down to a lower level of mental performance as soon as he enters the political field. He argues and analyzes in a way which he would readily recognize as infantile within the sphere of his real interests. He becomes a primitive again. His thinking becomes associative and affective."
+
+### A vontade fabricada
+
+O autor tira daí duas consequências.
+
+- **Impulsos extrarracionais e moral relaxada.** Na esfera política, cedem-se os padrões morais e predominam impulsos extrarracionais ou irracionais.
+- **A vontade é fabricada.** Grupos com interesses a promover ("an ax to grind"), políticos profissionais e interesses econômicos "fashion and, within very wide limits, even create the will of the people". Trata-se de uma "manufactured will": "the will of the people is the product and not the motive power of the political process".
+
+A fabricação segue a técnica publicitária, mas sem a salvaguarda da experiência do consumidor: "The picture of the prettiest girl that ever lived will in the long run prove powerless to maintain the sales of a bad cigarette". Na política, não há esse teste. Decisões erradas têm efeitos remotos, difusos e difíceis de imputar.
+
+- A informação política eficaz é adulterada ou seletiva. Nota 18: "Selective information... is an attempt to lie by speaking the truth."
+- A nota 19 registra a hostilidade dos políticos ao referendo.
+- Jefferson e Lincoln, ao confiarem no povo, só têm razão no longo prazo. A história, porém, é uma sucessão de situações de curto prazo, em que as questões são "raised and decided for them".
+
+### Razões da sobrevivência da doutrina clássica
+
+Diante de tantas evidências, por que a doutrina persiste? Schumpeter aponta quatro razões.
+
+1. **Associação com o cristianismo protestante.** A doutrina funcionou como substituto ou complemento religioso: *vox populi, vox dei*. A ideia de que o Redentor morreu por todos sanciona o princípio "everyone to count for one". Por isso a discordância é tratada como pecado e não como erro, e a democracia vira ideal, bandeira e fé, imune à refutação. Nota 21: o "created equal" de Lincoln.
+2. **Associação com histórias nacionais aprovadas.** A independência americana foi apresentada como luta do "povo contra os governantes". As oposições oitocentistas a governos decadentes, sobretudo na Itália, usaram a linguagem democrática. Nota 22: os assassinos de César também usaram fraseologia democrática.
+3. **Adequação a sociedades pequenas e indiferenciadas.** A doutrina se ajusta razoavelmente à Suíça e aos EUA anteriores à Primeira Guerra. Isso, porém, só ocorre porque nesses casos não há grandes decisões a tomar. A exceção, quando houve uma questão de fundo, foi a Guerra Civil.
+4. **Conveniência para os políticos.** A fraseologia lisonjeia as massas, permite evadir responsabilidades e esmagar adversários "em nome do povo".
+
+## Outra teoria da democracia (cap. XXII)
+
+### Competição pela liderança política
+
+Schumpeter inverte a ordem da doutrina clássica. A seleção de representantes deixa de ser secundária em relação à decisão de questões e passa a ser o objetivo primário: "the role of the people is to produce a government, or else an intermediate body which in turn will produce a national executive".
+
+A nova definição: "**the democratic method is that institutional arrangement for arriving at political decisions in which individuals acquire the power to decide by means of a competitive struggle for the people's vote**."
+
+Ele enumera sete vantagens.
+
+1. **Critério de distinção.** A definição permite distinguir governos democráticos dos demais pelo *modus procedendi*, verificável na maioria dos casos. A monarquia parlamentar inglesa é democrática. A monarquia "constitucional", em que o monarca nomeia o gabinete livremente, não é.
+2. **Reconhecimento da liderança.** "Collectives act almost exclusively by accepting leadership". A doutrina clássica atribuía ao eleitorado uma iniciativa irreal. Na nova teoria, a vontade fabricada entra "on the ground floor".
+3. **Volições de grupo genuínas.** Elas existem, como o desejo de independência de um povo ou certos interesses econômicos, mas ficam latentes até que um líder as organize e transforme em fatores políticos.
+4. **Competição imperfeita.** Como na economia, a competição política nunca é perfeita.
+   - O critério é a "free competition for a free vote".
+   - Exclui a insurreição militar, mas inclui formas "injustas" ou fraudulentas de competição.
+   - Há um contínuo de casos que vai da democracia à autocracia.
+5. **Liberdade individual.** A democracia não garante mais liberdade individual do que outros métodos.
+   - A liberdade de competir pela liderança pressupõe considerável liberdade de discussão e de imprensa, e "it is all there is to that relation".
+   - Nota 6: cada um é livre para concorrer à liderança "in the same sense in which everyone is free to start another textile mill".
+6. **Formar e destituir governos.** Produzir um governo inclui destituí-lo. O controle popular reduz-se à recusa de reeleger. Revoltas espontâneas contra os governantes são contrárias ao espírito do método.
+7. **Representação proporcional.** A vontade da maioria não é a vontade do povo, e a doutrina clássica não sabe resolver esse impasse.
+   - Se a função do voto é aceitar uma liderança, caem as premissas da representação proporcional e o sistema majoritário passa a corresponder à lógica do método.
+   - A representação proporcional pode impedir governos eficientes. O autor remete a Hermens, *The Trojan Horse of Democracy*.
+
+### O princípio aplicado
+
+**A eleição do líder.** O voto decide, na prática, "who the leading man shall be", isto é, o primeiro-ministro. No caso americano, o presidente é ao mesmo tempo primeiro-ministro e único ministro (nota 10).
+
+**O parlamento produz o governo.** Na prática inglesa, o líder do partido vitorioso é designado pelo Parlamento e "kisses hands" ao ser nomeado pelo monarca.
+
+- **Composição do gabinete.** O premiê escolhe:
+  - veteranos do partido;
+  - líderes de segunda linha que não podem ser ignorados;
+  - jovens em ascensão, para "extract the brains from below the gangway";
+  - eventualmente, homens tecnicamente qualificados.
+- Nota 13: "political values should count primarily and fitness only incidentally".
+- O poder de dissolução é uma arma do premiê. A França se desvia desse padrão, como mostra o caso Poincaré (nota 14).
+
+**Os três elementos da liderança do premiê.** O exemplo da campanha de Midlothian (Gladstone contra Disraeli, 1879–80) mostra como o líder conquista o eleitorado diretamente. A posição do premiê tem três elementos:
+
+- líder de seu partido no Parlamento;
+- líder do Parlamento como um todo. Peel chegou a coagir o próprio partido com os votos do adversário;
+- líder nacional da opinião pública.
+
+O Parlamento "decides by acceptance rather than by initiative". Notas 16 e 17:
+
+- O cargo de premiê tem uma história longa: Danby, Guilherme III, Walpole.
+- "Sole minister" era usado como opróbrio.
+- O jovem Pitt foi o primeiro espécime completo.
+- Gladstone mantinha deferência para com a coroa.
+
+**O gabinete.** É um órgão de "dupla face": parlamento em miniatura e instância de liderança intermediária. O povo obtém "results they never thought of". Nota 18: as origens do gabinete remontam à *cabal* e à *junta whig*.
+
+**Legislação e administração.** O Parlamento legisla e administra (o orçamento, por exemplo). Decidir questões, porém, é a matéria da luta, como uma colina numa batalha.
+
+- "Every vote is a vote of confidence."
+- O premiê escolhe as questões que melhor servem à luta. Peel: "Jamaica was a good horse to start."
+- Nota 21: a prática da segunda leitura.
+
+**Exceções.** A liderança nunca é absoluta, e os seguidores conservam certa liberdade:
+
+- Chamberlain rompeu com Gladstone na questão irlandesa;
+- "only mediocrities can be counted on for loyalty";
+- Disraeli cercava-se de homens de segunda ordem.
+
+Algumas questões também escapam à máquina partidária e são levadas por outsiders e cruzados, como Cobden.
+
+### A função social como subproduto
+
+A função social do parlamento, a legislação, é cumprida "incidentally — in the same sense as production is incidental to the making of profits".
+
+- **Os candidatos fazem ofertas e o eleitor aceita ou recusa.** A escolha do eleitorado também é moldada: ele não inicia, apenas responde a essas ofertas.
+- **O partido não é o que Burke dizia.** Para Burke, o partido seria um grupo unido "upon some principle". Para Schumpeter, "a party is a group whose members propose to act in concert in the competitive struggle for political power". Os princípios funcionam como as marcas de uma loja de departamentos.
+- **A máquina partidária responde à incapacidade do eleitorado.** Partido e máquina são resposta a um eleitorado "incapable of action other than a stampede", à maneira das associações comerciais.
+- Conclusão do capítulo: "The psycho-technics of party management and party advertising, slogans and marching tunes, are not accessories. They are of the essence of politics. So is the political boss."
+
+## A inferência (cap. XXIII)
+
+### Socialismo e democracia: nem implicação nem incompatibilidade
+
+O capítulo responde à questão de fundo. Os socialistas afirmam que a democracia implica o socialismo e que não há verdadeira democracia sem ele. Os críticos americanos afirmam que o planejamento, e mais ainda o socialismo, é incompatível com a democracia. As duas posições se explicam pelo desejo de conquistar um povo que crê fervorosamente na democracia.
+
+A resposta de Schumpeter, dados os seus conceitos de socialismo e de democracia: "there is no necessary relation: the one can exist without the other. At the same time there is no incompatibility: in appropriate states of the social environment the socialist engine can be run on democratic principles."
+
+A questão relevante passa a ser se o método democrático funciona melhor ou pior no socialismo do que no capitalismo. Para respondê-la, é preciso formular as condições de êxito do método.
+
+### Implicações da teoria da liderança competitiva
+
+**A democracia como governo do político profissional.** A democracia "does not mean and cannot mean that the people actually rule". Significa apenas que o povo pode aceitar ou recusar quem vai governá-lo, mediante livre competição. Daí: "democracy is the rule of the politician".
+
+- A ideia de que a política não deve ser profissão "is just ideology". Fora da Suíça, a política moderna é inevitavelmente uma carreira, com um interesse profissional individual e um interesse de grupo da profissão política.
+- Essa constatação resolve enigmas, como o fato de os políticos frequentemente não servirem aos interesses de sua classe. O autor cita a frase atribuída a um dos políticos mais bem-sucedidos da história: "What businessmen do not understand is that exactly as they are dealing in oil so I am dealing in votes."
+- **Notas.**
+  - A nota 1 trata dos advogados nas câmaras francesas (Waldeck-Rousseau, Poincaré): em regra, o sucesso no foro e o sucesso na política não andam juntos.
+  - A nota 3 recusa a acusação de cinismo. Cínico seria render culto a slogans dos quais se ri em privado. O esquema do lucro também não exclui ideais nem senso de dever no homem de negócios.
+- **No socialismo, nada muda.** O médico ou engenheiro que busca o sucesso na profissão continuará sendo um tipo distinto daquele que quer reformar as instituições do país.
+
+**Ineficiência administrativa.** A eficiência do governo democrático é prejudicada por duas razões: a perda de energia na luta incessante e a necessidade de dobrar as políticas às exigências da guerra política. Ambas são corolários de a legislação e a administração serem subprodutos da luta pelo cargo.
+
+- **A França (1871–1940).** Governar ali era como "trying to build a pyramid from billiard balls". Mesmo na Inglaterra, onde os governos duram cerca de cinco ou seis anos, o premiê precisa vigiar adversários, conduzir o rebanho e controlar o gabinete. Com o Parlamento em sessão, tem sorte se lhe sobram duas horas pela manhã para pensar.
+- **A crise de 1914.** A nota 4 dá um exemplo "portentoso": a passividade do governo Asquith entre o assassinato do arquiduque e as declarações de guerra. O autor rejeita a tese de que esse governo queria a guerra e sugere que os ministros estavam absortos em seu jogo político.
+- **Viés de curto prazo.** O "dealing in votes" impõe uma visão de curto prazo e dificulta os interesses de longo prazo. A política externa ameaça degenerar em política doméstica, e a dosagem das medidas segue as chances eleitorais, não o interesse nacional.
+- **Imagens.** O premiê é como o cavaleiro tão ocupado em manter-se na sela que não pode planejar a cavalgada, ou como o general tão ocupado em garantir a obediência do exército que deixa a estratégia de lado. Na França e na Itália, essa é uma das fontes do sentimento antidemocrático.
+
+**Atenuantes da ineficiência.**
+
+- Os casos insuportáveis se explicam muitas vezes por um padrão social inadequado ao método. Daí que a crítica se reduz à afirmação de que o êxito depende de condições.
+- As alternativas não estão livres dos mesmos vícios. Abrir caminho numa corte também consome energia e distorce os juízos, embora menos publicamente.
+- Uma eficiência governamental menor pode ser justamente o que se deseja: "We certainly do not want to be the objects of dictatorial efficiency, mere material for deep games". Um Gosplan americano violaria o espírito e a estrutura orgânica da república.
+- Arranjos institucionais podem aliviar a pressão. O "primeiro-ministro" americano não responde por cada medida nem tem assento no Congresso, e por isso pode poupar suas forças.
+
+**A qualidade dos selecionados.** O argumento conhecido diz que o método cria políticos profissionais e os converte em administradores e "estadistas" amadores, os "judges without law and diplomatists without French" de Macaulay, que arruínam o serviço público. Há ainda um ponto mais grave: as qualidades de um bom candidato não são as de um bom administrador, e "the politician who is a good tactician can successfully survive any number of administrative miscarriages".
+
+Os atenuantes:
+
+- nenhum sistema de seleção, com a possível exceção do capitalismo competitivo, testa exclusivamente a capacidade de desempenho, como um haras seleciona seu campeão do Derby;
+- o político conhece profissionalmente uma coisa muito importante, "the handling of men";
+- a conquista da liderança supõe força pessoal e aptidões úteis;
+- há "many rocks in the stream" que barram "the moron or the windbag".
+
+A evidência factual tampouco é conclusiva. É fácil listar fracassos democráticos, e é igualmente fácil listar sucessos. Todos os generais da república romana eram políticos que obtinham comando por cargos eletivos. Houve desastres por isso, mas no conjunto "these politician-soldiers did remarkably well". A única explicação possível leva às condições de êxito.
+
+### Condições de êxito do método democrático
+
+Se o mesmo mecanismo funciona diferentemente em lugares e tempos distintos, seu funcionamento depende de condições extrínsecas. Isso compromete o autor com uma visão **estritamente relativista**: assim como não há argumento geral a favor ou contra o socialismo, não há "absolutely general case for or against the democratic method". O argumento *ceteris paribus* fica comprometido, porque as "outras coisas" não podem ser iguais entre situações em que a democracia é viável e situações em que não é.
+
+A nota 5 define "êxito": que o processo se reproduza estavelmente sem forçar o recurso a métodos não democráticos, e que lide com os problemas correntes de modo aceitável, no longo prazo, para todos os interesses politicamente relevantes. As condições se restringem às grandes nações industriais modernas.
+
+**Primeira condição: material humano de alta qualidade.** Quem opera as máquinas partidárias, se elege e chega ao gabinete precisa ter qualidade suficiente.
+
+- O método seleciona apenas entre os que se oferecem à vocação política. A luta competitiva desperdiça pessoal e energia, e o processo pode criar no setor político condições que repelem os mais capazes. Por isso, "it is not true that in a democracy people always have the kind and quality of government they want or merit".
+- A única garantia efetiva, segundo a experiência, é a existência de um **estrato social**, ele próprio produto de seleção severa, que se dedique à política "as a matter of course". Esse estrato:
+  - não deve ser nem exclusivo demais nem acessível demais;
+  - fornece quadros que passaram por testes em outros campos;
+  - transmite tradições, um código profissional e um fundo comum de opiniões.
+- **Inglaterra:** é o único país que cumpre plenamente a condição, e o único com uma "sociedade política" nesse sentido.
+- **Weimar (1918–1933):** os políticos eram honestos, razoáveis e conscienciosos, mas em sua maioria "distinctly below par". A capacidade nacional desprezava a carreira política, e nenhuma classe a via como seu destino. A derrota diante de um líder antidemocrático revela a falta de liderança democrática inspiradora.
+
+**Segunda condição: alcance limitado da decisão política efetiva.** Não se exige, como na doutrina clássica, que só se tratem politicamente as matérias que o povo compreende. A exigência é menos rigorosa, mas da mesma natureza.
+
+- Retomando Burke a propósito das colônias americanas, o parlamento onipotente deve impor limites a si mesmo. Muitas medidas devem receber decisão apenas formal ou supervisória, sob pena de "legislative freaks".
+- **Exemplo do código penal.** O método democrático decide se haverá codificação e certas "questões" selecionadas, como a criminalização de práticas sindicais ou patronais. No resto, é preciso aceitar o parecer dos especialistas e proteger a legislação dos "fits of vindictiveness and the fits of sentimentality" dos leigos.
+- **Isso não implica limitar o Estado.** Qualquer função pode entrar na esfera estatal sem virar matéria de luta política. Exemplos:
+  - a independência dos juízes;
+  - o Banco de Inglaterra até 1914, corporação privada com funções públicas;
+  - a Interstate Commerce Commission, que estende a autoridade pública sem estender a decisão política;
+  - universidades estaduais financiadas "without any strings".
+- O poder de nomeação, se usado sem escrúpulo, pode corromper essas agências, mas isso não afeta o princípio.
+
+**Terceira condição: burocracia bem treinada e independente.** A burocracia deve ter boa reputação e tradição, forte senso de dever e *esprit de corps*.
+
+- **É a principal resposta** ao argumento do governo de amadores e à objeção de que a democracia nem administra bem as cidades e, portanto, não poderia gerir todo o processo produtivo. É também o meio de cumprir a segunda condição quando a esfera pública é ampla.
+- **Deve ser um poder em si mesma.** Precisa ser forte o bastante para orientar e até instruir os ministros, com princípios próprios e independência para afirmá-los. Nomeação, estabilidade e promoção devem depender, de fato, da opinião corporativa da própria burocracia.
+- **Recrutamento.** O material humano é decisivo, e o treinamento é secundário. O ideal é um estrato social de qualidade e prestígio: "not too rich, not too poor, not too exclusive, not too accessible".
+- **Origem histórica.** As burocracias europeias vêm de uma longa evolução, desde os *ministeriales* medievais (servos selecionados para funções administrativas e militares que ascenderam à pequena nobreza). Ela "cannot be created in a hurry. It cannot be 'hired' with money". Cresce sob qualquer método político, e "its expansion is the one certain thing about our future".
+- A nota 6 adverte que essa resposta não é ideal, mas é a única realista.
+
+**Quarta condição: autocontrole democrático.** Não basta que todos os grupos acatem a legislação e as ordens legais. O autocontrole exige muito mais.
+
+- **Eleitorados e parlamentos** devem ter nível intelectual e moral para resistir "the offerings of the crook and the crank". As propostas devem esperar "in an orderly breadline" e não "rush the shop", o que implica muita subordinação voluntária.
+- **Parlamentares** devem resistir à tentação de derrubar ou embaraçar o governo a cada oportunidade.
+  - Os governistas aceitam a liderança e o programa do governo.
+  - A oposição aceita a liderança do "shadow cabinet" e mantém a guerra política dentro de regras.
+  - A violação habitual dessa norma "spells the beginning of the end of a democracy". Ela exige a dose certa de tradicionalismo, que as regras de procedimento e etiqueta parlamentar protegem.
+- **Eleitores fora do parlamento** devem respeitar a divisão do trabalho: não retirar a confiança facilmente entre eleições e reconhecer que, após a eleição, "political action is his business and not theirs".
+  - O princípio, reconhecido desde Burke, contraria a doutrina clássica e significa abandoná-la. Se o povo decidisse as questões, nada seria mais natural do que instruir os representantes, como nos *cahiers* dos Estados Gerais de 1789.
+  - Pela mesma lógica, deveria valer o veto ao bombardeio de parlamentares com cartas e telegramas.
+  - A prática democrática bem-sucedida tem sido hostil ao "political back-seat driving", a ponto de recorrer à diplomacia secreta e a mentiras sobre intenções e compromissos.
+- **Tolerância.** É preciso grande tolerância à diferença de opinião, nunca absoluta. Todo aspirante não excluído legalmente deve poder apresentar seu caso sem provocar desordem. Isso exige respeito genuíno pela opinião alheia e disposição a subordinar a própria.
+
+**Síntese das condições.** O autocontrole exige um caráter e hábitos nacionais que nem sempre puderam se desenvolver e que o próprio método não produz. A democracia funciona plenamente apenas se todos os interesses relevantes forem praticamente unânimes na lealdade ao país e aos "structural principles of the existing society".
+
+- Quando esses princípios são contestados e a nação se divide em dois campos, a democracia funciona em desvantagem.
+- Quando estão em jogo interesses e ideais sobre os quais não se admite compromisso, ela pode deixar de funcionar.
+- **Tempos turbulentos.** Todas as democracias reconhecem situações em que é razoável trocar a liderança competitiva pela monopolística.
+  - Na Roma antiga, a constituição previa o *magister populi*, ou *dictator*.
+  - O presidente dos EUA adquire, em certas condições, poderes de ditador no sentido romano.
+  - Se o monopólio é limitado no tempo ou a uma emergência, o princípio democrático fica apenas suspenso. Se não é limitado no tempo, tende a se tornar ilimitado em tudo o mais, e o princípio é abolido: é a ditadura no sentido atual.
+  - A nota 7 lembra que a autocracia imperial romana só usou o cargo de ditador no caso de César. A ditadura de Sula foi uma magistratura temporária para a reforma constitucional.
+
+### Democracia no capitalismo
+
+**Origem burguesa.** A ideologia democrática da doutrina clássica repousa num esquema racionalista da ação humana e dos valores, o que basta para sugerir sua origem burguesa (remissão ao cap. XI).
+
+- A história confirma: a democracia moderna surgiu com o capitalismo e em conexão causal com ele.
+- A prática também confirma: a democracia como liderança competitiva foi "the political tool" com que a burguesia reconstruiu e racionalizou a estrutura social anterior.
+- O método também funciona em sociedades extra e pré-capitalistas, mas "modern democracy is a product of the capitalist process".
+
+**Primeira vantagem do capitalismo: a limitação da esfera política.** A burguesia tem uma solução própria para reduzir a esfera da decisão política a proporções manejáveis: limitar a autoridade pública.
+
+- Seu ideal é o **Estado parcimonioso**, que garante a legalidade burguesa e uma moldura firme à iniciativa individual.
+- Somadas as tendências pacifistas e livre-cambistas da sociedade burguesa, o papel da decisão política pode ser reduzido quase à vontade.
+- **Avaliação.** Esse Estado "has no doubt ceased to appeal to us", mas é absurdo negar que é uma solução e que "bourgeois democracy is democracy". Quanto mais suas cores esmaecem, mais importa reconhecer:
+  - quão ampla e igual era a oportunidade que oferecia às famílias, se não aos indivíduos;
+  - quanta liberdade dava a quem passava em seus testes;
+  - quão bem resistiu, por décadas, a demandas hostis aos interesses burgueses.
+
+**Segunda vantagem: o autocontrole.** É mais fácil praticar o autocontrole democrático para uma classe cujos interesses se atendem sendo deixada em paz do que para classes que tentam viver do Estado.
+
+- O burguês absorto em seus negócios tende a tolerar diferenças e respeitar opiniões alheias enquanto seus interesses não são seriamente ameaçados, e essa atitude se difunde.
+- A aristocracia fundiária inglesa aceitou a derrota de 1845 "with relatively good grace". O trabalho inglês demorou a reivindicar privilégios.
+- Em outros países houve desvios, chegando a uma política reduzida a luta de grupos de pressão. Ainda assim, dizer que "não pode" haver verdadeira democracia no capitalismo "is nevertheless an obvious over-statement".
+- A nota 8 corrige a afirmação: há desvios ligados a interesses capitalistas organizados. Pela doutrina clássica, os recursos privados frustram a vontade do povo. Pela teoria de Schumpeter, interferem no mecanismo da liderança competitiva.
+
+**Declínio dessas vantagens.** O capitalismo vai perdendo rapidamente as duas vantagens. A democracia burguesa funciona com fricção crescente por dois motivos:
+
+- a nação se divide sobre questões fundamentais da estrutura social;
+- a burguesia falhou numa condição essencial. Produziu indivíduos bem-sucedidos que entraram numa classe política de origem não burguesa, mas não produziu um estrato político próprio, apesar das oportunidades das terceiras gerações industriais (remissão à Parte II).
+
+Daí um prognóstico pessimista para esse tipo de democracia e uma explicação para a aparente facilidade com que, em certos casos, ela se rendeu à ditadura.
+
+### Democracia na ordem socialista
+
+**Herança ideológica.** A ideologia do socialismo clássico é filha da ideologia burguesa, com o mesmo fundo racionalista e utilitarista. Os socialistas se apropriaram facilmente da doutrina clássica e descartaram como incoerentes os elementos inassimiláveis, como a proteção da propriedade. Esses credos podem sobreviver até em socialismos não democráticos, e "scribes and pharisees" cobrirão com frases qualquer distância entre credo e prática. Como o socialismo não democrático é perfeitamente possível, o que importa é a prática: quão bem o socialismo se qualifica para operar o método, caso tente.
+
+**Gestão pública não é gestão política.** "No responsible person can view with equanimity the consequences of extending the democratic method, that is to say the sphere of 'politics,' to all economic affairs". Mas o socialismo democrático não significa isso necessariamente: a extensão da gestão pública não implica a extensão correspondente da gestão política. A primeira pode absorver a economia enquanto a segunda permanece dentro dos limites do método.
+
+**O problema é mais grave no socialismo**, por três razões:
+
+- faltam as restrições automáticas que o esquema burguês impõe à esfera política;
+- não se pode mais consolar-se com a ideia de que a ineficiência política garante a liberdade: "Lack of efficient management will spell lack of bread";
+- a solução é organizar o Conselho Central e os órgãos de gestão das indústrias de modo a isolá-los da interferência de políticos, de "fussing citizens' committees" e dos próprios trabalhadores. Restariam apenas as ineficiências da burocracia, atenuáveis pela concentração de responsabilidade em indivíduos e por incentivos, penalidades, nomeações e promoções.
+
+**A Comissão de Socialização alemã (1919).** Os socialistas sérios sabem que "democracia" não é a resposta. A comissão, presidida por Kautsky e com predomínio socialista, mostra isso:
+
+- condenou unânime e francamente a eleição dos gerentes pelos trabalhadores das fábricas;
+- tratou com desconfiança os conselhos operários;
+- procurou afastar-se das ideias populares de "Democracia Industrial";
+- reforçou a autoridade e a independência do pessoal gerencial;
+- preocupou-se em impedir que os gerentes perdessem a "vitalidade capitalista".
+
+Os gerentes socialistas pouco difeririam dos capitalistas, e muitos seriam os mesmos indivíduos. A nota 9 observa que "Democracia Industrial" quer dizer, sobretudo, regra sindical sobre as relações de trabalho e representação operária na fábrica "monárquica". Grande parte dela "will vanish into thin air in a socialist regime", e isso não é tão ofensivo, porque muitos dos interesses que ela protege deixarão de existir.
+
+**As instituições democráticas podem sobreviver ao capitalismo.** Eleições gerais, partidos, parlamentos, gabinetes e primeiros-ministros podem continuar sendo os instrumentos mais convenientes para a agenda que o socialismo reserve à decisão política.
+
+- Sairiam da agenda os itens nascidos do choque de interesses privados.
+- Entrariam novos itens: o volume do investimento e as regras de distribuição do produto social.
+- Os debates sobre eficiência e as comissões de inquérito, como as Royal Commissions, continuariam.
+- O Ministro da Produção não precisaria interferir mais nas indústrias do que os ministros ingleses da Saúde ou da Guerra interferem em seus departamentos.
+
+**Pré-requisito: a maturidade.** Operar assim a democracia socialista seria "perfectly hopeless" fora de uma sociedade que preencha os requisitos de "maturidade" da Parte III, entre eles a capacidade de instaurar o socialismo democraticamente e uma burocracia experiente. Nessa sociedade, o socialismo teria vantagens.
+
+- **Restabelecimento do consenso.** A democracia exige acordo sobre os fundamentos institucionais, e essa condição falha hoje: muitos renunciaram e muitos mais renunciarão à lealdade aos padrões capitalistas. O socialismo poderia "reestablish agreement as to the tectonic principles of the social fabric". Os antagonismos restantes seriam do tipo que o método sabe resolver.
+- **Redução dos antagonismos.** Eliminados os interesses capitalistas em conflito, as relações entre agricultura e indústria, entre pequena e grande indústria, entre produtores e consumidores de aço, entre protecionistas e exportadores poderiam virar questões técnicas, com respostas "unemotional and unequivocal". Seria utópico esperar a ausência de conflitos, mas a soma das matérias controversas diminuiria: "There would, for instance, be no silver men. Political life would be purified."
+
+**Os riscos.**
+
+- **Classe política.** O socialismo não tem solução evidente para o problema que outras sociedades resolvem com uma classe política de tradições estáveis. Haverá uma profissão política e talvez um *set* político, cuja qualidade "it is idle to speculate".
+- **Desvios.** A exigência de maturidade afasta sacrifícios intergeracionais. Mesmo sem um Gosplan que esfole o povo, manter o curso democrático pode ser extremamente delicado. Diante de uma paralisia que se espalhe do setor político para a economia, os governantes podem ser tentados pelo enorme poder sobre o povo inerente à organização socialista.
+- **A disciplina da fábrica.** "Effective management of the socialist economy means dictatorship not of but over the proletariat in the factory." Os trabalhadores rigidamente disciplinados seriam soberanos nas eleições. Podem usar a soberania para afrouxar a disciplina, e os governos, justamente os que têm o futuro da nação em mente, podem usar a disciplina para restringir a soberania.
+
+A conclusão é deliberadamente sóbria: "socialist democracy may eventually turn out to be more of a sham than capitalist democracy ever was". Em todo caso, essa democracia não significará mais liberdade pessoal, nem "closer approximation to the ideals enshrined in the classical doctrine".
+
+## Observações conclusivas
+
+- **Uma inversão metodológica.** O núcleo do argumento é tirar a democracia do terreno dos fins (bem comum, vontade popular) e colocá-la no terreno dos meios: um *método* de seleção de governantes, análogo à concorrência no mercado. A analogia econômica é constante e estruturante. O político "negocia votos" como o empresário negocia petróleo. A legislação é subproduto, como a produção em relação ao lucro. O partido é uma loja de departamentos, e a competição política é imperfeita como a econômica.
+- **Realismo psicológico.** A refutação da doutrina clássica não é principalmente normativa, mas empírica: o cidadão médio, fora de seu campo de experiência direta, não tem vontade definida nem racionalidade suficiente, e sua vontade é fabricada. Essa premissa sustenta tanto a nova definição quanto as condições de êxito, em especial a exigência de que o eleitor não interfira entre eleições.
+- **Democracia elitista e condicionada.** As quatro condições mostram que a democracia schumpeteriana depende de elementos não democráticos: um estrato político socialmente selecionado, uma burocracia autônoma e corporativa, a delegação de matérias a especialistas, a contenção do eleitor e até a tolerância à diplomacia secreta. A democracia funciona quando a esfera do que se decide democraticamente é restrita e o consenso sobre os fundamentos sociais é amplo.
+- **Relativismo histórico.** O autor recusa qualquer juízo absoluto a favor ou contra a democracia, como faz com o socialismo. O êxito depende do padrão social, e a democracia é tratada como produto histórico do capitalismo, cuja crise ela compartilha.
+- **Um diagnóstico ambivalente sobre o socialismo.** O socialismo maduro poderia "purificar" a vida política, ao eliminar conflitos de interesse privado e restaurar o consenso estrutural. Mas falta-lhe o freio automático do Estado mínimo, e ele concentra um poder disciplinar que pode corroer a soberania eleitoral. Nenhuma das ordens realiza os ideais da doutrina clássica, que fica definitivamente descartada como descrição e como promessa.
+- **Remissões a outras partes da obra.** O texto remete com frequência a outras partes do livro, que não constam do material: a Parte II e o cap. XIII sobre os intelectuais, a Parte III sobre a maturidade e o Conselho Central, o cap. XI sobre o racionalismo burguês, o cap. XVIII sobre a burocracia e a Parte V sobre Weimar. Este fichamento registra apenas o que os caps. XXI–XXIII dizem delas.
