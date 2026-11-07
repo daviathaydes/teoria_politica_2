@@ -1,0 +1,1191 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Revisão geral – Teoria Política II</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./notes/25_aula10.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-df390071a1e9d1e7e001565039288e18.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-7c5657bb5445d623773e8d835397542d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-df390071a1e9d1e7e001565039288e18.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>
+body {
+  text-align: justify;
+}
+</style>
+
+
+</head>
+
+<body class="nav-sidebar floating fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./revisao.html">Revisão geral</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Teoria Política II</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Prefácio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 1</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./notes/01_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./notes/02_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 2</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./notes/03_aula2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./notes/04_aula2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 3</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./notes/05_aula3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./notes/06_aula3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 4</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./notes/07_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./notes/08_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./notes/09_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 5</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./notes/10_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./notes/11_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./notes/12_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 6</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./notes/13_aula6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./notes/14_aula6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 7</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./notes/15_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./notes/16_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./notes/17_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 8</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-8" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./notes/18_aula8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./notes/19_aula8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 9</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-9" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./notes/20_aula9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./notes/21_aula9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./notes/22_aula9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 10</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-10" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./notes/23_aula10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./notes/24_aula10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./notes/25_aula10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">25</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./revisao.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Revisão geral</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Revisão geral</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Esta revisão retoma, em texto corrido, os fichamentos produzidos até aqui na disciplina. A proposta do curso é mostrar como o objeto da ciência política hoje canônica — institucionalista e empírica — foi se constituindo no cruzamento entre os eventos revolucionários da passagem do século XVIII para o XIX e o acervo da filosofia política, tanto a contratualista e abstrata quanto a indutiva e histórica. Por isso, a revisão segue a ordem dos temas das aulas e, ao fim de cada bloco, procura ligar os conceitos às cinco questões centrais do programa: (1) o voto e a regra da maioria como origem e fonte de legitimidade do governo; (2) a relação entre voto, maioria e racionalidade humana; (3) a sociedade industrial, as classes operárias e o novo papel do governo; (4) a engenharia constitucional como resposta aos problemas de estabilidade e de ação coletiva; e (5) os fundamentos ontológicos e epistemológicos de uma ciência política positiva.</p>
+<p>Alguns textos do programa ainda não foram fichados — “The Chartists”, de Marx; os ensaios de James Mill sobre o governo e o voto secreto; e os capítulos de Schumpeter. Por isso, eles não entram aqui.</p>
+<section id="o-voto-e-a-regra-da-maioria-como-fundamento-da-ordem-política" class="level2">
+<h2 class="anchored" data-anchor-id="o-voto-e-a-regra-da-maioria-como-fundamento-da-ordem-política">O voto e a regra da maioria como fundamento da ordem política</h2>
+<section id="condorcet-julgamento-desejo-e-o-paradoxo-das-maiorias" class="level3">
+<h3 class="anchored" data-anchor-id="condorcet-julgamento-desejo-e-o-paradoxo-das-maiorias">Condorcet: julgamento, desejo e o paradoxo das maiorias</h3>
+<p>O curso começa pela <strong>teoria matemática das eleições</strong> de Condorcet. O ponto de partida é uma distinção normativa que organiza todo o argumento: uma eleição deveria exprimir um <strong>julgamento</strong> — uma opinião sobre quem é, de fato, o candidato mais apto —, mas na prática exprime apenas um <strong>desejo</strong>, a vontade de uma maioria simples (<em>pluralité</em>). Daí nasce um problema técnico: que procedimento de votação aproxima o resultado eleitoral da verdadeira opinião da maioria?</p>
+<p>Para responder, Condorcet decompõe toda deliberação em <strong>proposições simples</strong>, às quais se responde “sim” ou “não”. Uma eleição entre vários candidatos vira um conjunto de <strong>comparações pareadas</strong> (A é preferível a B? B a C?), e a “opinião” de cada eleitor é a combinação coerente dessas respostas. O que ele exige é o <strong>voto completo</strong>, ou seja, a ordenação inteira dos candidatos, e não apenas o nome do preferido. Seguindo Borda, a quem reconhece a prioridade, Condorcet mostra que o <strong>método comum</strong> — indicar um só nome — é logicamente falho e pode eleger quem a maioria rejeitaria num confronto direto.</p>
+<p>O achado central é o <strong>paradoxo de Condorcet</strong>, ou efeito Condorcet: mesmo que cada eleitor tenha preferências transitivas, a agregação por maioria das comparações pareadas pode gerar uma preferência coletiva <strong>intransitiva</strong>, ou cíclica. No exemplo de Pedro, Paulo e Jacques, a maioria prefere Pedro a Paulo, Paulo a Jacques e Jacques a Pedro, e por isso não existe vencedor lógico. A solução prática de Condorcet é descartar sucessivamente as proposições sustentadas pelas <strong>menores maiorias</strong> até restar uma ordenação coerente com a maior probabilidade agregada.</p>
+<p>O texto também faz um exercício de desenho institucional. Condorcet exige <strong>maiorias qualificadas</strong> de tamanho variável conforme a gravidade da matéria e prefere a <strong>eleição mediata</strong> (por eleitores intermediários) à direta, por razões de competência, de exposição à corrupção e de tempo para intrigas. O texto opera, assim, em dois planos: um filosófico-político, sobre a legitimidade dos procedimentos, e um matemático-probabilístico, que mede com que grau de certeza um resultado corresponde à “verdade”.</p>
+</section>
+<section id="grofman-e-feld-a-vontade-geral-como-julgamento-coletivo" class="level3">
+<h3 class="anchored" data-anchor-id="grofman-e-feld-a-vontade-geral-como-julgamento-coletivo">Grofman e Feld: a vontade geral como julgamento coletivo</h3>
+<p>Grofman e Feld relêem a <strong>vontade geral</strong> de Rousseau à luz do <strong>teorema do júri de Condorcet</strong>. O teorema diz que, se cada indivíduo tem probabilidade média superior a 0,5 de acertar numa escolha binária e se vota de forma independente, a probabilidade de a maioria acertar cresce com o tamanho do grupo e tende a 1. Os autores mostram que as premissas de Rousseau têm a mesma estrutura: existe um bem comum; os cidadãos nem sempre o julgam corretamente; e, quando cada um vota segundo sua percepção do bem comum, o voto da assembleia é o meio mais confiável de apurá-lo.</p>
+<p>A tese se opõe à leitura de Runciman e Sen, que tratam a vontade geral como um problema de <strong>agregação de preferências</strong> em conflito. Para Grofman e Feld, trata-se de <strong>apurar um julgamento</strong> sobre uma verdade objetiva. Essa chave esclarece várias passagens de Rousseau. As <strong>facções</strong> passam a ser lidas como uma <strong>redução do tamanho efetivo</strong> da assembleia, porque quem vota em bloco deixa de votar de forma independente e a precisão coletiva cai. A afirmação de que a vontade geral é mais dominante quanto mais as opiniões se aproximam da unanimidade ganha base probabilística, já que margens maiores aumentam a confiança no acerto. A exigência de <strong>supermaiorias</strong> para decisões graves também se justifica formalmente, ainda que traga o risco de impasse. Por fim, os autores mostram que pequenas doses de <strong>voto sociotrópico</strong>, orientado ao bem coletivo, produzem grandes ganhos de acerto. Rousseau aparece, nessa leitura, como teórico de uma democracia esclarecida baseada em julgamento social, e não como precursor de um coletivismo antiliberal.</p>
+</section>
+<section id="black-e-riker-equilíbrio-manipulação-e-os-limites-do-voto" class="level3">
+<h3 class="anchored" data-anchor-id="black-e-riker-equilíbrio-manipulação-e-os-limites-do-voto">Black e Riker: equilíbrio, manipulação e os limites do voto</h3>
+<p>Na segunda parte do tema, entram os herdeiros da escolha social. Duncan Black, que redescobriu Condorcet, apresenta o <strong>teorema do eleitor mediano</strong>. Se as curvas de preferência de todos os membros de um comitê forem <strong>unimodais</strong> (<em>single-peaked</em>) num mesmo eixo de alternativas, então a alternativa correspondente ao <strong>ótimo mediano</strong> derrota todas as outras por maioria simples, e é a única capaz disso. Sob essa condição, as decisões por maioria são <strong>transitivas</strong> e os ciclos de Condorcet desaparecem. Além disso, o resultado é <strong>robusto quanto ao procedimento</strong>: os três métodos de votação examinados levam ao mesmo resultado, desde que a unimodalidade valha também para o <em>status quo</em>. Black sugere uma analogia com o preço de equilíbrio no mercado, mas a limita: no mercado ela revela uma harmonia substantiva entre os agentes, enquanto na política a semelhança é apenas formal.</p>
+<p>William Riker tira desses resultados a conclusão mais radical. Ele contrapõe duas interpretações do voto. Na <strong>populista</strong>, o que “o povo”, como entidade corporativa, deseja deve virar lei, e o povo é livre quando isso acontece. Na <strong>liberal</strong>, o voto serve apenas para permitir a <strong>rejeição periódica de governantes</strong>. A teoria da escolha social mina a primeira. Métodos igualmente justificáveis produzem resultados diferentes a partir das mesmas preferências (Arrow), e todo método é vulnerável à <strong>votação estratégica</strong> (Gibbard-Satterthwaite), ao <strong>controle de agenda</strong> e à introdução de <strong>novas dimensões de conflito</strong> (McKelvey, Schofield). Como nunca se sabe se houve manipulação, a “vontade popular” revelada pelo voto torna-se algo sem sentido interpretável. O liberalismo sobrevive justamente porque exige pouco: um <strong>veto popular intermitente</strong>. Essa sobrevivência, porém, depende de <strong>restrições constitucionais</strong> — multicameralismo, separação de poderes, federalismo e partidos descentralizados, judiciário independente, mandatos limitados — que o populismo tende a corroer. Por isso Riker considera liberalismo e populismo institucionalmente incompatíveis.</p>
+</section>
+<section id="fio-condutor" class="level3">
+<h3 class="anchored" data-anchor-id="fio-condutor">Fio condutor</h3>
+<p>Este primeiro bloco montou o eixo das questões 1 e 2 do programa. Com Condorcet, o voto por maioria nasce como <strong>procedimento epistêmico</strong>, voltado a descobrir a melhor resposta, e o teorema do júri liga diretamente maioria e racionalidade. Na mesma fonte, porém, aparece o paradoxo que ameaça essa ligação. A leitura de Grofman e Feld aposta no lado epistêmico. Black encontra uma condição restrita de estabilidade. Riker esvazia a pretensão de que a maioria exprima uma vontade coerente e desloca a legitimidade do voto para uma função mínima de controle, protegida pela engenharia constitucional. Esse deslocamento antecipa a questão 4.</p>
+</section>
+</section>
+<section id="facções-tirania-da-maioria-e-a-lógica-da-delegação" class="level2">
+<h2 class="anchored" data-anchor-id="facções-tirania-da-maioria-e-a-lógica-da-delegação">Facções, tirania da maioria e a lógica da delegação</h2>
+<section id="o-federalista-república-extensa-e-freios-e-contrapesos" class="level3">
+<h3 class="anchored" data-anchor-id="o-federalista-república-extensa-e-freios-e-contrapesos">O Federalista: república extensa e freios e contrapesos</h3>
+<p>Madison enfrenta o problema que Rousseau e Condorcet apontavam por outra via: a <strong>facção</strong>, um grupo unido por paixão ou interesse contrário aos direitos de outros ou ao interesse permanente da comunidade. A facção mais temível é a <strong>majoritária</strong>. No Paper 10, Madison argumenta que remover as <strong>causas</strong> da facção — a liberdade e a diversidade das faculdades humanas — seria um remédio pior que a doença, e que resta controlar seus <strong>efeitos</strong>. Para isso ele propõe dois mecanismos: o <strong>princípio da representação</strong>, que “refina e amplia” a vontade pública ao passá-la por um corpo de cidadãos eleitos, e a <strong>extensão territorial</strong> da república, que multiplica interesses e partidos e torna difícil formar uma maioria facciosa coesa. Daí sai a fórmula do “remédio republicano para as doenças mais incidentes ao governo republicano”.</p>
+<p>O Paper 51 passa da extensão territorial para a estrutura interna do governo. Para que a separação de poderes funcione na prática, cada departamento precisa ter “vontade própria” e meios constitucionais de resistir aos outros: <strong>a ambição deve neutralizar a ambição</strong>. O sistema federal oferece uma <strong>dupla segurança</strong>, porque divide o poder entre a União e os estados e depois entre os departamentos de cada governo. No Paper 78, Hamilton defende o Judiciário, o “mais fraco” dos poderes, que não tem a espada nem a bolsa, apenas o julgamento. Por isso ele precisa de garantias como mandato vitalício sob boa conduta e remuneração irredutível. Dessa independência deriva o <strong>controle judicial de constitucionalidade</strong>: a Constituição exprime a vontade do povo, que é superior tanto ao Legislativo quanto aos tribunais. Os três papéis formam um só argumento sobre como <strong>limitar o poder da maioria sem destruir o governo popular</strong>.</p>
+</section>
+<section id="lupia-e-mccubbins-o-dilema-democrático" class="level3">
+<h3 class="anchored" data-anchor-id="lupia-e-mccubbins-o-dilema-democrático">Lupia e McCubbins: o dilema democrático</h3>
+<p>Lupia e McCubbins reformulam a delegação em linguagem contemporânea. A democracia moderna é uma cadeia de <strong>relações principal-agente</strong> — cidadãos e representantes, representantes e lideranças, legisladores e burocracia, cidadãos e jurados — e enfrenta o <strong>dilema democrático</strong>: quem precisa fazer escolhas fundamentadas talvez não tenha a informação necessária. Os autores aceitam que o eleitor é mal informado, mas negam que isso o torne incapaz. Fazer uma <strong>escolha fundamentada</strong> não exige informação enciclopédica, e sim <strong>conhecimento</strong>, entendido como a capacidade de prever corretamente as consequências das próprias escolhas. As pessoas ignoram racionalmente a maior parte da informação disponível e a substituem por <strong>atalhos</strong> e pelo <strong>testemunho de terceiros</strong>.</p>
+<p>O núcleo do livro é uma teoria da <strong>persuasão</strong>. Um <em>speaker</em> persuade quando o ouvinte o percebe como <strong>conhecedor</strong> e como dono de <strong>interesses comuns</strong> com ele, ou quando há <strong>forças externas</strong> — verificação, penalidades por mentir, esforço custoso e observável — que tornam a mentira improvável. A persuasão pode produzir <strong>esclarecimento</strong> (<em>enlightenment</em>) ou <strong>engano</strong> (<em>deception</em>), e a diferença entre os dois está em haver ou não uma base efetiva de confiança. As <strong>instituições</strong> importam porque podem criar essas forças externas e revelar os incentivos de quem informa; o tribunal é o exemplo mais claro. No modelo de delegação, o sucesso depende de duas condições, a de <strong>conhecimento</strong> e a de <strong>incentivos</strong>. Quando só uma delas falha, o pior resultado é a manutenção do <em>status quo</em>. A ignorância, portanto, não leva necessariamente ao desastre.</p>
+</section>
+<section id="fio-condutor-1" class="level3">
+<h3 class="anchored" data-anchor-id="fio-condutor-1">Fio condutor</h3>
+<p>Madison e Lupia e McCubbins tratam o mesmo problema em épocas diferentes: o governo popular depende de <strong>delegar</strong>, e delegar é arriscado. No século XVIII o risco era a paixão facciosa da maioria; no século XX, a assimetria de informação entre principal e agente. Nos dois casos, a resposta é <strong>institucional</strong> e não moral: desenhar estruturas que alinhem incentivos e permitam controle. Isso vincula a questão 2 (até onde vai a racionalidade do cidadão) à questão 4 (a engenharia constitucional).</p>
+</section>
+</section>
+<section id="direitos-humanos-como-fundamento-de-legitimidade-e-a-crítica-conservadora" class="level2">
+<h2 class="anchored" data-anchor-id="direitos-humanos-como-fundamento-de-legitimidade-e-a-crítica-conservadora">Direitos humanos como fundamento de legitimidade e a crítica conservadora</h2>
+<section id="paine-soberania-nacional-república-e-sistema-representativo" class="level3">
+<h3 class="anchored" data-anchor-id="paine-soberania-nacional-república-e-sistema-representativo">Paine: soberania nacional, república e sistema representativo</h3>
+<p>Na controvérsia sobre a Revolução Francesa, Thomas Paine sustenta que a <strong>origem da autoridade</strong> é o que separa os regimes. Na França, a soberania está na nação e a Assembleia exerce um <strong>direito inerente</strong> do povo. Na Inglaterra, o Parlamento deriva de <strong>concessões</strong> da Coroa herdeira do Conquistador normando, o que marca de vassalagem até a Revolução de 1688. Paine ataca o <strong>princípio hereditário</strong> como irracional, já que talento e sabedoria não se herdam, e redefine <strong>república</strong> não como uma forma de governo, mas como o <strong>princípio</strong> de que a coisa pública é o único objeto legítimo do governo. A grande inovação é o <strong>sistema representativo</strong> “enxertado” na democracia. Ele resolve ao mesmo tempo o problema de <strong>escala</strong> da democracia simples dos antigos e o problema de <strong>conhecimento</strong> da monarquia e da aristocracia. Além disso, por dar publicidade aos negócios públicos, acaba com o segredo e a impostura das cortes.</p>
+<p>Em <em>Agrarian Justice</em>, o argumento dos direitos chega à economia. Paine distingue a <strong>propriedade natural</strong> (a terra, herança comum da humanidade) da <strong>propriedade artificial</strong> (produto do trabalho). A civilização aumentou a produtividade, mas ao instituir a propriedade fundiária privou a maioria de sua herança natural e criou uma pobreza que não existia no estado de natureza. O remédio não é redistribuir a terra, e sim criar um <strong>Fundo Nacional</strong>, financiado por um imposto de 10% sobre heranças, que pague uma quantia a cada pessoa aos 21 anos e uma pensão vitalícia a partir dos 50 anos e para pessoas com deficiência. O ponto decisivo é que isso é um <strong>direito de justiça</strong>, e não caridade. Na proposta já aparecem, em germe, a tributação do valor da terra e o <strong>benefício universal e incondicional</strong>.</p>
+</section>
+<section id="burke-liberdade-como-herança-e-sociedade-como-contrato-intergeracional" class="level3">
+<h3 class="anchored" data-anchor-id="burke-liberdade-como-herança-e-sociedade-como-contrato-intergeracional">Burke: liberdade como herança e sociedade como contrato intergeracional</h3>
+<p>Burke responde com a teoria da <strong>liberdade como herança</strong> (<em>entailed inheritance</em>). Da Magna Carta à Declaração de Direitos, os ingleses reivindicaram suas liberdades não como direitos abstratos e universais, mas como <strong>propriedade hereditária</strong> de um povo, e é isso que lhes dá estabilidade e permite reformas sem ruptura. Burke separa os <strong>direitos reais</strong> do homem em sociedade civil (justiça, o fruto do próprio trabalho, herança, educação) dos <strong>direitos metafísicos</strong>, sobretudo o suposto direito de participação igual e direta no poder, que para ele é matéria de <strong>convenção</strong>. O governo é uma <strong>invenção da sabedoria humana</strong> para atender necessidades humanas, entre elas a de conter as próprias paixões. Por isso, a ciência de governar é <strong>prática e experimental</strong>, avessa a esquemas simples deduzidos <em>a priori</em>. A formulação mais célebre é a da sociedade como <strong>contrato</strong>, mas não um contrato comercial: é uma parceria entre os vivos, os mortos e os que vão nascer, que exige “pia reverência” diante dos defeitos do Estado e reserva a ruptura para a necessidade extrema.</p>
+</section>
+<section id="fio-condutor-2" class="level3">
+<h3 class="anchored" data-anchor-id="fio-condutor-2">Fio condutor</h3>
+<p>O confronto entre Paine e Burke opõe duas fontes de legitimidade: os <strong>direitos universais</strong> deduzidos da razão e a <strong>tradição</strong> acumulada pela experiência. Ele também opõe dois estilos de conhecimento político, o abstrato e o indutivo-histórico, como na descrição do curso. Paine liga representação e soberania popular, preparando a questão 1. <em>Agrarian Justice</em> antecipa a questão 3, ao propor um papel redistributivo para o Estado fundado em direito. Burke inaugura a linhagem que desconfia das construções racionais e valoriza o ajuste gradual das instituições.</p>
+</section>
+</section>
+<section id="sociedade-industrial-nova-concepção-de-governo-e-bem-estar-coletivo" class="level2">
+<h2 class="anchored" data-anchor-id="sociedade-industrial-nova-concepção-de-governo-e-bem-estar-coletivo">Sociedade industrial, nova concepção de governo e bem-estar coletivo</h2>
+<section id="hume-e-hardin-por-que-a-utilidade-agrada" class="level3">
+<h3 class="anchored" data-anchor-id="hume-e-hardin-por-que-a-utilidade-agrada">Hume e Hardin: por que a utilidade agrada</h3>
+<p>Na seção “Why Utility Pleases”, Hume pergunta por que a utilidade desperta aprovação moral. A utilidade das virtudes sociais é invocada constantemente como critério de aprovação, mas ela só agrada porque serve ao interesse de <strong>alguém</strong>, e muitas vezes não ao do próprio observador, já que aprovamos ações que beneficiam estranhos distantes. Contra a <strong>teoria egoísta</strong> (<em>self-love</em>), Hume sustenta que a <strong>simpatia</strong> pela felicidade e pelo sofrimento alheios é um princípio próprio, que não se reduz ao amor-próprio. Ela é mais fraca em relação aos distantes, mas o <strong>juízo</strong> a corrige e generaliza, formando padrões morais estáveis e compartilhados. O método é <strong>empírico e cumulativo</strong>: Hume reúne exemplos da vida comum, do teatro e da história em vez de buscar uma dedução única.</p>
+<p>Hardin classifica Hume como <strong>utilitarista institucional</strong>: nem utilitarista de ato, nem de regra. Para Hume, a utilidade serve sobretudo para <strong>avaliar instituições e arranjos sociais</strong>, e não para guiar cada ação individual. A moral é questão de <strong>sentimento de aprovação</strong>, e não de verdade, e a utilidade agrada porque serve à <strong>vantagem mútua</strong>. Hardin rejeita duas críticas. A primeira, de que Hume não seria consequencialista, confunde a decisão, sempre <em>ex ante</em>, com o julgamento retrospectivo dos resultados. A segunda, de Rawls, de que o utilitarismo ignora a distinção entre pessoas, atinge no máximo o utilitarismo <strong>cardinal</strong> de Bentham, e não o <strong>ordinalismo</strong> humeano, e recai também sobre a própria teoria rawlsiana. A fórmula final é que Hume é utilitarista na psicologia, mas não como filósofo especulativo: “porque a utilidade agrada”.</p>
+</section>
+<section id="pareto-ofelimidade-e-curvas-de-indiferença" class="level3">
+<h3 class="anchored" data-anchor-id="pareto-ofelimidade-e-curvas-de-indiferença">Pareto: ofelimidade e curvas de indiferença</h3>
+<p>Pareto leva a discussão para a economia. Ele cria o termo <strong>ofelimidade</strong> para designar o prazer econômico, distinto da “utilidade” em sentido moral, e constrói as <strong>curvas de indiferença</strong> a partir de exemplos como combinações de pão e vinho, com índices arbitrários mas <strong>ordinalmente</strong> consistentes e a imagem da “colina do prazer”. O passo decisivo é <strong>epistemológico</strong>: em vez de deduzir as curvas de uma função de utilidade cardinal, Pareto toma as curvas de indiferença como <strong>dado observável</strong> do comportamento de escolha e deriva delas o equilíbrio. A ofelimidade cardinal se torna dispensável. As propriedades da teoria — ofelimidade positiva, decrescimento marginal, complementaridade e substituibilidade, convexidade das curvas — saem de poucos princípios gerais, sem pressupostos psicológicos fortes como a lei de Fechner.</p>
+</section>
+<section id="fio-condutor-3" class="level3">
+<h3 class="anchored" data-anchor-id="fio-condutor-3">Fio condutor</h3>
+<p>Este bloco dá o vocabulário com que o governo da sociedade industrial passará a ser avaliado: o <strong>bem-estar coletivo</strong>. Hume desloca a moral para a aprovação de instituições úteis, e Hardin destaca esse caráter institucional. Pareto ordinaliza a utilidade e a funda em escolhas observáveis. Isso contribui diretamente para a questão 5: a passagem de uma fundamentação metafísica para uma <strong>fundamentação empírica e comportamental</strong> das preferências, base da ciência social positiva. O ordinalismo também é o pressuposto dos problemas de agregação vistos em Condorcet, Black e Riker.</p>
+</section>
+</section>
+<section id="sociedade-industrial-e-o-debate-sobre-as-classes-sociais-parte-1" class="level2">
+<h2 class="anchored" data-anchor-id="sociedade-industrial-e-o-debate-sobre-as-classes-sociais-parte-1">Sociedade industrial e o debate sobre as classes sociais (parte 1)</h2>
+<section id="marx-o-dezoito-brumário-e-a-autonomização-do-estado" class="level3">
+<h3 class="anchored" data-anchor-id="marx-o-dezoito-brumário-e-a-autonomização-do-estado">Marx: o <em>Dezoito Brumário</em> e a autonomização do Estado</h3>
+<p>No <em>Dezoito Brumário</em>, Marx explica o golpe de Luís Bonaparte em 1851 contra duas leituras: a de Victor Hugo, que o reduz ao ato de um indivíduo, e a de Proudhon, que o trata como resultado necessário da história. Marx quer mostrar como a <strong>luta de classes</strong> criou as condições para que um personagem medíocre fizesse o papel de herói. A formulação metodológica da Seção I resume a obra: os homens fazem sua própria história, mas não a fazem como querem, e sim em <strong>circunstâncias herdadas</strong> do passado.</p>
+<p>A análise acompanha as <strong>frações de classe</strong> — legitimistas da grande propriedade fundiária, orleanistas da burguesia financeira e industrial, pequena burguesia democrática, proletariado, campesinato parcelar, lumpenproletariado — e mostra que o que divide o “partido da Ordem” é a <strong>propriedade material</strong>, e não princípios dinásticos. A burguesia tem interesse material no <strong>aparelho burocrático-militar</strong>, mesmo quando ele se volta contra ela. A teoria do <strong>bonapartismo</strong> vem do impasse entre as classes: o Executivo se <strong>autonomiza</strong> de todas elas, mas isso não é um vazio de poder. É a expressão de uma base social específica, o <strong>campesinato parcelar</strong>, uma “classe que não é classe”, porque é incapaz de se representar politicamente e precisa ser representada por um senhor. O lumpenproletariado da Sociedade de 10 de Dezembro funciona como base auxiliar. A ideia de <strong>autonomia relativa do Estado</strong> virou referência de toda a teoria marxista do Estado.</p>
+</section>
+<section id="kautsky-a-formação-da-classe-e-do-partido-operário" class="level3">
+<h3 class="anchored" data-anchor-id="kautsky-a-formação-da-classe-e-do-partido-operário">Kautsky: a formação da classe e do partido operário</h3>
+<p>No comentário ao Programa de Erfurt, Kautsky expõe a ortodoxia da Segunda Internacional sobre a formação da classe. Ele separa o <strong>lumpenproletariado</strong> do <strong>proletariado industrial</strong> assalariado e descreve como, nas condições da produção moderna, se forma a <strong>solidariedade de classe</strong>, em meio a um conflito entre tendências que elevam e que degradam o trabalhador. O percurso apresentado como <strong>necessário</strong> vai da luta econômica espontânea e sindical à <strong>luta política</strong>, daí à formação de um <strong>partido operário independente</strong> e, por fim, à fusão do movimento operário com o <strong>socialismo científico</strong> de Marx e Engels. Por sua posição estrutural na produção, o proletariado estaria destinado a se organizar como classe consciente e revolucionária. O texto é deliberadamente <strong>teleológico e evolucionista</strong>, e essa confiança determinista seria depois criticada tanto por Rosa Luxemburgo quanto por Lênin.</p>
+</section>
+<section id="fio-condutor-4" class="level3">
+<h3 class="anchored" data-anchor-id="fio-condutor-4">Fio condutor</h3>
+<p>Esta parte introduz o ator que redefine a questão 3: a <strong>classe operária</strong> da sociedade industrial. Marx mostra que a forma do Estado e o resultado das instituições representativas dependem da correlação de forças entre classes, e que uma classe sem capacidade de se organizar pode sustentar um regime autoritário. Kautsky transforma a classe em <strong>partido de massas</strong>, e é esse partido que os textos seguintes vão examinar.</p>
+</section>
+</section>
+<section id="sociedade-industrial-e-o-debate-sobre-as-classes-sociais-parte-2" class="level2">
+<h2 class="anchored" data-anchor-id="sociedade-industrial-e-o-debate-sobre-as-classes-sociais-parte-2">Sociedade industrial e o debate sobre as classes sociais (parte 2)</h2>
+<section id="bernstein-democracia-como-meio-e-fim" class="level3">
+<h3 class="anchored" data-anchor-id="bernstein-democracia-como-meio-e-fim">Bernstein: democracia como meio e fim</h3>
+<p>Bernstein reexamina as duas “precondições” que o marxismo atribui ao socialismo e conclui que nenhuma se cumpre como previsto. A <strong>concentração capitalista</strong> é parcial, porque pequenas e médias empresas continuam predominando, sobretudo na agricultura. E a <strong>conquista do poder</strong> pelo proletariado não pode mais ser pensada em termos insurrecionais. A tese central é que a <strong>democracia é ao mesmo tempo meio e fim</strong>, “a forma em que o socialismo será realizado”. Por isso a linguagem da ditadura do proletariado e da revolução violenta se torna obsoleta. O socialismo aparece como <strong>herdeiro legítimo do liberalismo</strong>, e a social-democracia deve assumir abertamente o que já é na prática: “um partido democrático-socialista de reforma”, dedicado a sufrágio, política municipal, cooperativas, questão agrária e milícia. É o texto fundador do <strong>revisionismo</strong>.</p>
+</section>
+<section id="j.-s.-mill-o-socialismo-submetido-a-exame" class="level3">
+<h3 class="anchored" data-anchor-id="j.-s.-mill-o-socialismo-submetido-a-exame">J. S. Mill: o socialismo submetido a exame</h3>
+<p>Nos <em>Chapters on Socialism</em>, Mill examina o socialismo com <strong>simpatia crítica</strong>. Primeiro ele expõe com fidelidade as objeções socialistas à ordem existente: desigualdade, insegurança do trabalhador, imoralidade da concorrência, ociosidade dos rentistas. Depois relativiza os exageros. Os salários não caem necessariamente com o aumento da população, a concorrência tem efeitos duplos e o lucro corresponde em boa parte a <strong>prêmio de risco</strong> e <strong>salário de superintendência</strong>. Mill distingue o socialismo de <strong>pequena escala e voluntário</strong> (Owen, Fourier), que merece um “<em>fair trial</em>” experimental, do socialismo <strong>revolucionário e centralizado</strong>, que considera quimérico e potencialmente catastrófico. O fecho do argumento é a tese de que a <strong>propriedade privada é uma instituição histórica e variável</strong>. Se ela sempre foi uma construção social revisável, a reforma gradual de suas regras não é só possível, mas moralmente devida.</p>
+</section>
+<section id="przeworski-o-dilema-eleitoral-da-social-democracia" class="level3">
+<h3 class="anchored" data-anchor-id="przeworski-o-dilema-eleitoral-da-social-democracia">Przeworski: o dilema eleitoral da social-democracia</h3>
+<p>Przeworski reconstrói a história da social-democracia como uma <strong>sequência de escolhas estratégicas</strong>, e não como evolução natural nem como traição. A decisão de <strong>participar das eleições</strong> submeteu o projeto socialista à lógica das <strong>maiorias numéricas</strong>. Como o proletariado nunca chegou a ser maioria em nenhuma sociedade capitalista avançada, surge o <strong>dilema eleitoral</strong>: ficar como partido de classe, puro e condenado à derrota, ou buscar aliados nas classes médias e diluir a identidade de classe. A <strong>nacionalização</strong> fracassou no entreguerras, tanto pela ambiguidade entre “socialização” e “nacionalização” quanto pela condição minoritária dos governos socialistas. O <strong>keynesianismo</strong> ofereceu um substituto: regular o capitalismo e mitigar seus efeitos distributivos em vez de transformar a propriedade. Esse <strong>compromisso de classe</strong> é estrutural, porque qualquer governo numa economia capitalista depende da <strong>lucratividade privada</strong> para garantir investimento e emprego. Por isso uma transição democrática ao socialismo tende a provocar uma crise econômica.</p>
+</section>
+<section id="fio-condutor-5" class="level3">
+<h3 class="anchored" data-anchor-id="fio-condutor-5">Fio condutor</h3>
+<p>Os três textos mostram como a classe operária foi <strong>absorvida pela democracia representativa</strong> e como isso transformou o papel do governo, que é o coração da questão 3. Bernstein faz da democracia um valor. Mill, a partir do liberalismo utilitarista, aceita a reforma gradual da propriedade. Przeworski explica por que a via eleitoral leva ao <strong>reformismo</strong> e ao Estado regulador e redistributivo. Ao mesmo tempo, Przeworski reencontra a lógica dos blocos anteriores: as regras da maioria e a busca de votos condicionam o conteúdo dos programas, exatamente como a teoria da escolha social e Michels sugerem.</p>
+</section>
+</section>
+<section id="o-bom-governo-como-obra-de-engenharia-constitucional-parte-1" class="level2">
+<h2 class="anchored" data-anchor-id="o-bom-governo-como-obra-de-engenharia-constitucional-parte-1">O bom governo como obra de engenharia constitucional (parte 1)</h2>
+<section id="bagehot-partes-dignificadas-partes-eficientes-e-o-gabinete" class="level3">
+<h3 class="anchored" data-anchor-id="bagehot-partes-dignificadas-partes-eficientes-e-o-gabinete">Bagehot: partes dignificadas, partes eficientes e o gabinete</h3>
+<p>Bagehot rejeita as duas descrições clássicas da Constituição inglesa, a da <strong>separação de poderes</strong> e a da <strong>balança</strong> entre monarquia, aristocracia e democracia, e propõe analisar sua “realidade viva”. A distinção que estrutura a obra é entre partes <strong>dignificadas</strong> (<em>dignified</em>), que despertam e preservam a reverência da população, e partes <strong>eficientes</strong> (<em>efficient</em>), pelas quais o governo de fato funciona. As primeiras conquistam a autoridade; as segundas a usam. O <strong>segredo eficiente</strong> é a <strong>fusão quase completa entre Executivo e Legislativo</strong> no <strong>gabinete</strong>, “um comitê do corpo legislativo selecionado para ser o corpo executivo”, com deliberações secretas e poder de <strong>dissolver</strong> a assembleia que o criou. Comparado ao presidencialismo norte-americano, o governo de gabinete seria superior na cooperação entre poderes, na educação política da nação, na seleção dos estadistas e sobretudo nas crises, graças à sua <strong>reserva de poder</strong>: pode trocar o governante quando necessário. Essa defesa, porém, depende de uma sociologia <strong>hierárquica</strong> da deferência das massas e de um Parlamento composto por um “povo seleto”.</p>
+</section>
+<section id="cox-a-origem-do-segredo-eficiente" class="level3">
+<h3 class="anchored" data-anchor-id="cox-a-origem-do-segredo-eficiente">Cox: a origem do segredo eficiente</h3>
+<p>Cox transforma a fórmula de Bagehot numa <strong>hipótese causal testável</strong>. As <strong>Reformas eleitorais</strong>, sobretudo a de 1832, ampliaram os distritos e tornaram a “política de opinião” mais vantajosa que o suborno e o patronato, e os deputados passaram a participar muito mais dos trabalhos da Câmara. O aumento da demanda por tempo legislativo gerou uma <strong>tragédia dos comuns</strong> parlamentar: cada deputado usava seus direitos de iniciativa e obstrução, e o resultado era o caos. Para sair do impasse, a Câmara foi abolindo os direitos dos <em>private members</em>, e o beneficiário “mais ou menos involuntário” foi o gabinete, que passou a <strong>controlar a agenda</strong>. Com o gabinete no centro do poder, os eleitores passaram a votar para decidir <strong>quem controla o Executivo</strong>, e não quem é seu deputado. Os dados de voto dividido em distritos binominais mostram essa virada entre 1857 e 1868. Um eleitorado partidário reduziu as pressões locais para dissentir, transformou a <strong>coesão partidária</strong> em bem coletivo e valorizou os <strong>rótulos partidários</strong>. O governo de partido aparece, assim, como <strong>subproduto não intencional</strong> da solução de um problema de ação coletiva.</p>
+</section>
+<section id="fio-condutor-6" class="level3">
+<h3 class="anchored" data-anchor-id="fio-condutor-6">Fio condutor</h3>
+<p>Aqui a questão 4 aparece em sua forma mais clara: a estabilidade do governo e a coerência das maiorias são <strong>efeitos de regras institucionais</strong>. A sequência Bagehot–Cox ilustra também a questão 5. Uma descrição histórico-institucional do século XIX vira uma explicação causal com microfundamentos (incentivos dos deputados, dilema de ação coletiva) e evidência quantitativa, que é o padrão da ciência política positiva. Há ainda uma ligação com Black e Riker: o <strong>controle de agenda</strong>, que para Riker é fonte de manipulação, é em Cox o mecanismo que gera ordem e responsabilização partidária.</p>
+</section>
+</section>
+<section id="o-bom-governo-como-obra-de-engenharia-constitucional-parte-2" class="level2">
+<h2 class="anchored" data-anchor-id="o-bom-governo-como-obra-de-engenharia-constitucional-parte-2">O bom governo como obra de engenharia constitucional (parte 2)</h2>
+<section id="landemore-a-genealogia-do-argumento-epistêmico" class="level3">
+<h3 class="anchored" data-anchor-id="landemore-a-genealogia-do-argumento-epistêmico">Landemore: a genealogia do argumento epistêmico</h3>
+<p>Landemore reconstrói a genealogia do <strong>argumento epistêmico</strong> a favor da democracia, isto é, a tese de que os muitos podem ser mais inteligentes que um ou que poucos. Ela percorre do mito de Protágoras, segundo o qual todo ser humano recebeu uma parcela de saber político, até Aristóteles, Maquiavel, Spinoza, Rousseau, Condorcet, Mill, Dewey e Hayek. A tradição se divide em dois campos. Os <strong>“falantes”</strong> (<em>talkers</em>), de Aristóteles a Dewey, valorizam a <strong>deliberação</strong>: a razão democrática seria a razão individual em escala ampliada. Os <strong>“contadores”</strong> (<em>counters</em>), de Spinoza ao teorema do júri de Condorcet, valorizam as propriedades epistêmicas da <strong>agregação</strong> em grandes números, o “milagre da agregação”. Mill e Dewey acrescentam temas centrais: a <strong>diversidade cognitiva</strong>, a divisão do trabalho cognitivo e o caráter educável da competência cívica. Hayek delimita o objeto: a razão democrática diz respeito a procedimentos de decisão política, e não a mercados. Três motivos se repetem. A vantagem dos muitos é em parte negativa (menos corrupção pelas paixões, menos dependência de um governante onisciente). O argumento exige um <strong>padrão de correção independente</strong> do procedimento. E há uma tensão permanente entre o reconhecimento da sabedoria coletiva e as reservas <strong>elitistas</strong>.</p>
+</section>
+<section id="mill-on-liberty-o-princípio-do-dano-e-a-tirania-da-maioria" class="level3">
+<h3 class="anchored" data-anchor-id="mill-on-liberty-o-princípio-do-dano-e-a-tirania-da-maioria">Mill, <em>On Liberty</em>: o princípio do dano e a tirania da maioria</h3>
+<p><em>On Liberty</em> trata da <strong>liberdade civil ou social</strong>, ou seja, dos limites do poder que a sociedade pode exercer sobre o indivíduo. O diagnóstico é histórico. Com o governo eletivo, surgiu a ilusão de que o povo não precisaria se proteger de si mesmo, mas o “povo” que exerce o poder não é o mesmo sobre o qual ele é exercido. Daí a <strong>tirania da maioria</strong>, que age sobretudo pela opinião e pelo costume: uma <strong>tirania social</strong> que “escraviza a própria alma”. Contra ela, Mill propõe o <strong>princípio do dano</strong>: o único fim que justifica interferir na liberdade de alguém é impedir dano a outros, e o próprio bem do indivíduo não basta. O fundamento não está em direitos abstratos, mas na <strong>utilidade em sentido amplo</strong>, referida aos interesses do homem como <strong>ser progressivo</strong>. A liberdade de discussão se justifica porque a opinião silenciada pode ser verdadeira, pode conter parte da verdade, e porque até a verdade não contestada vira <strong>dogma morto</strong>. A <strong>individualidade</strong> é condição do bem-estar e do progresso contra o <strong>despotismo do costume</strong>, com a China como imagem de civilização estacionária. A máxima administrativa é <strong>descentralizar o poder e centralizar a informação</strong>. As tensões ficam visíveis: o princípio vale só para sociedades “civilizadas”, e a defesa da individualidade convive com juízos severos sobre a “mediocridade coletiva”.</p>
+</section>
+<section id="mill-considerations-controle-competência-e-representação-proporcional" class="level3">
+<h3 class="anchored" data-anchor-id="mill-considerations-controle-competência-e-representação-proporcional">Mill, <em>Considerations</em>: controle, competência e representação proporcional</h3>
+<p>Em <em>Considerations on Representative Government</em>, Mill tenta conciliar <strong>controle popular</strong> e <strong>competência</strong>. No capítulo 5, a essência do governo representativo é o <strong>poder último de controle</strong> exercido pelo povo por meio de deputados eleitos. Mas há uma “distinção radical entre controlar os negócios do governo e efetivamente realizá-los”. Uma assembleia numerosa serve para deliberar, mas não para administrar nem para redigir leis. A administração deve ficar com ministros responsáveis, e a redação das leis com uma <strong>Comissão de Legislação</strong> pequena e qualificada. Ao Parlamento cabe vigiar, publicar, censurar e destituir, sendo o <strong>“Comitê de Queixas”</strong> e o <strong>“Congresso de Opiniões”</strong> da nação. No capítulo 7, Mill distingue a <strong>falsa democracia</strong>, o governo de todo o povo por uma maioria exclusivamente representada (às vezes uma “maioria da maioria”, isto é, uma minoria do todo), da <strong>verdadeira democracia</strong>, o governo de todo o povo por todo o povo <strong>igualmente representado</strong>. O remédio é a <strong>representação proporcional</strong> pelo plano de <strong>Thomas Hare</strong> (quociente nacional, voto preferencial, transferência de votos excedentes). Ela garantiria voz às minorias e, sobretudo, à <strong>minoria instruída</strong>, que exerceria a <strong>função de antagonismo</strong> contra a tendência de todo poder dominante à estagnação. A ambivalência é explícita: o argumento radicaliza o princípio democrático e, ao mesmo tempo, protege contra os riscos que Mill associa ao sufrágio dos trabalhadores manuais.</p>
+</section>
+<section id="fio-condutor-7" class="level3">
+<h3 class="anchored" data-anchor-id="fio-condutor-7">Fio condutor</h3>
+<p>Esta parte reúne as questões 2 e 4. Landemore retoma Condorcet e Rousseau e pergunta sob que condições a <strong>maioria é racional</strong>, separando agregação de deliberação. Mill responde com <strong>engenharia institucional</strong>: a liberdade de discussão produz e mantém a verdade; a divisão de funções combina controle dos muitos com competência dos poucos; e a proporcionalidade faz da assembleia uma “amostra justa” de todas as opiniões. A tirania da maioria, que Madison combatia com a república extensa, reaparece em Mill como tirania <strong>social</strong>, enfrentada com liberdade individual e representação das minorias.</p>
+</section>
+</section>
+<section id="modelos-endógenos-de-decadência-da-democracia-liberal-e-a-natureza-dos-partidos" class="level2">
+<h2 class="anchored" data-anchor-id="modelos-endógenos-de-decadência-da-democracia-liberal-e-a-natureza-dos-partidos">Modelos endógenos de decadência da democracia liberal e a natureza dos partidos</h2>
+<section id="michels-a-lei-de-ferro-da-oligarquia" class="level3">
+<h3 class="anchored" data-anchor-id="michels-a-lei-de-ferro-da-oligarquia">Michels: a lei de ferro da oligarquia</h3>
+<p>Michels escolhe de propósito o caso mais difícil para sua tese: os partidos socialistas e as organizações operárias, que se dizem democráticos por princípio. Para a classe trabalhadora, a <strong>organização</strong> é “a arma dos fracos contra os fortes”. Mas o governo direto das massas é <strong>técnica e mecanicamente impossível</strong> por razões de número, espaço, tempo e complexidade, e isso torna a <strong>delegação</strong> necessária. A especialização cria uma liderança profissional, o controle das bases vira ficção e forma-se uma burocracia hierárquica. “<strong>A organização implica a tendência à oligarquia</strong>”, e o poder dos líderes cresce na proporção direta da extensão da organização. A isso se soma a <strong>impossibilidade lógica da representação</strong>: a representação permanente vira domínio dos representantes sobre os representados.</p>
+<p>As consequências são de natureza conservadora. <strong>De meio, a organização torna-se fim</strong>: o partido passa a cuidar sobretudo de seus quadros, fundos e empregos, e torna-se um <strong>partido governamental</strong>, “um Estado dentro do Estado”. Ele conserva a linguagem revolucionária, mas age como <strong>oposição constitucional</strong>. O partido moderno é “<strong>a organização metódica das massas eleitorais</strong>”, que busca o maior número de membros e de votos, e por isso a luta de princípios dá lugar à <strong>concorrência</strong> com os partidos burgueses. Por uma lei social geral, a <strong>burocracia partidária</strong> desenvolve interesses próprios, sempre conservadores, e tende a virar <strong>classe</strong>. Michels discute com Mosca e Pareto: aceita a <strong>circulação das elites</strong>, mas como <strong>mistura e assimilação</strong> das novas elites pelas antigas. E apresenta a lei de ferro como <strong>complemento</strong> da concepção materialista da história, e não como refutação: as lutas de classe são reais, mas sempre terminam em novas oligarquias. A administração coletiva da riqueza exigiria uma burocracia enorme, e a ditadura do proletariado seria, na prática, a ditadura dos líderes: “os socialistas podem vencer, mas não o socialismo”. A adesão da social-democracia alemã à guerra em 1914 aparece como confirmação histórica imediata. Ainda assim, Michels reconhece <strong>efeitos democráticos limitados</strong>: mesmo oligárquico, o partido de massas aumenta o peso das massas sobre o Estado.</p>
+</section>
+<section id="mosca-a-classe-política-e-a-ciência-política" class="level3">
+<h3 class="anchored" data-anchor-id="mosca-a-classe-política-e-a-ciência-política">Mosca: a classe política e a ciência política</h3>
+<p>Mosca abre e fecha <em>The Ruling Class</em> com o <strong>método</strong> e com o <strong>diagnóstico</strong>. No capítulo 1, define a <strong>ciência política</strong> como o estudo das “leis ou tendências psicológicas constantes” que determinam a organização política, diferente da arte maquiaveliana de conquistar o poder, assim como a economia política é diferente da arte de enriquecer. Ele rejeita as explicações monocausais pelo <strong>clima</strong> (de Hipócrates a Montesquieu), pela <strong>raça</strong> e pelo <strong>evolucionismo</strong> (Gobineau, Spencer). As diferenças entre sociedades se explicam pela história, pelo contato entre povos e pelo <strong>mimetismo</strong>. Nas sociedades civilizadas, o fenômeno constante não é a luta pela existência, mas a <strong>luta pela preeminência</strong>, e a civilização avança “por herança científica, e não orgânica”. O caminho é o <strong>método histórico comparado</strong>, aplicado a instituições e não a anedotas, a grandes agregados políticos e a civilizações diversas.</p>
+<p>No capítulo 17, Mosca faz o balanço do século XIX. A <strong>liberdade</strong> foi institucionalizada, a <strong>igualdade</strong> ficou formal e a <strong>fraternidade</strong> “mais oca ainda”. Mesmo assim, o <strong>sistema representativo</strong> é superior a todos os anteriores. Não porque realize a soberania popular, que Mosca considera uma ficção, mas por três méritos funcionais: <strong>abre o acesso à classe política</strong>, <strong>divide-a</strong> em um ramo eletivo e um burocrático e permite a <strong>limitação recíproca dos poderes</strong> (a autoridade só limita a autoridade quando representam setores diferentes da classe política). Seus “germes de dissolução” são o ódio de classe, a perda de coesão moral, o empobrecimento da classe média e, sobretudo, o <strong>perigo sindicalista</strong>: grupos funcionais que se impõem ao Estado como novas soberanias intermediárias. As alternativas radicais — ditadura do proletariado, cesarismo burocrático, representação sindical — levariam a sistemas “mais primitivos”. O crítico do parlamentarismo termina como seu defensor e chama a <strong>classe dirigente</strong> a tomar consciência de si e a elevar sua competência.</p>
+</section>
+<section id="fio-condutor-8" class="level3">
+<h3 class="anchored" data-anchor-id="fio-condutor-8">Fio condutor</h3>
+<p>O último bloco mostra a democracia liberal ameaçada <strong>por dentro</strong>: a própria organização que a democracia de massas exige produz oligarquia. Esse modelo <strong>endógeno</strong> de decadência encerra o percurso sobre o partido de massas iniciado com Kautsky e passado por Bernstein e Przeworski. Michels mostra o que acontece com o partido operário depois que ele entra no jogo eleitoral, e Przeworski explica por que esse jogo leva à moderação. Mosca, por sua vez, é central para a questão 5: propõe uma ciência política positiva, histórica e comparada, que recusa a soberania popular como descrição dos fatos e passa a avaliar as instituições pela forma como organizam e limitam a <strong>minoria governante</strong>.</p>
+</section>
+</section>
+<section id="considerações-finais-as-cinco-questões-do-curso" class="level2">
+<h2 class="anchored" data-anchor-id="considerações-finais-as-cinco-questões-do-curso">Considerações finais: as cinco questões do curso</h2>
+<p>Retomando o percurso pelas questões do programa, é possível ver como os temas se encadeiam.</p>
+<p>Quanto ao <strong>voto e à regra da maioria como fonte de legitimidade</strong> (questão 1), o curso parte da confiança de Condorcet e de Rousseau, segundo Grofman e Feld, na maioria como procedimento para descobrir o bem comum. Passa pela defesa de Paine do sistema representativo como forma moderna da soberania popular e chega à desmontagem dessa confiança por Riker, para quem o voto legitima apenas a possibilidade de <strong>remover governantes</strong>. Mosca e Michels completam o ceticismo: mesmo com sufrágio universal, quem governa é sempre uma minoria organizada. A legitimidade se desloca da expressão de uma vontade popular para o <strong>controle, a competição e a circulação</strong> das elites.</p>
+<p>Quanto à <strong>relação entre voto, maioria e racionalidade</strong> (questão 2), o teorema do júri e o argumento epistêmico de Landemore sustentam que os muitos podem ser mais sábios que os poucos, desde que haja independência, competência mínima e um padrão de correção. O paradoxo de Condorcet e os teoremas de impossibilidade e manipulação mostram que a racionalidade individual não garante a coletiva. Black identifica condições restritas de coerência. Lupia e McCubbins substituem o ideal do eleitor onisciente pelo do eleitor que aprende por atalhos e persuasão, e mostram que as instituições podem tornar essa aprendizagem confiável. Mill e Bagehot, cada um à sua maneira, combinam o consentimento dos muitos com a competência dos poucos.</p>
+<p>Quanto à <strong>sociedade industrial e ao papel do governo</strong> (questão 3), <em>Agrarian Justice</em> já propõe um direito à compensação financiado pelo Estado. Hume e Pareto fornecem o vocabulário do bem-estar e da escolha. Marx e Kautsky trazem a classe operária como sujeito político. Bernstein, Mill e Przeworski mostram como a incorporação dessa classe à democracia eleitoral levou ao <strong>reformismo</strong> e ao Estado que regula e redistribui sem abolir a propriedade privada, um compromisso que Przeworski considera estrutural.</p>
+<p>Quanto à <strong>engenharia constitucional</strong> (questão 4), o fio vai de Madison (república extensa, freios e contrapesos, controle judicial) a Riker (restrições constitucionais como defesa contra o populismo), Bagehot e Cox (o gabinete e o controle de agenda como solução para a tragédia dos comuns parlamentar), Mill (divisão funcional e representação proporcional) e Mosca (limitação recíproca entre setores da classe política). Em todos eles, a estabilidade da ordem e a superação dos dilemas de ação coletiva são <strong>efeitos de regras deliberadamente desenhadas</strong> ou historicamente selecionadas, e não da virtude dos cidadãos.</p>
+<p>Por fim, quanto aos <strong>fundamentos de uma ciência política positiva</strong> (questão 5), o curso mostra a convergência de várias linhas. A formalização matemática de Condorcet, Black e Riker. O empirismo cumulativo e a psicologia moral de Hume. O ordinalismo comportamental de Pareto, que toma as escolhas observadas como dado primário. O materialismo histórico de Marx, que explica as instituições pela correlação de forças sociais. A crítica de Burke às construções <em>a priori</em>. O método histórico comparado e a busca de “tendências constantes” de Mosca. E, na outra ponta, a explicação causal com microfundamentos e evidência quantitativa de Cox e de Lupia e McCubbins. A ciência política institucionalista e empírica de hoje aparece, assim, como herdeira dessa síntese entre o modelo abstrato e a indução histórica.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./notes/25_aula10.html" class="pagination-link" aria-label="Fichamento">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">25</span>&nbsp; <span class="chapter-title">Fichamento</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
