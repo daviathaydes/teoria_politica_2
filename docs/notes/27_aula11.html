@@ -1,0 +1,1661 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>27&nbsp; Fichamento – Teoria Política II</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../notes/28_aula11.html" rel="next">
+<link href="../notes/26_aula11.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-df390071a1e9d1e7e001565039288e18.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-7c5657bb5445d623773e8d835397542d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-df390071a1e9d1e7e001565039288e18.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>
+body {
+  text-align: justify;
+}
+</style>
+
+
+</head>
+
+<body class="nav-sidebar floating fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/26_aula11.html">Aula 10</a></li><li class="breadcrumb-item"><a href="../notes/27_aula11.html"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">Fichamento</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Teoria Política II</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Prefácio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 1</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/01_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/02_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 2</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/03_aula2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/04_aula2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 3</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/05_aula3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/06_aula3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 4</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/07_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/08_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/09_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 5</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/10_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/11_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/12_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 6</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/13_aula6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/14_aula6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 7</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/15_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/16_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/17_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 8</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-8" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/18_aula8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/19_aula8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 9</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-9" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/20_aula9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/21_aula9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/22_aula9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 10</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-10" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/23_aula10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/24_aula10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/25_aula10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">25</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-11" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 10</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-11" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-11" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/26_aula11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">26</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/27_aula11.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/28_aula11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">28</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../revisao.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Revisão geral</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/26_aula11.html">Aula 10</a></li><li class="breadcrumb-item"><a href="../notes/27_aula11.html"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">Fichamento</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">Fichamento</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><strong>Referência:</strong> DAHL, Robert (1956). <em>A Preface to Democratic Theory</em>. Chicago: The University of Chicago Press. Cap. 1, “Madisonian Democracy” (pp.&nbsp;4–33, com apêndice); Cap. 2, “Populistic Democracy” (pp.&nbsp;34–62, com apêndice); Cap. 3, “Polyarchal Democracy” (pp.&nbsp;63–89, com apêndices A–E).</p>
+<section id="síntese" class="level2" data-number="27.1">
+<h2 data-number="27.1" class="anchored" data-anchor-id="síntese"><span class="header-section-number">27.1</span> Síntese</h2>
+<p>Os três capítulos examinam, em sequência, três teorias da democracia, das quais as duas primeiras são criticadas e a terceira é proposta.</p>
+<p><strong>Democracia madisoniana (cap. 1).</strong> É uma tentativa de compromisso entre o poder das maiorias e o das minorias, entre a igualdade política e o desejo de limitar a soberania popular. Dahl formaliza o argumento de Madison em definições, um axioma e dez hipóteses.</p>
+<ul>
+<li>Tudo gira em torno da tese de que qualquer indivíduo ou grupo sem “freios externos” tiranizará os demais. Daí a necessidade da separação de poderes e do controle das facções.</li>
+<li>A crítica é demolidora em três pontos:
+<ul>
+<li>a separação constitucional de poderes não se mostra necessária para evitar a tirania;</li>
+<li>os conceitos de “tirania” e “facção” não têm significado operacional;</li>
+<li>a proteção real contra maiorias vem dos freios sociais de uma sociedade pluralista, não dos constitucionais.</li>
+</ul></li>
+<li>O madisonianismo vale como ideologia, mas fracassa como ciência política: é um compromisso instável entre a igualdade política e a proteção de minorias privilegiadas.</li>
+</ul>
+<p><strong>Democracia populista (cap. 2).</strong> Toma como únicos fins a soberania popular e a igualdade política, e deles deduz logicamente a regra da maioria (“a Regra”).</p>
+<ul>
+<li>A teoria é logicamente consistente, mas enfrenta objeções:
+<ul>
+<li><strong>técnicas:</strong> empates, viés pró-inação, ciclos de preferências, métodos de votação;</li>
+<li><strong>éticas:</strong> ignora a intensidade das preferências e maximiza apenas dois fins à custa de todos os outros;</li>
+<li><strong>empíricas:</strong> não diz quem incluir no sistema, não responde à tese de Mosca sobre a classe dominante, nem ao problema de maiorias que destroem a própria democracia.</li>
+</ul></li>
+<li>Seu defeito central é ser um sistema puramente axiomático, que nada diz sobre o mundo real.</li>
+</ul>
+<p><strong>Democracia poliárquica (cap. 3).</strong> Dahl converte a Regra em oito condições observáveis, distribuídas entre o período eleitoral e o intervalo entre eleições, e as trata como extremos de escalas contínuas. Nenhuma organização as atinge plenamente; as que as satisfazem em grau relativamente alto são <strong>poliarquias</strong>.</p>
+<ul>
+<li>A pergunta passa a ser empírica: quais são as condições sociais necessárias e suficientes para a poliarquia?</li>
+<li>Dahl propõe hipóteses que relacionam a poliarquia ao consenso sobre as normas, ao treinamento social, ao consenso sobre políticas, à autonomia social dos grupos e à atividade política.</li>
+<li>Conclusão: os pré-requisitos decisivos da democracia são <strong>sociais</strong>, e não constitucionais.</li>
+</ul>
+</section>
+<section id="democracia-madisoniana-cap.-1" class="level2" data-number="27.2">
+<h2 data-number="27.2" class="anchored" data-anchor-id="democracia-madisoniana-cap.-1"><span class="header-section-number">27.2</span> Democracia madisoniana (cap. 1)</h2>
+<section id="o-compromisso-e-seus-limites" class="level3" data-number="27.2.1">
+<h3 data-number="27.2.1" class="anchored" data-anchor-id="o-compromisso-e-seus-limites"><span class="header-section-number">27.2.1</span> O compromisso e seus limites</h3>
+<p>“Democracy, it is frequently said, rests upon compromise. But democratic theory itself is full of compromises.” A teoria madisoniana busca conciliar o poder das maiorias com o das minorias, a igualdade política de todos os adultos com o desejo de limitar sua soberania. Como sistema político, o compromisso foi durável, com a exceção de um “interlúdio” (a Guerra Civil), e os americanos parecem gostar dele. Como teoria, porém, “papers over a number of cracks without quite concealing them”. Por isso o debate sobre a regra da maioria atravessa o pensamento americano desde 1789, e as teses madisonianas precisam ser constantemente reiteradas ou ampliadas, como em Calhoun.</p>
+<p>Dahl qualifica de três modos a atribuição das proposições a Madison:</p>
+<ol type="1">
+<li>O que Madison expôs era amplamente compartilhado por seus contemporâneos. Mas ele tinha o dom raro da exposição lúcida e lógica: o <em>Federalist</em> nº 10 é talvez o texto teórico americano mais “almost mathematical”.</li>
+<li>Madison nem sempre explicitou seus pressupostos. Dahl os supre, buscando torná-los coerentes e não enfraquecê-los: “It is a style of argument I am concerned with, not a perfect reproduction of Madison’s words.”</li>
+<li>É um pouco injusto tratar Madison como teórico, pois ele escrevia para seu tempo, em meio à polêmica e à manobra. Dahl o deixaria em paz “if it were not for the fact that he so profoundly shaped and shapes American thinking about democracy”.</li>
+</ol>
+</section>
+<section id="as-definições-e-as-hipóteses-centrais" class="level3" data-number="27.2.2">
+<h3 data-number="27.2.2" class="anchored" data-anchor-id="as-definições-e-as-hipóteses-centrais"><span class="header-section-number">27.2.2</span> As definições e as hipóteses centrais</h3>
+<p><strong>A proposição central:</strong></p>
+<ul>
+<li><strong>Hipótese 1:</strong> “If unrestrained by external checks, any given individual or group of individuals will tyrannize over others.”</li>
+</ul>
+<p>Ela pressupõe duas definições:</p>
+<ul>
+<li><strong>Definição 1:</strong> um “freio externo” é a aplicação, ou a expectativa de aplicação, de recompensas e penalidades por uma fonte distinta do próprio indivíduo.</li>
+<li><strong>Definição 2:</strong> “tirania” é “every severe deprivation of a natural right”.</li>
+</ul>
+<p><strong>Três comentários sobre a definição de tirania.</strong></p>
+<ul>
+<li><strong>Ela difere da definição explícita de Madison.</strong> No <em>Federalist</em> nº 47, Madison define tirania como “the accumulation of all powers, legislative, executive, and judiciary, in the same hands”. Dahl entende que essa definição deriva da Definição 2 mais uma premissa empírica. Ele a reconstrói com a <strong>Hipótese 2</strong>: a acumulação de todos os poderes nas mesmas mãos elimina os freios externos, e portanto, pela Hipótese 1, produz tirania. A definição explícita é “unnecessarily arbitrary and argumentative”.</li>
+<li><strong>Os direitos naturais não são especificados.</strong> Havia acordo só num alto nível de abstração, com ampla margem para divergência em casos concretos. A falta de uma definição consensual de direitos naturais é “one of the central difficulties of the Madisonian theory”.</li>
+<li><strong>“Severe deprivation” encobre uma ambiguidade.</strong> Não se sabe até onde um governo pode limitar direitos naturais sem se tornar tirânico. No mínimo, para Madison e seus contemporâneos, qualquer restrição sem “consentimento” seria tirânica. A ambiguidade é tão profunda que nenhuma formulação a remenda.</li>
+</ul>
+<p><strong>Dois corolários.</strong></p>
+<ul>
+<li><strong>Hipótese 3:</strong> sem freios externos, uma minoria tiranizará uma maioria.</li>
+<li><strong>Hipótese 4:</strong> sem freios externos, uma maioria tiranizará uma minoria.</li>
+</ul>
+<p>Hamilton: “Give all power to the many, they will oppress the few. Give all power to the few, they will oppress the many.”</p>
+</section>
+<section id="a-prova-da-hipótese-1" class="level3" data-number="27.2.3">
+<h3 data-number="27.2.3" class="anchored" data-anchor-id="a-prova-da-hipótese-1"><span class="header-section-number">27.2.3</span> A prova da Hipótese 1</h3>
+<p>A Hipótese 1 é empírica e só pode ser testada pela experiência. Madison usa dois métodos:</p>
+<ol type="1">
+<li>a enumeração de exemplos históricos, como a Grécia e Roma;</li>
+<li>a derivação de axiomas psicológicos de caráter hobbesiano: os homens são instrumentos de seus desejos, perseguem-nos até a saciedade, e um deles é o desejo de poder sobre os outros, satisfatório em si e instrumentalmente valioso.</li>
+</ol>
+<p>Os debates constituintes ilustram esses axiomas:</p>
+<ul>
+<li>Lenoir: “the depravity of human nature, the predominant thirst of power”;</li>
+<li>Franklin: “ambition and avarice; the love of power and the love of money”;</li>
+<li>Hamilton: “Men love power”;</li>
+<li>Mason: quem tem poder “will always, when they can, … increase it”.</li>
+</ul>
+</section>
+<section id="o-medo-da-tirania-da-maioria" class="level3" data-number="27.2.4">
+<h3 data-number="27.2.4" class="anchored" data-anchor-id="o-medo-da-tirania-da-maioria"><span class="header-section-number">27.2.4</span> O medo da tirania da maioria</h3>
+<p>A Hipótese 4 tem papel especial no pensamento madisoniano. Na Convenção e no <em>Federalist</em> há pouca ansiedade sobre a tirania da minoria e um medo agudo da tirania da maioria.</p>
+<ul>
+<li>O Executivo, visto (erroneamente, como se revelou) como reduto da minoria de riqueza, status e poder, não inspira desconfiança.</li>
+<li>O Legislativo, suposto reduto da maioria, é a ameaça central: “It is against the enterprising ambition of this department that the people ought to indulge all their jealousy and exhaust all their precautions.”</li>
+<li>Pela Definição 2 e pela própria definição de Madison, a tirania da maioria não é menos tirânica que a da minoria. Madison cita Jefferson: “One hundred and seventy three despots would surely be as oppressive as one.”</li>
+<li>O critério objetivo de não tirania não é o tamanho do grupo governante, mas se ele impõe privações severas aos direitos naturais.</li>
+<li>A nota 11 registra que, mais tarde, Madison mostrou maior apreço pelo princípio majoritário e, como a maioria dos americanos, parece nunca ter sentido contradição em sua posição. A nota 12 lembra que o <em>Federalist</em> era escrita polêmica e propagandística.</li>
+</ul>
+</section>
+<section id="o-axioma-madisoniano" class="level3" data-number="27.2.5">
+<h3 data-number="27.2.5" class="anchored" data-anchor-id="o-axioma-madisoniano"><span class="header-section-number">27.2.5</span> O axioma madisoniano</h3>
+<p>Madison usa “república” no lugar de “democracia”, termo então associado ao igualitarismo radical e à democracia direta.</p>
+<ul>
+<li><strong>Definição 3:</strong> república é o governo que (a) deriva todos os seus poderes, direta ou indiretamente, da grande massa do povo e (b) é administrado por pessoas que exercem cargos a critério de quem as nomeou, por tempo limitado, ou enquanto bem servirem.</li>
+</ul>
+<p><strong>O axioma madisoniano:</strong> “The goal that ought to be attained, at least in the United States, is a non-tyrannical republic.”</p>
+<p>Esse axioma nunca foi seriamente questionado nos EUA e permaneceu “an unexamined axiom”. Ele provavelmente derivava de três passos:</p>
+<ol type="1">
+<li>os direitos naturais devem ser realizados;</li>
+<li>realizar os direitos naturais é não tirania;</li>
+<li>a república é condição necessária, embora não suficiente, da não tirania.</li>
+</ol>
+<p>Hamilton negava o terceiro passo, por preferir francamente a monarquia constitucional. Seu desafio foi tratado como “a gigantic irrelevancy”: “Fortunately for the stability of the American political system, but unfortunately for political theory”.</p>
+</section>
+<section id="as-duas-condições-da-república-não-tirânica" class="level3" data-number="27.2.6">
+<h3 data-number="27.2.6" class="anchored" data-anchor-id="as-duas-condições-da-república-não-tirânica"><span class="header-section-number">27.2.6</span> As duas condições da república não tirânica</h3>
+<ul>
+<li><strong>Hipótese 5:</strong> pelo menos duas condições são necessárias para uma república não tirânica.
+<ul>
+<li><strong>Primeira Condição:</strong> deve-se evitar a acumulação de todos os poderes, legislativo, executivo e judiciário, nas mesmas mãos, sejam de um, de poucos ou de muitos, hereditários, autonomeados ou eleitos.</li>
+<li><strong>Segunda Condição:</strong> as facções devem ser controladas de modo a não agirem contra os direitos dos demais cidadãos ou contra os interesses permanentes e agregados da comunidade.</li>
+</ul></li>
+</ul>
+</section>
+<section id="crítica-da-primeira-condição-a-separação-de-poderes" class="level3" data-number="27.2.7">
+<h3 data-number="27.2.7" class="anchored" data-anchor-id="crítica-da-primeira-condição-a-separação-de-poderes"><span class="header-section-number">27.2.7</span> Crítica da Primeira Condição: a separação de poderes</h3>
+<p><strong>O dilema.</strong> O argumento torna-se “so deeply ambiguous” que é difícil fazer-lhe justiça.</p>
+<ul>
+<li><strong>Pela definição explícita de Madison,</strong> a condição é necessária apenas por definição, e o argumento é trivial: tirania é acumulação de poderes, tirania é indesejável, logo a acumulação é indesejável. Mas por que a acumulação seria indesejável? Ela não é intuitivamente má, e sua indesejabilidade precisa vir de consequências previstas, ou seja, da privação severa de direitos naturais.</li>
+<li><strong>Pela definição implícita e a Hipótese 2,</strong> surge outro dilema:
+<ul>
+<li>se “poder” significa autoridade constitucional, a Primeira Condição é falsa, porque sistemas parlamentares não tirânicos, como o britânico, não separam os poderes;</li>
+<li>se “poder” significa uma relação real de controle (a capacidade de A controlar as respostas de B), então legislativo, executivo e judiciário não esgotam as relações de poder. As eleições permitem aos não líderes controlar os líderes, e eleições com partidos competitivos poderiam bastar para impedir a tirania.</li>
+</ul></li>
+</ul>
+<p>O argumento de Madison passa então a exigir a <strong>Hipótese 6:</strong> “Frequent popular elections will not provide an external check sufficient to prevent tyranny.”</p>
+<p><strong>O argumento circular.</strong> O sistema madisoniano prova a Hipótese 6 supondo a Hipótese 2 e não pode, em seguida, provar a Hipótese 2 supondo a Hipótese 6. O <em>Federalist</em> nº 49, de autoria de Madison conforme a nota 22, tenta mostrar que as eleições não bastam para impedir a acumulação de poderes. Dahl observa duas coisas:</p>
+<ul>
+<li>mesmo que fosse válido, o argumento só estabeleceria a Primeira Condição pela via definicional trivial;</li>
+<li>os argumentos concretos são “patently invalid or highly inconclusive”:
+<ol type="1">
+<li>apelos frequentes ao povo indicariam defeitos e enfraqueceriam a veneração necessária à estabilidade;</li>
+<li>excitariam paixões públicas;</li>
+<li>o Legislativo, próximo do povo e ligado a ele por sangue e amizade, engoliria os demais poderes.</li>
+</ol></li>
+<li>A nota 23 acrescenta o argumento de que as questões seriam decididas em base partidária e não pelo “verdadeiro mérito”, que Dahl considera “merely meaningless”.</li>
+</ul>
+<p><strong>Conclusão:</strong> “the validity of the First Condition is not established.” Ainda assim, a condição é “an article of faith in the American political credo”. Dela Madison e seus sucessores, “who out-Madisoned Madison”, deduziram a rede de freios e contrapesos:</p>
+<ul>
+<li>eleitorados separados para presidente, senadores e deputados;</li>
+<li>veto presidencial;</li>
+<li>bicameralismo;</li>
+<li>nomeações confirmadas pelo Senado;</li>
+<li>federalismo, em parte;</li>
+<li>e, depois, revisão judicial, partidos descentralizados, <em>filibuster</em>, “cortesia senatorial”, poder dos presidentes de comissões e quase toda técnica que prometa mais um freio externo.</li>
+</ul>
+</section>
+<section id="a-segunda-condição-o-controle-das-facções" class="level3" data-number="27.2.8">
+<h3 data-number="27.2.8" class="anchored" data-anchor-id="a-segunda-condição-o-controle-das-facções"><span class="header-section-number">27.2.8</span> A Segunda Condição: o controle das facções</h3>
+<p>O argumento do <em>Federalist</em> nº 10 é um dos conjuntos mais lúcidos e compactos de proposições políticas já formulados por um americano.</p>
+<ul>
+<li><strong>Definição 4:</strong> facção é “a number of citizens, whether amounting to a majority or a minority of the whole, who are united and actuated by some common impulse of passion, or of interest, adverse to the rights of other citizens, or to the permanent and aggregate interests of the community”.</li>
+<li>Pela Hipótese 1, uma facção sem freios produz tirania, e a Segunda Condição é necessária.</li>
+<li><strong>As causas das facções estão na natureza humana:</strong> a falibilidade da razão, o apego a diferentes líderes e as diferenças de propriedade, que resultam da “diversity in the faculties of men”. Eliminar as causas exigiria destruir a liberdade.</li>
+<li><strong>Hipótese 7:</strong> se as facções devem ser controladas e a tirania evitada, isso deve ser feito pelo controle de seus <em>efeitos</em>.</li>
+<li><strong>Hipótese 8:</strong> uma facção minoritária pode ser controlada pelo “princípio republicano” do voto no legislativo, isto é, a maioria vence a minoria. Madison a toma como evidente.</li>
+<li><strong>Hipótese 9:</strong> o desenvolvimento de facções majoritárias pode ser limitado se o eleitorado for numeroso, extenso e diverso em interesses.</li>
+<li>Madison sustenta a Hipótese 9 com argumentos “extremely dubious and probably false”: a grande república produziria “melhores” políticos e reduziria as “vicious arts” eleitorais. Ele também parece contradizer-se: impedir que uma maioria tenha a mesma paixão ao mesmo tempo seria controlar as <em>causas</em> da facção, o que ele havia declarado impossível.</li>
+<li><strong>Hipótese 10:</strong> quanto mais numeroso, extenso e diverso o eleitorado, menos provável que exista uma facção majoritária e, se existir, que aja como unidade. Madison: “Extend the sphere, and you take in a greater variety of parties and interests…”</li>
+</ul>
+</section>
+<section id="crítica-da-hipótese-1-freios-internos-e-externos" class="level3" data-number="27.2.9">
+<h3 data-number="27.2.9" class="anchored" data-anchor-id="crítica-da-hipótese-1-freios-internos-e-externos"><span class="header-section-number">27.2.9</span> Crítica da Hipótese 1: freios internos e externos</h3>
+<p>A Hipótese 1 implica:</p>
+<ol type="1">
+<li>que o controle sobre outros por meio do governo é altamente valorizado;</li>
+<li>que é impossível criar pela consciência um autocontrole suficiente para inibir os impulsos tirânicos dos líderes. Madison: “Conscience — the only remaining tie — is known to be inadequate in individuals; in large numbers, little is to be expected from it”;</li>
+<li>que o alcance da identificação simpática entre indivíduos é estreito demais para eliminar esses impulsos.</li>
+</ol>
+<p><strong>Os freios internos importam.</strong> Muitos teóricos anteriores, como Maquiavel, viam o freio básico à tirania numa rede de hábitos e atitudes inculcados, e não numa constituição formal. Essa visão está mais de acordo com a ciência do comportamento moderna. Para um cientista social contemporâneo, a estrutura familiar, os sistemas de crenças, os mitos, os heróis, os comportamentos legítimos nos grupos primários e os tipos modais de personalidade seriam tão importantes quanto os controles constitucionais.</p>
+<p>Algumas personalidades são mais propensas ao autoritarismo, o que nos EUA pode relacionar-se com classe, educação e idade. A nota 28 cita Janowitz e Marvick, Adorno e outros, e registra que, controlada a classe, os demais correlatos perdem significância estatística. Os “freios internos” (a consciência ou superego, as atitudes, as predisposições) são cruciais e variam entre indivíduos, grupos e épocas. A probabilidade de tirania depende de sua distribuição.</p>
+<p>Madison e seus seguidores não ignoravam isso. Jefferson exaltava o meio agrário, e os escritores pré-revolucionários exigiam virtude cívica, apoiada em “hortatory religion, sound education, honest government, and a simple economy”. Madison simplificou para fins de debate. Dahl salva a hipótese em termos probabilísticos:</p>
+<ul>
+<li><strong>Hipótese 1′:</strong> a probabilidade de que um indivíduo ou grupo sem freios externos tiranize os demais é alta o bastante para que, se a tirania deve ser evitada a longo prazo, a máquina constitucional mantenha alguns freios externos sobre todos os funcionários.</li>
+</ul>
+</section>
+<section id="que-freios-externos" class="level3" data-number="27.2.10">
+<h3 data-number="27.2.10" class="anchored" data-anchor-id="que-freios-externos"><span class="header-section-number">27.2.10</span> Que freios externos?</h3>
+<p>A separação de poderes funciona por meio de mecanismos internos ao governo: “Ambition must be made to counteract ambition. The interest of the man must be connected with the constitutional rights of the place.” Examinadas, essas passagens “dissolve before our eyes like the Cheshire cat”. Que recompensas e penalidades um departamento pode aplicar a outro?</p>
+<ul>
+<li><strong>Status, respeito e prestígio?</strong> Só se a prescrição constitucional bastasse para conferir legitimidade, e não é esse o argumento de Madison.</li>
+<li><strong>Dinheiro?</strong> A Constituição restringe esse meio.</li>
+<li><strong>Coerção física</strong>, como o <em>impeachment</em> ou as Forças Armadas? Então a república estaria sempre à beira da guerra civil. E por que uma maioria fisicamente mais forte, ou uma minoria que controla os meios de violência, se absteria de tiranizar?</li>
+</ul>
+<p>Em alguns países, minorias poderosas tiranizaram, e em outros não, e isso não se relaciona com a presença ou ausência da separação constitucional de poderes.</p>
+<p><strong>Conclusão: Madison tinha em mente o conceito de controle recíproco entre líderes, mas seu argumento é inadequado em três pontos.</strong></p>
+<ol type="1">
+<li>Não mostra que o controle recíproco suficiente para impedir a tirania exige a separação constitucional de poderes.</li>
+<li>Ou exagera o peso da prescrição constitucional como freio externo, ou compreende mal a realidade psicológica do controle do comportamento.</li>
+<li>Exagera a importância dos freios entre funcionários governamentais e subestima “the inherent social checks and balances existing in every pluralistic society”. Sem esses freios sociais, é duvidoso que os freios intragovernamentais impeçam a tirania. Com eles, é duvidoso que todos os freios intragovernamentais americanos sejam necessários.</li>
+</ol>
+</section>
+<section id="a-tirania-não-tem-significado-operacional" class="level3" data-number="27.2.11">
+<h3 data-number="27.2.11" class="anchored" data-anchor-id="a-tirania-não-tem-significado-operacional"><span class="header-section-number">27.2.11</span> A tirania não tem significado operacional</h3>
+<p>A ideia de tirania da maioria só pode significar que uma maioria, agindo por eleições, legislação e regra majoritária, priva uma minoria de direitos naturais. Sem resolver a questão dos direitos naturais, Dahl pergunta se o conceito de tirania é útil, e mostra que é preciso especificar um <em>processo</em> pelo qual os direitos naturais seriam definidos:</p>
+<ul>
+<li><strong>Direito natural como direito de fazer o que se quer:</strong> todo governo seria tirânico, inclusive sobre criminosos, e a república não tirânica seria impossível.</li>
+<li><strong>Restringir apenas o que todos julgam indesejável:</strong> exigiria unanimidade e tornaria o governo impossível. Um único assassino que negasse a indesejabilidade do homicídio impediria sua punição. “The unanimity rule of the United Nations Security Council would be the rule of all republics.”</li>
+<li><strong>Deixar a maioria decidir:</strong> é exatamente o que Madison queria impedir, e tornaria sem sentido a tirania da maioria.</li>
+<li><strong>Deixar um grupo especificado decidir:</strong> pela Hipótese 1, esse grupo tiranizaria os demais. Logo, ninguém poderia ter esse poder.</li>
+</ul>
+<p>Conclusão: a definição de tirania “seems to have no operational meaning in the context of political decision-making”, e por isso a tirania da maioria também não tem. Dahl antecipa a acusação de espantalho: a definição explícita de Madison é trivial; a definição usada está implícita em seu sistema; e nenhuma alternativa consistente escapa dessas dificuldades. A nota 33 rejeita o critério individual: cada um decidir por si é uma prescrição de comportamento individual, não uma regra de decisão coletiva.</p>
+</section>
+<section id="a-facção-também-não-tem-significado-operacional" class="level3" data-number="27.2.12">
+<h3 data-number="27.2.12" class="anchored" data-anchor-id="a-facção-também-não-tem-significado-operacional"><span class="header-section-number">27.2.12</span> A facção também não tem significado operacional</h3>
+<p>O conceito de facção sofre da mesma dificuldade. Lido como grupo decidido a invadir direitos naturais alheios, torna-se redundante: “A republic that avoids tyranny must avoid tyranny.” Para ser útil, seria preciso distinguir facções de outros grupos. “Do factions have recognizable stigmata?”</p>
+<ul>
+<li><strong>Sem saber quais são os “direitos” e os “interesses permanentes”, não se distingue nada.</strong> Quase toda ação governamental priva alguém de direitos legais. “Direitos” teria de significar direitos naturais, sobre os quais não há consenso. E nenhum grupo jamais admitiu ser hostil aos interesses permanentes da comunidade.</li>
+<li><strong>Quem designa as facções?</strong> A unanimidade é improvável. Se a maioria decidir, ela jamais se declarará facção, o que é “entirely inconceivable within the Madisonian framework”. Se uma minoria decidir, pela Hipótese 1 ela usaria o poder em seu favor ou tiranizaria os demais.</li>
+<li>A nota 34 adverte que as maiorias raramente, ou nunca, governam em qualquer país, e por isso tanto o medo quanto a defesa da regra da maioria se fundam numa concepção equivocada (remissão ao cap. 5).</li>
+</ul>
+</section>
+<section id="o-teste-das-hipóteses-8-e-9" class="level3" data-number="27.2.13">
+<h3 data-number="27.2.13" class="anchored" data-anchor-id="o-teste-das-hipóteses-8-e-9"><span class="header-section-number">27.2.13</span> O teste das Hipóteses 8 e 9</h3>
+<p>Sem significado para “facção” e “tirania”, as Hipóteses 8 e 9 são “mere untestable assertions”. Dahl tenta reformulá-las.</p>
+<ul>
+<li><strong>Uma reformulação:</strong> minimizar as privações de liberdade, entendida como a oportunidade de alcançar os próprios fins sem restrições externas, dando a todo grupo de tamanho “significativo” o poder de vetar ameaças à sua liberdade. Poucos aceitariam dar veto a todo grupo, nem aos criminosos, e quem decide as exceções reabre o labirinto. Ainda assim, algo parecido opera no sistema americano (cap. 5).</li>
+<li><strong>Hipótese 8, testada:</strong> deixando de lado a passividade política habitual da maioria, ela é válida apenas em interpretação estrita, quando a maioria precisa exceder a minoria em apenas um voto.
+<ul>
+<li>Com maioria qualificada (dois terços, três quartos), uma minoria de tamanho adequado pode vetar qualquer política.</li>
+<li>Se a liberdade da maioria já está restringida de modo que só a ação governamental a restauraria, a minoria com veto mantém a privação e “can tyrannize over it”.</li>
+<li><strong>Exemplo:</strong> trabalho infantil, salários baixos, habitação precária e ausência de sindicatos efetivos e de seguridade social são privações impostas por particulares. Se uma minoria de empregadores pode vetar toda ação governamental contra elas, o “princípio republicano” não protege a maioria, e a Hipótese 8 é falsa.</li>
+<li>A nota 35 lembra que Madison, em 1830, rejeitou a anulação por minoria como subversão do “first principle of free government”. O veto minoritário e as “maiorias concorrentes” são de Calhoun, mas defendidos em linguagem madisoniana.</li>
+</ul></li>
+<li><strong>Hipótese 9, testada:</strong> pelos próprios argumentos de Madison, ela deve ser lida como uma limitação da eficácia de <em>qualquer</em> maioria, faccional ou não, num eleitorado numeroso, extenso e diverso. Ninguém mostrou que essas restrições atingem só as maiorias “más” e não as “boas”. Logo, as maiorias, instáveis e transitórias numa sociedade grande e pluralista, são politicamente ineficazes, e aí reside a proteção básica das minorias. Isso é “scarcely compatible with the preoccupation with majority tyranny that is the hallmark of the Madisonian style of thought”.</li>
+</ul>
+</section>
+<section id="o-madisonianismo-como-ideologia" class="level3" data-number="27.2.14">
+<h3 data-number="27.2.14" class="anchored" data-anchor-id="o-madisonianismo-como-ideologia"><span class="header-section-number">27.2.14</span> O madisonianismo como ideologia</h3>
+<p>Sem significado específico para os conceitos centrais, o madisonianismo é uma teoria “tortuous”, explicável geneticamente, e não logicamente.</p>
+<ul>
+<li><strong>Racionalização de minorias.</strong> Tem servido de racionalização conveniente para toda minoria que, temendo privações por uma maioria, exigiu poder de veto (nota 37 sobre Calhoun e a “slavocracy” sulista).</li>
+<li><strong>Origem e persistência.</strong> Na Constituinte, protegia as minorias de riqueza, status e poder contra artesãos e agricultores, a “popular majority”. Hoje, a maioria dos americanos politicamente ativos se vê como membro de uma ou mais minorias ameaçáveis. Por isso o madisonianismo deve continuar sendo o estilo de pensamento “americano” mais prevalente, e expor sua ilogicidade não diminuirá sua aceitação: as ideologias servem a necessidades “that transcend the need of pedants for scientific cogency”.</li>
+<li><strong>Como ciência política, é inadequado.</strong> Suas deficiências vêm da incapacidade de reconciliar dois fins:
+<ul>
+<li>direitos iguais para todos os cidadãos adultos, inclusive o de determinar a direção geral da política, que é o “princípio republicano”;</li>
+<li>a garantia das liberdades de minorias cujas vantagens de status, poder e riqueza não seriam toleradas indefinidamente por uma maioria sem freios.</li>
+</ul></li>
+</ul>
+<p><strong>Duas saídas.</strong></p>
+<ol type="1">
+<li><strong>Postular que os fins de um grupo são intrinsecamente bons</strong> e maximizá-los contra a maioria. É o caminho de elites aristocráticas, aventureiros, fanáticos e totalitários, de Platão a Lênin. Levado ao limite, colocaria Madison entre os antidemocratas, mas ele recuou. Sistemas centrados em evitar o controle majoritário não podem ser chamados democráticos. “Madison … goes about as far as it is possible to go while still remaining within the rubric of democracy.”</li>
+<li><strong>Maximizar a igualdade política</strong>, isto é, dar igual valor aos fins de todo cidadão adulto. É a alternativa examinada no capítulo seguinte.</li>
+</ol>
+<p>O apêndice resume o argumento madisoniano em quatro definições, o axioma e as dez hipóteses.</p>
+</section>
+</section>
+<section id="democracia-populista-cap.-2" class="level2" data-number="27.3">
+<h2 data-number="27.3" class="anchored" data-anchor-id="democracia-populista-cap.-2"><span class="header-section-number">27.3</span> Democracia populista (cap. 2)</h2>
+<section id="a-tradição-majoritária" class="level3" data-number="27.3.1">
+<h3 data-number="27.3.1" class="anchored" data-anchor-id="a-tradição-majoritária"><span class="header-section-number">27.3.1</span> A tradição majoritária</h3>
+<p>A identificação da democracia com a igualdade política, a soberania popular e o governo da maioria atravessa a história das teorias democráticas. Dahl cita:</p>
+<ul>
+<li>Aristóteles: a democracia mais pura é a da igualdade, “as the people are in the majority, and what they vote is law”;</li>
+<li>Locke: a comunidade age “only by the will and determination of the majority”;</li>
+<li>Rousseau: fora do contrato primitivo, “the vote of the majority always binds all the rest”;</li>
+<li>Jefferson: a vontade da maioria deve prevalecer, mas “to be rightful, must be reasonable”, e a <em>lex majoris partis</em> é “the fundamental law”;</li>
+<li>Lincoln: rejeitada a maioria, resta “anarchy or despotism”;</li>
+<li>Tocqueville: “the absolute sovereignty of the majority”.</li>
+</ul>
+<p>O termo “democracia populista” foi sugerido por Edward Shils (nota 1).</p>
+<p><strong>Na prática, esses autores também admitiam restrições à maioria.</strong></p>
+<ul>
+<li>Locke é ambíguo.</li>
+<li>Jefferson era “madisoniano” e apoiou o sistema constitucional.</li>
+<li>Lincoln invocou o direito divino das maiorias contra a secessão e as maiorias “concorrentes” de Calhoun, sem contestar o sistema madisoniano.</li>
+<li>Tocqueville falava justamente dos EUA, “the very home of Madisonianism”.</li>
+</ul>
+<p><strong>Duas conclusões.</strong></p>
+<ol type="1">
+<li>Tanto a “soberania absoluta da maioria” quanto os “direitos absolutos da minoria” enfrentam objeções formidáveis, e os ideólogos mantiveram ambas ao preço da consistência lógica. Nos EUA, a confusão é “almost incredible”, e sua persistência sugere uma necessidade social, talvez a minimização de conflitos severos.</li>
+<li>Ninguém, exceto seus inimigos, definiu democracia como a maioria fazendo tudo o que deseja. Todo defensor inclui restrições à maioria. A questão é se elas são primariamente:
+<ul>
+<li>internalizadas (consciência, doutrinação social);</li>
+<li>freios e contrapesos sociais;</li>
+<li>freios constitucionais prescritos.</li>
+</ul>
+As democracias ocidentais diferem entre as que confiam nos dois primeiros tipos e as que, como os EUA, também usam o terceiro.</li>
+</ol>
+</section>
+<section id="o-modelo-formal" class="level3" data-number="27.3.2">
+<h3 data-number="27.3.2" class="anchored" data-anchor-id="o-modelo-formal"><span class="header-section-number">27.3.2</span> O modelo formal</h3>
+<p>Dahl explicita o argumento implícito do qual se deriva a soberania absoluta da maioria, sem atribuí-lo a nenhum teórico. A nota 2 cita Starosolskyj, Commager, Kendall e Ranney, Coker, Sabine (as tradições da “liberdade” e da “igualdade”) e Arrow.</p>
+<ul>
+<li><strong>Definição 1:</strong> uma organização é democrática se e somente se o processo de definir a política governamental for compatível com a soberania popular e com a igualdade política.</li>
+<li><strong>Definição 2:</strong> a soberania popular é satisfeita se, havendo escolhas percebidas, a alternativa adotada for a mais preferida pelos membros.</li>
+<li><strong>Definição 3:</strong> a igualdade política é satisfeita se o controle sobre as decisões for partilhado de modo que a preferência de cada membro tenha igual valor.</li>
+<li><strong>Proposição 1:</strong> a única regra compatível com a democracia populista é o princípio da maioria. A prova está no apêndice.</li>
+<li><strong>Definição 4 (a Regra):</strong> entre alternativas, escolhe-se a preferida pelo maior número. Para que x seja política, é necessário e suficiente que o número dos que preferem x a qualquer alternativa seja maior que o dos que preferem qualquer alternativa a x.</li>
+<li><strong>Proposição 2:</strong> a democracia populista é desejável ao menos para decisões governamentais, ao menos como apelo final esgotados outros processos, e ao menos entre cidadãos adultos (a condição da “última palavra”).</li>
+</ul>
+<p>A Regra é tratada como norma de comportamento: não importa se é regra constitucional ou se há acordo sobre ela, desde que as regras e o estado de acordo não levem a comportamentos incompatíveis com ela.</p>
+</section>
+<section id="objeções-técnicas" class="level3" data-number="27.3.3">
+<h3 data-number="27.3.3" class="anchored" data-anchor-id="objeções-técnicas"><span class="header-section-number">27.3.3</span> Objeções técnicas</h3>
+<ol type="1">
+<li><strong>Indiferença.</strong> Muitos cidadãos são indiferentes ao resultado, mas isso não é objeção substancial: os indiferentes podem ser ignorados, pois somá-los não altera o resultado (nota 4). A nota 5 ressalva que a apatia real é inversamente proporcional à educação.</li>
+<li><strong>Empates.</strong> O princípio não resolve empates, e a única solução formalmente compatível é o impasse ou a indiferença governamental.
+<ul>
+<li>Psicologicamente, porém, a comunidade pode estar longe de indiferente. Entre 1850 e 1860, a polarização sobre a escravidão nos territórios produziu um impasse que só a eleição de Lincoln e a Guerra Civil romperam.</li>
+<li>Quando os cidadãos se dividem em grupos quase iguais e preferem suas alternativas à paz social, nenhuma solução compatível com a Regra é possível.</li>
+<li>A nota 7 calcula que, supondo todas as divisões igualmente prováveis, a chance de empate é de apenas 1/2(N+1), mas num Congresso as votações se concentram perto de 50–50.</li>
+<li><strong>Lições:</strong> a Regra pressupõe condições empíricas não especificadas, como um alto consenso sobre a própria Regra. Sem elas, ela é irrelevante, e outra regra poderia aproximar melhor os fins. Impasse e violência não exigem grupos perfeitamente iguais (França). Quanto mais próxima a divisão do empate, menos válido parece o princípio, e aplicar a maioria de um voto em grandes grupos pode parecer “doctrinaire absurdity” ou mera conveniência.</li>
+</ul></li>
+<li><strong>O viés pró-inação.</strong> Em caso de empate, o impasse favorece a política vigente. Se x é a não intervenção federal em linchamentos e y a intervenção, não agir é adotar x. O impasse favorece quem prefere a inação governamental, e qualquer alternativa seria igualmente arbitrária. A solução é autocontraditória. Generalizado a grupos iguais com mais alternativas, o problema aparece nos ciclos: três grupos iguais com preferências circulares sobre x, y e z, de modo que cada alternativa é vencida por alguma combinação (nota 9).
+<ul>
+<li><strong>Transitividade.</strong> A nota 9 discute Arrow. Exigir transitividade nas escolhas coletivas seria irracional numa democracia. Entre 101 pessoas, 1 prefere x&gt;y&gt;z, 50 preferem z&gt;x&gt;y e 50 preferem y&gt;z&gt;x. Então 51 preferem x a y e 51 preferem y a z, mas 100 preferem z a x. A transitividade imporia a preferência de um “singular eccentric” contra 100.</li>
+<li>Arrow mostra que, com mais de duas alternativas, todo método que garante transitividade é ditatorial ou imposto. Com preferências de “pico único”, a regra da maioria gera decisões transitivas, nem impostas nem ditatoriais. É um argumento “brilliantly developed” e “totally ignored by political scientists”.</li>
+</ul></li>
+<li><strong>Métodos de votação.</strong> Mesmo existindo maioria, pode não haver método de votação que satisfaça a Regra com requisitos práticos. Com mais de duas alternativas, todos estes podem violar a preferência majoritária:
+<ul>
+<li>voto único;</li>
+<li>voto único com segundo turno;</li>
+<li>voto duplo;</li>
+<li>método de Borda.</li>
+</ul>
+A exigência essencial é votar cada alternativa em pares, às vezes em todos os pares, o que quase nunca se faz. A nota 12 mostra como o voto estratégico de um grupo, sem votação de todos os pares, leva à escolha de uma alternativa que dois terços rejeitariam. A nota 11 observa que a representação proporcional não resolve nada, só transfere os problemas ao legislativo. Os custos de tempo e paciência podem superar os benefícios, embora a questão tenha sido pouco estudada.</li>
+</ol>
+</section>
+<section id="objeções-éticas" class="level3" data-number="27.3.4">
+<h3 data-number="27.3.4" class="anchored" data-anchor-id="objeções-éticas"><span class="header-section-number">27.3.4</span> Objeções éticas</h3>
+<p><strong>Por que preferir a Regra a Madison?</strong> Na teoria populista, a preferência da maioria é condição necessária <em>e suficiente</em> da política. Em Madison, é necessária mas não suficiente, porque freios externos podem barrá-la. A questão passa a ser por que a igualdade política e a soberania popular são desejáveis. Dahl apenas esboça as alternativas:</p>
+<ul>
+<li><strong>Direitos naturais.</strong> Historicamente, a defesa se deduzia deles, mas seus pressupostos se dissolveram. Sua lógica parece exigir uma visão transcendental (“God wills it”), indemonstrável para positivistas e céticos.</li>
+<li><strong>Justificações instrumentais</strong>, que adiam o problema último sem eliminá-lo:
+<ul>
+<li><strong>hedonista:</strong> se a desigualdade política gera ansiedade e a democracia populista a alivia, é racional preferi-la. Falta-lhe autoridade psicológica;</li>
+<li><strong>legitimidade:</strong> se só a soberania popular e a igualdade política conferem legitimidade (em sentido psicológico, nota 13), e se a legitimidade é necessária para a estabilidade, a democracia populista seria necessária. Mas nos EUA prevalece o madisonianismo, e os americanos foram doutrinados nas duas visões sem reconciliá-las;</li>
+<li><strong>estratégica:</strong> a probabilidade de maximizar os próprios fins seria maior na democracia populista. O compromisso seria “logicamente tentativo”, mas comportamentalmente rígido, ancorado no inconsciente pela doutrinação. Decidir isso exige prever consequências, e as definições são relações puramente lógicas que nada predizem. É preciso recorrer à observação empírica.</li>
+</ul></li>
+</ul>
+<p><strong>Intensidade das preferências.</strong> A democracia populista ignora a intensidade, ou seja, rejeita comparações interpessoais de utilidade. Se uma maioria prefere x levemente e uma minoria prefere y intensamente, a Regra impõe x mesmo por um voto. O medo de que “a diffident majority” invada um fim altamente valorizado leva até ardentes democratas americanos a preferir Madison.</p>
+<ul>
+<li><strong>A “última palavra”.</strong> O governo é a organização crucial, porque seus controles tendem a prevalecer, e a história política é “a record of bitter and often sanguinary struggles to control the controls we call governmental”. Dentro do governo, burocracias, preços e barganha continuam. A exigência populista vale para os processos em que se tem a “última palavra”, entre adultos.</li>
+<li><strong>A Regra da Minoria Qualificada.</strong> Ninguém defenderia a Regra em todas as situações. A questão é se a defende na última palavra. Negá-la exige uma regra contrária: em certos casos, a preferência minoritária mais intensa deve prevalecer.
+<ul>
+<li>Se a maioria decide quando aplicá-la, o que parece contraditório mas é frequente, maiorias com leve preferência cedem a minorias intensas, considerando a ação política provável destas. Isso é compatível com a Regra.</li>
+<li>Se se exige mais, é preciso designar uma minoria confiável para agir só nesses casos, e isso é difícil de construir (cap. 4): “Philosopher kings are hard to come by.”</li>
+</ul></li>
+</ul>
+<p><strong>Dois fins apenas.</strong> A teoria postula só dois fins a maximizar, e ninguém, exceto um fanático, quer maximizar dois fins à custa de todos os outros. “Most of us are marginalists”: a utilidade marginal decrescente vale também aqui. É preciso perguntar quanto lazer, privacidade, consenso, estabilidade, renda, segurança, progresso e status se sacrificaria por mais igualdade política. A teoria não indica os custos e por isso é incompleta demais.</p>
+</section>
+<section id="uma-teoria-sem-conteúdo-empírico" class="level3" data-number="27.3.5">
+<h3 data-number="27.3.5" class="anchored" data-anchor-id="uma-teoria-sem-conteúdo-empírico"><span class="header-section-number">27.3.5</span> Uma teoria sem conteúdo empírico</h3>
+<p>“The theory of populistic democracy is not an empirical system. It consists only of logical relations among ethical postulates.” Ela diz apenas que a realização perfeita desses fins exigiria a Regra, mas nunca é essa a forma dos problemas éticos em política. Os fatos variam no tempo e entre organizações, e não há razão a priori para supor que a democracia populista maximize os fins em toda cultura. A pergunta relevante seria: uma proposta concreta (eliminar a revisão judicial, unificar partidos, mudar mandatos, adotar o parlamentarismo) aproximaria mais esses fins nos EUA de hoje, sem custos excessivos a outros valores? Responder exige a ciência política empírica.</p>
+</section>
+<section id="três-problemas-empíricos" class="level3" data-number="27.3.6">
+<h3 data-number="27.3.6" class="anchored" data-anchor-id="três-problemas-empíricos"><span class="header-section-number">27.3.6</span> Três problemas empíricos</h3>
+<p><strong>1. Quem incluir no sistema?</strong> A teoria não diz quais indivíduos devem compor a unidade em que vale a Regra. Ninguém propôs uma democracia populista mundial. A democracia moderna nasceu com o nacionalismo, Rousseau pensava em cantões e Jefferson no nível estadual.</p>
+<ul>
+<li><strong>Critérios autocontraditórios.</strong> “Incluir só quem aceita a Regra” é inviável. “Incluir grupos em que a maioria aceita a Regra” é autocontraditório: na “Greater Wysteria”, a maioria aceita a Regra, mas a minoria contrária é maioria na “South Wysteria”, e o critério manda ao mesmo tempo incluí-la e excluí-la.</li>
+<li><strong>Fronteiras rígidas.</strong> As fronteiras políticas são “among the most rigid of political phenomena”, como mostram as dificuldades de consolidação urbana, e raramente estão abertas à mudança racional.</li>
+<li><strong>Escolha racional.</strong> Para quem tem muitos valores, seria racional escolher uma sociedade com fins parecidos aos seus, ainda que com uma maioria madisoniana. O Compromisso de Connecticut (representação igual dos estados no Senado) pode ser o melhor negócio possível mesmo para quem valoriza a igualdade política.</li>
+</ul>
+<p><strong>2. A objeção de Mosca.</strong> Toda sociedade desenvolve uma classe dominante, e o controle popular amplo é impossível. A sensibilidade da classe dominante aos desejos populares depende do sistema constitucional, da ideologia e da doutrinação.</p>
+<ul>
+<li>Doutrinas de soberania popular absoluta oferecem os freios mais fracos: como a maioria nunca governa, elas dão poder ilimitado à minoria que diz representá-la. “Nowhere is tyranny more likely” do que onde se legitima o poder ilimitado da maioria.</li>
+<li>A objeção não conforta os madisonianos, pois supõe que a tirania da maioria é “preposterous”: só minorias governam e tiranizam.</li>
+<li>Dahl não decide sua validade aqui (remissão ao cap. 5), mas ela levanta questões empíricas que a teoria populista não responde.</li>
+</ul>
+<p><strong>3. Maiorias que destroem o sistema.</strong> Uma maioria poderia destruir a própria democracia, o que justificaria um veto minoritário. Nos EUA, o veto minoritário é exercido pela Suprema Corte, pela composição do Senado, pelo sistema de comissões, pelo <em>filibuster</em> e às vezes pela presidência.</p>
+<ul>
+<li><strong>Veto minoritário e oligarquia.</strong> A nota 16 formaliza a diferença. Sob veto minoritário, a preferência da maioria vira política só se a minoria concordar. Sob oligarquia, a preferência da minoria vira política mesmo contra a maioria. Quando a minoria com veto prefere a política vigente e a maioria quer mudá-la, a diferença desaparece: veto minoritário e oligarquia se identificam.</li>
+<li><strong>O fator tempo.</strong> Seja x* uma condição essencial da democracia (a liberdade de expressão) e y uma alternativa que a destruiria. Ninguém exige tradução instantânea da preferência majoritária, porque a escolha deve ser refletida. Mas a teoria é estática e não diz quanto atraso é aceitável: um mês, um ano, dez? A Fig. 1 distingue três trajetórias da opinião a favor de y:
+<ul>
+<li><strong>declinante ou volátil:</strong> o veto produz oligarquia no curto prazo, mas não no longo. Se a maioria, refletindo, passa a preferir x*, continua sob veto minoritário, que não é oligarquia;</li>
+<li><strong>crescente:</strong> toda solução leva à oligarquia. A democracia populista escolheria y (oligarquia de fato), e o veto também é oligarquia. No primeiro caso, porém, a oligarquia seria geral; no segundo, restrita ao caso particular.</li>
+</ul></li>
+<li><strong>A Suprema Corte.</strong> Avaliar a objeção exige prever a probabilidade dos eventos e verificar se a minoria com veto não o usaria para impor oligarquia sempre que o <em>status quo</em> fosse desafiado. Os americanos veem a Corte como o “deus ex machina” que salva a democracia de si mesma, mas os fatos não sustentam isso:
+<ul>
+<li>a Corte declarou leis do Congresso inconstitucionais 77 vezes;</li>
+<li>apenas 12 casos envolviam liberdades civis não econômicas;</li>
+<li>6 deles barraram a extensão de direitos aos negros;</li>
+<li>só 4, todos sobre direitos dos negros, tocavam os pré-requisitos essenciais (voto e liberdades de expressão, reunião e imprensa). Nesses 4, a Corte impediu o Congresso de <em>ampliar</em>, e não de destruir, direitos básicos;</li>
+<li><strong>não há um único caso</strong> em que a Corte tenha derrubado legislação nacional que restringisse esses pré-requisitos (nota 21, com Commager e Frank).</li>
+</ul></li>
+</ul>
+<p><strong>Conclusão do capítulo.</strong> A preferência pela igualdade política não basta para decidir o que fazer sem um conjunto de previsões sobre o mundo real, assim como preferir uma sociedade sem homicídios não indica como reduzi-los. A igualdade política não é um fim estúpido: se o compromisso madisoniano é insatisfatório, não é preciso recuar a uma teoria axiomática quase inútil como guia, porque “there is nothing inherent in the concept of political equality that makes it devoid of meaning in the real world”.</p>
+<p>O apêndice prova que a Regra decorre das Definições 1–3. A igualdade política exige votos de peso igual e contagem com as propriedades dos números reais, ignorando intensidades. A preferência dos membros equivale então à da maioria numérica, e uma maioria simples basta: N/2 + 1 se N é par, (N + 1)/2 se é ímpar.</p>
+</section>
+</section>
+<section id="democracia-poliárquica-cap.-3" class="level2" data-number="27.4">
+<h2 data-number="27.4" class="anchored" data-anchor-id="democracia-poliárquica-cap.-3"><span class="header-section-number">27.4</span> Democracia poliárquica (cap. 3)</h2>
+<section id="dois-métodos-de-teorizar" class="level3" data-number="27.4.1">
+<h3 data-number="27.4.1" class="anchored" data-anchor-id="dois-métodos-de-teorizar"><span class="header-section-number">27.4.1</span> Dois métodos de teorizar</h3>
+<ol type="1">
+<li><strong>Método da maximização:</strong> especificar fins a maximizar e definir a democracia pelos processos necessários para isso. Madison e o populismo são desse tipo.</li>
+<li><strong>Método descritivo:</strong> tomar como classe os Estados e organizações comumente chamados democráticos, descobrir suas características comuns e as condições necessárias e suficientes para elas.</li>
+</ol>
+<p>Os métodos não se excluem. Começando pelo primeiro, logo se precisa do segundo.</p>
+</section>
+<section id="da-regra-às-condições-observáveis" class="level3" data-number="27.4.2">
+<h3 data-number="27.4.2" class="anchored" data-anchor-id="da-regra-às-condições-observáveis"><span class="header-section-number">27.4.2</span> Da Regra às condições observáveis</h3>
+<p>A pergunta passa a ser: quais as condições necessárias e suficientes para maximizar a democracia <strong>no mundo real</strong>? Essas palavras “fundamentally alter the problem”. A democracia é tratada como um limite, e as ações que se aproximam dele são maximizadoras.</p>
+<p><strong>Das três características do modelo populista, só duas são observáveis.</strong> A soberania popular, com intensidades, cai num “morass of obstacles”. Ignorando as intensidades, restam a igualdade de peso e a Regra.</p>
+<p><strong>A permutabilidade.</strong> A Regra não basta: um ditador pode estar sempre na maioria, e se estivesse na minoria a minoria venceria. A igualdade política exige “interchangeability”: trocar um número igual de indivíduos de lado não deve alterar o resultado. Isso só se infere de muitos casos. Tomando uma ação como índice válido de preferência, o único teste operacional da igualdade política é o grau em que a Regra é seguida numa série de decisões. Nunca se pode chamar uma decisão isolada de democrática, só uma série, embora uma decisão isolada possa ser declarada não democrática.</p>
+<p><strong>Que atos valem como expressão de preferência?</strong> Num extremo está o ato manifesto, o voto, muitas vezes ingênuo. No outro, a sondagem psicológica, impossível em escala. Na prática, julga-se pelo ambiente. É crucial especificar a <em>etapa</em> do processo decisório.</p>
+<ul>
+<li>Nos EUA, a Regra só é aproximada de perto na contagem de votos em eleições e legislativos.</li>
+<li>Na etapa anterior ao voto, a riqueza e o controle dos recursos organizacionais exageram tanto o poder de poucos que o processo é “highly inegalitarian and undemocratic, although less so than in a dictatorship”.</li>
+<li>A nota 2 diz desconhecer o inverso, uma ditadura com etapas pré-voto democráticas, e critica o retrato da URSS pelos Webbs.</li>
+</ul>
+<p><strong>As etapas.</strong> A questão se desdobra em duas: que atos valem como expressão de preferência, e que eventos indicam o uso da Regra. Distinguem-se:</p>
+<ul>
+<li>a <strong>etapa eleitoral</strong>, com os períodos pré-voto, voto e pós-voto;</li>
+<li>a <strong>etapa interleitoral</strong>.</li>
+</ul>
+</section>
+<section id="as-oito-condições" class="level3" data-number="27.4.3">
+<h3 data-number="27.4.3" class="anchored" data-anchor-id="as-oito-condições"><span class="header-section-number">27.4.3</span> As oito condições</h3>
+<p><strong>Período de votação.</strong></p>
+<ol type="1">
+<li>Todo membro realiza os atos que expressam preferência entre as alternativas previstas, como o voto. A nota 4 observa que basta que os votantes sejam representativos de todos os membros, mas para saber disso é preciso algum ato prévio equivalente.</li>
+<li>Na apuração, o peso atribuído à escolha de cada um é idêntico.</li>
+<li>A alternativa com mais votos é declarada vencedora.</li>
+</ol>
+<p>Essas três condições bastam para a Regra se a expressão de preferência for dada, mas um plebiscito totalitário pode cumpri-las melhor do que eleições ocidentais.</p>
+<p><strong>O problema da preferência genuína.</strong> O camponês soviético que vota na ditadura escolhe, entre as alternativas que vê (votar ou ir para a Sibéria), a preferida. A máquina urbana corrupta oferece “a few dollars if you vote our slate”. “In a rough sense, the essence of all competitive politics is bribery of the electorate by politicians.” Como distinguir esses casos do agricultor que vota por preços mínimos ou do empresário que vota por impostos baixos?</p>
+<ul>
+<li>É preciso excluir os primeiros, senão a distinção entre totalitarismo e democracia é “fatuous”. Mas não os segundos, senão não haveria democracia em lugar algum: “We can hardly afford to read the human race out of democratic politics.”</li>
+<li>A distinção não está na magnitude das recompensas ou privações. O ganho do “stumble-bum” é ínfimo perto do acionista, e o eleitor ocidental diante da escolha entre guerra nuclear e paz fria não está longe do camponês. A nota 5 também rejeita o critério do público contra o egoísta.</li>
+<li>O que se recusa é que o eleitor soviético não possa escolher entre todas as alternativas potencialmente disponíveis. Se pudesse incluir z (“votar contra sem punição”), aceitaríamos seu resultado mesmo que preferisse x.</li>
+</ul>
+<p><strong>Período pré-voto.</strong></p>
+<ol start="4" type="1">
+<li>Qualquer membro que perceba uma alternativa preferível às previstas pode incluí-la entre as alternativas a votar.</li>
+<li>Todos os indivíduos possuem informação idêntica sobre as alternativas. Se A monopoliza a informação e convence os demais de que x não está disponível, as quatro condições se cumprem, mas a escolha é manipulada.</li>
+</ol>
+<p>Sobre o caráter utópico das condições 4 e 5:</p>
+<ul>
+<li>trata-se de limites para medir a realidade;</li>
+<li>a condição 5 não garante “cosmic rationality”, só a ausência de manipulação informacional;</li>
+<li>as condições 4 e 5 são menos observáveis e exigirão índices grosseiros.</li>
+</ul>
+<p><strong>Período pós-voto.</strong></p>
+<ol start="6" type="1">
+<li>As alternativas (líderes ou políticas) com mais votos substituem as que tiveram menos.</li>
+<li>As ordens dos eleitos são executadas.</li>
+</ol>
+<p><strong>Etapa interleitoral.</strong></p>
+<p>8.1. Todas as decisões entre eleições são subordinadas às decisões eleitorais ou executoras delas, isto é, as eleições são controladoras; 8.2. ou as novas decisões interleitorais são regidas pelas sete condições anteriores, em outras circunstâncias institucionais; 8.3. ou ambas.</p>
+</section>
+<section id="nenhuma-organização-atinge-as-oito-condições" class="level3" data-number="27.4.4">
+<h3 data-number="27.4.4" class="anchored" data-anchor-id="nenhuma-organização-atinge-as-oito-condições"><span class="header-section-number">27.4.4</span> Nenhuma organização atinge as oito condições</h3>
+<p>“No human organization — certainly none with more than a handful of people — has ever met or is ever likely to meet these eight conditions.”</p>
+<ul>
+<li><strong>Condições 2, 3 e 6:</strong> são cumpridas com precisão em algumas organizações, embora a corrupção as anule às vezes nos EUA.</li>
+<li><strong>Condição 1:</strong> a participação varia com o envolvimento, a habilidade, o acesso, o status socioeconômico, a educação, a residência, a idade, a etnia, a religião e a personalidade.
+<ul>
+<li>Nos EUA, cerca de metade dos adultos vota e só um quarto faz algo além de votar.</li>
+<li>Em 1952, só 11% ajudaram financeiramente, frequentaram reuniões ou trabalharam por partidos, e 27% tentaram persuadir outros.</li>
+<li>As elites operam dentro de limites, em geral vagos e amplos, definidos por suas expectativas sobre os politicamente ativos. Nos sindicatos, as elites e os ativos são proporção ainda menor (Lipset e outros).</li>
+</ul></li>
+<li><strong>Condição 4:</strong> não existe em nenhuma organização conhecida. O controle sobre a comunicação é desigual: “Mr.&nbsp;Henry Luce has a thousand or ten thousand times greater control over the alternatives scheduled … than I do.” Hipótese: os que controlam significativamente as alternativas são uma fração ínfima dos membros, mesmo nas organizações mais democráticas.</li>
+<li><strong>Condição 5:</strong> o hiato de informação entre as elites e os ativos, e mais ainda os inativos, é enorme, e foi ampliado pela complexidade técnica e pelas regras de segurança.</li>
+<li><strong>Condição 7:</strong> é fonte de sérias dificuldades burocráticas e difícil de medir.</li>
+<li><strong>Condição 8:</strong> se as eleições fossem contínuas como o mercado, seria dispensável. Chamar as pressões entre eleições de “uma espécie de eleição” é “a deceptive metaphor”: se as eleições não maximizam esses fins, o processo interleitoral também não.</li>
+</ul>
+</section>
+<section id="a-poliarquia-como-escala" class="level3" data-number="27.4.5">
+<h3 data-number="27.4.5" class="anchored" data-anchor-id="a-poliarquia-como-escala"><span class="header-section-number">27.4.5</span> A poliarquia como escala</h3>
+<p>Cada condição deve ser tratada como um extremo de um contínuo. Não há como ponderar as condições, mas, se as oito escalas pudessem ser medidas, seria possível estabelecer classes arbitrárias, embora não sem sentido, cuja faixa superior seriam as <strong>poliarquias</strong>. Isso é apenas um programa, nunca tentado.</p>
+<ul>
+<li><strong>As organizações diferem muito</strong> em sua aproximação das condições. As poliarquias incluem aspectos dos governos dos EUA, da Grã-Bretanha, dos Domínios (“South Africa possibly excepted”), da Escandinávia, do México, da Itália e da França. Incluem também estados e províncias, cidades, alguns sindicatos, associações de pais e mestres, a League of Women Voters, grupos religiosos e algumas sociedades primitivas.</li>
+<li><strong>São numerosas:</strong> “well over a hundred and probably well over a thousand”. As poliarquias igualitárias são poucas ou nenhuma. Só um punhado foi estudado a fundo, justamente os mais difíceis, os Estados nacionais.</li>
+<li><strong>Uma só classe.</strong> Não há evidência suficiente para excluir da mesma classe Estados e sindicatos.</li>
+</ul>
+<p>O método da maximização funde-se assim ao método descritivo. As oito condições, primeiro limites inatingíveis, tornaram-se escalas, e a pergunta passa a ser quais condições do mundo real produzem essas oito condições ao menos no grau mínimo chamado poliarquia. Responder exige classificar e estudar muitas organizações: “Thus we close the circle between the method of maximization and the descriptive method.”</p>
+<p>O apêndice B propõe medir cada condição por frequências (0 a 100) ou probabilidades (0 a 1).</p>
+<ul>
+<li>A condição 1 é a mais fácil, pelos dados de comparecimento.</li>
+<li>A condição 7 não tem tabelas de frequência, e as condições 4 e 5 são as mais difíceis: impor-lhes escala métrica seria “ludicrous”.</li>
+<li><strong>Exemplo do voto plural britânico:</strong> até recentemente, cerca de 375 mil pessoas tinham voto extra (diploma universitário ou propriedade comercial em outro distrito). Isso violava a condição 2, mas pouco: 1,2% do eleitorado em 1945. Dahl sugere um índice que considere a proporção e o peso dos votos excessivos, igual a 1 quando todos os pesos são iguais, que daria cerca de 0,98 no caso britânico. A fórmula não está legível no PDF.</li>
+</ul>
+<p>O apêndice D propõe uma classificação:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Classe</th>
+<th>Critério</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Poliarquias</strong></td>
+<td>todas as condições ≥ 0,5</td>
+</tr>
+<tr class="even">
+<td>Poliarquias igualitárias</td>
+<td>todas ≥ 0,75</td>
+</tr>
+<tr class="odd">
+<td>Poliarquias não igualitárias</td>
+<td>as demais poliarquias</td>
+</tr>
+<tr class="even">
+<td><strong>Hierarquias</strong></td>
+<td>todas as condições &lt; 0,5</td>
+</tr>
+<tr class="odd">
+<td>Oligarquias</td>
+<td>hierarquias com alguma condição ≥ 0,25</td>
+</tr>
+<tr class="even">
+<td>Ditaduras</td>
+<td>hierarquias com nenhuma condição ≥ 0,25</td>
+</tr>
+<tr class="odd">
+<td><strong>Políticas mistas</strong></td>
+<td>ao menos uma condição ≥ 0,5 e ao menos uma &lt; 0,5</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="as-condições-sociais-da-poliarquia-hipóteses" class="level3" data-number="27.4.6">
+<h3 data-number="27.4.6" class="anchored" data-anchor-id="as-condições-sociais-da-poliarquia-hipóteses"><span class="header-section-number">27.4.6</span> As condições sociais da poliarquia: hipóteses</h3>
+<p>Cada condição pode ser formulada como norma, por exemplo “todo membro deve ter oportunidade de expressar suas preferências”. Hipóteses, comuns na literatura mas nunca confirmadas empiricamente:</p>
+<ol type="1">
+<li>Cada condição da poliarquia aumenta com o consenso sobre a norma correspondente.</li>
+<li>A poliarquia é função do consenso sobre as oito normas, <em>ceteris paribus</em>.</li>
+</ol>
+<p>O consenso tem três dimensões: o número de pessoas que concordam, a intensidade da crença e a conformidade da conduta. Há evidência indireta de menor acordo na Alemanha do que na Inglaterra, mas é arbitrário deixar hipóteses cruciais “in such a careless state”.</p>
+<p>O consenso depende do <strong>treinamento social</strong>: família, escola, igrejas, clubes, literatura, jornais.</p>
+<ol start="3" type="1">
+<li>O consenso sobre cada norma aumenta com o treinamento social nela.</li>
+<li>O consenso é função do treinamento social total.</li>
+<li>A poliarquia é função do treinamento social total.</li>
+</ol>
+<p>O treinamento pode ser reforçador, neutro ou negativo, e pouco se sabe a respeito (nota 13: Platão e Merriam).</p>
+<p><strong>O treinamento depende do consenso sobre políticas.</strong> Quanto menor o acordo sobre as escolhas de política, mais difícil o treinamento: as regras beneficiam uns e restringem severamente outros, que resistirão a elas.</p>
+<ol start="6" type="1">
+<li>O treinamento social nas oito normas aumenta com o consenso sobre as alternativas de política.</li>
+<li>Uma ou mais condições da poliarquia aumentam com o consenso sobre políticas.</li>
+<li>O treinamento numa norma também aumenta com o acordo sobre ela. É o problema do ovo e da galinha: o desacordo sobre as normas faz a família e a escola ensinarem normas conflitantes.</li>
+</ol>
+</section>
+<section id="diversidade-autonomia-e-madison-reconstruído" class="level3" data-number="27.4.7">
+<h3 data-number="27.4.7" class="anchored" data-anchor-id="diversidade-autonomia-e-madison-reconstruído"><span class="header-section-number">27.4.7</span> Diversidade, autonomia e Madison reconstruído</h3>
+<p><strong>Diversidade.</strong> É confuso dizer que “a democracia requer diversidade de opinião”. A diversidade é um fato universal, que torna necessários meios de resolver conflitos. Pode-se argumentar que, como o conflito é inevitável, poliarquias são necessárias ao bem-estar, que a diversidade tem valores estéticos e intelectuais, e que, como queria Mill, ela é necessária para o cálculo racional. Mas tudo isso difere de afirmar que o desacordo é condição necessária da poliarquia. Se o argumento estiver correto, a poliarquia exige <em>acordo</em> relativamente alto. A nota 15 admite um sentido trivial: a sociedade humana é necessária à poliarquia, e o conflito é próprio da sociedade humana. “In the United States we have glorified a historic inevitability as a virtue.”</p>
+<p><strong>Madison reconstruído.</strong> Dahl distingue dois contínuos:</p>
+<ul>
+<li><strong>acordo e desacordo sobre fins</strong>, distinguindo fins políticos (perseguidos ou inibidos por meio do governo) e não políticos. Entre os políticos estão as oito normas e os fins de política. A poliarquia exige alto acordo em ambos;</li>
+<li><strong>autonomia e controle</strong>: um grupo é autônomo na medida em que suas políticas não são controladas por indivíduos de fora. A nota 16 define governo como o grupo com monopólio de controle suficiente para impor solução ordenada de disputas.</li>
+</ul>
+<p>Madison dizia que muita autonomia mais muito desacordo limita a capacidade de uma maioria de controlar o governo, o que não é resposta feliz para quem quer maximizar a Regra. Dahl reconstrói o argumento:</p>
+<ul>
+<li>Dois grupos totalmente autônomos não têm relação governamental nem pertencem à mesma poliarquia. Não há questão política, nem guerra (nota 17).</li>
+<li>Sem autonomia e com desacordo forte sobre questões estruturais, como a escravidão, o acordo e o treinamento nas normas caem: “disagreement plus no autonomy undermines polyarchy”.</li>
+<li>Se os grupos são autônomos quanto à escolha, ela deixa de ser política, como a tolerância religiosa, e escolhas diferentes são compatíveis com alto acordo nas normas.</li>
+</ul>
+<p><strong>Hipótese:</strong> “Beyond some point, the sharper the disagreement over policies within a social organization, and the larger the proportion of individuals involved in the disagreement, the greater the amount of social autonomy required for polyarchy to exist at any given level.”</p>
+</section>
+<section id="atividade-política" class="level3" data-number="27.4.8">
+<h3 data-number="27.4.8" class="anchored" data-anchor-id="atividade-política"><span class="header-section-number">27.4.8</span> Atividade política</h3>
+<p>As condições 1, 4 e 5 medem também a atividade política dos membros: votar, participar de campanhas, buscar e difundir informação.</p>
+<ol start="9" type="1">
+<li>A poliarquia é função da atividade política dos membros.</li>
+</ol>
+<p><strong>A atividade se distribui desigualmente.</strong> Nos EUA, ela se associa positivamente à renda, ao status e à educação, e de forma complexa às crenças, expectativas e personalidades. As massas ignorantes e sem propriedade temidas por Madison são menos ativas: “By their propensity for political passivity the poor and uneducated disfranchise themselves.” Elas também têm menos acesso aos recursos organizacionais, financeiros e de propaganda. O controle igual lhes é “triply barred”: pela inatividade, pelo acesso limitado aos recursos e “by Madison’s nicely contrived system of constitutional checks”.</p>
+<p><strong>Acordo e atividade.</strong> O apêndice E aponta uma tensão nas hipóteses.</p>
+<ul>
+<li>Francis Wilson sustenta que a atividade varia inversamente com o acordo. Disso decorreria que a poliarquia diminui com o consenso, o que contradiz a Hipótese 7.</li>
+<li>V. O. Key mostra que a evidência não sustenta Wilson. Não se pode dizer que o consenso é menor na Nova Zelândia, com 90% de comparecimento, do que nos EUA, com 50–60%.</li>
+<li><strong>A curva em sino.</strong> Numa organização, a atividade pode subir com o acordo até certo ponto e depois cair. Com consenso muito baixo vem a apatia; com consenso muito alto, ninguém sente necessidade de agir. No trecho descendente, a queda da atividade reduziria as condições 1, 4 e 5 enquanto a Hipótese 7 prevê aumento.</li>
+<li><strong>Como resolver.</strong> A contradição se resolveria especificando domínios, introduzindo o tempo (o acordo se reflete lentamente no treinamento e rapidamente na atividade) e verificando a irreversibilidade das relações.</li>
+<li><strong>Classe e autoritarismo.</strong> Nos EUA, quanto mais baixa a classe, mais autoritárias as predisposições e menor a atividade. Mais atividade pode trazer à arena os de mentalidade autoritária e reduzir o consenso sobre as normas, e com isso, após certa defasagem, a poliarquia. Não se pode supor que mais atividade sempre aumente a poliarquia.</li>
+</ul>
+<p>O apêndice C resume as funções hipotéticas: cada condição cresce com o consenso na norma, o consenso com o treinamento, o treinamento com o consenso sobre políticas e sobre as normas, e a poliarquia com a atividade e com outros fatores X.</p>
+</section>
+<section id="outras-relações-e-conclusão" class="level3" data-number="27.4.9">
+<h3 data-number="27.4.9" class="anchored" data-anchor-id="outras-relações-e-conclusão"><span class="header-section-number">27.4.9</span> Outras relações e conclusão</h3>
+<p>Outras relações cruciais esperam pesquisa:</p>
+<ul>
+<li>entre a igualdade política possível e a distribuição de renda, riqueza, status e controle de recursos organizacionais;</li>
+<li>entre a poliarquia e a estrutura de personalidade dos membros, com os tipos autoritário e democrático. O conhecimento é fragmentário, mas a eficácia do treinamento nas normas depende das predisposições mais profundas.</li>
+</ul>
+<p>As hipóteses não são novas: estão “hinted at, suggested by, inferred from, and often enough openly stated” de Sócrates em diante. O que muda é o rigor e a ênfase.</p>
+<p><strong>Contra o madisonianismo.</strong> A teoria da poliarquia enfoca os pré-requisitos <strong>sociais</strong>, e não os constitucionais. A diferença é de grau, pois Madison não era indiferente às condições sociais. Mas sua preocupação primária eram os controles constitucionais prescritos: “the Constitutional Convention had to design a constitution; it could not design a society.” Os constituintes tomaram a natureza humana e a estrutura social como dadas e buscaram uma república que respeitasse os direitos naturais, “particularly the natural rights of the well-born and the few”.</p>
+<ul>
+<li><strong>A apoteose da Constituição prejudicou o pensamento realista.</strong> Até a queda de Fort Sumter, a disputa entre Norte e Sul foi travada quase toda em linguagem de direito constitucional. “The tragedy of the Dred Scott decision was not so much its outcome as the state of mind it bespoke.”</li>
+<li>Confia-se pouco nos freios sociais e ignora-se a “separação social de poderes”. Se a teoria estiver correta, sem certos pré-requisitos sociais nenhum arranjo constitucional produz uma república não tirânica, como mostram muitos Estados latino-americanos. Inversamente, reforçar um pré-requisito social pode importar mais do que qualquer desenho constitucional.</li>
+<li>“Whether we are concerned with tyranny by a minority or tyranny by a majority, the theory of polyarchy suggests that the first and crucial variables to which political scientists must direct their attention are social and not constitutional.”</li>
+</ul>
+<p><strong>Contra o populismo.</strong> A teoria populista é formal e axiomática. Dizer que a igualdade política perfeita só é consistente com o princípio da maioria não é inútil, mas ajuda pouco. O que se quer saber é como maximizá-la numa situação concreta. A teoria da poliarquia, “an inadequate, incomplete, primitive ordering of the common store of knowledge about democracy”, é formulada na convicção de que “somewhere between chaos and tautology we shall be able sometime to construct a satisfactory theory about political equality”.</p>
+</section>
+</section>
+<section id="observações-conclusivas" class="level2" data-number="27.5">
+<h2 data-number="27.5" class="anchored" data-anchor-id="observações-conclusivas"><span class="header-section-number">27.5</span> Observações conclusivas</h2>
+<ul>
+<li><strong>Um percurso em três tempos.</strong> A arquitetura do argumento é dialética. Madison sacrifica a igualdade política à proteção das minorias e fracassa logicamente. O populismo maximiza a igualdade política, mas é uma tautologia sem conteúdo empírico. A poliarquia preserva o ideal populista como limite e o converte em escalas observáveis, abrindo um programa de pesquisa empírica.</li>
+<li><strong>Critério metodológico.</strong> O fio condutor é a exigência de significado operacional e testabilidade. “Tirania”, “facção” e “direitos naturais” caem por não serem operacionalizáveis. A Regra é aceita como definição, mas criticada por nada predizer. As oito condições são o esforço de tornar a democracia observável e mensurável. É uma ciência política positivista e comportamentalista.</li>
+<li><strong>Freios sociais contra freios constitucionais.</strong> A tese de maior alcance é que a proteção contra a tirania, de maioria ou de minoria, vem do pluralismo social, do consenso sobre as normas, do treinamento social e das predisposições individuais, e não da engenharia constitucional. A separação de poderes não é necessária nem suficiente.</li>
+<li><strong>Crítica às instituições americanas.</strong> Dahl desmonta o mito madisoniano, mostra que os vetos minoritários podem equivaler à oligarquia, que a Suprema Corte nunca protegeu os pré-requisitos democráticos contra o Congresso (e só barrou sua extensão aos negros), e que os pobres estão “triply barred” do controle igual.</li>
+<li><strong>Democracia como gradação.</strong> Nenhuma organização é plenamente democrática. A democracia é uma questão de grau medida em contínuos, e a poliarquia é uma aproximação imperfeita. Mesmo as democracias reais são, nas etapas anteriores ao voto, “highly inegalitarian”.</li>
+<li><strong>Tensões reconhecidas.</strong> O próprio autor aponta os limites: a dificuldade de medir as condições 4, 5 e 7, a ausência de pesos, a relação não linear entre consenso e atividade, a circularidade entre treinamento e consenso, e o caráter de “programa” da teoria.</li>
+<li><strong>Falhas e remissões.</strong> As remissões aos caps. 4 (intensidade e minorias qualificadas) e 5 (veto minoritário no sistema americano, maiorias que nunca governam, Mosca) foram registradas só como aparecem nos caps. 1–3. Os gráficos (Fig. 1 do cap. 2 e os diagramas do apêndice E) foram descritos a partir do texto. A fórmula do índice de ponderação do apêndice B e algumas fórmulas das notas do cap. 2 não estão legíveis no PDF.</li>
+</ul>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../notes/26_aula11.html" class="pagination-link" aria-label="Fichamento">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">26</span>&nbsp; <span class="chapter-title">Fichamento</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../notes/28_aula11.html" class="pagination-link" aria-label="Fichamento">
+        <span class="nav-page-text"><span class="chapter-number">28</span>&nbsp; <span class="chapter-title">Fichamento</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

@@ -1,0 +1,368 @@
+# Fichamento
+
+**Referência:** DAHL, Robert (1971). *Polyarchy: Participation and Opposition*. New Haven: Yale University Press. O texto analisado é a tradução brasileira, *Poliarquia*. Cap. 1, "Democratização e oposição pública" (pp. 25–37); Cap. 2, "Qual a importância da poliarquia?" (pp. 39–50); Cap. 3, "Seqüências históricas" (pp. 51–62).
+
+## Síntese
+
+Os três capítulos abrem o livro em três movimentos: definem o problema e os conceitos, justificam a relevância do tema e começam a responder à pergunta central pelo exame das trajetórias históricas.
+
+**A pergunta.** Dado um regime em que os opositores não podem organizar-se aberta e legalmente para disputar eleições livres, que condições favorecem ou impedem sua transformação num regime em que isso seja possível?
+
+**Cap. 1: conceitos e axiomas.**
+
+- **Democracia** é um sistema ideal, inteiramente responsivo às preferências de cidadãos politicamente iguais.
+- Para isso, os cidadãos precisam de três oportunidades (formular, exprimir e ter consideradas suas preferências), que exigem oito garantias institucionais.
+- Essas garantias formam **duas dimensões** da democratização: a **contestação pública** (liberalização) e a **inclusividade** (participação). Nos cantos do espaço formado por elas estão as hegemonias fechadas, as oligarquias competitivas, as hegemonias inclusivas e as **poliarquias**, que são regimes reais relativamente, mas incompletamente, democratizados.
+- O livro trata das duas primeiras transformações históricas da democratização e só do nível nacional.
+- O núcleo explicativo são três axiomas: um governo tolera a oposição quando os custos da supressão excedem os custos da tolerância. A pergunta se torna: que circunstâncias aumentam a **segurança mútua** entre governo e oposição?
+
+**Cap. 2: por que importa.** Contra o ceticismo de Mosca, as diferenças de regime têm consequências importantes:
+
+- as liberdades liberais clássicas;
+- uma liderança mais representativa;
+- mudanças nos partidos e na política;
+- maior variedade de interesses representados;
+- menor probabilidade de coerção maciça sobre parcelas grandes da população.
+
+O autor admite ter um viés a favor da poliarquia, mas recusa qualquer teleologia histórica.
+
+**Cap. 3: sequências históricas.** Dos três caminhos para a poliarquia, o mais seguro é aquele em que a **liberalização precede a inclusividade**, porque a segurança mútua se constrói primeiro dentro de uma elite pequena e homogênea. Esse caminho, porém, já não está disponível para a maioria dos países, que já têm sufrágio amplo. Quanto ao modo de inauguração do regime, a **evolução pacífica** é a mais auspiciosa; a revolução tende a deixar conflitos de legitimidade. A transformação tende a ser lenta, medida em gerações.
+
+## Democratização e oposição pública (cap. 1)
+
+### O problema
+
+"Dado um regime em que os opositores do governo não possam se organizar aberta e legalmente em partidos políticos para fazer-lhe oposição em eleições livres e idôneas, que condições favorecem ou impedem sua transformação num regime no qual isto seja possível?"
+
+O desenvolvimento de um sistema que permite oposição e competição é um aspecto importante da democratização, mas os dois processos não são idênticos. Para evitar um "atoleiro semântico", Dahl indica sumariamente seus pressupostos.
+
+### Democracia e as três oportunidades
+
+**Democracia como ideal.** Uma característica-chave da democracia é "a contínua responsividade do governo às preferências de seus cidadãos, considerados como politicamente iguais". O termo fica reservado a um sistema inteiramente, ou quase inteiramente, responsivo a todos os cidadãos. Não importa se ele existe ou pode existir. Como sistema hipotético, extremo de uma escala ou estado-limite, serve "como um vácuo perfeito" para medir o grau de aproximação dos sistemas reais.
+
+**As três oportunidades.** Para que o governo continue responsivo, todos os cidadãos plenos precisam ter oportunidades plenas:
+
+1. de **formular** suas preferências;
+2. de **exprimir** suas preferências aos concidadãos e ao governo, pela ação individual e coletiva;
+3. de ter suas preferências **igualmente consideradas** na conduta do governo, sem discriminação pelo conteúdo ou pela fonte.
+
+Essas são condições necessárias, embora provavelmente não suficientes, da democracia.
+
+### As oito garantias institucionais (Tabela 1.1)
+
+Para que as três oportunidades existam para um grande número de pessoas, na escala dos Estados-nações, as instituições devem fornecer ao menos oito garantias:
+
+1. liberdade de formar e aderir a organizações;
+2. liberdade de expressão;
+3. direito de voto;
+4. elegibilidade para cargos públicos;
+5. direito de líderes políticos disputarem apoio (5a: disputarem votos);
+6. fontes alternativas de informação;
+7. eleições livres e idôneas;
+8. instituições que façam as políticas governamentais depender de eleições e de outras manifestações de preferência.
+
+A tabela distribui as garantias pelas oportunidades:
+
+| Oportunidade | Garantias exigidas |
+|---|---|
+| Formular preferências | 1, 2, 3, 5, 6 |
+| Exprimir preferências | 1 a 7 |
+| Ter preferências igualmente consideradas | todas as oito, incluindo 5a |
+
+As conexões entre garantias e oportunidades são consideradas evidentes. A nota 1 remete a *A Preface to Democratic Theory* e a Dahl e Lindblom.
+
+### As duas dimensões da democratização
+
+As oito garantias parecem formar uma escala única, mas são melhor interpretadas como **duas dimensões teóricas**:
+
+- **Contestação pública.** Os regimes variam muito na amplitude com que as garantias estão disponíveis, são usadas e são asseguradas ao menos para alguns membros que queiram contestar o governo. Essa escala compara regimes pela amplitude da oposição permitida. Na nota 2, os termos liberalização, competição política, política competitiva, contestação pública e oposição pública são usados como sinônimos, e os regimes altos nessa dimensão são chamados "competitivos".
+- **Inclusividade.** Os regimes variam também na proporção da população habilitada a participar, em plano mais ou menos igual, do controle e da contestação do governo.
+
+O direito de voto participa das duas dimensões: garanti-lo a alguns aumenta a contestação, e estendê-lo a mais gente aumenta a inclusão.
+
+**As dimensões variam independentemente.**
+
+- A **Grã-Bretanha** tinha contestação pública altamente desenvolvida no fim do século XVIII, mas só uma minúscula parcela da população estava incluída até as reformas de 1867 e 1884.
+- A **Suíça** tem um dos sistemas de contestação mais desenvolvidos e é vista como "altamente democrática", mas a metade feminina da população ainda está excluída das eleições nacionais.
+- A **União Soviética** tem sufrágio universal e quase nenhuma contestação pública.
+
+Uma das mudanças mais impressionantes do século foi o quase desaparecimento da negação total da legitimidade da participação popular. Mesmo ditadores repressivos dizem apoiar o direito do povo de participar da "administração", ainda que não da contestação.
+
+**A participação sem oposição perde sentido.** Um país com sufrágio universal e governo totalmente repressivo oferece menos oportunidades à oposição do que um país com sufrágio limitado e governo tolerante. Classificar países só pela inclusividade gera anomalias. A dimensão é útil desde que interpretada no contexto das outras.
+
+A democratização tem, portanto, ao menos duas dimensões (Figura 1.1); uma terceira será discutida adiante. O ponto já está posto: "desenvolver um sistema de contestação pública não é necessariamente equivalente à democratização plena". A nota 3 remete a uma lista de 114 países ordenados nas duas dimensões, no apêndice A, que não consta do material.
+
+### Tipos de regime (Figura 1.2)
+
+As terminologias de regime são "quase inapelavelmente inadequada[s]", porque classificam mais do que posicionam. Dahl oferece um vocabulário mínimo:
+
+| Posição no espaço | Regime |
+|---|---|
+| Canto inferior esquerdo | **Hegemonia fechada** |
+| Canto superior esquerdo (alta contestação, baixa inclusão) | **Oligarquia competitiva** |
+| Canto inferior direito (alta inclusão, baixa contestação) | **Hegemonia inclusiva** |
+| Canto superior direito | **Poliarquia** |
+
+As trajetórias recebem nomes próprios:
+
+- **caminho I:** deslocar-se para cima é **liberalização**, ou tornar-se mais competitivo (da hegemonia fechada à oligarquia competitiva);
+- **caminho II:** deslocar-se para a direita é **popularização**, ou tornar-se inclusivo (da hegemonia fechada à hegemonia inclusiva);
+- **caminho III:** deslocar-se para cima e para a direita é **democratização**.
+
+**A poliarquia.** A democracia ocuparia o canto superior direito. Mas ela pode envolver mais dimensões, e nenhum grande sistema real é plenamente democratizado. Por isso os sistemas reais mais próximos desse canto são chamados **poliarquias**: "regimes relativamente (mas incompletamente) democratizados", "substancialmente popularizados e liberalizados, isto é, fortemente inclusivos e amplamente abertos à contestação pública".
+
+**A área central.** O grande espaço no meio da figura não recebe nome. Isso reflete a tendência histórica de classificar regimes por tipos extremos e o desejo de evitar terminologia redundante, mas a maioria dos regimes nacionais provavelmente está ali. Para eles, Dahl usa os termos "aproximadamente" e "quase":
+
+- um regime **aproximadamente hegemônico** oferece um pouco mais de contestação que um hegemônico;
+- uma **quase-poliarquia** pode ser bastante inclusiva com restrições mais sérias à contestação, ou ter contestação comparável e ser menos inclusiva.
+
+"A necessidade de usar termos como esses [...] atesta a utilidade da classificação; a arbitrariedade das fronteiras entre 'pleno' e 'próximo' atesta a impropriedade de qualquer classificação."
+
+**Notas sobre a terminologia (nota 4).**
+
+- É importante distinguir a democracia como sistema ideal dos arranjos institucionais que são aproximações imperfeitas dele. Usar o mesmo termo para ambos gera confusão e discussões semânticas irrelevantes.
+- "Hegemônico" é preferido a hierárquico, monocrático, autocrático, despótico, autoritário ou totalitário.
+- "Contestação" vem de Bertrand de Jouvenel, no sentido de disputa, debate, objeção e oposição. É mais amplo que o uso de Ghita Ionescu, que o restringe à oposição antissistema fundada em diferenças ideológicas dicotômicas.
+
+### A questão recolocada
+
+1. Que condições aumentam ou diminuem as chances de democratização de um regime hegemônico ou aproximadamente hegemônico?
+2. Mais especificamente, que fatores aumentam ou diminuem as chances de contestação pública?
+3. Ainda mais especificamente, que fatores aumentam ou diminuem as chances de contestação pública num regime fortemente inclusivo, isto é, numa poliarquia?
+
+### Qualificações: o escopo do livro
+
+**As três transformações históricas da democratização.**
+
+1. De hegemonias e oligarquias competitivas a quase-poliarquias: o processo do mundo ocidental no século XIX.
+2. De quase-poliarquias a poliarquias plenas: na Europa, do fim do século XIX à Primeira Guerra.
+3. A democratização ainda maior das poliarquias plenas: coincide talvez com o Estado de bem-estar após a Grande Depressão. Interrompida pela Segunda Guerra, renova-se no fim dos anos 1960 nas reivindicações de democratização de instituições sociais, sobretudo entre os jovens.
+
+O livro trata da primeira e da segunda, não da terceira, tratada por Dahl em *After the Revolution?* (nota 5). A terceira onda pode parecer mais importante nos países "avançados", mas a maior parte do mundo está aquém dela.
+
+- Dos 140 países independentes em 1969, cerca de duas dúzias eram **poliarquias inclusivas**, e uma dúzia ou menos eram quase-poliarquias próximas disso. É nessas três dúzias que a terceira onda pode ocorrer.
+- A possibilidade de não poliarquias "saltarem" as instituições da poliarquia rumo a uma democratização mais plena, como prometem ideólogos, "parece remota".
+
+**Só o nível nacional.** A análise trata de regimes nacionais, isto é, do Estado legalmente independente. Parte dela poderia aplicar-se a municípios, províncias, sindicatos, empresas, igrejas e organizações internacionais.
+
+- **A omissão é grave**, porque os países também diferem nas oportunidades de contestação e participação em suas unidades subnacionais. A autogestão na Iugoslávia torna as oportunidades ali maiores do que na Argentina ou no Brasil, apesar do partido único. Críticos (McConnell, Kariel, Wolff, na nota 6) argumentam que poliarquias competitivas no plano nacional têm organizações subnacionais, sobretudo associações privadas, hegemônicas ou oligárquicas.
+- **A Figura 1.3** cruza o regime nacional (baixo ou alto) com as organizações subnacionais (baixo ou alto):
+  - I, regimes integralmente "liberalizados" ou "competitivos";
+  - II, competitivo no nível nacional e hegemônico nas organizações subnacionais;
+  - III, competitivo nas organizações subnacionais e hegemônico no nível nacional;
+  - IV, estruturas integralmente hegemônicas.
+- **Por que abrir mão.** Seria preciso fazer o mesmo para a participação e dividir as unidades subnacionais em categorias, já que as oportunidades são maiores nos governos municipais do que nos sindicatos, e nos sindicatos do que nas empresas. Isso está "à beira da utopia" e exigiria dados catastróficos. Daí a decisão, "mais pragmático do que teórico", de concentrar-se no nível nacional. A nota 7 cita *Union Democracy*, de Lipset, Trow e Coleman, como estudo de um caso desviante.
+
+### Hipóteses: os axiomas da tolerância
+
+Quando regimes hegemônicos e oligarquias competitivas se deslocam rumo à poliarquia, aumentam as oportunidades de participação e contestação e, com elas, o número de indivíduos, grupos e interesses cujas preferências devem ser consideradas.
+
+- **Para os governantes**, a transformação traz novas possibilidades de conflito, porque seus objetivos, e eles próprios, podem ser substituídos por representantes dos recém-incorporados.
+- **Para os opositores**, o problema é a imagem invertida: traduzir seus objetivos em políticas traz conflito com aqueles que eles substituem.
+
+Quanto maior o conflito entre governo e oposição, mais provável é que cada parte tente negar à outra a participação efetiva, e mais difícil a tolerância recíproca. Como a oposição precisa controlar o Estado para suprimir os governantes, a proposição geral pode ser formulada como axiomas sobre a tolerância dos governos:
+
+- **Axioma 1:** "A probabilidade de um governo tolerar uma oposição aumenta com a diminuição dos custos esperados da tolerância."
+- **Axioma 2:** "A probabilidade de um governo tolerar uma oposição aumenta na medida em que crescem os custos de sua eliminação." Mesmo que a tolerância cobre um preço, a supressão pode custar muito mais e ser "obviamente, estúpida".
+- **Axioma 3:** "Quanto mais os custos da supressão excederem os custos da tolerância, tanto maior a possibilidade de um regime competitivo." A Figura 1.4 ilustra o axioma: duas curvas de custos, da tolerância e da repressão, em função da probabilidade de um regime competitivo.
+
+**A segurança mútua.** Quanto mais baixos os custos da tolerância, maior a segurança do governo. Quanto mais altos os custos da supressão, maior a segurança da oposição. Condições que proporcionam alto grau de **segurança mútua** tendem a gerar e preservar oportunidades mais amplas de contestação.
+
+**A pergunta reformulada:** "Que circunstâncias aumentam significativamente a segurança mútua de governo e oposições e aumentam assim as possibilidades de contestação pública e de poliarquia?" Antes de respondê-la, Dahl pergunta qual a importância da poliarquia.
+
+## Qual a importância da poliarquia? (cap. 2)
+
+### O ceticismo de Mosca e o testemunho italiano
+
+Alguns leitores podem achar que as diferenças entre regimes pouco importam, compartilhando com Mosca a visão de que todo regime é dominado por uma minoria governante. Esse ceticismo "merece ser apoiado" como desafio à crença de que mudanças de regime trazem necessariamente consequências portentosas. Além disso, algumas aparentes mudanças de regime são só mudanças de pessoal, de retórica ou de provisões constitucionais vazias.
+
+Poucos, porém, sustentam consistentemente que as diferenças entre poliarquia e hegemonia inclusiva são desprezíveis.
+
+- **Quem defende a irrelevância.** Essa opinião é mais frequente entre intelectuais democratas liberais ou radicais desapontados com os fracassos das poliarquias. Quem viveu sob hegemonias duramente repressivas raramente acha as diferenças triviais.
+- **O caso italiano.** Mosca, Croce e Salvemini atacaram a vida inteira o regime parlamentar pré-fascista, que percorreu em setenta anos o caminho clássico da oligarquia competitiva à poliarquia inclusiva, mas cujos defeitos (o *trasformismo*, o "incivismo") eram "ofuscantes demais".
+  - **Mosca**, em seu último discurso ao Senado (1925): "estamos participando dos ritos fúnebres de uma forma de governo [...] eu, que sempre tomei uma atitude dura para com ele, sou obrigado a lamentar sua partida [...] o regime parlamentarista era melhor." Ele viveu até 1941.
+  - **Croce**, que saudou inicialmente o fascismo, admitiu que nunca lhe parecera possível que a Itália "pudesse se deixar despojar da liberdade que tanto lhe custara".
+  - **Salvemini**, crítico radical da Itália de Giolitti, concluiu por volta de 1945 que o regime parlamentar era muito melhor, real e potencialmente. Na nota 1, ele reconhece que teria sido "mais sábio" se fosse mais moderado: a crítica da esquerda não levou a uma democracia "menos imperfeita", mas à vitória de militaristas, nacionalistas e reacionários que achavam até a democracia de Giolitti "perfeita demais".
+
+Esses testemunhos não provam a questão, mas "previnem contra a aceitação da noção fácil de que as mudanças de regime político não têm muita importância". A análise das consequências ("saídas") dos regimes está em estado "ainda mais deplorável" que a de suas condições. Há, porém, boas razões para crer que a passagem para regimes mais competitivos tem resultados significativos.
+
+### As consequências da poliarquia
+
+**1. As liberdades liberais clássicas.** Fazem parte da própria definição de contestação e participação:
+
+- opor-se ao governo;
+- formar organizações políticas;
+- manifestar-se sem temer represálias;
+- ler e ouvir opiniões alternativas;
+- votar secretamente em eleições disputadas, após as quais os derrotados entregam pacificamente os cargos.
+
+Nas poliarquias estabelecidas, essas liberdades perderam o apelo de causa nova ou revolucionária. "Familiares, imperfeitas, claramente insuficientes para garantir uma boa sociedade, trivializadas [...] pelos excessos retóricos", parecem uma herança modesta. Seu valor parece maior a quem as perdeu ou nunca as teve. Foram essas liberdades que Mosca, Croce e Salvemini tomaram como garantidas, e foram elas que as forças liberalizantes buscaram na Tchecoslováquia antes da intervenção soviética e que uniram as oposições a Franco.
+
+**2. Uma liderança mais representativa.** A participação ampliada com competição muda a composição da liderança, sobretudo parlamentar. Com o sufrágio, candidatos socialmente próximos dos recém-incorporados ganham mais cargos:
+
+- primeiro as classes médias, depois as trabalhadoras, sobretudo onde partidos trabalhistas e socialistas conquistaram o voto operário (nota 2: Dogan, Guttsman, Namier, Sartori e Cantón sobre a Argentina após 1911);
+- **o Sul dos EUA:** com a Reconstrução, os negros passaram a ocupar cargos pela primeira vez e desapareceram da vida pública quando ela terminou. Após a Lei de Direitos Civis de 1964, voltaram a conquistá-los. A nota 3 informa que, em 1968, 62% dos negros estavam inscritos nos estados do Sul, contra 78,1% dos brancos, e que no verão de 1969 cerca de 473 negros haviam sido eleitos, entre eles 17 prefeitos e 200 vereadores.
+
+A liderança nunca é amostra representativa da sociedade. Profissões liberais e ocupações de classe média são sobre-representadas; operários (mesmo nos partidos de esquerda), agricultores e donas de casa são sub-representados (nota 4). Muitos defensores da democracia representativa diriam que ela nem deveria ser uma amostra (nota 5, Pitkin). Ainda assim, sufrágio mais competição tornam os parlamentos e a liderança "consideravelmente mais representativos no sentido puramente estatístico".
+
+**3. Mudanças na estratégia dos políticos e nos partidos.** Os políticos buscam o apoio dos grupos que agora podem participar.
+
+- **Retórica e programa.** Eles apresentam candidatos "próximos" desses grupos e adaptam retórica, programa e ideologia a seus interesses. A ascensão dos partidos socialistas e trabalhistas está ligada ao sufrágio operário, que foi uma de suas primeiras reivindicações; conquistado o voto, esses partidos se dedicaram a mobilizar essas camadas.
+- **O sistema partidário muda.**
+  - **Mudança abrupta:** a hegemonia de partido único cede lugar a dois ou mais partidos, como na Itália, na Alemanha e no Japão após a Segunda Guerra.
+  - **Mudança lenta, "em câmera lenta":** os partidos de notáveis, fundados em laços de família, classe, residência e tradição, são substituídos por partidos que atraem as classes médias, e o processo se repete com as classes trabalhadoras. Na Grã-Bretanha, os Whigs deram lugar aos Liberais após 1832, e as reformas de 1867 e 1884 facilitaram o Partido Trabalhista. Na Noruega, a mobilização camponesa dos anos 1860–70 gerou coalizões de esquerda e direita, e o sufrágio masculino de 1900 gerou novos partidos: Conservador, fragmentação da esquerda em liberais, fundamentalistas cristãos e agrários, e o Partido Trabalhista com o voto operário (nota 6, Rokkan).
+- **A organização partidária muda.** Mobilizar eleitorados maiores exige organizações "modernas", com bairro, seção e célula, criadas primeiro nos EUA, onde o sufrágio de massa surgiu primeiro. Na Grã-Bretanha, as associações locais e a Convenção de Birmingham seguiram o sufrágio de 1867 e o voto secreto de 1872 (nota 7).
+- **A competição e a participação se intensificam.** Caem as eleições sem disputa ou não partidárias, e cresce a politização. A participação é mais alta onde há partidos concorrentes. Na Grã-Bretanha, os distritos sem disputa foram 57% em 1835, 43% em 1868 e 23% em 1880. Na Noruega, as comunas rurais com eleições não partidárias caíram de 78% em 1901 para 2% em 1959, com comparecimento mais baixo nelas (nota 8).
+
+**4. Mais variedade de preferências representadas.** Quanto maiores as oportunidades de expressar, organizar e representar preferências, maior a variedade de preferências e interesses representados. Num dado país e momento, essa variedade tende a ser maior numa poliarquia do que num regime misto, e maior num regime misto do que numa hegemonia.
+
+**5. Consequências para as políticas públicas.** São obscuras.
+
+- **Efeito independente incerto.** Mesmo os estudos sobre os cinquenta estados americanos não chegaram a conclusões firmes. As primeiras análises (Dye, Dawson e Robinson) achavam que o nível socioeconômico explicava mais que a competição e a participação; estudos posteriores (Cnudde e McCrone, Sharkansky e Hofferbert, Fry e Winters) indicam que as variáveis políticas contam (nota 10). Pelo peso do desenvolvimento socioeconômico, das estruturas e das tradições, é possível que o regime tenha pouco efeito independente na maioria das políticas.
+- **Coerção maciça.** Esse é o impacto mais claro. Quanto menores os obstáculos à contestação e maior a inclusão, mais difícil e menos provável que o governo adote políticas que exijam sanções extremas contra mais do que uma pequena porcentagem da população.
+  - Nenhuma poliarquia adotou algo comparável à coletivização forçada soviética de 1931–1932, com milhões deportados, mortos de fome ou executados, nem aos expurgos de Stálin. A nota 11 traz as estimativas de Sakharov (até 15 milhões de mortes) e de Conquest (cerca de 5,5 milhões por fome, 3 milhões nos campos, 8 milhões de expurgados nos campos em 1938).
+  - Nem ao extermínio de judeus e opositores por Hitler.
+  - Mudanças de liderança em hegemonias provocam derramamento de sangue considerável. Na Indonésia, em 1965, ao menos um quarto de milhão de mortos em poucos meses (nota 12: até 1 milhão segundo observadores estrangeiros), e 116 mil presos até 1969.
+  - Dahl não afirma que a coerção maciça é inevitável em hegemonias, só que o risco é significativo nelas, enquanto as poliarquias estariam imunes.
+- **O Sul dos EUA**, aparente exceção, confirma a regra. Para coagir os negros, o Sul teve de desenvolver um **sistema dual**: "espécie de poliarquia para brancos e hegemonia para negros". A distinção não serve para "salvar" a poliarquia, mas reforça a generalização empírica. Se os negros libertos pudessem participar da contestação pública, sendo uma minoria numerosa, não poderiam ter sido submetidos à repressão sistemática. Só sua exclusão forçada manteve o terror.
+  - **Grau de inclusão dos EUA.** Os EUA foram menos inclusivos que a maioria das poliarquias pós-Primeira Guerra; nenhuma outra, exceto a Suíça e a poliarquia transitória argentina, tinha grupo excluído comparável. Os negros do Sul eram 10,3% da população em 1900, 8,4% em 1920 e 6,8% em 1950 (nota 14). Não seria despropositado classificar os EUA como **quase-poliarquia**.
+  - **Os excluídos.** As poliarquias não têm mais consideração do que outros regimes pelos privados de cidadania, como os negros do Sul e, em toda poliarquia, os estrangeiros fora de suas fronteiras. Provavelmente não são melhores que outros países no trato dos interesses de quem está fora delas.
+
+**6. Efeitos de longo prazo sobre a cultura.** É possível que, a longo prazo, o regime atue sobre crenças, atitudes, cultura e até personalidades. Esses fatores costumam ser tratados como variáveis independentes que afetam o regime (cap. 8), mas é razoável supor interação recíproca. As hipóteses são fascinantes, mas impossíveis de avaliar com a evidência disponível.
+
+### Os valores e a postura do autor
+
+**Regimes diferentes têm consequências diferentes.** Defensores e adversários da poliarquia concordam que elas são significativamente diferentes e importantes; do contrário, não haveria razão para defender a poliarquia contra a ditadura de partido único ou o inverso.
+
+- **A controvérsia está nos outros valores.** O desacordo pode estar menos nas consequências para a contestação e a inclusão do que nas consequências para outros valores. Defende-se o partido único na África como expressão de consenso natural, como meio de construir a nação a partir de subculturas diversas, de promover o desenvolvimento ou de garantir a estabilidade.
+- **Finer.** Como mostrou S. E. Finer, alguns desses argumentos são autocontraditórios. Não se pode defender o partido único como expressão de um consenso "natural" e, ao mesmo tempo, como necessário para construir a solidariedade a partir da desarmonia tribal. As vantagens alegadas parecem desmentidas pelos fatos (nota 15).
+
+Dahl não pretende "criar um caso para a poliarquia". Basta mostrar que reduzir os obstáculos à contestação e aumentar a participação têm consequências importantes. Muitos concordarão que elas são desejáveis e que o ganho líquido vale o esforço.
+
+**O viés declarado.** O esquema conceitual reflete um compromisso, ou um viés, a favor da poliarquia contra regimes menos democratizados, e também a favor de democratizar mais as poliarquias.
+
+- Dahl não supõe que a virada da hegemonia para a poliarquia seja *invariavelmente* desejável, embora creia que frequentemente o seja.
+- As questões e os conceitos podem ser usados sem pressuposto sobre a direção desejável. Mesmo quem julgue a mudança nunca desejável gostaria de entender as condições para impedi-la. A análise pretende ser independente das simpatias do autor, embora ele admita que pode não ter conseguido.
+
+**Nenhuma inevitabilidade histórica.** Não há lei histórica que imponha a transição da hegemonia à contestação, ou o inverso. Os Estados modernos mostraram movimentos nas duas direções: Argentina, Brasil, Alemanha, Itália, URSS, Tchecoslováquia, Japão. A terceira onda pode até estreitar as oportunidades de contestação nas poliarquias. Uma implicação da análise é que **as condições mais favoráveis à poliarquia são incomuns e difíceis de criar**.
+
+**O programa dos capítulos seguintes.** Os capítulos seguintes analisarão sete conjuntos de condições:
+
+1. sequências históricas;
+2. grau de concentração na ordem socioeconômica;
+3. nível de desenvolvimento socioeconômico;
+4. desigualdade;
+5. clivagens subculturais;
+6. controle estrangeiro;
+7. crenças dos ativistas políticos.
+
+## Sequências históricas (cap. 3)
+
+Os processos históricos têm dois aspectos relevantes: o **caminho**, ou sequência de transformações, e o **modo de inauguração** do novo regime.
+
+### O caminho para a poliarquia
+
+**Três caminhos.** A sequência importa? Algumas sequências conduzem mais facilmente à segurança mútua? O espaço bidimensional permite infinitos caminhos; por parcimônia, Dahl considera três (Figura 3.1). A nota 1 aproxima a questão de Barrington Moore, que porém usa outras variáveis, sequências mais longas, e ignora os países menores "com fundamentos que não considero persuasivos".
+
+| Caminho | Sequência | Exemplo aproximado |
+|---|---|---|
+| **I. Liberalização precede inclusividade** | hegemonia fechada → oligarquia competitiva → poliarquia | Inglaterra, Suécia |
+| **II. Inclusividade precede liberalização** | hegemonia fechada → hegemonia inclusiva → poliarquia | Alemanha, do Império a Weimar |
+| **III. Atalho** | hegemonia fechada → poliarquia, por concessão abrupta de sufrágio universal e direitos de contestação | França, 1789–1792 (mais exatamente, uma quase-poliarquia) |
+
+- **Nota 2:** os caminhos reais não foram tão esquemáticos. Na Inglaterra de 1761, só 11 das 22 cidades com mais de mil eleitores tiveram disputa, e só 18 dos 201 distritos restantes. Em 1830, houve apenas nove disputas nos quarenta condados, porque os grandes proprietários indicavam candidatos por acordo. Mesmo em 1833, quase um terço dos distritos não teve disputa.
+- **Nota 3, sobre a França:** a lei de 1789 dava voto a cerca de 60% dos homens adultos, em eleição indireta, e talvez só 45% podiam ser delegados. A lei de 1792 introduziu o sufrágio masculino com eleição indireta; a Constituição de 1793, com sufrágio universal masculino, nunca foi aplicada. Em 1792 votaram 700 mil de 7 milhões de eleitores. Corrupção, fraude, intimidação e violência eram generalizadas, e a Lei Le Chapelier proibia organizações de trabalhadores.
+
+**Por que o primeiro caminho é o mais seguro.** É a sequência mais comum entre as poliarquias mais antigas e estáveis: a política competitiva precede a participação (nota 4, remissão a Rokkan e Lipset).
+
+- **Primeiro dentro da elite.** As regras, práticas e cultura da competição se desenvolveram primeiro numa pequena elite, onde ocorreu também a transição crítica da política não partidária para a competição partidária. Essa transição raramente foi fácil, e os conflitos eram ásperos, mas sua severidade era contida por laços de amizade, família, interesse, classe e ideologia entre os notáveis.
+- **Depois para as novas camadas.** As camadas admitidas mais tarde foram socializadas nas normas já desenvolvidas e aceitaram muitas das garantias mútuas acumuladas ao longo de gerações.
+- **Custos.** Nem os recém-chegados nem os governantes ameaçados achavam os custos da tolerância maiores que os da repressão, sobretudo porque a repressão destruiria um sistema de segurança mútua bem desenvolvido.
+
+**Por que os outros caminhos são mais perigosos.** Construir segurança mútua é difícil na melhor das hipóteses, e quanto maior o número de pessoas e mais díspares os interesses, mais difícil e demorado. A tolerância se desenvolve mais facilmente numa pequena elite com perspectivas comuns do que numa coleção grande e heterogênea de líderes.
+
+- O **atalho** encurta drasticamente o tempo de aprendizado de habilidades complexas e de um sistema "extremamente sutil" de segurança mútua.
+- O **segundo caminho** exige construir a segurança mútua entre representantes de todo o espectro social.
+
+**O atalho raramente deu certo.** Há poucos casos inequívocos, se algum, de atalho bem-sucedido.
+
+- **Itália, Alemanha e Japão.** A hegemonia foi destruída por conquista militar e substituída, sob ocupação, por uma poliarquia inclusiva. São casos "profundamente ambíguos":
+  - a transição para a competição já ocorrera antes da ditadura, e tradições antigas ressurgiram;
+  - no Japão, a monarquia emprestou legitimidade tradicional;
+  - a ditadura foi destruída de fora, por derrota esmagadora, e os ocupantes baniram os representantes do velho regime e decidiram as questões fundamentais por alguns anos, o que evitou conflitos fatais de legitimidade.
+
+  Mostram que, sob condições "altamente incomuns", talvez historicamente únicas, a virada abrupta pode gerar regimes toleravelmente estáveis.
+- **A Dinamarca (nota 5) é anômala.** Monarquia absoluta desde 1665, recebeu em 1849 uma Constituição com sufrágio amplo masculino aos 30 anos, exceto criados, ajudantes sem moradia e assistidos. Mas o voto na Câmara Baixa era público, por mão erguida; a Câmara Alta era indireta e dominada por grandes proprietários após 1866; e a responsabilidade ministerial só veio de fato em 1901 e de direito em 1915, com o sufrágio universal. A Dinamarca tomou um atalho, mas retardou por meio século a oitava garantia. Dahl confessa não saber bem como encaixá-la.
+
+**O segundo caminho também é arriscado.** Quando o sufrágio é ampliado antes de as artes da política competitiva serem assimiladas e aceitas pelas elites, a busca de garantias mútuas é complexa e demorada. Na transição, nenhum lado confia que é seguro tolerar o outro. As regras são ambíguas, a legitimidade da competição é fraca, e os custos da supressão podem não ser altos. O perigo é que o regime competitivo precário seja substituído por uma hegemonia de um dos disputantes.
+
+**O primeiro caminho está fechado.** O caminho mais seguro provavelmente não será seguido no futuro:
+
+- a maioria dos países com regimes hegemônicos **já é inclusiva**: só uma pequena minoria nega o sufrágio a mais de 10% dos homens, e talvez meia dúzia de monarquias tradicionais e ditaduras não concedem sufrágio algum;
+- o sufrágio se expande mais facilmente do que se contrai; uma vez concedido, raramente é retirado. As oscilações francesas de 1789 a 1848 são incomuns;
+- mesmo os regimes sem sufrágio provavelmente não seguirão o primeiro caminho. Diante de pressões, a liderança fará a concessão menos custosa, o sufrágio, que veste a hegemonia "com os símbolos e parte da legitimidade da 'democracia'".
+
+**Síntese em quatro proposições:**
+
+1. O primeiro caminho é mais propenso a produzir a segurança mútua exigida por um regime estável de contestação.
+2. Ele já não está aberto à maioria dos países com regimes hegemônicos.
+3. Daí que a liberalização de quase-hegemonias corre sério risco de fracasso, pela dificuldade de construir segurança mútua sob sufrágio universal e política de massa.
+4. O risco pode ser reduzido se a liberalização for acompanhada de "uma busca dedicada e transparente de um sistema viável de garantias mútuas".
+
+### Inaugurando o regime competitivo
+
+**O conceito.** Inauguração é "a aplicação de poder, influência ou autoridade para introduzir e legitimar um regime", aqui um regime competitivo. Fica conceitualmente entre os caminhos e a manutenção do regime, e enfatiza os processos de transição. A nota 6 credita a Juan Linz a insistência na relevância do modo de inauguração.
+
+**Cinco modos de inauguração (Tabela 3.1).**
+
+| Modo | Descrição | Exemplos |
+|---|---|---|
+| **A. Evolução** (Estado independente) | os governantes atendem pacificamente às reivindicações e inauguram o novo regime | Bélgica, Chile, Costa Rica, Dinamarca, Grã-Bretanha, Holanda, Japão (era Meiji), Noruega, Suécia, Suíça, Uruguai |
+| **B. Revolução ou colapso** (Estado independente) | líderes revolucionários derrubam o velho regime e instalam a poliarquia ou quase-poliarquia | Alemanha (1919), Áustria, Primeira República (1918), Espanha (1931), França (1789–92, 1848, 1870) |
+| **C. Conquista militar** (Estado independente) | forças de ocupação vitoriosas ajudam a inaugurar o regime | Áustria (Segunda República), Itália, Japão, Alemanha Ocidental, todas após a Segunda Guerra |
+| **D. Evolução** (país dependente) | o regime é fomentado entre a população local sem luta séria contra o poder colonial | Austrália, Canadá, Filipinas, Islândia, Nova Zelândia |
+| **E. Luta pela independência** (país dependente) | o regime é instalado durante ou após uma "revolução" contra o poder colonial | EUA, Finlândia, Índia, Irlanda, Israel |
+
+**Avaliação de cada modo.**
+
+- **Evolução, modos A e D.** Um número desproporcionalmente grande de poliarquias estáveis e de alto consenso surgiu por esses modos. A evolução pacífica resulta mais facilmente numa poliarquia sustentada por legitimidade generalizada. Quando os governantes participam pacificamente da mudança, ganham aprovação, a legitimidade do regime anterior é transferida intacta ao novo, e o processo de mudança pacífica, essencial à poliarquia, ganha legitimidade.
+- **Revolução ou colapso, modo B.** É infrequente, e nos três casos mais notáveis (Revolução Francesa, Weimar, República espanhola) seguiu-se um regime instável que logo voltou à hegemonia. Provavelmente não por acaso:
+  - o colapso súbito deixa o novo regime sem legado de legitimidade;
+  - a inauguração revolucionária "legitima o uso da revolução contra ele mesmo".
+
+  Os anos mais críticos são os primeiros, quando a legitimidade ainda está em questão e as lealdades ao velho regime estão vivas.
+- **Conquista, modo C.** Produziu poliarquias surpreendentemente estáveis nos quatro casos recentes, pelas razões já vistas, mas que podem ser historicamente únicas.
+- **Independência, modo E.** É o mais familiar e simpático aos americanos. Nos EUA, na Finlândia, na Irlanda, na Índia e em Israel, o movimento misturou nacionalismo com governo representativo e liberalismo, e "atacar a democracia representativa era atacar a nação". O êxito eliminou os defensores do velho regime, que voltaram à metrópole, se exilaram (os *Tories* que foram para o Canadá) ou, como no Ulster, permaneceram parte do velho Estado.
+
+**O modo E dificilmente se repetirá.**
+
+- **Nacionalismo e repressão.** Em muitos Estados novos de nacionalidade frágil, os líderes que proclamaram a democracia na luta passam a ver a oposição como ameaça à integridade do país. O nacionalismo oferece então "uma justificativa pronta e aceitável para a intolerância e a repressão" (nota 7, Shils e Daalder). Nos próprios EUA, temores sobre nacionalidade e lealdade levaram a tentativas de reprimir a dissidência, simbolizadas pelo Comitê de Atividades Antiamericanas da Câmara.
+- **Fim dos impérios.** Com o fim dos impérios coloniais, quase todo o mundo é formado por Estados nominalmente soberanos, e há poucas oportunidades para os modos D e E.
+
+**As opções futuras.** A conquista também é improvável, e as alternativas se reduzem a **evolução ou revolução** em Estados já independentes. A revolução poderá ser tentada, mas tende a onerar o novo regime com conflitos de legitimidade e alta probabilidade de regressão. "No futuro, pois, assim como no passado, as poliarquias e quase-poliarquias estáveis resultarão, mais provavelmente, de processos evolutivos bastante lentos do que da derrubada revolucionária de hegemonias existentes."
+
+- **Contra Moore (nota 8).** A ênfase de Moore na revolução violenta (Guerra Civil inglesa, Revolução Francesa e, "caso muito duvidoso", a Guerra Civil americana) é enganosa, sobretudo aplicada à inauguração, e é enfraquecida por sua desconsideração dos países pequenos: "irrelevante para quê?"
+- **A lentidão histórica.** Na Grã-Bretanha, uma oposição "formada" ainda era ilegal e ilegítima no fim do século XVII. Um século depois, a oposição "leal" a Sua Majestade ganhou legitimidade considerável (nota 9, Foord), e mais um século foi preciso para o eleitorado amplo. Na França, os atalhos revolucionários produziram oposições duradouras ao regime. A URSS, cinquenta anos após 1917, ainda não chegara sequer a quase-hegemonia, e a quase-poliarquia parecia estar "a bem mais de uma geração de distância".
+
+**Os modelos disponíveis.** Poliarquias e hegemonias de partido único já existem como modelos "testados", desconhecidos e incompreensíveis no século XVIII. Oposição leal, bipartidarismo e partido único não precisam ser reinventados; "partidos competitivos e eleições sem obrigatoriedade de voto não são meramente uma meta, e sim um fato". Quando uma quase-poliarquia desmorona, os antidemocratas também têm sua fórmula pronta. As consequências são incertas. A evolução futura provavelmente não precisará dos séculos britânicos ou suecos, e os modelos podem facilitar transformações rápidas e até oscilações entre extremos, como na Itália, na Alemanha e no Japão entre 1919 e 1950.
+
+**Síntese em oito proposições:**
+
+1. A inauguração mais auspiciosa transforma formas hegemônicas legítimas em formas adequadas à competição, sem clivagens duradouras nem dúvidas generalizadas sobre a legitimidade.
+2. O processo mais propenso a isso é a evolução pacífica num Estado independente ou numa nação quase independente que chega à independência sem movimento nacionalista.
+3. A inauguração menos auspiciosa deixa um grande segmento dos cidadãos contrário à legitimidade da política competitiva.
+4. Isso é provável quando a poliarquia nasce de guerra civil ou revolução em que um grande segmento derrotado, leal ao velho regime ou hostil ao novo, é incorporado como cidadão.
+5. Com o declínio dos impérios e a improvável repetição das ocupações aliadas, as opções futuras são evolução ou revolução em Estados independentes.
+6. A existência de modelos de poliarquia e de partido único afeta a inauguração de modo imprevisível; no mínimo, eleva as expectativas de transformações rápidas em qualquer direção.
+7. Sem legado recente de política competitiva, a transformação continuará lenta, medida em gerações.
+8. A duração pode ser reduzida, e a estabilidade aumentada, se a inauguração for acompanhada da busca de um sistema interno de segurança mútua.
+
+## Observações conclusivas
+
+- **Da teoria normativa à comparação empírica.** O cap. 1 reaproveita a distinção de *A Preface to Democratic Theory* entre a democracia como ideal-limite e a poliarquia como aproximação real, mas a reorganiza em duas dimensões mensuráveis: contestação e inclusividade. O foco passa da definição para as **condições** de transição e manutenção, num programa comparativo de escala nacional.
+- **A lógica de custos como motor.** Todo o argumento repousa num cálculo estratégico: a tolerância surge quando reprimir custa mais do que tolerar. A noção de **segurança mútua** liga os capítulos. Ela explica por que o caminho "competição primeiro" é mais seguro e por que a inauguração evolutiva transfere legitimidade, e volta como prescrição em cada síntese ("busca de garantias mútuas").
+- **Contestação é diferente de participação.** A tese de que a participação sem contestação é vazia (URSS) e de que a contestação sem inclusão é oligárquica (Grã-Bretanha do século XVIII) desmonta a equiparação entre sufrágio e democracia. O diagnóstico sobre o fechamento do primeiro caminho decorre disso: as hegemonias atuais já são inclusivas, o que torna a liberalização mais arriscada.
+- **Realismo e pessimismo moderado.** Dahl recusa a teleologia e o "salto" ideológico para formas superiores de democracia. Insiste que as condições favoráveis são raras, que a transformação é lenta e medida em gerações, e que a revolução tende a gerar regimes instáveis. Daí sua divergência explícita com Barrington Moore.
+- **A crítica aos EUA.** O tratamento do Sul americano como "sistema dual" e a sugestão de classificar os EUA como quase-poliarquia mostram que a dimensão da inclusividade é usada também criticamente contra a democracia americana.
+- **O valor das liberdades "modestas".** O cap. 2, com o testemunho de Mosca, Croce e Salvemini, sustenta que as liberdades liberais, banalizadas onde existem, são decisivas e só reconhecidas quando perdidas. É uma resposta ao ceticismo elitista e às críticas radicais às poliarquias imperfeitas.
+- **Lacunas do material.** O PDF contém apenas os caps. 1–3 e a primeira página do cap. 4 ("A ordem socioeconômica: concentração ou dispersão?", com o Axioma 4), que não foi fichada por estar fora do pedido e incompleta. Remissões a outras partes do livro (apêndice A com 114 países, caps. 6 e 8) estão registradas só como aparecem. As figuras foram descritas a partir do texto. A paginação é a da edição brasileira contida no PDF.

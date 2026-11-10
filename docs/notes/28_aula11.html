@@ -1,0 +1,1521 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>28&nbsp; Fichamento – Teoria Política II</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../revisao.html" rel="next">
+<link href="../notes/27_aula11.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-df390071a1e9d1e7e001565039288e18.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-7c5657bb5445d623773e8d835397542d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-df390071a1e9d1e7e001565039288e18.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>
+body {
+  text-align: justify;
+}
+</style>
+
+
+</head>
+
+<body class="nav-sidebar floating fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/26_aula11.html">Aula 10</a></li><li class="breadcrumb-item"><a href="../notes/28_aula11.html"><span class="chapter-number">28</span>&nbsp; <span class="chapter-title">Fichamento</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Teoria Política II</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Prefácio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 1</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/01_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/02_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 2</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/03_aula2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/04_aula2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 3</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/05_aula3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/06_aula3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 4</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/07_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/08_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/09_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 5</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/10_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/11_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/12_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 6</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/13_aula6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/14_aula6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 7</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/15_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/16_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/17_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 8</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-8" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/18_aula8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/19_aula8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 9</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-9" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/20_aula9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/21_aula9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/22_aula9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 10</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-10" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/23_aula10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/24_aula10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/25_aula10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">25</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-11" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 10</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-11" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-11" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/26_aula11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">26</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/27_aula11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/28_aula11.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">28</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../revisao.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Revisão geral</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/26_aula11.html">Aula 10</a></li><li class="breadcrumb-item"><a href="../notes/28_aula11.html"><span class="chapter-number">28</span>&nbsp; <span class="chapter-title">Fichamento</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">28</span>&nbsp; <span class="chapter-title">Fichamento</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><strong>Referência:</strong> DAHL, Robert (1971). <em>Polyarchy: Participation and Opposition</em>. New Haven: Yale University Press. O texto analisado é a tradução brasileira, <em>Poliarquia</em>. Cap. 1, “Democratização e oposição pública” (pp.&nbsp;25–37); Cap. 2, “Qual a importância da poliarquia?” (pp.&nbsp;39–50); Cap. 3, “Seqüências históricas” (pp.&nbsp;51–62).</p>
+<section id="síntese" class="level2" data-number="28.1">
+<h2 data-number="28.1" class="anchored" data-anchor-id="síntese"><span class="header-section-number">28.1</span> Síntese</h2>
+<p>Os três capítulos abrem o livro em três movimentos: definem o problema e os conceitos, justificam a relevância do tema e começam a responder à pergunta central pelo exame das trajetórias históricas.</p>
+<p><strong>A pergunta.</strong> Dado um regime em que os opositores não podem organizar-se aberta e legalmente para disputar eleições livres, que condições favorecem ou impedem sua transformação num regime em que isso seja possível?</p>
+<p><strong>Cap. 1: conceitos e axiomas.</strong></p>
+<ul>
+<li><strong>Democracia</strong> é um sistema ideal, inteiramente responsivo às preferências de cidadãos politicamente iguais.</li>
+<li>Para isso, os cidadãos precisam de três oportunidades (formular, exprimir e ter consideradas suas preferências), que exigem oito garantias institucionais.</li>
+<li>Essas garantias formam <strong>duas dimensões</strong> da democratização: a <strong>contestação pública</strong> (liberalização) e a <strong>inclusividade</strong> (participação). Nos cantos do espaço formado por elas estão as hegemonias fechadas, as oligarquias competitivas, as hegemonias inclusivas e as <strong>poliarquias</strong>, que são regimes reais relativamente, mas incompletamente, democratizados.</li>
+<li>O livro trata das duas primeiras transformações históricas da democratização e só do nível nacional.</li>
+<li>O núcleo explicativo são três axiomas: um governo tolera a oposição quando os custos da supressão excedem os custos da tolerância. A pergunta se torna: que circunstâncias aumentam a <strong>segurança mútua</strong> entre governo e oposição?</li>
+</ul>
+<p><strong>Cap. 2: por que importa.</strong> Contra o ceticismo de Mosca, as diferenças de regime têm consequências importantes:</p>
+<ul>
+<li>as liberdades liberais clássicas;</li>
+<li>uma liderança mais representativa;</li>
+<li>mudanças nos partidos e na política;</li>
+<li>maior variedade de interesses representados;</li>
+<li>menor probabilidade de coerção maciça sobre parcelas grandes da população.</li>
+</ul>
+<p>O autor admite ter um viés a favor da poliarquia, mas recusa qualquer teleologia histórica.</p>
+<p><strong>Cap. 3: sequências históricas.</strong> Dos três caminhos para a poliarquia, o mais seguro é aquele em que a <strong>liberalização precede a inclusividade</strong>, porque a segurança mútua se constrói primeiro dentro de uma elite pequena e homogênea. Esse caminho, porém, já não está disponível para a maioria dos países, que já têm sufrágio amplo. Quanto ao modo de inauguração do regime, a <strong>evolução pacífica</strong> é a mais auspiciosa; a revolução tende a deixar conflitos de legitimidade. A transformação tende a ser lenta, medida em gerações.</p>
+</section>
+<section id="democratização-e-oposição-pública-cap.-1" class="level2" data-number="28.2">
+<h2 data-number="28.2" class="anchored" data-anchor-id="democratização-e-oposição-pública-cap.-1"><span class="header-section-number">28.2</span> Democratização e oposição pública (cap. 1)</h2>
+<section id="o-problema" class="level3" data-number="28.2.1">
+<h3 data-number="28.2.1" class="anchored" data-anchor-id="o-problema"><span class="header-section-number">28.2.1</span> O problema</h3>
+<p>“Dado um regime em que os opositores do governo não possam se organizar aberta e legalmente em partidos políticos para fazer-lhe oposição em eleições livres e idôneas, que condições favorecem ou impedem sua transformação num regime no qual isto seja possível?”</p>
+<p>O desenvolvimento de um sistema que permite oposição e competição é um aspecto importante da democratização, mas os dois processos não são idênticos. Para evitar um “atoleiro semântico”, Dahl indica sumariamente seus pressupostos.</p>
+</section>
+<section id="democracia-e-as-três-oportunidades" class="level3" data-number="28.2.2">
+<h3 data-number="28.2.2" class="anchored" data-anchor-id="democracia-e-as-três-oportunidades"><span class="header-section-number">28.2.2</span> Democracia e as três oportunidades</h3>
+<p><strong>Democracia como ideal.</strong> Uma característica-chave da democracia é “a contínua responsividade do governo às preferências de seus cidadãos, considerados como politicamente iguais”. O termo fica reservado a um sistema inteiramente, ou quase inteiramente, responsivo a todos os cidadãos. Não importa se ele existe ou pode existir. Como sistema hipotético, extremo de uma escala ou estado-limite, serve “como um vácuo perfeito” para medir o grau de aproximação dos sistemas reais.</p>
+<p><strong>As três oportunidades.</strong> Para que o governo continue responsivo, todos os cidadãos plenos precisam ter oportunidades plenas:</p>
+<ol type="1">
+<li>de <strong>formular</strong> suas preferências;</li>
+<li>de <strong>exprimir</strong> suas preferências aos concidadãos e ao governo, pela ação individual e coletiva;</li>
+<li>de ter suas preferências <strong>igualmente consideradas</strong> na conduta do governo, sem discriminação pelo conteúdo ou pela fonte.</li>
+</ol>
+<p>Essas são condições necessárias, embora provavelmente não suficientes, da democracia.</p>
+</section>
+<section id="as-oito-garantias-institucionais-tabela-1.1" class="level3" data-number="28.2.3">
+<h3 data-number="28.2.3" class="anchored" data-anchor-id="as-oito-garantias-institucionais-tabela-1.1"><span class="header-section-number">28.2.3</span> As oito garantias institucionais (Tabela 1.1)</h3>
+<p>Para que as três oportunidades existam para um grande número de pessoas, na escala dos Estados-nações, as instituições devem fornecer ao menos oito garantias:</p>
+<ol type="1">
+<li>liberdade de formar e aderir a organizações;</li>
+<li>liberdade de expressão;</li>
+<li>direito de voto;</li>
+<li>elegibilidade para cargos públicos;</li>
+<li>direito de líderes políticos disputarem apoio (5a: disputarem votos);</li>
+<li>fontes alternativas de informação;</li>
+<li>eleições livres e idôneas;</li>
+<li>instituições que façam as políticas governamentais depender de eleições e de outras manifestações de preferência.</li>
+</ol>
+<p>A tabela distribui as garantias pelas oportunidades:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Oportunidade</th>
+<th>Garantias exigidas</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Formular preferências</td>
+<td>1, 2, 3, 5, 6</td>
+</tr>
+<tr class="even">
+<td>Exprimir preferências</td>
+<td>1 a 7</td>
+</tr>
+<tr class="odd">
+<td>Ter preferências igualmente consideradas</td>
+<td>todas as oito, incluindo 5a</td>
+</tr>
+</tbody>
+</table>
+<p>As conexões entre garantias e oportunidades são consideradas evidentes. A nota 1 remete a <em>A Preface to Democratic Theory</em> e a Dahl e Lindblom.</p>
+</section>
+<section id="as-duas-dimensões-da-democratização" class="level3" data-number="28.2.4">
+<h3 data-number="28.2.4" class="anchored" data-anchor-id="as-duas-dimensões-da-democratização"><span class="header-section-number">28.2.4</span> As duas dimensões da democratização</h3>
+<p>As oito garantias parecem formar uma escala única, mas são melhor interpretadas como <strong>duas dimensões teóricas</strong>:</p>
+<ul>
+<li><strong>Contestação pública.</strong> Os regimes variam muito na amplitude com que as garantias estão disponíveis, são usadas e são asseguradas ao menos para alguns membros que queiram contestar o governo. Essa escala compara regimes pela amplitude da oposição permitida. Na nota 2, os termos liberalização, competição política, política competitiva, contestação pública e oposição pública são usados como sinônimos, e os regimes altos nessa dimensão são chamados “competitivos”.</li>
+<li><strong>Inclusividade.</strong> Os regimes variam também na proporção da população habilitada a participar, em plano mais ou menos igual, do controle e da contestação do governo.</li>
+</ul>
+<p>O direito de voto participa das duas dimensões: garanti-lo a alguns aumenta a contestação, e estendê-lo a mais gente aumenta a inclusão.</p>
+<p><strong>As dimensões variam independentemente.</strong></p>
+<ul>
+<li>A <strong>Grã-Bretanha</strong> tinha contestação pública altamente desenvolvida no fim do século XVIII, mas só uma minúscula parcela da população estava incluída até as reformas de 1867 e 1884.</li>
+<li>A <strong>Suíça</strong> tem um dos sistemas de contestação mais desenvolvidos e é vista como “altamente democrática”, mas a metade feminina da população ainda está excluída das eleições nacionais.</li>
+<li>A <strong>União Soviética</strong> tem sufrágio universal e quase nenhuma contestação pública.</li>
+</ul>
+<p>Uma das mudanças mais impressionantes do século foi o quase desaparecimento da negação total da legitimidade da participação popular. Mesmo ditadores repressivos dizem apoiar o direito do povo de participar da “administração”, ainda que não da contestação.</p>
+<p><strong>A participação sem oposição perde sentido.</strong> Um país com sufrágio universal e governo totalmente repressivo oferece menos oportunidades à oposição do que um país com sufrágio limitado e governo tolerante. Classificar países só pela inclusividade gera anomalias. A dimensão é útil desde que interpretada no contexto das outras.</p>
+<p>A democratização tem, portanto, ao menos duas dimensões (Figura 1.1); uma terceira será discutida adiante. O ponto já está posto: “desenvolver um sistema de contestação pública não é necessariamente equivalente à democratização plena”. A nota 3 remete a uma lista de 114 países ordenados nas duas dimensões, no apêndice A, que não consta do material.</p>
+</section>
+<section id="tipos-de-regime-figura-1.2" class="level3" data-number="28.2.5">
+<h3 data-number="28.2.5" class="anchored" data-anchor-id="tipos-de-regime-figura-1.2"><span class="header-section-number">28.2.5</span> Tipos de regime (Figura 1.2)</h3>
+<p>As terminologias de regime são “quase inapelavelmente inadequada[s]”, porque classificam mais do que posicionam. Dahl oferece um vocabulário mínimo:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Posição no espaço</th>
+<th>Regime</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Canto inferior esquerdo</td>
+<td><strong>Hegemonia fechada</strong></td>
+</tr>
+<tr class="even">
+<td>Canto superior esquerdo (alta contestação, baixa inclusão)</td>
+<td><strong>Oligarquia competitiva</strong></td>
+</tr>
+<tr class="odd">
+<td>Canto inferior direito (alta inclusão, baixa contestação)</td>
+<td><strong>Hegemonia inclusiva</strong></td>
+</tr>
+<tr class="even">
+<td>Canto superior direito</td>
+<td><strong>Poliarquia</strong></td>
+</tr>
+</tbody>
+</table>
+<p>As trajetórias recebem nomes próprios:</p>
+<ul>
+<li><strong>caminho I:</strong> deslocar-se para cima é <strong>liberalização</strong>, ou tornar-se mais competitivo (da hegemonia fechada à oligarquia competitiva);</li>
+<li><strong>caminho II:</strong> deslocar-se para a direita é <strong>popularização</strong>, ou tornar-se inclusivo (da hegemonia fechada à hegemonia inclusiva);</li>
+<li><strong>caminho III:</strong> deslocar-se para cima e para a direita é <strong>democratização</strong>.</li>
+</ul>
+<p><strong>A poliarquia.</strong> A democracia ocuparia o canto superior direito. Mas ela pode envolver mais dimensões, e nenhum grande sistema real é plenamente democratizado. Por isso os sistemas reais mais próximos desse canto são chamados <strong>poliarquias</strong>: “regimes relativamente (mas incompletamente) democratizados”, “substancialmente popularizados e liberalizados, isto é, fortemente inclusivos e amplamente abertos à contestação pública”.</p>
+<p><strong>A área central.</strong> O grande espaço no meio da figura não recebe nome. Isso reflete a tendência histórica de classificar regimes por tipos extremos e o desejo de evitar terminologia redundante, mas a maioria dos regimes nacionais provavelmente está ali. Para eles, Dahl usa os termos “aproximadamente” e “quase”:</p>
+<ul>
+<li>um regime <strong>aproximadamente hegemônico</strong> oferece um pouco mais de contestação que um hegemônico;</li>
+<li>uma <strong>quase-poliarquia</strong> pode ser bastante inclusiva com restrições mais sérias à contestação, ou ter contestação comparável e ser menos inclusiva.</li>
+</ul>
+<p>“A necessidade de usar termos como esses […] atesta a utilidade da classificação; a arbitrariedade das fronteiras entre ‘pleno’ e ‘próximo’ atesta a impropriedade de qualquer classificação.”</p>
+<p><strong>Notas sobre a terminologia (nota 4).</strong></p>
+<ul>
+<li>É importante distinguir a democracia como sistema ideal dos arranjos institucionais que são aproximações imperfeitas dele. Usar o mesmo termo para ambos gera confusão e discussões semânticas irrelevantes.</li>
+<li>“Hegemônico” é preferido a hierárquico, monocrático, autocrático, despótico, autoritário ou totalitário.</li>
+<li>“Contestação” vem de Bertrand de Jouvenel, no sentido de disputa, debate, objeção e oposição. É mais amplo que o uso de Ghita Ionescu, que o restringe à oposição antissistema fundada em diferenças ideológicas dicotômicas.</li>
+</ul>
+</section>
+<section id="a-questão-recolocada" class="level3" data-number="28.2.6">
+<h3 data-number="28.2.6" class="anchored" data-anchor-id="a-questão-recolocada"><span class="header-section-number">28.2.6</span> A questão recolocada</h3>
+<ol type="1">
+<li>Que condições aumentam ou diminuem as chances de democratização de um regime hegemônico ou aproximadamente hegemônico?</li>
+<li>Mais especificamente, que fatores aumentam ou diminuem as chances de contestação pública?</li>
+<li>Ainda mais especificamente, que fatores aumentam ou diminuem as chances de contestação pública num regime fortemente inclusivo, isto é, numa poliarquia?</li>
+</ol>
+</section>
+<section id="qualificações-o-escopo-do-livro" class="level3" data-number="28.2.7">
+<h3 data-number="28.2.7" class="anchored" data-anchor-id="qualificações-o-escopo-do-livro"><span class="header-section-number">28.2.7</span> Qualificações: o escopo do livro</h3>
+<p><strong>As três transformações históricas da democratização.</strong></p>
+<ol type="1">
+<li>De hegemonias e oligarquias competitivas a quase-poliarquias: o processo do mundo ocidental no século XIX.</li>
+<li>De quase-poliarquias a poliarquias plenas: na Europa, do fim do século XIX à Primeira Guerra.</li>
+<li>A democratização ainda maior das poliarquias plenas: coincide talvez com o Estado de bem-estar após a Grande Depressão. Interrompida pela Segunda Guerra, renova-se no fim dos anos 1960 nas reivindicações de democratização de instituições sociais, sobretudo entre os jovens.</li>
+</ol>
+<p>O livro trata da primeira e da segunda, não da terceira, tratada por Dahl em <em>After the Revolution?</em> (nota 5). A terceira onda pode parecer mais importante nos países “avançados”, mas a maior parte do mundo está aquém dela.</p>
+<ul>
+<li>Dos 140 países independentes em 1969, cerca de duas dúzias eram <strong>poliarquias inclusivas</strong>, e uma dúzia ou menos eram quase-poliarquias próximas disso. É nessas três dúzias que a terceira onda pode ocorrer.</li>
+<li>A possibilidade de não poliarquias “saltarem” as instituições da poliarquia rumo a uma democratização mais plena, como prometem ideólogos, “parece remota”.</li>
+</ul>
+<p><strong>Só o nível nacional.</strong> A análise trata de regimes nacionais, isto é, do Estado legalmente independente. Parte dela poderia aplicar-se a municípios, províncias, sindicatos, empresas, igrejas e organizações internacionais.</p>
+<ul>
+<li><strong>A omissão é grave</strong>, porque os países também diferem nas oportunidades de contestação e participação em suas unidades subnacionais. A autogestão na Iugoslávia torna as oportunidades ali maiores do que na Argentina ou no Brasil, apesar do partido único. Críticos (McConnell, Kariel, Wolff, na nota 6) argumentam que poliarquias competitivas no plano nacional têm organizações subnacionais, sobretudo associações privadas, hegemônicas ou oligárquicas.</li>
+<li><strong>A Figura 1.3</strong> cruza o regime nacional (baixo ou alto) com as organizações subnacionais (baixo ou alto):
+<ul>
+<li>I, regimes integralmente “liberalizados” ou “competitivos”;</li>
+<li>II, competitivo no nível nacional e hegemônico nas organizações subnacionais;</li>
+<li>III, competitivo nas organizações subnacionais e hegemônico no nível nacional;</li>
+<li>IV, estruturas integralmente hegemônicas.</li>
+</ul></li>
+<li><strong>Por que abrir mão.</strong> Seria preciso fazer o mesmo para a participação e dividir as unidades subnacionais em categorias, já que as oportunidades são maiores nos governos municipais do que nos sindicatos, e nos sindicatos do que nas empresas. Isso está “à beira da utopia” e exigiria dados catastróficos. Daí a decisão, “mais pragmático do que teórico”, de concentrar-se no nível nacional. A nota 7 cita <em>Union Democracy</em>, de Lipset, Trow e Coleman, como estudo de um caso desviante.</li>
+</ul>
+</section>
+<section id="hipóteses-os-axiomas-da-tolerância" class="level3" data-number="28.2.8">
+<h3 data-number="28.2.8" class="anchored" data-anchor-id="hipóteses-os-axiomas-da-tolerância"><span class="header-section-number">28.2.8</span> Hipóteses: os axiomas da tolerância</h3>
+<p>Quando regimes hegemônicos e oligarquias competitivas se deslocam rumo à poliarquia, aumentam as oportunidades de participação e contestação e, com elas, o número de indivíduos, grupos e interesses cujas preferências devem ser consideradas.</p>
+<ul>
+<li><strong>Para os governantes</strong>, a transformação traz novas possibilidades de conflito, porque seus objetivos, e eles próprios, podem ser substituídos por representantes dos recém-incorporados.</li>
+<li><strong>Para os opositores</strong>, o problema é a imagem invertida: traduzir seus objetivos em políticas traz conflito com aqueles que eles substituem.</li>
+</ul>
+<p>Quanto maior o conflito entre governo e oposição, mais provável é que cada parte tente negar à outra a participação efetiva, e mais difícil a tolerância recíproca. Como a oposição precisa controlar o Estado para suprimir os governantes, a proposição geral pode ser formulada como axiomas sobre a tolerância dos governos:</p>
+<ul>
+<li><strong>Axioma 1:</strong> “A probabilidade de um governo tolerar uma oposição aumenta com a diminuição dos custos esperados da tolerância.”</li>
+<li><strong>Axioma 2:</strong> “A probabilidade de um governo tolerar uma oposição aumenta na medida em que crescem os custos de sua eliminação.” Mesmo que a tolerância cobre um preço, a supressão pode custar muito mais e ser “obviamente, estúpida”.</li>
+<li><strong>Axioma 3:</strong> “Quanto mais os custos da supressão excederem os custos da tolerância, tanto maior a possibilidade de um regime competitivo.” A Figura 1.4 ilustra o axioma: duas curvas de custos, da tolerância e da repressão, em função da probabilidade de um regime competitivo.</li>
+</ul>
+<p><strong>A segurança mútua.</strong> Quanto mais baixos os custos da tolerância, maior a segurança do governo. Quanto mais altos os custos da supressão, maior a segurança da oposição. Condições que proporcionam alto grau de <strong>segurança mútua</strong> tendem a gerar e preservar oportunidades mais amplas de contestação.</p>
+<p><strong>A pergunta reformulada:</strong> “Que circunstâncias aumentam significativamente a segurança mútua de governo e oposições e aumentam assim as possibilidades de contestação pública e de poliarquia?” Antes de respondê-la, Dahl pergunta qual a importância da poliarquia.</p>
+</section>
+</section>
+<section id="qual-a-importância-da-poliarquia-cap.-2" class="level2" data-number="28.3">
+<h2 data-number="28.3" class="anchored" data-anchor-id="qual-a-importância-da-poliarquia-cap.-2"><span class="header-section-number">28.3</span> Qual a importância da poliarquia? (cap. 2)</h2>
+<section id="o-ceticismo-de-mosca-e-o-testemunho-italiano" class="level3" data-number="28.3.1">
+<h3 data-number="28.3.1" class="anchored" data-anchor-id="o-ceticismo-de-mosca-e-o-testemunho-italiano"><span class="header-section-number">28.3.1</span> O ceticismo de Mosca e o testemunho italiano</h3>
+<p>Alguns leitores podem achar que as diferenças entre regimes pouco importam, compartilhando com Mosca a visão de que todo regime é dominado por uma minoria governante. Esse ceticismo “merece ser apoiado” como desafio à crença de que mudanças de regime trazem necessariamente consequências portentosas. Além disso, algumas aparentes mudanças de regime são só mudanças de pessoal, de retórica ou de provisões constitucionais vazias.</p>
+<p>Poucos, porém, sustentam consistentemente que as diferenças entre poliarquia e hegemonia inclusiva são desprezíveis.</p>
+<ul>
+<li><strong>Quem defende a irrelevância.</strong> Essa opinião é mais frequente entre intelectuais democratas liberais ou radicais desapontados com os fracassos das poliarquias. Quem viveu sob hegemonias duramente repressivas raramente acha as diferenças triviais.</li>
+<li><strong>O caso italiano.</strong> Mosca, Croce e Salvemini atacaram a vida inteira o regime parlamentar pré-fascista, que percorreu em setenta anos o caminho clássico da oligarquia competitiva à poliarquia inclusiva, mas cujos defeitos (o <em>trasformismo</em>, o “incivismo”) eram “ofuscantes demais”.
+<ul>
+<li><strong>Mosca</strong>, em seu último discurso ao Senado (1925): “estamos participando dos ritos fúnebres de uma forma de governo […] eu, que sempre tomei uma atitude dura para com ele, sou obrigado a lamentar sua partida […] o regime parlamentarista era melhor.” Ele viveu até 1941.</li>
+<li><strong>Croce</strong>, que saudou inicialmente o fascismo, admitiu que nunca lhe parecera possível que a Itália “pudesse se deixar despojar da liberdade que tanto lhe custara”.</li>
+<li><strong>Salvemini</strong>, crítico radical da Itália de Giolitti, concluiu por volta de 1945 que o regime parlamentar era muito melhor, real e potencialmente. Na nota 1, ele reconhece que teria sido “mais sábio” se fosse mais moderado: a crítica da esquerda não levou a uma democracia “menos imperfeita”, mas à vitória de militaristas, nacionalistas e reacionários que achavam até a democracia de Giolitti “perfeita demais”.</li>
+</ul></li>
+</ul>
+<p>Esses testemunhos não provam a questão, mas “previnem contra a aceitação da noção fácil de que as mudanças de regime político não têm muita importância”. A análise das consequências (“saídas”) dos regimes está em estado “ainda mais deplorável” que a de suas condições. Há, porém, boas razões para crer que a passagem para regimes mais competitivos tem resultados significativos.</p>
+</section>
+<section id="as-consequências-da-poliarquia" class="level3" data-number="28.3.2">
+<h3 data-number="28.3.2" class="anchored" data-anchor-id="as-consequências-da-poliarquia"><span class="header-section-number">28.3.2</span> As consequências da poliarquia</h3>
+<p><strong>1. As liberdades liberais clássicas.</strong> Fazem parte da própria definição de contestação e participação:</p>
+<ul>
+<li>opor-se ao governo;</li>
+<li>formar organizações políticas;</li>
+<li>manifestar-se sem temer represálias;</li>
+<li>ler e ouvir opiniões alternativas;</li>
+<li>votar secretamente em eleições disputadas, após as quais os derrotados entregam pacificamente os cargos.</li>
+</ul>
+<p>Nas poliarquias estabelecidas, essas liberdades perderam o apelo de causa nova ou revolucionária. “Familiares, imperfeitas, claramente insuficientes para garantir uma boa sociedade, trivializadas […] pelos excessos retóricos”, parecem uma herança modesta. Seu valor parece maior a quem as perdeu ou nunca as teve. Foram essas liberdades que Mosca, Croce e Salvemini tomaram como garantidas, e foram elas que as forças liberalizantes buscaram na Tchecoslováquia antes da intervenção soviética e que uniram as oposições a Franco.</p>
+<p><strong>2. Uma liderança mais representativa.</strong> A participação ampliada com competição muda a composição da liderança, sobretudo parlamentar. Com o sufrágio, candidatos socialmente próximos dos recém-incorporados ganham mais cargos:</p>
+<ul>
+<li>primeiro as classes médias, depois as trabalhadoras, sobretudo onde partidos trabalhistas e socialistas conquistaram o voto operário (nota 2: Dogan, Guttsman, Namier, Sartori e Cantón sobre a Argentina após 1911);</li>
+<li><strong>o Sul dos EUA:</strong> com a Reconstrução, os negros passaram a ocupar cargos pela primeira vez e desapareceram da vida pública quando ela terminou. Após a Lei de Direitos Civis de 1964, voltaram a conquistá-los. A nota 3 informa que, em 1968, 62% dos negros estavam inscritos nos estados do Sul, contra 78,1% dos brancos, e que no verão de 1969 cerca de 473 negros haviam sido eleitos, entre eles 17 prefeitos e 200 vereadores.</li>
+</ul>
+<p>A liderança nunca é amostra representativa da sociedade. Profissões liberais e ocupações de classe média são sobre-representadas; operários (mesmo nos partidos de esquerda), agricultores e donas de casa são sub-representados (nota 4). Muitos defensores da democracia representativa diriam que ela nem deveria ser uma amostra (nota 5, Pitkin). Ainda assim, sufrágio mais competição tornam os parlamentos e a liderança “consideravelmente mais representativos no sentido puramente estatístico”.</p>
+<p><strong>3. Mudanças na estratégia dos políticos e nos partidos.</strong> Os políticos buscam o apoio dos grupos que agora podem participar.</p>
+<ul>
+<li><strong>Retórica e programa.</strong> Eles apresentam candidatos “próximos” desses grupos e adaptam retórica, programa e ideologia a seus interesses. A ascensão dos partidos socialistas e trabalhistas está ligada ao sufrágio operário, que foi uma de suas primeiras reivindicações; conquistado o voto, esses partidos se dedicaram a mobilizar essas camadas.</li>
+<li><strong>O sistema partidário muda.</strong>
+<ul>
+<li><strong>Mudança abrupta:</strong> a hegemonia de partido único cede lugar a dois ou mais partidos, como na Itália, na Alemanha e no Japão após a Segunda Guerra.</li>
+<li><strong>Mudança lenta, “em câmera lenta”:</strong> os partidos de notáveis, fundados em laços de família, classe, residência e tradição, são substituídos por partidos que atraem as classes médias, e o processo se repete com as classes trabalhadoras. Na Grã-Bretanha, os Whigs deram lugar aos Liberais após 1832, e as reformas de 1867 e 1884 facilitaram o Partido Trabalhista. Na Noruega, a mobilização camponesa dos anos 1860–70 gerou coalizões de esquerda e direita, e o sufrágio masculino de 1900 gerou novos partidos: Conservador, fragmentação da esquerda em liberais, fundamentalistas cristãos e agrários, e o Partido Trabalhista com o voto operário (nota 6, Rokkan).</li>
+</ul></li>
+<li><strong>A organização partidária muda.</strong> Mobilizar eleitorados maiores exige organizações “modernas”, com bairro, seção e célula, criadas primeiro nos EUA, onde o sufrágio de massa surgiu primeiro. Na Grã-Bretanha, as associações locais e a Convenção de Birmingham seguiram o sufrágio de 1867 e o voto secreto de 1872 (nota 7).</li>
+<li><strong>A competição e a participação se intensificam.</strong> Caem as eleições sem disputa ou não partidárias, e cresce a politização. A participação é mais alta onde há partidos concorrentes. Na Grã-Bretanha, os distritos sem disputa foram 57% em 1835, 43% em 1868 e 23% em 1880. Na Noruega, as comunas rurais com eleições não partidárias caíram de 78% em 1901 para 2% em 1959, com comparecimento mais baixo nelas (nota 8).</li>
+</ul>
+<p><strong>4. Mais variedade de preferências representadas.</strong> Quanto maiores as oportunidades de expressar, organizar e representar preferências, maior a variedade de preferências e interesses representados. Num dado país e momento, essa variedade tende a ser maior numa poliarquia do que num regime misto, e maior num regime misto do que numa hegemonia.</p>
+<p><strong>5. Consequências para as políticas públicas.</strong> São obscuras.</p>
+<ul>
+<li><strong>Efeito independente incerto.</strong> Mesmo os estudos sobre os cinquenta estados americanos não chegaram a conclusões firmes. As primeiras análises (Dye, Dawson e Robinson) achavam que o nível socioeconômico explicava mais que a competição e a participação; estudos posteriores (Cnudde e McCrone, Sharkansky e Hofferbert, Fry e Winters) indicam que as variáveis políticas contam (nota 10). Pelo peso do desenvolvimento socioeconômico, das estruturas e das tradições, é possível que o regime tenha pouco efeito independente na maioria das políticas.</li>
+<li><strong>Coerção maciça.</strong> Esse é o impacto mais claro. Quanto menores os obstáculos à contestação e maior a inclusão, mais difícil e menos provável que o governo adote políticas que exijam sanções extremas contra mais do que uma pequena porcentagem da população.
+<ul>
+<li>Nenhuma poliarquia adotou algo comparável à coletivização forçada soviética de 1931–1932, com milhões deportados, mortos de fome ou executados, nem aos expurgos de Stálin. A nota 11 traz as estimativas de Sakharov (até 15 milhões de mortes) e de Conquest (cerca de 5,5 milhões por fome, 3 milhões nos campos, 8 milhões de expurgados nos campos em 1938).</li>
+<li>Nem ao extermínio de judeus e opositores por Hitler.</li>
+<li>Mudanças de liderança em hegemonias provocam derramamento de sangue considerável. Na Indonésia, em 1965, ao menos um quarto de milhão de mortos em poucos meses (nota 12: até 1 milhão segundo observadores estrangeiros), e 116 mil presos até 1969.</li>
+<li>Dahl não afirma que a coerção maciça é inevitável em hegemonias, só que o risco é significativo nelas, enquanto as poliarquias estariam imunes.</li>
+</ul></li>
+<li><strong>O Sul dos EUA</strong>, aparente exceção, confirma a regra. Para coagir os negros, o Sul teve de desenvolver um <strong>sistema dual</strong>: “espécie de poliarquia para brancos e hegemonia para negros”. A distinção não serve para “salvar” a poliarquia, mas reforça a generalização empírica. Se os negros libertos pudessem participar da contestação pública, sendo uma minoria numerosa, não poderiam ter sido submetidos à repressão sistemática. Só sua exclusão forçada manteve o terror.
+<ul>
+<li><strong>Grau de inclusão dos EUA.</strong> Os EUA foram menos inclusivos que a maioria das poliarquias pós-Primeira Guerra; nenhuma outra, exceto a Suíça e a poliarquia transitória argentina, tinha grupo excluído comparável. Os negros do Sul eram 10,3% da população em 1900, 8,4% em 1920 e 6,8% em 1950 (nota 14). Não seria despropositado classificar os EUA como <strong>quase-poliarquia</strong>.</li>
+<li><strong>Os excluídos.</strong> As poliarquias não têm mais consideração do que outros regimes pelos privados de cidadania, como os negros do Sul e, em toda poliarquia, os estrangeiros fora de suas fronteiras. Provavelmente não são melhores que outros países no trato dos interesses de quem está fora delas.</li>
+</ul></li>
+</ul>
+<p><strong>6. Efeitos de longo prazo sobre a cultura.</strong> É possível que, a longo prazo, o regime atue sobre crenças, atitudes, cultura e até personalidades. Esses fatores costumam ser tratados como variáveis independentes que afetam o regime (cap. 8), mas é razoável supor interação recíproca. As hipóteses são fascinantes, mas impossíveis de avaliar com a evidência disponível.</p>
+</section>
+<section id="os-valores-e-a-postura-do-autor" class="level3" data-number="28.3.3">
+<h3 data-number="28.3.3" class="anchored" data-anchor-id="os-valores-e-a-postura-do-autor"><span class="header-section-number">28.3.3</span> Os valores e a postura do autor</h3>
+<p><strong>Regimes diferentes têm consequências diferentes.</strong> Defensores e adversários da poliarquia concordam que elas são significativamente diferentes e importantes; do contrário, não haveria razão para defender a poliarquia contra a ditadura de partido único ou o inverso.</p>
+<ul>
+<li><strong>A controvérsia está nos outros valores.</strong> O desacordo pode estar menos nas consequências para a contestação e a inclusão do que nas consequências para outros valores. Defende-se o partido único na África como expressão de consenso natural, como meio de construir a nação a partir de subculturas diversas, de promover o desenvolvimento ou de garantir a estabilidade.</li>
+<li><strong>Finer.</strong> Como mostrou S. E. Finer, alguns desses argumentos são autocontraditórios. Não se pode defender o partido único como expressão de um consenso “natural” e, ao mesmo tempo, como necessário para construir a solidariedade a partir da desarmonia tribal. As vantagens alegadas parecem desmentidas pelos fatos (nota 15).</li>
+</ul>
+<p>Dahl não pretende “criar um caso para a poliarquia”. Basta mostrar que reduzir os obstáculos à contestação e aumentar a participação têm consequências importantes. Muitos concordarão que elas são desejáveis e que o ganho líquido vale o esforço.</p>
+<p><strong>O viés declarado.</strong> O esquema conceitual reflete um compromisso, ou um viés, a favor da poliarquia contra regimes menos democratizados, e também a favor de democratizar mais as poliarquias.</p>
+<ul>
+<li>Dahl não supõe que a virada da hegemonia para a poliarquia seja <em>invariavelmente</em> desejável, embora creia que frequentemente o seja.</li>
+<li>As questões e os conceitos podem ser usados sem pressuposto sobre a direção desejável. Mesmo quem julgue a mudança nunca desejável gostaria de entender as condições para impedi-la. A análise pretende ser independente das simpatias do autor, embora ele admita que pode não ter conseguido.</li>
+</ul>
+<p><strong>Nenhuma inevitabilidade histórica.</strong> Não há lei histórica que imponha a transição da hegemonia à contestação, ou o inverso. Os Estados modernos mostraram movimentos nas duas direções: Argentina, Brasil, Alemanha, Itália, URSS, Tchecoslováquia, Japão. A terceira onda pode até estreitar as oportunidades de contestação nas poliarquias. Uma implicação da análise é que <strong>as condições mais favoráveis à poliarquia são incomuns e difíceis de criar</strong>.</p>
+<p><strong>O programa dos capítulos seguintes.</strong> Os capítulos seguintes analisarão sete conjuntos de condições:</p>
+<ol type="1">
+<li>sequências históricas;</li>
+<li>grau de concentração na ordem socioeconômica;</li>
+<li>nível de desenvolvimento socioeconômico;</li>
+<li>desigualdade;</li>
+<li>clivagens subculturais;</li>
+<li>controle estrangeiro;</li>
+<li>crenças dos ativistas políticos.</li>
+</ol>
+</section>
+</section>
+<section id="sequências-históricas-cap.-3" class="level2" data-number="28.4">
+<h2 data-number="28.4" class="anchored" data-anchor-id="sequências-históricas-cap.-3"><span class="header-section-number">28.4</span> Sequências históricas (cap. 3)</h2>
+<p>Os processos históricos têm dois aspectos relevantes: o <strong>caminho</strong>, ou sequência de transformações, e o <strong>modo de inauguração</strong> do novo regime.</p>
+<section id="o-caminho-para-a-poliarquia" class="level3" data-number="28.4.1">
+<h3 data-number="28.4.1" class="anchored" data-anchor-id="o-caminho-para-a-poliarquia"><span class="header-section-number">28.4.1</span> O caminho para a poliarquia</h3>
+<p><strong>Três caminhos.</strong> A sequência importa? Algumas sequências conduzem mais facilmente à segurança mútua? O espaço bidimensional permite infinitos caminhos; por parcimônia, Dahl considera três (Figura 3.1). A nota 1 aproxima a questão de Barrington Moore, que porém usa outras variáveis, sequências mais longas, e ignora os países menores “com fundamentos que não considero persuasivos”.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Caminho</th>
+<th>Sequência</th>
+<th>Exemplo aproximado</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>I. Liberalização precede inclusividade</strong></td>
+<td>hegemonia fechada → oligarquia competitiva → poliarquia</td>
+<td>Inglaterra, Suécia</td>
+</tr>
+<tr class="even">
+<td><strong>II. Inclusividade precede liberalização</strong></td>
+<td>hegemonia fechada → hegemonia inclusiva → poliarquia</td>
+<td>Alemanha, do Império a Weimar</td>
+</tr>
+<tr class="odd">
+<td><strong>III. Atalho</strong></td>
+<td>hegemonia fechada → poliarquia, por concessão abrupta de sufrágio universal e direitos de contestação</td>
+<td>França, 1789–1792 (mais exatamente, uma quase-poliarquia)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Nota 2:</strong> os caminhos reais não foram tão esquemáticos. Na Inglaterra de 1761, só 11 das 22 cidades com mais de mil eleitores tiveram disputa, e só 18 dos 201 distritos restantes. Em 1830, houve apenas nove disputas nos quarenta condados, porque os grandes proprietários indicavam candidatos por acordo. Mesmo em 1833, quase um terço dos distritos não teve disputa.</li>
+<li><strong>Nota 3, sobre a França:</strong> a lei de 1789 dava voto a cerca de 60% dos homens adultos, em eleição indireta, e talvez só 45% podiam ser delegados. A lei de 1792 introduziu o sufrágio masculino com eleição indireta; a Constituição de 1793, com sufrágio universal masculino, nunca foi aplicada. Em 1792 votaram 700 mil de 7 milhões de eleitores. Corrupção, fraude, intimidação e violência eram generalizadas, e a Lei Le Chapelier proibia organizações de trabalhadores.</li>
+</ul>
+<p><strong>Por que o primeiro caminho é o mais seguro.</strong> É a sequência mais comum entre as poliarquias mais antigas e estáveis: a política competitiva precede a participação (nota 4, remissão a Rokkan e Lipset).</p>
+<ul>
+<li><strong>Primeiro dentro da elite.</strong> As regras, práticas e cultura da competição se desenvolveram primeiro numa pequena elite, onde ocorreu também a transição crítica da política não partidária para a competição partidária. Essa transição raramente foi fácil, e os conflitos eram ásperos, mas sua severidade era contida por laços de amizade, família, interesse, classe e ideologia entre os notáveis.</li>
+<li><strong>Depois para as novas camadas.</strong> As camadas admitidas mais tarde foram socializadas nas normas já desenvolvidas e aceitaram muitas das garantias mútuas acumuladas ao longo de gerações.</li>
+<li><strong>Custos.</strong> Nem os recém-chegados nem os governantes ameaçados achavam os custos da tolerância maiores que os da repressão, sobretudo porque a repressão destruiria um sistema de segurança mútua bem desenvolvido.</li>
+</ul>
+<p><strong>Por que os outros caminhos são mais perigosos.</strong> Construir segurança mútua é difícil na melhor das hipóteses, e quanto maior o número de pessoas e mais díspares os interesses, mais difícil e demorado. A tolerância se desenvolve mais facilmente numa pequena elite com perspectivas comuns do que numa coleção grande e heterogênea de líderes.</p>
+<ul>
+<li>O <strong>atalho</strong> encurta drasticamente o tempo de aprendizado de habilidades complexas e de um sistema “extremamente sutil” de segurança mútua.</li>
+<li>O <strong>segundo caminho</strong> exige construir a segurança mútua entre representantes de todo o espectro social.</li>
+</ul>
+<p><strong>O atalho raramente deu certo.</strong> Há poucos casos inequívocos, se algum, de atalho bem-sucedido.</p>
+<ul>
+<li><strong>Itália, Alemanha e Japão.</strong> A hegemonia foi destruída por conquista militar e substituída, sob ocupação, por uma poliarquia inclusiva. São casos “profundamente ambíguos”:
+<ul>
+<li>a transição para a competição já ocorrera antes da ditadura, e tradições antigas ressurgiram;</li>
+<li>no Japão, a monarquia emprestou legitimidade tradicional;</li>
+<li>a ditadura foi destruída de fora, por derrota esmagadora, e os ocupantes baniram os representantes do velho regime e decidiram as questões fundamentais por alguns anos, o que evitou conflitos fatais de legitimidade.</li>
+</ul>
+Mostram que, sob condições “altamente incomuns”, talvez historicamente únicas, a virada abrupta pode gerar regimes toleravelmente estáveis.</li>
+<li><strong>A Dinamarca (nota 5) é anômala.</strong> Monarquia absoluta desde 1665, recebeu em 1849 uma Constituição com sufrágio amplo masculino aos 30 anos, exceto criados, ajudantes sem moradia e assistidos. Mas o voto na Câmara Baixa era público, por mão erguida; a Câmara Alta era indireta e dominada por grandes proprietários após 1866; e a responsabilidade ministerial só veio de fato em 1901 e de direito em 1915, com o sufrágio universal. A Dinamarca tomou um atalho, mas retardou por meio século a oitava garantia. Dahl confessa não saber bem como encaixá-la.</li>
+</ul>
+<p><strong>O segundo caminho também é arriscado.</strong> Quando o sufrágio é ampliado antes de as artes da política competitiva serem assimiladas e aceitas pelas elites, a busca de garantias mútuas é complexa e demorada. Na transição, nenhum lado confia que é seguro tolerar o outro. As regras são ambíguas, a legitimidade da competição é fraca, e os custos da supressão podem não ser altos. O perigo é que o regime competitivo precário seja substituído por uma hegemonia de um dos disputantes.</p>
+<p><strong>O primeiro caminho está fechado.</strong> O caminho mais seguro provavelmente não será seguido no futuro:</p>
+<ul>
+<li>a maioria dos países com regimes hegemônicos <strong>já é inclusiva</strong>: só uma pequena minoria nega o sufrágio a mais de 10% dos homens, e talvez meia dúzia de monarquias tradicionais e ditaduras não concedem sufrágio algum;</li>
+<li>o sufrágio se expande mais facilmente do que se contrai; uma vez concedido, raramente é retirado. As oscilações francesas de 1789 a 1848 são incomuns;</li>
+<li>mesmo os regimes sem sufrágio provavelmente não seguirão o primeiro caminho. Diante de pressões, a liderança fará a concessão menos custosa, o sufrágio, que veste a hegemonia “com os símbolos e parte da legitimidade da ‘democracia’”.</li>
+</ul>
+<p><strong>Síntese em quatro proposições:</strong></p>
+<ol type="1">
+<li>O primeiro caminho é mais propenso a produzir a segurança mútua exigida por um regime estável de contestação.</li>
+<li>Ele já não está aberto à maioria dos países com regimes hegemônicos.</li>
+<li>Daí que a liberalização de quase-hegemonias corre sério risco de fracasso, pela dificuldade de construir segurança mútua sob sufrágio universal e política de massa.</li>
+<li>O risco pode ser reduzido se a liberalização for acompanhada de “uma busca dedicada e transparente de um sistema viável de garantias mútuas”.</li>
+</ol>
+</section>
+<section id="inaugurando-o-regime-competitivo" class="level3" data-number="28.4.2">
+<h3 data-number="28.4.2" class="anchored" data-anchor-id="inaugurando-o-regime-competitivo"><span class="header-section-number">28.4.2</span> Inaugurando o regime competitivo</h3>
+<p><strong>O conceito.</strong> Inauguração é “a aplicação de poder, influência ou autoridade para introduzir e legitimar um regime”, aqui um regime competitivo. Fica conceitualmente entre os caminhos e a manutenção do regime, e enfatiza os processos de transição. A nota 6 credita a Juan Linz a insistência na relevância do modo de inauguração.</p>
+<p><strong>Cinco modos de inauguração (Tabela 3.1).</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Modo</th>
+<th>Descrição</th>
+<th>Exemplos</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>A. Evolução</strong> (Estado independente)</td>
+<td>os governantes atendem pacificamente às reivindicações e inauguram o novo regime</td>
+<td>Bélgica, Chile, Costa Rica, Dinamarca, Grã-Bretanha, Holanda, Japão (era Meiji), Noruega, Suécia, Suíça, Uruguai</td>
+</tr>
+<tr class="even">
+<td><strong>B. Revolução ou colapso</strong> (Estado independente)</td>
+<td>líderes revolucionários derrubam o velho regime e instalam a poliarquia ou quase-poliarquia</td>
+<td>Alemanha (1919), Áustria, Primeira República (1918), Espanha (1931), França (1789–92, 1848, 1870)</td>
+</tr>
+<tr class="odd">
+<td><strong>C. Conquista militar</strong> (Estado independente)</td>
+<td>forças de ocupação vitoriosas ajudam a inaugurar o regime</td>
+<td>Áustria (Segunda República), Itália, Japão, Alemanha Ocidental, todas após a Segunda Guerra</td>
+</tr>
+<tr class="even">
+<td><strong>D. Evolução</strong> (país dependente)</td>
+<td>o regime é fomentado entre a população local sem luta séria contra o poder colonial</td>
+<td>Austrália, Canadá, Filipinas, Islândia, Nova Zelândia</td>
+</tr>
+<tr class="odd">
+<td><strong>E. Luta pela independência</strong> (país dependente)</td>
+<td>o regime é instalado durante ou após uma “revolução” contra o poder colonial</td>
+<td>EUA, Finlândia, Índia, Irlanda, Israel</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Avaliação de cada modo.</strong></p>
+<ul>
+<li><strong>Evolução, modos A e D.</strong> Um número desproporcionalmente grande de poliarquias estáveis e de alto consenso surgiu por esses modos. A evolução pacífica resulta mais facilmente numa poliarquia sustentada por legitimidade generalizada. Quando os governantes participam pacificamente da mudança, ganham aprovação, a legitimidade do regime anterior é transferida intacta ao novo, e o processo de mudança pacífica, essencial à poliarquia, ganha legitimidade.</li>
+<li><strong>Revolução ou colapso, modo B.</strong> É infrequente, e nos três casos mais notáveis (Revolução Francesa, Weimar, República espanhola) seguiu-se um regime instável que logo voltou à hegemonia. Provavelmente não por acaso:
+<ul>
+<li>o colapso súbito deixa o novo regime sem legado de legitimidade;</li>
+<li>a inauguração revolucionária “legitima o uso da revolução contra ele mesmo”.</li>
+</ul>
+Os anos mais críticos são os primeiros, quando a legitimidade ainda está em questão e as lealdades ao velho regime estão vivas.</li>
+<li><strong>Conquista, modo C.</strong> Produziu poliarquias surpreendentemente estáveis nos quatro casos recentes, pelas razões já vistas, mas que podem ser historicamente únicas.</li>
+<li><strong>Independência, modo E.</strong> É o mais familiar e simpático aos americanos. Nos EUA, na Finlândia, na Irlanda, na Índia e em Israel, o movimento misturou nacionalismo com governo representativo e liberalismo, e “atacar a democracia representativa era atacar a nação”. O êxito eliminou os defensores do velho regime, que voltaram à metrópole, se exilaram (os <em>Tories</em> que foram para o Canadá) ou, como no Ulster, permaneceram parte do velho Estado.</li>
+</ul>
+<p><strong>O modo E dificilmente se repetirá.</strong></p>
+<ul>
+<li><strong>Nacionalismo e repressão.</strong> Em muitos Estados novos de nacionalidade frágil, os líderes que proclamaram a democracia na luta passam a ver a oposição como ameaça à integridade do país. O nacionalismo oferece então “uma justificativa pronta e aceitável para a intolerância e a repressão” (nota 7, Shils e Daalder). Nos próprios EUA, temores sobre nacionalidade e lealdade levaram a tentativas de reprimir a dissidência, simbolizadas pelo Comitê de Atividades Antiamericanas da Câmara.</li>
+<li><strong>Fim dos impérios.</strong> Com o fim dos impérios coloniais, quase todo o mundo é formado por Estados nominalmente soberanos, e há poucas oportunidades para os modos D e E.</li>
+</ul>
+<p><strong>As opções futuras.</strong> A conquista também é improvável, e as alternativas se reduzem a <strong>evolução ou revolução</strong> em Estados já independentes. A revolução poderá ser tentada, mas tende a onerar o novo regime com conflitos de legitimidade e alta probabilidade de regressão. “No futuro, pois, assim como no passado, as poliarquias e quase-poliarquias estáveis resultarão, mais provavelmente, de processos evolutivos bastante lentos do que da derrubada revolucionária de hegemonias existentes.”</p>
+<ul>
+<li><strong>Contra Moore (nota 8).</strong> A ênfase de Moore na revolução violenta (Guerra Civil inglesa, Revolução Francesa e, “caso muito duvidoso”, a Guerra Civil americana) é enganosa, sobretudo aplicada à inauguração, e é enfraquecida por sua desconsideração dos países pequenos: “irrelevante para quê?”</li>
+<li><strong>A lentidão histórica.</strong> Na Grã-Bretanha, uma oposição “formada” ainda era ilegal e ilegítima no fim do século XVII. Um século depois, a oposição “leal” a Sua Majestade ganhou legitimidade considerável (nota 9, Foord), e mais um século foi preciso para o eleitorado amplo. Na França, os atalhos revolucionários produziram oposições duradouras ao regime. A URSS, cinquenta anos após 1917, ainda não chegara sequer a quase-hegemonia, e a quase-poliarquia parecia estar “a bem mais de uma geração de distância”.</li>
+</ul>
+<p><strong>Os modelos disponíveis.</strong> Poliarquias e hegemonias de partido único já existem como modelos “testados”, desconhecidos e incompreensíveis no século XVIII. Oposição leal, bipartidarismo e partido único não precisam ser reinventados; “partidos competitivos e eleições sem obrigatoriedade de voto não são meramente uma meta, e sim um fato”. Quando uma quase-poliarquia desmorona, os antidemocratas também têm sua fórmula pronta. As consequências são incertas. A evolução futura provavelmente não precisará dos séculos britânicos ou suecos, e os modelos podem facilitar transformações rápidas e até oscilações entre extremos, como na Itália, na Alemanha e no Japão entre 1919 e 1950.</p>
+<p><strong>Síntese em oito proposições:</strong></p>
+<ol type="1">
+<li>A inauguração mais auspiciosa transforma formas hegemônicas legítimas em formas adequadas à competição, sem clivagens duradouras nem dúvidas generalizadas sobre a legitimidade.</li>
+<li>O processo mais propenso a isso é a evolução pacífica num Estado independente ou numa nação quase independente que chega à independência sem movimento nacionalista.</li>
+<li>A inauguração menos auspiciosa deixa um grande segmento dos cidadãos contrário à legitimidade da política competitiva.</li>
+<li>Isso é provável quando a poliarquia nasce de guerra civil ou revolução em que um grande segmento derrotado, leal ao velho regime ou hostil ao novo, é incorporado como cidadão.</li>
+<li>Com o declínio dos impérios e a improvável repetição das ocupações aliadas, as opções futuras são evolução ou revolução em Estados independentes.</li>
+<li>A existência de modelos de poliarquia e de partido único afeta a inauguração de modo imprevisível; no mínimo, eleva as expectativas de transformações rápidas em qualquer direção.</li>
+<li>Sem legado recente de política competitiva, a transformação continuará lenta, medida em gerações.</li>
+<li>A duração pode ser reduzida, e a estabilidade aumentada, se a inauguração for acompanhada da busca de um sistema interno de segurança mútua.</li>
+</ol>
+</section>
+</section>
+<section id="observações-conclusivas" class="level2" data-number="28.5">
+<h2 data-number="28.5" class="anchored" data-anchor-id="observações-conclusivas"><span class="header-section-number">28.5</span> Observações conclusivas</h2>
+<ul>
+<li><strong>Da teoria normativa à comparação empírica.</strong> O cap. 1 reaproveita a distinção de <em>A Preface to Democratic Theory</em> entre a democracia como ideal-limite e a poliarquia como aproximação real, mas a reorganiza em duas dimensões mensuráveis: contestação e inclusividade. O foco passa da definição para as <strong>condições</strong> de transição e manutenção, num programa comparativo de escala nacional.</li>
+<li><strong>A lógica de custos como motor.</strong> Todo o argumento repousa num cálculo estratégico: a tolerância surge quando reprimir custa mais do que tolerar. A noção de <strong>segurança mútua</strong> liga os capítulos. Ela explica por que o caminho “competição primeiro” é mais seguro e por que a inauguração evolutiva transfere legitimidade, e volta como prescrição em cada síntese (“busca de garantias mútuas”).</li>
+<li><strong>Contestação é diferente de participação.</strong> A tese de que a participação sem contestação é vazia (URSS) e de que a contestação sem inclusão é oligárquica (Grã-Bretanha do século XVIII) desmonta a equiparação entre sufrágio e democracia. O diagnóstico sobre o fechamento do primeiro caminho decorre disso: as hegemonias atuais já são inclusivas, o que torna a liberalização mais arriscada.</li>
+<li><strong>Realismo e pessimismo moderado.</strong> Dahl recusa a teleologia e o “salto” ideológico para formas superiores de democracia. Insiste que as condições favoráveis são raras, que a transformação é lenta e medida em gerações, e que a revolução tende a gerar regimes instáveis. Daí sua divergência explícita com Barrington Moore.</li>
+<li><strong>A crítica aos EUA.</strong> O tratamento do Sul americano como “sistema dual” e a sugestão de classificar os EUA como quase-poliarquia mostram que a dimensão da inclusividade é usada também criticamente contra a democracia americana.</li>
+<li><strong>O valor das liberdades “modestas”.</strong> O cap. 2, com o testemunho de Mosca, Croce e Salvemini, sustenta que as liberdades liberais, banalizadas onde existem, são decisivas e só reconhecidas quando perdidas. É uma resposta ao ceticismo elitista e às críticas radicais às poliarquias imperfeitas.</li>
+<li><strong>Lacunas do material.</strong> O PDF contém apenas os caps. 1–3 e a primeira página do cap. 4 (“A ordem socioeconômica: concentração ou dispersão?”, com o Axioma 4), que não foi fichada por estar fora do pedido e incompleta. Remissões a outras partes do livro (apêndice A com 114 países, caps. 6 e 8) estão registradas só como aparecem. As figuras foram descritas a partir do texto. A paginação é a da edição brasileira contida no PDF.</li>
+</ul>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../notes/27_aula11.html" class="pagination-link" aria-label="Fichamento">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">Fichamento</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../revisao.html" class="pagination-link" aria-label="Revisão geral">
+        <span class="nav-page-text">Revisão geral</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

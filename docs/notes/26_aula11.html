@@ -1,0 +1,1525 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>26&nbsp; Fichamento – Teoria Política II</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../notes/27_aula11.html" rel="next">
+<link href="../notes/25_aula10.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-df390071a1e9d1e7e001565039288e18.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-7c5657bb5445d623773e8d835397542d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-df390071a1e9d1e7e001565039288e18.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>
+body {
+  text-align: justify;
+}
+</style>
+
+
+</head>
+
+<body class="nav-sidebar floating fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/26_aula11.html">Aula 10</a></li><li class="breadcrumb-item"><a href="../notes/26_aula11.html"><span class="chapter-number">26</span>&nbsp; <span class="chapter-title">Fichamento</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Teoria Política II</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Prefácio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 1</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/01_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/02_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 2</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/03_aula2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/04_aula2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 3</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/05_aula3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/06_aula3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 4</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/07_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/08_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/09_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 5</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/10_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/11_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/12_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 6</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/13_aula6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/14_aula6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 7</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/15_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/16_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/17_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 8</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-8" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/18_aula8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/19_aula8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 9</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-9" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/20_aula9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/21_aula9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/22_aula9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 10</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-10" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/23_aula10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/24_aula10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/25_aula10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">25</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-11" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 10</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-11" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-11" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/26_aula11.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">26</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/27_aula11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/28_aula11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">28</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../revisao.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Revisão geral</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/26_aula11.html">Aula 10</a></li><li class="breadcrumb-item"><a href="../notes/26_aula11.html"><span class="chapter-number">26</span>&nbsp; <span class="chapter-title">Fichamento</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">26</span>&nbsp; <span class="chapter-title">Fichamento</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><strong>Referência:</strong> DOWNS, Anthony (1957). <em>An Economic Theory of Democracy</em>. New York: Harper and Row. Cap. 2, “Party Motivation and the Function of Government in Society” (pp.&nbsp;21–35); Cap. 7, “The Development of Political Ideologies as Means of Getting Votes” (pp.&nbsp;96–113); Cap. 8, “The Statics and Dynamics of Party Ideologies” (pp.&nbsp;114–141).</p>
+<section id="síntese" class="level2" data-number="26.1">
+<h2 data-number="26.1" class="anchored" data-anchor-id="síntese"><span class="header-section-number">26.1</span> Síntese</h2>
+<p>Os três capítulos montam, em sequência, a base motivacional do modelo de Downs e sua teoria das ideologias partidárias.</p>
+<p>O <strong>cap. 2</strong> define os agentes e o motor do modelo.</p>
+<ul>
+<li><strong>Governo:</strong> é a agência especializada que detém o poder último de coerção numa área.</li>
+<li><strong>Governo democrático:</strong> é definido descritivamente por oito condições, entre elas eleições periódicas, sufrágio adulto, um voto por eleitor, regra da maioria, aceitação da derrota e competição entre dois ou mais partidos.</li>
+<li><strong>Partido:</strong> é uma <em>equipe</em> com objetivos idênticos que busca controlar o aparato governamental vencendo eleições.</li>
+<li><strong>Axioma do autointeresse:</strong> os políticos buscam apenas a renda, o prestígio e o poder do cargo.</li>
+<li><strong>Hipótese fundamental:</strong> “parties formulate policies in order to win elections, rather than win elections in order to formulate policies”. A função social do governo é cumprida como subproduto da ambição privada, nos termos de Schumpeter.</li>
+<li><strong>Estatuto do modelo:</strong> é positivo e não normativo, mas também não é descritivo, porque ignora a irracionalidade.</li>
+</ul>
+<p>O <strong>cap. 7</strong> explica por que partidos que só querem votos desenvolvem ideologias.</p>
+<ul>
+<li><strong>A chave é a incerteza.</strong> A informação é custosa, e por isso as ideologias servem como atalhos: aos eleitores, para economizar custos de informação, e aos partidos, para cortejar grupos sociais sem calcular a reação a cada política.</li>
+<li><strong>Diversidade ideológica.</strong> Ela persiste porque a sociedade é heterogênea, o conflito é inevitável e ninguém sabe qual combinação de grupos rende mais votos.</li>
+<li><strong>Honestidade e responsabilidade.</strong> A competição força os partidos a serem confiáveis, preferencialmente íntegros, e responsáveis.</li>
+<li><strong>Coerência e imobilidade.</strong> Daí resultam ideologias coerentes, mas pouco integradas, e relativamente imóveis. A imobilidade gera defasagens em relação às condições reais e pode tornar a ideologia um fim em si, em conflito com a busca de votos.</li>
+</ul>
+<p>O <strong>cap. 8</strong> transpõe o modelo espacial de Hotelling para a política, com uma escala esquerda-direita de 0 a 100 e preferências de pico único.</p>
+<ul>
+<li><strong>A distribuição dos eleitores é a variável decisiva.</strong>
+<ul>
+<li>Uma distribuição unimodal e central produz bipartidarismo convergente e governo estável.</li>
+<li>Uma distribuição bimodal nos extremos produz instabilidade e possivelmente revolução.</li>
+<li>Uma distribuição polimodal produz multipartidarismo com partidos ideologicamente distintos.</li>
+</ul></li>
+<li><strong>Equilíbrio.</strong> Com a distribuição constante, o sistema tende a um equilíbrio no número e na posição dos partidos, condicionado pelo sistema eleitoral (pluralidade ou representação proporcional).</li>
+<li><strong>Novos partidos.</strong> Surgem sobretudo após mudanças na distribuição, como o Partido Trabalhista britânico, ou como partidos de “chantagem” no bipartidarismo.</li>
+<li><strong>Ambiguidade.</strong> No bipartidarismo, é racional para cada partido espalhar e sobrepor políticas e ser ambíguo, o que dificulta o voto racional. Há uma tensão fundamental entre a racionalidade dos partidos e a dos eleitores.</li>
+</ul>
+</section>
+<section id="motivação-partidária-e-função-do-governo-cap.-2" class="level2" data-number="26.2">
+<h2 data-number="26.2" class="anchored" data-anchor-id="motivação-partidária-e-função-do-governo-cap.-2"><span class="header-section-number">26.2</span> Motivação partidária e função do governo (cap. 2)</h2>
+<section id="premissa-metodológica" class="level3" data-number="26.2.1">
+<h3 data-number="26.2.1" class="anchored" data-anchor-id="premissa-metodológica"><span class="header-section-number">26.2.1</span> Premissa metodológica</h3>
+<p>O capítulo abre com uma tese epistemológica atribuída a Milton Friedman: “Theoretical models should be tested primarily by the accuracy of their predictions rather than by the reality of their assumptions”. Mesmo assim, o modelo precisa ser internamente consistente: o governo nele deve ser ao menos teoricamente capaz de cumprir as funções sociais do governo. O objetivo do capítulo é mostrar <em>como e por que</em> o partido governante cumpre essas funções embora seu motivo para agir não tenha relação com elas.</p>
+</section>
+<section id="a-natureza-do-governo" class="level3" data-number="26.2.2">
+<h3 data-number="26.2.2" class="anchored" data-anchor-id="a-natureza-do-governo"><span class="header-section-number">26.2.2</span> A natureza do governo</h3>
+<p><strong>A definição.</strong> Downs toma emprestada a definição de Dahl e Lindblom: governos são “organizations that have a sufficient monopoly of control to enforce an orderly settlement of disputes with other organizations in the area”. Quem controla o governo tem a “última palavra”. A definição distingue o governo de outras agências sociais sem circunscrever seus poderes, o que serve a um modelo em que o governo tem poderes amplos.</p>
+<p><strong>O papel do governo não é especificado.</strong> Definir o papel “próprio” do governo exigiria uma relação ética entre governo e sociedade, o que é normativo e foge ao escopo do estudo. No modelo, o governo pode fazer tudo o que não viole os limites constitucionais. Listar atividades típicas é inútil, porque nem todo governo faz as mesmas coisas e quase todas elas também são feitas por agentes não governamentais.</p>
+<p><strong>Duas implicações positivas.</strong> Mesmo vaga, a definição implica duas coisas:</p>
+<ol type="1">
+<li>O governo é o lócus do poder último: coage todos os grupos e não pode ser coagido por eles. Por isso sua função inclui ao menos ser o <strong>fiador final de toda coerção</strong> na resolução de disputas.</li>
+<li>Embora fosse concebível haver vários “fiadores últimos” para esferas diferentes (a Igreja na religião, o Rei na política), o modelo supõe apenas um por área. O governo é, portanto, um agente social <strong>particular e único</strong>, com <strong>função especializada na divisão do trabalho</strong>.</li>
+</ol>
+</section>
+<section id="a-natureza-do-governo-democrático" class="level3" data-number="26.2.3">
+<h3 data-number="26.2.3" class="anchored" data-anchor-id="a-natureza-do-governo-democrático"><span class="header-section-number">26.2.3</span> A natureza do governo democrático</h3>
+<p>Para evitar premissas éticas, o governo democrático é definido descritivamente. Um governo é democrático se existe numa sociedade em que:</p>
+<ol type="1">
+<li>um único partido, ou coalizão, é escolhido por eleição popular para dirigir o aparato governamental;</li>
+<li>as eleições ocorrem em intervalos periódicos que o partido no poder não pode alterar sozinho;</li>
+<li>todos os adultos residentes permanentes, sãos e cumpridores da lei podem votar;</li>
+<li>cada eleitor tem um e apenas um voto por eleição;</li>
+<li>o partido ou coalizão que obtém o apoio da maioria dos votantes assume o governo até a eleição seguinte;</li>
+<li>os perdedores nunca tentam, pela força ou por meios ilegais, impedir a posse dos vencedores;</li>
+<li>o partido no poder nunca restringe a atividade política de cidadãos ou partidos, salvo tentativas de derrubada pela força;</li>
+<li>há dois ou mais partidos competindo em cada eleição.</li>
+</ol>
+<p><strong>Conclusão crucial:</strong> “the central purpose of elections in a democracy is to select a government”. Por isso, um cidadão é racional em relação às eleições se suas ações lhe permitem desempenhar <em>eficientemente</em> seu papel na seleção do governo. Essa definição específica de racionalidade sustenta toda a análise posterior.</p>
+</section>
+<section id="a-natureza-dos-partidos-políticos" class="level3" data-number="26.2.4">
+<h3 data-number="26.2.4" class="anchored" data-anchor-id="a-natureza-dos-partidos-políticos"><span class="header-section-number">26.2.4</span> A natureza dos partidos políticos</h3>
+<p><strong>A definição ampla e seus problemas.</strong> Em sentido amplo, um partido é uma <strong>coalizão</strong>: um grupo com fins comuns que coopera para alcançá-los e busca controlar o aparato governamental por meios legais (eleições ou influência legítima). Por essa definição, quem vota regularmente num partido e contribui eventualmente é membro dele. A definição corresponde ao uso popular, mas tem duas desvantagens:</p>
+<ul>
+<li>uma coalizão não tem uma ordenação de preferências única e consistente, e suas ações são um “hodgepodge of compromises” resultante de luta interna, não de decisão racional;</li>
+<li>implica que multidões de cidadãos participam das decisões, o que exigiria analisar a luta de poder intrapartidária.</li>
+</ul>
+<p>Juntas, essas desvantagens jogam a análise no polo “superindividualista” do dilema exposto no cap. 1, entre a falsa personificação e o superindividualismo. O partido não poderia ser tratado como entidade decisória racional única.</p>
+<p><strong>A redefinição.</strong> Downs redefine o partido como “<strong>a team of men seeking to control the governing apparatus by gaining office in a duly constituted election</strong>”. Uma <em>equipe</em>, conceito tomado de Marschak, é uma coalizão cujos membros concordam em <em>todos</em> os objetivos. Sendo todos racionais, seus objetivos formam uma ordenação de preferências única e consistente.</p>
+<ul>
+<li><strong>Abstração, não falsa personificação.</strong> O autor admite que é uma abstração, já que nem os altos funcionários de um governo têm objetivos idênticos. Não é falsa personificação, porém, porque não postula nenhuma entidade supra-humana, apenas acordo completo de objetivos.</li>
+<li><strong>Cidadãos e partidos como grupos separados.</strong> A redefinição permite tratar cidadãos e partidos como grupos mutuamente exclusivos, já que a vasta maioria dos cidadãos não pertence a nenhuma equipe.</li>
+</ul>
+<p><strong>Três qualificações.</strong></p>
+<ol type="1">
+<li><strong>Burocracia.</strong> Supõe-se que apenas poucos homens em cada ramo da administração pertencem à equipe e que eles controlam totalmente os demais, funcionários permanentes tratados como cidadãos.</li>
+<li><strong>Lutas internas.</strong> Em algumas partes do estudo, os partidos são tratados temporariamente como coalizões imperfeitas, com luta interna, sem conclusões incompatíveis com a visão de equipe.</li>
+<li><strong>Três tipos de decisores.</strong> O modelo reconhece apenas partidos, cidadãos individuais e grupos de interesse (corporações, sindicatos, associações comerciais, tratados no cap. 6).</li>
+</ol>
+</section>
+<section id="o-axioma-do-autointeresse" class="level3" data-number="26.2.5">
+<h3 data-number="26.2.5" class="anchored" data-anchor-id="o-axioma-do-autointeresse"><span class="header-section-number">26.2.5</span> O axioma do autointeresse</h3>
+<p>“We assume that every individual, though rational, is also selfish.” Downs ilustra o axioma com Calhoun: sentimos mais intensamente o que nos afeta diretamente e, em caso de oposição, sacrificamos o interesse alheio ao próprio. Comportamento racional significa sempre, no modelo, comportamento racional dirigido <em>primariamente a fins egoístas</em>.</p>
+<ul>
+<li><strong>Reconhecimento do altruísmo.</strong> Na realidade, os homens nem sempre são egoístas, nem mesmo na política. Às vezes fazem o que é individualmente irracional por julgarem socialmente racional, como políticos que agem pelo bem comum sabendo que perderão votos. Seus portadores “are among the heroes men rightly admire”.</li>
+<li><strong>Justificação.</strong> Teorias gerais da ação social repousam no axioma, como quase toda a teoria econômica. Adam Smith: “It is not from the benevolence of the butcher, the brewer, or the baker, that we expect our dinner, but from their regard to their own interest.” O raciocínio vale igualmente para a política.</li>
+</ul>
+</section>
+<section id="a-motivação-da-ação-partidária" class="level3" data-number="26.2.6">
+<h3 data-number="26.2.6" class="anchored" data-anchor-id="a-motivação-da-ação-partidária"><span class="header-section-number">26.2.6</span> A motivação da ação partidária</h3>
+<p>Do axioma decorre que os membros do partido agem “<strong>solely in order to attain the income, prestige, and power which come from being in office</strong>”. Os políticos nunca buscam o cargo para executar políticas. Tratam as políticas como meios para fins privados.</p>
+<p><strong>Hipótese fundamental do modelo:</strong> “parties formulate policies in order to win elections, rather than win elections in order to formulate policies”.</p>
+<p><strong>A objeção e a resposta.</strong> Parece que o modelo confunde fins e meios e não contém governo viável, já que a função do partido governante é formular políticas e não dar renda, prestígio e poder a seus membros. A crítica é “completely false”. Quase ninguém cumpre sua função na divisão do trabalho por ela mesma: “social functions are usually the by-products, and private ambitions the ends, of human action”.</p>
+<ul>
+<li><strong>Schumpeter.</strong> Downs cita longamente Schumpeter. A função social da produção é satisfazer necessidades, mas a teoria econômica parte do lucro. Do mesmo modo, a função social do parlamento é legislar, mas deve-se partir da luta competitiva pelo poder: a função social é cumprida “incidentally — in the same sense as production is incidental to the making of profits”. Para Downs, essa “brilliant insight” resume toda sua abordagem. A nota 11 declara que a análise de Schumpeter “forms the inspiration and foundation for our whole thesis”.</li>
+<li><strong>Selznick.</strong> O paralelo sociológico é a análise dual das organizações de Selznick: toda organização formal desenvolve uma estrutura informal, nascida dos esforços de indivíduos e subgrupos para controlar suas condições de existência. O modelo combina o propósito formal dos partidos (formular e executar políticas) e a estrutura informal (os motivos privados de quem os dirige).</li>
+</ul>
+<p><strong>Limites do autointeresse.</strong> A ambição privada tem dois limites, reconhecidamente irrealistas mas necessários ao escopo:</p>
+<ol type="1">
+<li>não se cometem atos ilegais, como suborno ou violação da constituição;</li>
+<li>ninguém busca benefício próprio às custas de outro membro da própria equipe.</li>
+</ol>
+</section>
+<section id="o-objetivo-específico-dos-partidos" class="level3" data-number="26.2.7">
+<h3 data-number="26.2.7" class="anchored" data-anchor-id="o-objetivo-específico-dos-partidos"><span class="header-section-number">26.2.7</span> O objetivo específico dos partidos</h3>
+<p>Os políticos são motivados por poder, prestígio, renda e pelo “thrill of the game”. Só o último é obtenível sem ser eleito. Logo, o objetivo primário é ser eleito, e cada partido busca <strong>receber mais votos do que qualquer outro</strong>. O raciocínio leva, do axioma do autointeresse, ao <strong>governo maximizador de votos</strong> do cap. 1: o partido manipula políticas e ações para obter o máximo de votos sem violar as regras constitucionais. Isso supõe uma relação definida entre políticas e votos, examinada nos capítulos seguintes.</p>
+</section>
+<section id="o-modelo-entre-a-ética-e-a-ciência-descritiva" class="level3" data-number="26.2.8">
+<h3 data-number="26.2.8" class="anchored" data-anchor-id="o-modelo-entre-a-ética-e-a-ciência-descritiva"><span class="header-section-number">26.2.8</span> O modelo entre a ética e a ciência descritiva</h3>
+<p>O modelo ocupa uma “twilight zone”. Não é normativo, porque não contém postulados éticos. Não é puramente descritivo, porque ignora considerações não racionais.</p>
+<p><strong>Implicações normativas.</strong> Modelos éticos postulam metas “boas”, deduzem o comportamento necessário e prescrevem que ele “deve” ser seguido. Raramente verificam se esse comportamento é <em>racional</em> no sentido econômico. Um comportamento “bom” pode ser tão ineficiente que destrói o próprio estado social desejado, e então a prescrição é contraditória.</p>
+<ul>
+<li>O modelo positivo serve para testar essa racionalidade, porque suas condições podem ser lidas positiva ou normativamente.</li>
+<li>Exemplo: “um cidadão, um voto” e “regra da maioria” são descrições no modelo, mas em Dahl e Lindblom derivam dos valores de igualdade política e regra da maioria.</li>
+<li>Divergências entre o comportamento racional e o prescrito lançam dúvida sobre a viabilidade da prescrição.</li>
+<li>O autor distingue esse uso ocasional de um modelo eticamente ideal das referências frequentes a um modelo <em>informacionalmente</em> ideal (caps. 3 e 4), de informação perfeita, que serve de “norma positiva” para medir o impacto da incerteza.</li>
+</ul>
+<p><strong>Implicações descritivas.</strong></p>
+<ol type="1">
+<li>O modelo propõe uma hipótese única, a maximização de votos, com corolários testáveis e possivelmente conclusões não óbvias.</li>
+<li>Indica o comportamento esperado se os homens agirem racionalmente, o que permite descobrir em que fases da política real eles são racionais, em quais não são e como se desviam.</li>
+</ol>
+<p>A nota 15 acrescenta uma segunda hipótese: os decisores agem racionalmente. A primeira hipótese é desenvolvida por meio da segunda, de modo que a descrição resultante testa a racionalidade, mas nem sempre a maximização de votos.</p>
+<p><strong>Advertência expositiva.</strong> As afirmações valem para o <em>mundo do modelo</em>, não para o mundo real, salvo indicação. Diante de uma afirmação que pareça empiricamente falsa, o leitor deve supor que se refere ao modelo: se ela se encaixar logicamente, a suposição está correta; se não, a análise precisa de correção.</p>
+</section>
+</section>
+<section id="ideologias-como-meios-de-obter-votos-cap.-7" class="level2" data-number="26.3">
+<h2 data-number="26.3" class="anchored" data-anchor-id="ideologias-como-meios-de-obter-votos-cap.-7"><span class="header-section-number">26.3</span> Ideologias como meios de obter votos (cap. 7)</h2>
+<section id="o-problema" class="level3" data-number="26.3.1">
+<h3 data-number="26.3.1" class="anchored" data-anchor-id="o-problema"><span class="header-section-number">26.3.1</span> O problema</h3>
+<p>Se os partidos só querem o cargo e não uma sociedade melhor, por que quase todo partido democrático deriva ostensivamente suas políticas de alguma filosofia de governo? A resposta: <strong>a incerteza permite que os partidos desenvolvam ideologias como armas na luta pelo cargo</strong>.</p>
+<p><strong>Ideologia</strong> é definida como “a verbal image of the good society and of the chief means of constructing such a society”. Em linha com a ciência política moderna (Mannheim), as ideologias são tratadas como meios de poder. Há, porém, uma diferença: no modelo, os partidos não são agentes de classes ou grupos, e sim equipes autônomas que usam o apoio de grupos para chegar ao cargo.</p>
+<p>As proposições do capítulo:</p>
+<ol type="1">
+<li>Por causa da incerteza, ideologias muito diversas podem ser usadas por partidos todos motivados apenas pela maximização de votos.</li>
+<li>Alguns eleitores racionais votam ideologicamente, e não comparando políticas.</li>
+<li>A competição obriga os partidos a serem honestos e consistentes em políticas e ideologias ao longo do tempo.</li>
+<li>Imobilidades racionais e institucionais fazem ideologias e políticas se atrasarem em relação às condições reais.</li>
+</ol>
+</section>
+<section id="ideologias-num-mundo-certo" class="level3" data-number="26.3.2">
+<h3 data-number="26.3.2" class="anchored" data-anchor-id="ideologias-num-mundo-certo"><span class="header-section-number">26.3.2</span> Ideologias num mundo certo</h3>
+<p>Mesmo com informação perfeita, os partidos enfrentam o dilema dos anunciantes competitivos: diferenciar o produto e, ao mesmo tempo, provar que ele tem todas as virtudes dos substitutos. Nenhum partido ganha ao se opor a uma “maioria apaixonada”, e por isso todos adotam o que a esmagadora maioria deseja fortemente. Diferenças são criadas para levar os eleitores às urnas, porque plataformas idênticas reduzem o diferencial partidário e aumentam a abstenção (nota 2).</p>
+<p>Num mundo certo, porém, essas diferenças são estritamente de política: os eleitores julgam cada posição e a relacionam diretamente com sua visão da boa sociedade. Os partidos não precisam de <em>Weltanschauungen</em>, bastam posições ad hoc.</p>
+</section>
+<section id="a-utilidade-das-ideologias-para-os-eleitores" class="level3" data-number="26.3.3">
+<h3 data-number="26.3.3" class="anchored" data-anchor-id="a-utilidade-das-ideologias-para-os-eleitores"><span class="header-section-number">26.3.3</span> A utilidade das ideologias para os eleitores</h3>
+<p>A incerteza destrói a competência perfeita do eleitor. Ele não conhece em detalhe as decisões do governo, e só conheceria a custo significativo. Mesmo que conhecesse, não poderia prever suas consequências nem os problemas futuros. As ideologias partidárias então:</p>
+<ul>
+<li>dispensam o eleitor de relacionar cada questão à própria filosofia;</li>
+<li>concentram a atenção nas diferenças entre partidos, funcionando como <strong>amostras</strong> das posições diferenciadoras;</li>
+<li>economizam o custo de se informar sobre muitas questões.</li>
+</ul>
+<p>O eleitor pode votar comparando ideologias, e não registros, e escolher a mais próxima da sua. Isso é racional em dois casos:</p>
+<ol type="1">
+<li>bem informado, ele não distingue os partidos por questões, mas os distingue por ideologia;</li>
+<li>usa ideologias para economizar o custo de se informar.</li>
+</ol>
+<p>Em ambos os casos, ele usa um <strong>diferencial ideológico</strong> em vez de um diferencial partidário não nulo.</p>
+<p><strong>Racionalidade só de curto prazo.</strong> Os eleitores racionais votam para influenciar <em>ações</em>, e ideologias são apenas <em>declarações</em>. Se os partidos só se distinguem pela ideologia, são de fato idênticos quanto ao bem-estar do eleitor.</p>
+<ul>
+<li>Quem usa a ideologia como <strong>último recurso</strong> deixará de votar se o diferencial partidário permanecer nulo eleição após eleição.</li>
+<li>Quem a usa como <strong>primeiro recurso</strong>, para economizar o cálculo, é racional enquanto houver uma diferença real de comportamento entre os partidos correlacionada com suas ideologias. Exemplo: o cidadão que, informado uma vez, confirma que o partido cuja ideologia o atrai é também o que mais o beneficia, e passa a acompanhar só as ideologias, mais baratas.</li>
+</ul>
+<p>Esses eleitores são os <strong>dogmáticos</strong>, um meio-termo entre o leal e o plenamente informado. Sabem algo de assuntos correntes, mas olham “doctrines rather than behavior”, porque há muito mais questões do que axiomas filosóficos na política.</p>
+</section>
+<section id="a-utilidade-das-ideologias-para-os-partidos" class="level3" data-number="26.3.4">
+<h3 data-number="26.3.4" class="anchored" data-anchor-id="a-utilidade-das-ideologias-para-os-partidos"><span class="header-section-number">26.3.4</span> A utilidade das ideologias para os partidos</h3>
+<p>Sabendo que alguns cidadãos votam ideologicamente, cada partido forja a ideologia que acredita atrair mais votos. Ela deve ser internamente consistente e consistente com as políticas concretas, o que ainda deixa ampla margem.</p>
+<p><strong>Por que não convergem todas?</strong> Três fatores do modelo explicam a ampla variância ideológica:</p>
+<ul>
+<li><strong>heterogeneidade da sociedade;</strong></li>
+<li><strong>inevitabilidade do conflito social</strong>, porque os recursos são limitados, há tensão entre grupos e nenhuma ideologia agrada fortemente a todos. Uma ideologia que favorece gerentes da indústria é subótima para os trabalhadores, mesmo com a indústria estatal;</li>
+<li><strong>incerteza</strong>, porque não se sabe que combinação de grupos rende mais votos, e a combinação certa numa eleição pode ser a errada na seguinte.</li>
+</ul>
+<p>Cada partido só pode cortejar um número limitado de grupos, e, somado o desejo de diferenciação, os partidos podem ter ideologias muito diferentes apesar de objetivos idênticos.</p>
+<p><strong>A diversidade depende da incerteza sobre a eficácia.</strong> Se um partido vence sempre com folga, os outros revisam suas ideologias para atrair o mesmo grupo, e elas passam a se parecer. Se todos soubessem qual ideologia vence, todos a adotariam, e a diferenciação ocorreria num nível mais sutil. Onde há maioria apaixonada, as plataformas só divergem se houver incerteza sobre o que ela quer ou em níveis de sutileza além do consenso.</p>
+<p><strong>Atalho de cálculo.</strong> A ideologia também poupa ao partido o cálculo da reação dos eleitores a cada política. Se for bem desenhada, políticas consistentes com ela agradarão automaticamente aos grupos cortejados. O atalho tem dois limites:</p>
+<ul>
+<li>a ideologia pode não ser específica o bastante para indicar uma única política, e mais de uma alternativa pode ser ideologicamente aceitável;</li>
+<li>os eleitores se interessam por ações, não por ideologias, e o partido deve frequentemente checar suas ações diretamente contra as preferências do eleitorado.</li>
+</ul>
+<p>O início da p.&nbsp;102 está danificado no escaneamento. O sentido foi reconstituído pelo contexto.</p>
+</section>
+<section id="competição-e-ideologias" class="level3" data-number="26.3.5">
+<h3 data-number="26.3.5" class="anchored" data-anchor-id="competição-e-ideologias"><span class="header-section-number">26.3.5</span> Competição e ideologias</h3>
+<p>Há uma <strong>dupla causalidade</strong>. A incerteza faz nascer as ideologias, mas seu desenvolvimento posterior depende de sua relação com as políticas. Para serem atalhos racionais, as ideologias devem estar integradas às políticas o suficiente para indicar com precisão o que cada partido fará: se as políticas mudam significativamente, as ideologias também devem mudar. A força principal que molda as políticas é a competição, que determina seu conteúdo (cap. 4), sua estabilidade e sua relação com as declarações públicas. A competição determina, portanto, se os partidos serão responsáveis e honestos.</p>
+</section>
+<section id="confiabilidade-integridade-e-responsabilidade" class="level3" data-number="26.3.6">
+<h3 data-number="26.3.6" class="anchored" data-anchor-id="confiabilidade-integridade-e-responsabilidade"><span class="header-section-number">26.3.6</span> Confiabilidade, integridade e responsabilidade</h3>
+<p><strong>Notação.</strong> Para dois partidos X e Y:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Símbolo</th>
+<th>Significado</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>T₁</td>
+<td>campanha anterior ao período atual</td>
+</tr>
+<tr class="even">
+<td>T₂</td>
+<td>período eleitoral atual, exceto a campanha final</td>
+</tr>
+<tr class="odd">
+<td>T₃</td>
+<td>campanha final, com declarações sobre o próximo período</td>
+</tr>
+<tr class="even">
+<td>T₄</td>
+<td>dia da eleição</td>
+</tr>
+<tr class="odd">
+<td>T₅</td>
+<td>próximo período</td>
+</tr>
+<tr class="even">
+<td>Xᵢ</td>
+<td>declarações de X no período Tᵢ</td>
+</tr>
+<tr class="odd">
+<td>(Xᵢ)</td>
+<td>ações de X no período Tᵢ</td>
+</tr>
+</tbody>
+</table>
+<p>X é o incumbente. A oposição só faz declarações; mesmo um legislativo-vitrine seria inócuo (nota 3).</p>
+<p><strong>O que o eleitor compara.</strong> O eleitor precisa julgar as ações futuras, (X₅) e (Y₅). Comparar X₃ e Y₃ seria lógico, porque ambos se referem a T₅, mas ignoraria o registro do incumbente, o item principal no pensamento do eleitor. Comparar (X₂) e Y₃ não é logicamente válido, porque se referem a situações diferentes. Por isso o eleitor compara <strong>(X₂) com Y₂</strong>, com um eventual fator de tendência. Isso exige uma relação entre o comportamento de cada partido em T₂ e em T₅, composta de dois elementos:</p>
+<ul>
+<li><strong>Confiabilidade (<em>reliability</em>):</strong> as declarações no início do período permitem prever com precisão o comportamento do partido durante o período. Um partido que sempre faz o exato oposto do que diz é confiável, embora desonesto.</li>
+<li><strong>Responsabilidade (<em>responsibility</em>):</strong> as políticas de um período são consistentes com as ações ou declarações do período anterior; o partido não repudia suas posições.</li>
+</ul>
+<p><strong>Necessidade lógica das duas.</strong></p>
+<ul>
+<li><strong>Sem confiabilidade nem responsabilidade</strong>, só restaria uma relação inconsistente entre passado e futuro. Isso é irracional, já que quase toda relação viável exibe consistência. Nenhuma previsão seria possível, e a democracia não poderia ser racional.</li>
+<li><strong>Com responsabilidade sem confiabilidade</strong>, as declarações da oposição seriam inúteis, e seus atos de governo, antigos demais. Alguma relação entre declarações e ações é necessária.</li>
+<li><strong>Com confiabilidade sem responsabilidade</strong>, o sistema é racional e viável: compara-se X₃ com Y₃. Mas ignora-se o registro do incumbente.</li>
+</ul>
+<p>Conclusão: <strong>a confiabilidade é logicamente necessária; a responsabilidade, embora não necessária, é fortemente implicada pela racionalidade.</strong> Resta mostrar que os partidos são levados por seus próprios motivos a tê-las.</p>
+</section>
+<section id="por-que-os-motivos-partidários-geram-honestidade-e-responsabilidade" class="level3" data-number="26.3.7">
+<h3 data-number="26.3.7" class="anchored" data-anchor-id="por-que-os-motivos-partidários-geram-honestidade-e-responsabilidade"><span class="header-section-number">26.3.7</span> Por que os motivos partidários geram honestidade e responsabilidade</h3>
+<p><strong>Confiabilidade.</strong></p>
+<ul>
+<li>O incumbente é julgado por suas ações atuais e, a rigor, só precisa ser responsável.</li>
+<li>A oposição só pode ser julgada pelo que diz e <em>precisa</em> ser confiável. Eleitores racionais preferem um partido confiável com propostas imperfeitas a um imprevisível. Só votariam num não confiável se todas as alternativas fossem tão ruins que a escolha aleatória fosse preferível, e nesse caso provavelmente fundariam um novo partido. A competição força todas as oposições a adquirir confiabilidade.</li>
+<li>O incumbente nunca está certo da reeleição e deve preparar-se para ser oposição. Se não for confiável no governo, não o será na oposição. “The struggle for votes compels all parties to be reliable.”</li>
+</ul>
+<p><strong>Integridade.</strong> A confiabilidade tende a assumir a forma de <strong>integridade</strong>: as declarações são “razoavelmente” confirmadas pelas ações. O advérbio é necessário porque nenhum partido controla todos os fatores, e o juízo cabe subjetivamente aos eleitores.</p>
+<ul>
+<li>A integridade é a forma mais eficiente de confiabilidade, por ser a relação mais simples entre declarações e intenções. Exige menos recursos para prever o comportamento alheio, o que é crucial quando a análise já é complexa e custosa, como na política.</li>
+<li>Por isso os homens racionais passam a valorizá-la <em>per se</em>. Um mentiroso perfeito e um homem perfeitamente honesto são igualmente confiáveis, mas quase todos os sistemas éticos honram o segundo, em parte porque a comunicação numa sociedade de honestos é mais barata.</li>
+<li>A competição força todos os partidos a serem <em>relativamente</em> honestos. A conclusão é modificada nos caps. 8 e 9 (nota 5).</li>
+</ul>
+<p><strong>Responsabilidade.</strong></p>
+<ul>
+<li>O partido eleito tende a cumprir e repetir as promessas que lhe deram votos (“hang onto a good thing”).</li>
+<li>A oposição derrotada sofre pressão para mudar, e uma derrota esmagadora pode gerar irresponsabilidade drástica. Uma derrota apertada favorece manter a plataforma para reter apoiadores. No equilíbrio, as eleições ficam tão disputadas que os perdedores não revisam seriamente suas políticas.</li>
+<li>Mudanças frequentes e inconsistentes sugerem incapacidade de sustentar políticas de longo prazo. A responsabilidade, como a integridade, facilita o planejamento racional e é por isso valorizada. Todo partido será tão responsável quanto as circunstâncias permitirem, salvo rejeição maciça.</li>
+</ul>
+</section>
+<section id="coerência-e-estabilidade-ideológicas" class="level3" data-number="26.3.8">
+<h3 data-number="26.3.8" class="anchored" data-anchor-id="coerência-e-estabilidade-ideológicas"><span class="header-section-number">26.3.8</span> Coerência e estabilidade ideológicas</h3>
+<p>Um partido confiável e responsável terá uma ideologia <strong>relativamente coerente e imóvel</strong>: não contraditória, mas integrada só frouxamente em torno de alguma <em>Weltanschauung</em>, e mudando lentamente.</p>
+<ul>
+<li><strong>Coerência.</strong> Nenhum partido pode racionalmente defender propostas mutuamente exclusivas, salvo se ninguém puder prever a incompatibilidade. Usando a ideologia para atrair grupos, o partido organiza as políticas em relação a ela, integrando teoria e política.</li>
+<li><strong>Coerente, mas não integrada.</strong> Quanto mais estritamente a ideologia segue uma <em>Weltanschauung</em>, mais atrai os próximos dela e repele os demais. Nenhum partido adere rigidamente a uma filosofia, mas também não apresenta um amontoado desorganizado, porque quer parecer ideologicamente competente diante dos dogmáticos. Um partido pode ser “basically pro-A in outlook, but with something for B, C, and D”. O grau de integração depende do número de partidos (caps. 8 e 9).</li>
+<li><strong>Imobilidade racional.</strong> O partido responsável não repudia o passado sem mudança radical de condições. Sob incerteza sobre as políticas mais adequadas, a responsabilidade favorece mudanças lentas. Isso gera uma <strong>defasagem racional</strong> em relação ao comportamento sob informação perfeita.</li>
+<li><strong>Imobilidade institucional.</strong> Indivíduos se identificam com certas políticas, e muitas vezes é preciso trocar a liderança para mudar a plataforma. As lutas internas usam matizes da ideologia dominante como armas, e cada grupo tenta convencer os membros influentes de que porta as ideias que mais votos rendem. A incerteza permite diversidade interna, como permite diversidade entre partidos. Os membros escolhem a ideologia que ganha votos, não aquela em que acreditam.</li>
+<li><strong>Defasagens e descontinuidades.</strong> Nenhum partido é perfeitamente responsável, porque sua estrutura é dinâmica e mudanças de condições exigem abandonar a responsabilidade perfeita. Raramente o ajuste ocorre na velocidade devida.</li>
+</ul>
+</section>
+<section id="conflitos-entre-ideologia-e-obtenção-de-votos" class="level3" data-number="26.3.9">
+<h3 data-number="26.3.9" class="anchored" data-anchor-id="conflitos-entre-ideologia-e-obtenção-de-votos"><span class="header-section-number">26.3.9</span> Conflitos entre ideologia e obtenção de votos</h3>
+<p>As ideologias nascem como meios para o cargo, mas sua manutenção pode tornar-se um <strong>fim subsidiário</strong> com recompensas de prestígio, sobretudo se a mudança for vista como perda de integridade. O meio torna-se fim e pode conflitar com o fim maior, fenômeno comum nas organizações reais, que desenvolvem fins ligados à própria sobrevivência e prestígio.</p>
+<ul>
+<li>Quando duas alternativas são equivalentes em votos, escolhe-se a mais aceitável ideologicamente, sem conflito. Mas às vezes a manutenção ideológica prevalece sobre a busca total do cargo, o que parece confirmar a hipótese inversa: ideologia como fim e cargo como meio.</li>
+<li><strong>A conclusão é equívoca.</strong> Qualquer que seja o fim último, o outro será fim subsidiário e poderá ter precedência racional em certas situações, quando um revés de curto prazo traz ganhos de longo prazo. O teste da precedência ocasional não decide entre as hipóteses. O que importa é qual fim prevalece <em>com mais frequência</em>.</li>
+<li>Downs sustenta que o desejo de obter e manter o poder <em>per se</em> pesa mais na prática democrática do que implementar doutrinas ou servir a grupos, e admite: “our contention is merely an opinion”.</li>
+<li>Nota 6: a hipótese inversa tem duas versões. Uma diz que a ideologia é buscada pelo bem da sociedade, versão em geral abandonada. A outra diz que os grupos usam ideologias como “smoke screens”, e é essa a considerada. Em ambas, a ideologia é na verdade meio para outro fim.</li>
+</ul>
+</section>
+</section>
+<section id="estática-e-dinâmica-das-ideologias-partidárias-cap.-8" class="level2" data-number="26.4">
+<h2 data-number="26.4" class="anchored" data-anchor-id="estática-e-dinâmica-das-ideologias-partidárias-cap.-8"><span class="header-section-number">26.4</span> Estática e dinâmica das ideologias partidárias (cap. 8)</h2>
+<section id="objetivos" class="level3" data-number="26.4.1">
+<h3 data-number="26.4.1" class="anchored" data-anchor-id="objetivos"><span class="header-section-number">26.4.1</span> Objetivos</h3>
+<p>Se as ideologias são meios para votos e se conhece a distribuição das preferências, é possível prever como seu conteúdo muda, ou em que condições convergem, divergem ou se mantêm fixas. As proposições:</p>
+<ol type="1">
+<li>Uma democracia bipartidária só fornece governo estável e eficaz se houver amplo consenso ideológico entre os cidadãos.</li>
+<li>No bipartidarismo, os partidos tornam deliberadamente suas plataformas semelhantes; no multipartidarismo, buscam ser o mais distintos possível.</li>
+<li>Com a distribuição ideológica constante, o sistema se move para um equilíbrio estável no número e posição dos partidos.</li>
+<li>Novos partidos têm mais êxito logo após uma mudança significativa na distribuição.</li>
+<li>No bipartidarismo, é racional para cada partido estimular a irracionalidade do eleitor tornando sua plataforma vaga e ambígua.</li>
+</ol>
+</section>
+<section id="a-analogia-espacial-e-seus-usos-anteriores" class="level3" data-number="26.4.2">
+<h3 data-number="26.4.2" class="anchored" data-anchor-id="a-analogia-espacial-e-seus-usos-anteriores"><span class="header-section-number">26.4.2</span> A analogia espacial e seus usos anteriores</h3>
+<p>O aparato vem de Hotelling (1929), refinado por Smithies (1941).</p>
+<ul>
+<li><strong>A escala.</strong> É linear, de 0 a 100, da esquerda para a direita. Os eleitores concordam sobre a <em>ordenação</em> dos partidos, não sobre o ponto preferido.</li>
+<li><strong>Preferências de pico único</strong>, com queda monotônica de cada lado. Quem prefere 35 prefere 30 a 25 e 40 a 45; a queda não precisa ser simétrica, mas sem assimetria acentuada.</li>
+<li><strong>Uma questão única.</strong> Para tornar a escala plausível, toda questão é reduzida ao grau de intervenção do Estado na economia. O número indica a porcentagem da economia que o partido quer em mãos privadas: 0 é controle total e 100 é mercado livre, excetuadas as funções mínimas que até os mais “hayekianos” aceitam.</li>
+<li><strong>Limites admitidos.</strong> Cada partido é esquerdista em algumas questões e direitista em outras. Os extremistas de direita reais defendem controle fascista da economia, não mercado livre.</li>
+</ul>
+<p><strong>Hotelling.</strong> Com eleitores distribuídos uniformemente, cada partido sabe que os extremistas do seu lado o preferem, por estar necessariamente mais perto deles. Move-se então em direção ao rival para conquistar os moderados intermediários. Com um eleitor por ponto e A em 25 e B em 75, ambos se encontram em 50 (Fig. 1), como as duas mercearias do exemplo, até que quase todos fiquem indiferentes.</p>
+<p><strong>Smithies.</strong> Introduz demanda elástica: afastando-se dos extremos, as lojas perdem fregueses por causa do custo de transporte. Na política, extremistas enojados com a semelhança dos partidos deixam de votar. O ponto em que essa perda freia a convergência depende de quantos extremistas se perdem contra quantos moderados se ganham.</p>
+</section>
+<section id="distribuições-de-eleitores-no-bipartidarismo" class="level3" data-number="26.4.3">
+<h3 data-number="26.4.3" class="anchored" data-anchor-id="distribuições-de-eleitores-no-bipartidarismo"><span class="header-section-number">26.4.3</span> Distribuições de eleitores no bipartidarismo</h3>
+<p>Downs acrescenta uma <strong>distribuição variável</strong> dos eleitores.</p>
+<ul>
+<li><strong>Distribuição normal</strong> (100.000 eleitores, média 50, Fig. 2): A e B convergem rapidamente ao centro, porque há poucos extremistas a perder.</li>
+<li><strong>Distribuição bimodal nos extremos</strong> (Fig. 3): os partidos não saem de 25 e 75, porque perderiam muito mais nos extremos do que ganhariam no centro. O bipartidarismo não leva necessariamente à moderação prevista por Hotelling e Smithies.</li>
+</ul>
+<p><strong>A racionalidade da abstenção extremista.</strong> A não convergência depende de os extremistas se recusarem a votar quando os partidos ficam apenas <em>semelhantes</em>.</p>
+<ul>
+<li>Num mundo certo, sem voto orientado ao futuro e com voto sem custo, a abstenção seria irracional: escolher o mal menor é racional “ex definitione”, e abster-se aumenta a chance do pior.</li>
+<li>Mesmo num mundo certo, a abstenção é racional para o extremista <strong>orientado ao futuro</strong>: deixa o pior partido vencer hoje para impedir que o melhor se mova ao centro. A abstenção é uma <em>ameaça</em>. A nota 2 reconhece que um voto individual não é ameaça realista, problema tratado no cap. 13; aqui se supõe que cada um age como se seu voto fosse decisivo.</li>
+<li>A incerteza reforça isso. Com informação custosa, diferenças pequenas ou mesmo relevantes passam despercebidas pelo radical, para quem “all moderates look alike”. Seu <strong>limiar diferencial</strong> é muito alto.</li>
+</ul>
+<p><strong>Polarização e revolução.</strong> Com distribuição bimodal (Fig. 3), quem vence implementa políticas radicalmente opostas à ideologia do outro: política instável e caos. Partidos de centro são improváveis, porque migrariam para um extremo e só governariam em coalizão com um polo, alienando o outro. Sem mover os eleitores ao centro, a democracia não funciona e pode haver revolução.</p>
+<p>O ciclo revolucionário pode ser traduzido em movimentos na escala. A nota 3 adverte que se trata de tradução, não de explicação causal, e remete a Edwards; a nota 4 credita a aplicação a Dahl e Arrow.</p>
+<ol type="1">
+<li>A distribuição centralizada se polariza à medida que os incumbentes antagonizam os oprimidos.</li>
+<li>Um extremo impõe pela força políticas abominadas pelo outro; eclode a guerra e uma camarilha dos de baixo toma o poder.</li>
+<li>A troca de extremo explica em parte o terror revolucionário.</li>
+<li>A violência se esgota, forma-se novo consenso e a distribuição volta a centralizar-se, muitas vezes sob ditadura tão rígida quanto a anterior, mas sem opinião polarizada.</li>
+</ol>
+<p><strong>Duas classes sem classe média.</strong> Em condições normais, a distribuição tende a ser assimétrica à esquerda, com pequena moda à direita (Fig. 4). A democracia efetiva instala um governo de esquerda pelo peso numérico das classes baixas, e foi esse medo que levou aristocratas europeus a combater o sufrágio universal. O esquema simplifica, porque a desigualdade de renda dá a pequenos grupos poder desproporcional (cap. 6).</p>
+<p><strong>A distribuição determina o tipo de democracia.</strong> A Fig. 2 favorece bipartidarismo moderado, estável e próximo da maioria. A Fig. 5, distribuição uniforme, leva quase inevitavelmente ao multipartidarismo.</p>
+</section>
+<section id="o-número-de-partidos-em-equilíbrio" class="level3" data-number="26.4.4">
+<h3 data-number="26.4.4" class="anchored" data-anchor-id="o-número-de-partidos-em-equilíbrio"><span class="header-section-number">26.4.4</span> O número de partidos em equilíbrio</h3>
+<p><strong>A vantagem sobre Hotelling.</strong> O modelo político não sofre a limitação do econômico, em que mais de duas lojas não atingiam equilíbrio estável, porque as do meio saltavam para fora para não serem espremidas. <strong>Partidos não podem saltar ideologicamente uns sobre os outros</strong>: integridade e responsabilidade (cap. 7) geram imobilidade relativa. O movimento fica restrito até o vizinho mais próximo, nunca além dele. Com a distribuição variável, isso quase sempre garante equilíbrio estável.</p>
+<p><strong>Novos partidos não perturbam o equilíbrio no longo prazo</strong>, por dois motivos: também não saltam vizinhos, e cada distribuição suporta um número limitado de partidos. Atingido o limite, os partidos se arranjam de modo que nenhum ganhe mais à direita do que perde à esquerda, e vice-versa: há equilíbrio de longo prazo no número e na posição dos partidos.</p>
+<p>O número de partidos em equilíbrio depende de dois fatores.</p>
+<p><strong>O limite à entrada.</strong> Um partido precisa eleger alguém para sobreviver, e isso exige um mínimo de votos que depende do sistema eleitoral.</p>
+<ul>
+<li>Partidos que nunca vencem são politicamente irracionais pela hipótese do modelo, como os vegetarianos e socialistas nos EUA (nota 5).</li>
+<li><strong>Pluralidade:</strong> só o mais votado chega ao cargo. Os perdedores repetidos se fundem até que cada sobrevivente tenha chance razoável de maioria; o “winner-take-all” reduz o campo a dois partidos (remissão a V. O. Key).</li>
+<li><strong>Representação proporcional:</strong> com governos de coalizão, poucos votos bastam para pôr membros no governo, o que favorece o multipartidarismo. Ainda assim há um mínimo de votos, e a distribuição suporta um número limitado de partidos. Há condições de equilíbrio nos dois sistemas.</li>
+<li>A nota 8 acrescenta outro limite: partidos são agências especializadas na divisão do trabalho, e há um teto, ditado pela eficiência, de pessoas que podem especializar-se na política.</li>
+</ul>
+<p><strong>Causalidade recíproca.</strong></p>
+<ul>
+<li>A estrutura eleitoral pode ser causa ou efeito da distribuição. Uma distribuição unimodal pode levar os constituintes a escolher a pluralidade, por julgarem que nenhum grupo grande será ignorado. Uma distribuição com muitas modas pequenas pode levá-los à representação proporcional, para dar voz a extremistas numerosos.</li>
+<li>O número de partidos molda as opiniões das novas gerações. A pluralidade, com convergência, tende a homogeneizar os gostos; a representação proporcional pode ter o efeito oposto.</li>
+<li>Cada fator tem também impacto independente. Representação proporcional numa distribuição unimodal de baixa variância pode ainda gerar só dois partidos, por falta de “espaço político”.</li>
+<li>A nota 9 trata do pequeno partido de equilíbrio entre dois grandes, possível na pluralidade com eleições distritais, como na Grã-Bretanha, mas excluído pelo modelo de eleição nacional.</li>
+<li>Daqui em diante, supõe-se que a distribuição é o único determinante do número de partidos.</li>
+</ul>
+</section>
+<section id="o-multipartidarismo" class="level3" data-number="26.4.5">
+<h3 data-number="26.4.5" class="anchored" data-anchor-id="o-multipartidarismo"><span class="header-section-number">26.4.5</span> O multipartidarismo</h3>
+<p>O multipartidarismo (três ou mais grandes partidos) ocorre quando a distribuição é <strong>polimodal</strong>: um partido em cada moda e talvez partidos de equilíbrio entre elas.</p>
+<ul>
+<li><strong>Distribuição uniforme</strong> (Fig. 5): com o número de partidos limitado a quatro, eles se espaçam equidistantemente, supondo que os extremistas se abstenham se A e D se moverem ao centro. A nota 11 observa que novos eleitores tenderão a se agrupar em torno dos quatro partidos, formando uma distribuição tetramodal.</li>
+<li><strong>Nenhum incentivo à convergência.</strong> O partido B em 37,5 ganharia de C tantos votos quanto perderia para A, e por isso permanece e mantém sua <strong>pureza ideológica</strong>. No bipartidarismo da Fig. 2, B é puxado ao centro porque ganha mais moderados do que perde extremistas. A nota 12 ignora por ora as coalizões, tratadas no cap. 9.</li>
+</ul>
+<p><strong>Consequências comparativas.</strong></p>
+<ul>
+<li><strong>No multipartidarismo</strong>, os partidos se distinguem e preservam a pureza. Os eleitores são mais influenciados por considerações doutrinárias, e votar pela ideologia é <em>mais racional</em>.</li>
+<li><strong>No bipartidarismo</strong>, cada partido tenta parecer-se com o rival. Os eleitores, concentrados na faixa moderada onde ambas as ideologias estão, tendem a decidir por personalidade, competência técnica e outros fatores não ideológicos, porque não lhes é oferecida muita escolha de políticas.</li>
+<li>Paradoxalmente, a ideologia do <em>governo</em> multipartidário, uma coalizão, é muitas vezes menos coesa (cap. 9).</li>
+<li>A nota 13: o bipartidarismo bimodal da Fig. 3 não converge, mas é duvidoso que funcione como democracia.</li>
+</ul>
+</section>
+<section id="a-origem-de-novos-partidos" class="level3" data-number="26.4.6">
+<h3 data-number="26.4.6" class="anchored" data-anchor-id="a-origem-de-novos-partidos"><span class="header-section-number">26.4.6</span> A origem de novos partidos</h3>
+<p><strong>Dois tipos.</strong></p>
+<ol type="1">
+<li><strong>Partidos “reais”</strong>, criados para vencer eleições e representar eleitores não expressos pelos partidos existentes.</li>
+<li><strong>Partidos de influência ou “chantagem”</strong>, criados para levar os partidos existentes a mudar, ou a não mudar, suas políticas. São orientados ao futuro. Exemplo: o States’ Rights Party de 1948, para ameaçar os democratas por sua política de direitos civis.</li>
+</ol>
+<p><strong>A distinção é difícil.</strong> Por intenção, quase todos os novos partidos são “reais”; por resultado, a maioria, ao menos nos EUA, é de influência. Nenhum terceiro partido americano venceu eleição nacional, mas muitos influenciaram as plataformas dos vencedores. Supõe-se, salvo indicação, que os novos partidos visam vencer.</p>
+<p><strong>Condição de sobrevivência.</strong> Um partido precisa ser mais próximo de um grande número de eleitores do que qualquer outro. Sua posição depende tanto da posição dos outros partidos quanto da dos eleitores. Os novos partidos surgem com mais êxito quando podem cortar o apoio de um partido antigo, interpondo-se entre ele e seus eleitores.</p>
+<p><strong>O Partido Trabalhista britânico</strong> (Fig. 6).</p>
+<ul>
+<li>Antes de 1900, liberais (A) e conservadores (B) convergiam sob a pressão bipartidária.</li>
+<li>A extensão do sufrágio à classe trabalhadora deslocou o centro da distribuição muito para a esquerda. Os liberais, mesmo deslocados para a esquerda, ficaram à direita do novo centro.</li>
+<li>Os trabalhistas (C) os flanquearam pela esquerda e os aprisionaram entre as duas modas, e o apoio liberal tornou-se insignificante.</li>
+<li>A nota 14 registra que, com o declínio liberal, o sistema voltou ao padrão bipartidário. Os conservadores se moveram mais à esquerda do que os trabalhistas à direita, mas a tendência à convergência é clara.</li>
+</ul>
+<p><strong>O fator crucial é a mudança da distribuição.</strong> Partidos antigos, ideologicamente imóveis, não se ajustam rapidamente. Os novos, sem compromissos ideológicos, escolhem o ponto mais oportuno e estruturam sua ideologia de acordo. A oportunidade é maior se os antigos convergiram ao velho centro e a nova distribuição pende para um extremo.</p>
+<p><strong>Impasse bimodal.</strong> Outra origem é o impasse social da distribuição bimodal (Fig. 3). Uma facção de compromisso pode surgir (Fig. 7) e abrir espaço para um partido em C. Se os eleitores continuarem migrando ao centro, este se torna preponderante e se divide em três partidos que exploram a massa moderada (Fig. 8).</p>
+<p><strong>Pré-requisito: mudança na distribuição, não no número de eleitores.</strong> Fatores de mudança: alteração da universalidade do sufrágio, enfraquecimento de visões tradicionais por um evento cataclísmico como a Segunda Guerra, revolução social como a industrialização. O sufrágio feminino não criou partidos novos, embora tenha elevado enormemente o total de votos.</p>
+<p><strong>Partido de chantagem sem mudança na distribuição</strong> (Fig. 9). No bipartidarismo, se B se afasta de seu extremo rumo à moda centro-esquerda, os extremistas de direita fundam C. C não pode vencer, mas pode dar a eleição a A desviando votos de B. B então adota parte das políticas de C, volta à direita e C colapsa, tendo cumprido seu propósito. Aqui é o movimento da ideologia, não da distribuição, que gera o partido. Como as ideologias são relativamente imóveis no multipartidarismo, esse tipo surge quase só no bipartidarismo, e o medo dele pode contrabalançar fortemente a força centrípeta.</p>
+</section>
+<section id="coerência-e-integração-ideológicas" class="level3" data-number="26.4.7">
+<h3 data-number="26.4.7" class="anchored" data-anchor-id="coerência-e-integração-ideológicas"><span class="header-section-number">26.4.7</span> Coerência e integração ideológicas</h3>
+<p><strong>Partidos multipolíticas.</strong> O cap. 7 concluiu que as ideologias são coerentes mas não integradas, por causa de dois desejos conflitantes: apelar ao maior número de eleitores, o que pede um leque amplo de políticas, e ter apelo forte para cada eleitor, o que pede integração em torno de sua visão.</p>
+<p>Para representar isso, abandona-se a hipótese da questão única.</p>
+<ul>
+<li><strong>Posição líquida.</strong> Cada partido assume posições sobre muitas questões, cada uma localizável na escala. A posição líquida é a <strong>média ponderada</strong> das posições. A nota 15 exige apenas acordo <em>ordinal</em> entre os cidadãos sobre a ordenação das posições em cada questão.</li>
+<li><strong>Pesos diferentes.</strong> Cada cidadão pondera as políticas de forma diferente, e não há posição líquida única nem universalmente reconhecida, apenas consenso sobre a faixa (esquerda, centro, direita).</li>
+<li><strong>Estratégia racional.</strong> Adotar uma dispersão de políticas que cubra uma faixa da escala. Quanto maior a dispersão, mais pontos de vista atrai, mas mais fraco o apelo a cada um.</li>
+<li><strong>Julgamento bidimensional.</strong> O eleitor pondera a posição líquida (a média) contra a dispersão (a variância). Pode rejeitar um partido com média idêntica à sua e variância enorme em favor de outro mais distante e mais concentrado: “voters choose policy vectors rather than policy scalars”.</li>
+</ul>
+<p><strong>Integração no bi e no multipartidarismo.</strong> Se cada ponto da escala representa uma <em>Weltanschauung</em>, a amplitude da dispersão varia inversamente com a integração.</p>
+<ul>
+<li><strong>No multipartidarismo</strong>, a fração da escala que cada partido tenta cobrir é menor, porque dividir uma constante em mais partes dá partes menores. Sem sobreposição, as ideologias são <strong>mais integradas</strong>, cada plataforma reflete mais claramente uma visão filosófica, e cada partido se diferencia nitidamente.</li>
+<li><strong>No bipartidarismo</strong> (Fig. 2), cada partido atrai metade da escala, de um extremo ao centro. Precisa de uma dispersão que inclua todos, com posição líquida moderada, porque há mais eleitores no meio, e algumas concessões aos extremistas para evitar a abstenção.</li>
+<li><strong>Na Fig. 5</strong>, B, querendo manter-se em 35, só poderia lançar algumas políticas até 10 e 60, onde A e C concentram as suas. B ganha mais concentrando-se em 35, para não se espalhar demais e perder votos em seu próprio reduto. Nenhum partido tem incentivo para espalhar-se ou sobrepor-se.</li>
+</ul>
+</section>
+<section id="sobreposição-e-ambiguidade-no-bipartidarismo" class="level3" data-number="26.4.8">
+<h3 data-number="26.4.8" class="anchored" data-anchor-id="sobreposição-e-ambiguidade-no-bipartidarismo"><span class="header-section-number">26.4.8</span> Sobreposição e ambiguidade no bipartidarismo</h3>
+<p><strong>Sobreposição.</strong> Admitida a sobreposição no bipartidarismo, o resultado muda radicalmente. Cada partido lança políticas no território do outro, e a diferença de pesos entre os eleitores abre espaço para a habilidade.</p>
+<p>Exemplo: agricultores (à direita de 50) e trabalhadores (à esquerda) têm posições opostas sobre uma lei de preços agrícolas e uma lei trabalhista. Os agricultores dão peso à primeira, os trabalhadores à segunda. Um partido hábil favorece os agricultores na lei agrícola e os trabalhadores na lei trabalhista. Estabelece assim uma posição líquida próxima de <em>ambos</em> os grupos, embora eles estejam distantes entre si.</p>
+<ul>
+<li>Ter posição líquida em vários lugares ao mesmo tempo torna a sobreposição racional. No meio da escala, cada partido espalha políticas dos dois lados do ponto médio, gerando uma enorme sobreposição de políticas moderadas.</li>
+<li>Cada partido salpica algumas posições extremas para agradar seus eleitores radicais, de extremos opostos. As políticas extremistas podem ser o <em>único</em> modo de distinguir os partidos.</li>
+</ul>
+<p><strong>Ambiguidade.</strong> Se os partidos buscam ser ambíguos quanto à posição líquida, podem também ser ambíguos quanto a <em>cada política</em>. Cada eleitor interpreta cada política sob a luz que a aproxima de sua posição, o que alarga muito a faixa de interpretações possíveis da posição partidária.</p>
+<ul>
+<li>A ambiguidade aumenta o número de eleitores atingíveis, e cada partido é estimulado a ser tão equívoco quanto possível em questões controversas. Como ambos acham racional ser ambíguos, nenhum é forçado pela clareza do outro a ser preciso.</li>
+<li>O limite é o desejo de levar eleitores às urnas: há abstenção se os partidos parecem idênticos ou nenhum faz promessas testáveis.</li>
+<li><strong>Conclusão central:</strong> a ambiguidade dificulta o voto racional. O cidadão mal sabe o que seu voto apoia e é levado a decidir por personalidades, padrões familiares ou lealdade a heróis partidários, critérios irracionais, já que só as decisões sobre questões afetam sua renda de utilidade. “<strong>Rational behavior by political parties tends to discourage rational behavior by voters.</strong>”</li>
+<li><strong>V. O. Key confirma.</strong> Nenhum grupo isolado (trabalho organizado, agricultores, empresários) forma maioria. Os partidos precisam atrair eleitores de todas as classes e não podem antagonizar segmentos importantes. Tomar uma posição inequívoca num momento inoportuno é um modo conveniente de antagonizar. Daí “their similarity of view and their addiction to equivocation and ambiguity”.</li>
+</ul>
+</section>
+<section id="uma-tensão-fundamental-no-modelo" class="level3" data-number="26.4.9">
+<h3 data-number="26.4.9" class="anchored" data-anchor-id="uma-tensão-fundamental-no-modelo"><span class="header-section-number">26.4.9</span> Uma tensão fundamental no modelo</h3>
+<p>A racionalidade dos partidos e a dos eleitores parecem contraditórias. O sistema tem dois conjuntos de agentes, e cada um usa o outro: os eleitores usam os partidos para ter um governo responsivo, e os partidos usam os eleitores para chegar ao cargo. O único fim comum é a <strong>continuidade do sistema</strong>. Pelo axioma do autointeresse, se um partido ganha ao prejudicar a racionalidade dos eleitores, fará isso, salvo se isso ameaçar destruir o sistema.</p>
+<ul>
+<li><strong>A ambiguidade não destrói a democracia.</strong> A racionalidade não é dicotômica: tornar o voto menos que perfeitamente racional apenas reduz sua eficiência como mecanismo de seleção. Os partidos não serão contidos pelo medo do fim da democracia.</li>
+<li><strong>Duas defesas dos eleitores:</strong>
+<ol type="1">
+<li><strong>Regular os partidos por lei</strong>, como nos EUA: relatórios financeiros, proibição de declarações fraudulentas, controle público das primárias, limites de contribuição. Não se pode esperar, porém, uma lei contra a ambiguidade e a semelhança de plataformas.</li>
+<li><strong>Converter o sistema em multipartidário</strong>, o que reduz a dispersão, diferencia as plataformas e diminui a ambiguidade. Mas cria problemas novos (cap. 9), e as perspectivas do voto racional podem até piorar.</li>
+</ol></li>
+<li><strong>Conclusão:</strong> o modelo não é necessariamente contraditório, mas contém dois conjuntos de agentes <strong>em tensão</strong>. Se um dominar plenamente o outro, o modelo pode tornar-se contraditório. Se os partidos envolverem suas decisões numa “mist of generalities” e os eleitores não souberem o que seus votos significam, surge uma <strong>crise de racionalidade</strong>, ainda mais provável no multipartidarismo e analisada no capítulo seguinte.</li>
+</ul>
+</section>
+<section id="a-distribuição-dos-eleitores-como-determinante-básico" class="level3" data-number="26.4.10">
+<h3 data-number="26.4.10" class="anchored" data-anchor-id="a-distribuição-dos-eleitores-como-determinante-básico"><span class="header-section-number">26.4.10</span> A distribuição dos eleitores como determinante básico</h3>
+<p>Supondo que o modelo tenha aplicação real, a distribuição dos eleitores determina:</p>
+<ol type="1">
+<li>pelo número de modas, se o sistema será bi ou multipartidário, e daí se as ideologias serão semelhantes e ambíguas ou distintas e definidas, o que afeta a dificuldade do voto racional;</li>
+<li>pela concentração central ou nos extremos, se a democracia levará a governo estável: “only in the former case will democracy really work”;</li>
+<li>pela estabilidade, se novos partidos substituirão constantemente os antigos ou apenas os influenciarão.</li>
+</ol>
+<p>Não é o único fator. Alguns teóricos atribuem o bipartidarismo aos distritos uninominais. Mas, como causa ou resultado, a distribuição é um parâmetro crucial.</p>
+<p><strong>O que forma a distribuição?</strong> O modelo supôs gostos fixos e evitou a questão, cujos determinantes são históricos, culturais, psicológicos e econômicos, além do escopo do estudo. O que se pode dizer:</p>
+<ol type="1">
+<li>a distribuição é determinante crucial da vida política;</li>
+<li>suas grandes mudanças estão entre os eventos políticos mais importantes possíveis;</li>
+<li>os partidos ajustam-se a ela em certas circunstâncias, mas também tentam mover os eleitores em direção às próprias posições, alterando-a.</li>
+</ol>
+</section>
+</section>
+<section id="observações-conclusivas" class="level2" data-number="26.5">
+<h2 data-number="26.5" class="anchored" data-anchor-id="observações-conclusivas"><span class="header-section-number">26.5</span> Observações conclusivas</h2>
+<ul>
+<li><strong>Economia aplicada à política.</strong> O núcleo dos três capítulos é a transposição sistemática da teoria econômica para a política. Partidos são empresas que maximizam votos como as firmas maximizam lucro. Eleitores são consumidores que escolhem governos. Ideologias são marcas e atalhos informacionais. O espaço político é o mercado espacial de Hotelling. O débito com Schumpeter é explícito e central: a função social como subproduto da ambição privada é a pedra angular do cap. 2.</li>
+<li><strong>Incerteza e custo de informação.</strong> Num mundo de informação perfeita não haveria ideologias, só posições ad hoc. As ideologias, sua diversidade, sua estabilidade e as defasagens que geram dependem da incerteza. O “modelo informacionalmente ideal” funciona como contraponto constante.</li>
+<li><strong>Virtudes como produto da competição.</strong> Honestidade, confiabilidade e responsabilidade não são postuladas eticamente. São derivadas como estratégias racionais impostas pela competição, assim como a reputação no mercado. A mesma lógica produz as imobilidades que fazem a ideologia virar fim em si.</li>
+<li><strong>Conclusões ambivalentes sobre o bipartidarismo.</strong> Downs confirma a convergência ao centro de Hotelling, mas a torna condicional a uma distribuição unimodal de baixa variância. Mostra que a competição bipartidária produz moderação e estabilidade, mas também semelhança, ambiguidade e equívoco deliberados, que minam a racionalidade do eleitor. A tensão entre racionalidade partidária e eleitoral é o achado teórico mais forte do cap. 8.</li>
+<li><strong>A distribuição das preferências como variável-chave.</strong> A estabilidade da democracia, o número de partidos e a dinâmica de entrada dependem da forma da distribuição. Downs a trata como dada e exógena, embora reconheça que os partidos também a moldam.</li>
+<li><strong>Autolimitação do modelo.</strong> O autor delimita repetidamente o alcance do modelo: ele ignora a irracionalidade, é positivo mas não descritivo, e afirmações como a primazia do cargo sobre a ideologia são “merely an opinion”.</li>
+<li><strong>Remissões e falhas.</strong> O texto remete com frequência a capítulos ausentes do material: o cap. 1 (governo maximizador de votos, dilema da personificação), os caps. 3 e 4 (diferencial partidário, mundo certo), o cap. 6 (grupos de interesse), o cap. 9 (coalizões e crise de racionalidade) e os caps. 13 e 14 (participação e abstenção). Elas foram registradas só como aparecem nos caps. 2, 7 e 8. As figuras do cap. 8 foram descritas a partir do texto. No escaneamento, o topo da p.&nbsp;102 está danificado, com algumas palavras perdidas, reconstituídas pelo contexto, e os cabeçalhos das pp.&nbsp;101–102 aparecem com numeração trocada.</li>
+</ul>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../notes/25_aula10.html" class="pagination-link" aria-label="Fichamento">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">25</span>&nbsp; <span class="chapter-title">Fichamento</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../notes/27_aula11.html" class="pagination-link" aria-label="Fichamento">
+        <span class="nav-page-text"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">Fichamento</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

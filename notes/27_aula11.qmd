@@ -1,0 +1,545 @@
+# Fichamento
+
+**Referência:** DAHL, Robert (1956). *A Preface to Democratic Theory*. Chicago: The University of Chicago Press. Cap. 1, "Madisonian Democracy" (pp. 4–33, com apêndice); Cap. 2, "Populistic Democracy" (pp. 34–62, com apêndice); Cap. 3, "Polyarchal Democracy" (pp. 63–89, com apêndices A–E).
+
+## Síntese
+
+Os três capítulos examinam, em sequência, três teorias da democracia, das quais as duas primeiras são criticadas e a terceira é proposta.
+
+**Democracia madisoniana (cap. 1).** É uma tentativa de compromisso entre o poder das maiorias e o das minorias, entre a igualdade política e o desejo de limitar a soberania popular. Dahl formaliza o argumento de Madison em definições, um axioma e dez hipóteses.
+
+- Tudo gira em torno da tese de que qualquer indivíduo ou grupo sem "freios externos" tiranizará os demais. Daí a necessidade da separação de poderes e do controle das facções.
+- A crítica é demolidora em três pontos:
+  - a separação constitucional de poderes não se mostra necessária para evitar a tirania;
+  - os conceitos de "tirania" e "facção" não têm significado operacional;
+  - a proteção real contra maiorias vem dos freios sociais de uma sociedade pluralista, não dos constitucionais.
+- O madisonianismo vale como ideologia, mas fracassa como ciência política: é um compromisso instável entre a igualdade política e a proteção de minorias privilegiadas.
+
+**Democracia populista (cap. 2).** Toma como únicos fins a soberania popular e a igualdade política, e deles deduz logicamente a regra da maioria ("a Regra").
+
+- A teoria é logicamente consistente, mas enfrenta objeções:
+  - **técnicas:** empates, viés pró-inação, ciclos de preferências, métodos de votação;
+  - **éticas:** ignora a intensidade das preferências e maximiza apenas dois fins à custa de todos os outros;
+  - **empíricas:** não diz quem incluir no sistema, não responde à tese de Mosca sobre a classe dominante, nem ao problema de maiorias que destroem a própria democracia.
+- Seu defeito central é ser um sistema puramente axiomático, que nada diz sobre o mundo real.
+
+**Democracia poliárquica (cap. 3).** Dahl converte a Regra em oito condições observáveis, distribuídas entre o período eleitoral e o intervalo entre eleições, e as trata como extremos de escalas contínuas. Nenhuma organização as atinge plenamente; as que as satisfazem em grau relativamente alto são **poliarquias**.
+
+- A pergunta passa a ser empírica: quais são as condições sociais necessárias e suficientes para a poliarquia?
+- Dahl propõe hipóteses que relacionam a poliarquia ao consenso sobre as normas, ao treinamento social, ao consenso sobre políticas, à autonomia social dos grupos e à atividade política.
+- Conclusão: os pré-requisitos decisivos da democracia são **sociais**, e não constitucionais.
+
+## Democracia madisoniana (cap. 1)
+
+### O compromisso e seus limites
+
+"Democracy, it is frequently said, rests upon compromise. But democratic theory itself is full of compromises." A teoria madisoniana busca conciliar o poder das maiorias com o das minorias, a igualdade política de todos os adultos com o desejo de limitar sua soberania. Como sistema político, o compromisso foi durável, com a exceção de um "interlúdio" (a Guerra Civil), e os americanos parecem gostar dele. Como teoria, porém, "papers over a number of cracks without quite concealing them". Por isso o debate sobre a regra da maioria atravessa o pensamento americano desde 1789, e as teses madisonianas precisam ser constantemente reiteradas ou ampliadas, como em Calhoun.
+
+Dahl qualifica de três modos a atribuição das proposições a Madison:
+
+1. O que Madison expôs era amplamente compartilhado por seus contemporâneos. Mas ele tinha o dom raro da exposição lúcida e lógica: o *Federalist* nº 10 é talvez o texto teórico americano mais "almost mathematical".
+2. Madison nem sempre explicitou seus pressupostos. Dahl os supre, buscando torná-los coerentes e não enfraquecê-los: "It is a style of argument I am concerned with, not a perfect reproduction of Madison's words."
+3. É um pouco injusto tratar Madison como teórico, pois ele escrevia para seu tempo, em meio à polêmica e à manobra. Dahl o deixaria em paz "if it were not for the fact that he so profoundly shaped and shapes American thinking about democracy".
+
+### As definições e as hipóteses centrais
+
+**A proposição central:**
+
+- **Hipótese 1:** "If unrestrained by external checks, any given individual or group of individuals will tyrannize over others."
+
+Ela pressupõe duas definições:
+
+- **Definição 1:** um "freio externo" é a aplicação, ou a expectativa de aplicação, de recompensas e penalidades por uma fonte distinta do próprio indivíduo.
+- **Definição 2:** "tirania" é "every severe deprivation of a natural right".
+
+**Três comentários sobre a definição de tirania.**
+
+- **Ela difere da definição explícita de Madison.** No *Federalist* nº 47, Madison define tirania como "the accumulation of all powers, legislative, executive, and judiciary, in the same hands". Dahl entende que essa definição deriva da Definição 2 mais uma premissa empírica. Ele a reconstrói com a **Hipótese 2**: a acumulação de todos os poderes nas mesmas mãos elimina os freios externos, e portanto, pela Hipótese 1, produz tirania. A definição explícita é "unnecessarily arbitrary and argumentative".
+- **Os direitos naturais não são especificados.** Havia acordo só num alto nível de abstração, com ampla margem para divergência em casos concretos. A falta de uma definição consensual de direitos naturais é "one of the central difficulties of the Madisonian theory".
+- **"Severe deprivation" encobre uma ambiguidade.** Não se sabe até onde um governo pode limitar direitos naturais sem se tornar tirânico. No mínimo, para Madison e seus contemporâneos, qualquer restrição sem "consentimento" seria tirânica. A ambiguidade é tão profunda que nenhuma formulação a remenda.
+
+**Dois corolários.**
+
+- **Hipótese 3:** sem freios externos, uma minoria tiranizará uma maioria.
+- **Hipótese 4:** sem freios externos, uma maioria tiranizará uma minoria.
+
+Hamilton: "Give all power to the many, they will oppress the few. Give all power to the few, they will oppress the many."
+
+### A prova da Hipótese 1
+
+A Hipótese 1 é empírica e só pode ser testada pela experiência. Madison usa dois métodos:
+
+1. a enumeração de exemplos históricos, como a Grécia e Roma;
+2. a derivação de axiomas psicológicos de caráter hobbesiano: os homens são instrumentos de seus desejos, perseguem-nos até a saciedade, e um deles é o desejo de poder sobre os outros, satisfatório em si e instrumentalmente valioso.
+
+Os debates constituintes ilustram esses axiomas:
+
+- Lenoir: "the depravity of human nature, the predominant thirst of power";
+- Franklin: "ambition and avarice; the love of power and the love of money";
+- Hamilton: "Men love power";
+- Mason: quem tem poder "will always, when they can, … increase it".
+
+### O medo da tirania da maioria
+
+A Hipótese 4 tem papel especial no pensamento madisoniano. Na Convenção e no *Federalist* há pouca ansiedade sobre a tirania da minoria e um medo agudo da tirania da maioria.
+
+- O Executivo, visto (erroneamente, como se revelou) como reduto da minoria de riqueza, status e poder, não inspira desconfiança.
+- O Legislativo, suposto reduto da maioria, é a ameaça central: "It is against the enterprising ambition of this department that the people ought to indulge all their jealousy and exhaust all their precautions."
+- Pela Definição 2 e pela própria definição de Madison, a tirania da maioria não é menos tirânica que a da minoria. Madison cita Jefferson: "One hundred and seventy three despots would surely be as oppressive as one."
+- O critério objetivo de não tirania não é o tamanho do grupo governante, mas se ele impõe privações severas aos direitos naturais.
+- A nota 11 registra que, mais tarde, Madison mostrou maior apreço pelo princípio majoritário e, como a maioria dos americanos, parece nunca ter sentido contradição em sua posição. A nota 12 lembra que o *Federalist* era escrita polêmica e propagandística.
+
+### O axioma madisoniano
+
+Madison usa "república" no lugar de "democracia", termo então associado ao igualitarismo radical e à democracia direta.
+
+- **Definição 3:** república é o governo que (a) deriva todos os seus poderes, direta ou indiretamente, da grande massa do povo e (b) é administrado por pessoas que exercem cargos a critério de quem as nomeou, por tempo limitado, ou enquanto bem servirem.
+
+**O axioma madisoniano:** "The goal that ought to be attained, at least in the United States, is a non-tyrannical republic."
+
+Esse axioma nunca foi seriamente questionado nos EUA e permaneceu "an unexamined axiom". Ele provavelmente derivava de três passos:
+
+1. os direitos naturais devem ser realizados;
+2. realizar os direitos naturais é não tirania;
+3. a república é condição necessária, embora não suficiente, da não tirania.
+
+Hamilton negava o terceiro passo, por preferir francamente a monarquia constitucional. Seu desafio foi tratado como "a gigantic irrelevancy": "Fortunately for the stability of the American political system, but unfortunately for political theory".
+
+### As duas condições da república não tirânica
+
+- **Hipótese 5:** pelo menos duas condições são necessárias para uma república não tirânica.
+  - **Primeira Condição:** deve-se evitar a acumulação de todos os poderes, legislativo, executivo e judiciário, nas mesmas mãos, sejam de um, de poucos ou de muitos, hereditários, autonomeados ou eleitos.
+  - **Segunda Condição:** as facções devem ser controladas de modo a não agirem contra os direitos dos demais cidadãos ou contra os interesses permanentes e agregados da comunidade.
+
+### Crítica da Primeira Condição: a separação de poderes
+
+**O dilema.** O argumento torna-se "so deeply ambiguous" que é difícil fazer-lhe justiça.
+
+- **Pela definição explícita de Madison,** a condição é necessária apenas por definição, e o argumento é trivial: tirania é acumulação de poderes, tirania é indesejável, logo a acumulação é indesejável. Mas por que a acumulação seria indesejável? Ela não é intuitivamente má, e sua indesejabilidade precisa vir de consequências previstas, ou seja, da privação severa de direitos naturais.
+- **Pela definição implícita e a Hipótese 2,** surge outro dilema:
+  - se "poder" significa autoridade constitucional, a Primeira Condição é falsa, porque sistemas parlamentares não tirânicos, como o britânico, não separam os poderes;
+  - se "poder" significa uma relação real de controle (a capacidade de A controlar as respostas de B), então legislativo, executivo e judiciário não esgotam as relações de poder. As eleições permitem aos não líderes controlar os líderes, e eleições com partidos competitivos poderiam bastar para impedir a tirania.
+
+O argumento de Madison passa então a exigir a **Hipótese 6:** "Frequent popular elections will not provide an external check sufficient to prevent tyranny."
+
+**O argumento circular.** O sistema madisoniano prova a Hipótese 6 supondo a Hipótese 2 e não pode, em seguida, provar a Hipótese 2 supondo a Hipótese 6. O *Federalist* nº 49, de autoria de Madison conforme a nota 22, tenta mostrar que as eleições não bastam para impedir a acumulação de poderes. Dahl observa duas coisas:
+
+- mesmo que fosse válido, o argumento só estabeleceria a Primeira Condição pela via definicional trivial;
+- os argumentos concretos são "patently invalid or highly inconclusive":
+  1. apelos frequentes ao povo indicariam defeitos e enfraqueceriam a veneração necessária à estabilidade;
+  2. excitariam paixões públicas;
+  3. o Legislativo, próximo do povo e ligado a ele por sangue e amizade, engoliria os demais poderes.
+- A nota 23 acrescenta o argumento de que as questões seriam decididas em base partidária e não pelo "verdadeiro mérito", que Dahl considera "merely meaningless".
+
+**Conclusão:** "the validity of the First Condition is not established." Ainda assim, a condição é "an article of faith in the American political credo". Dela Madison e seus sucessores, "who out-Madisoned Madison", deduziram a rede de freios e contrapesos:
+
+- eleitorados separados para presidente, senadores e deputados;
+- veto presidencial;
+- bicameralismo;
+- nomeações confirmadas pelo Senado;
+- federalismo, em parte;
+- e, depois, revisão judicial, partidos descentralizados, *filibuster*, "cortesia senatorial", poder dos presidentes de comissões e quase toda técnica que prometa mais um freio externo.
+
+### A Segunda Condição: o controle das facções
+
+O argumento do *Federalist* nº 10 é um dos conjuntos mais lúcidos e compactos de proposições políticas já formulados por um americano.
+
+- **Definição 4:** facção é "a number of citizens, whether amounting to a majority or a minority of the whole, who are united and actuated by some common impulse of passion, or of interest, adverse to the rights of other citizens, or to the permanent and aggregate interests of the community".
+- Pela Hipótese 1, uma facção sem freios produz tirania, e a Segunda Condição é necessária.
+- **As causas das facções estão na natureza humana:** a falibilidade da razão, o apego a diferentes líderes e as diferenças de propriedade, que resultam da "diversity in the faculties of men". Eliminar as causas exigiria destruir a liberdade.
+- **Hipótese 7:** se as facções devem ser controladas e a tirania evitada, isso deve ser feito pelo controle de seus *efeitos*.
+- **Hipótese 8:** uma facção minoritária pode ser controlada pelo "princípio republicano" do voto no legislativo, isto é, a maioria vence a minoria. Madison a toma como evidente.
+- **Hipótese 9:** o desenvolvimento de facções majoritárias pode ser limitado se o eleitorado for numeroso, extenso e diverso em interesses.
+- Madison sustenta a Hipótese 9 com argumentos "extremely dubious and probably false": a grande república produziria "melhores" políticos e reduziria as "vicious arts" eleitorais. Ele também parece contradizer-se: impedir que uma maioria tenha a mesma paixão ao mesmo tempo seria controlar as *causas* da facção, o que ele havia declarado impossível.
+- **Hipótese 10:** quanto mais numeroso, extenso e diverso o eleitorado, menos provável que exista uma facção majoritária e, se existir, que aja como unidade. Madison: "Extend the sphere, and you take in a greater variety of parties and interests…"
+
+### Crítica da Hipótese 1: freios internos e externos
+
+A Hipótese 1 implica:
+
+1. que o controle sobre outros por meio do governo é altamente valorizado;
+2. que é impossível criar pela consciência um autocontrole suficiente para inibir os impulsos tirânicos dos líderes. Madison: "Conscience — the only remaining tie — is known to be inadequate in individuals; in large numbers, little is to be expected from it";
+3. que o alcance da identificação simpática entre indivíduos é estreito demais para eliminar esses impulsos.
+
+**Os freios internos importam.** Muitos teóricos anteriores, como Maquiavel, viam o freio básico à tirania numa rede de hábitos e atitudes inculcados, e não numa constituição formal. Essa visão está mais de acordo com a ciência do comportamento moderna. Para um cientista social contemporâneo, a estrutura familiar, os sistemas de crenças, os mitos, os heróis, os comportamentos legítimos nos grupos primários e os tipos modais de personalidade seriam tão importantes quanto os controles constitucionais.
+
+Algumas personalidades são mais propensas ao autoritarismo, o que nos EUA pode relacionar-se com classe, educação e idade. A nota 28 cita Janowitz e Marvick, Adorno e outros, e registra que, controlada a classe, os demais correlatos perdem significância estatística. Os "freios internos" (a consciência ou superego, as atitudes, as predisposições) são cruciais e variam entre indivíduos, grupos e épocas. A probabilidade de tirania depende de sua distribuição.
+
+Madison e seus seguidores não ignoravam isso. Jefferson exaltava o meio agrário, e os escritores pré-revolucionários exigiam virtude cívica, apoiada em "hortatory religion, sound education, honest government, and a simple economy". Madison simplificou para fins de debate. Dahl salva a hipótese em termos probabilísticos:
+
+- **Hipótese 1′:** a probabilidade de que um indivíduo ou grupo sem freios externos tiranize os demais é alta o bastante para que, se a tirania deve ser evitada a longo prazo, a máquina constitucional mantenha alguns freios externos sobre todos os funcionários.
+
+### Que freios externos?
+
+A separação de poderes funciona por meio de mecanismos internos ao governo: "Ambition must be made to counteract ambition. The interest of the man must be connected with the constitutional rights of the place." Examinadas, essas passagens "dissolve before our eyes like the Cheshire cat". Que recompensas e penalidades um departamento pode aplicar a outro?
+
+- **Status, respeito e prestígio?** Só se a prescrição constitucional bastasse para conferir legitimidade, e não é esse o argumento de Madison.
+- **Dinheiro?** A Constituição restringe esse meio.
+- **Coerção física**, como o *impeachment* ou as Forças Armadas? Então a república estaria sempre à beira da guerra civil. E por que uma maioria fisicamente mais forte, ou uma minoria que controla os meios de violência, se absteria de tiranizar?
+
+Em alguns países, minorias poderosas tiranizaram, e em outros não, e isso não se relaciona com a presença ou ausência da separação constitucional de poderes.
+
+**Conclusão: Madison tinha em mente o conceito de controle recíproco entre líderes, mas seu argumento é inadequado em três pontos.**
+
+1. Não mostra que o controle recíproco suficiente para impedir a tirania exige a separação constitucional de poderes.
+2. Ou exagera o peso da prescrição constitucional como freio externo, ou compreende mal a realidade psicológica do controle do comportamento.
+3. Exagera a importância dos freios entre funcionários governamentais e subestima "the inherent social checks and balances existing in every pluralistic society". Sem esses freios sociais, é duvidoso que os freios intragovernamentais impeçam a tirania. Com eles, é duvidoso que todos os freios intragovernamentais americanos sejam necessários.
+
+### A tirania não tem significado operacional
+
+A ideia de tirania da maioria só pode significar que uma maioria, agindo por eleições, legislação e regra majoritária, priva uma minoria de direitos naturais. Sem resolver a questão dos direitos naturais, Dahl pergunta se o conceito de tirania é útil, e mostra que é preciso especificar um *processo* pelo qual os direitos naturais seriam definidos:
+
+- **Direito natural como direito de fazer o que se quer:** todo governo seria tirânico, inclusive sobre criminosos, e a república não tirânica seria impossível.
+- **Restringir apenas o que todos julgam indesejável:** exigiria unanimidade e tornaria o governo impossível. Um único assassino que negasse a indesejabilidade do homicídio impediria sua punição. "The unanimity rule of the United Nations Security Council would be the rule of all republics."
+- **Deixar a maioria decidir:** é exatamente o que Madison queria impedir, e tornaria sem sentido a tirania da maioria.
+- **Deixar um grupo especificado decidir:** pela Hipótese 1, esse grupo tiranizaria os demais. Logo, ninguém poderia ter esse poder.
+
+Conclusão: a definição de tirania "seems to have no operational meaning in the context of political decision-making", e por isso a tirania da maioria também não tem. Dahl antecipa a acusação de espantalho: a definição explícita de Madison é trivial; a definição usada está implícita em seu sistema; e nenhuma alternativa consistente escapa dessas dificuldades. A nota 33 rejeita o critério individual: cada um decidir por si é uma prescrição de comportamento individual, não uma regra de decisão coletiva.
+
+### A facção também não tem significado operacional
+
+O conceito de facção sofre da mesma dificuldade. Lido como grupo decidido a invadir direitos naturais alheios, torna-se redundante: "A republic that avoids tyranny must avoid tyranny." Para ser útil, seria preciso distinguir facções de outros grupos. "Do factions have recognizable stigmata?"
+
+- **Sem saber quais são os "direitos" e os "interesses permanentes", não se distingue nada.** Quase toda ação governamental priva alguém de direitos legais. "Direitos" teria de significar direitos naturais, sobre os quais não há consenso. E nenhum grupo jamais admitiu ser hostil aos interesses permanentes da comunidade.
+- **Quem designa as facções?** A unanimidade é improvável. Se a maioria decidir, ela jamais se declarará facção, o que é "entirely inconceivable within the Madisonian framework". Se uma minoria decidir, pela Hipótese 1 ela usaria o poder em seu favor ou tiranizaria os demais.
+- A nota 34 adverte que as maiorias raramente, ou nunca, governam em qualquer país, e por isso tanto o medo quanto a defesa da regra da maioria se fundam numa concepção equivocada (remissão ao cap. 5).
+
+### O teste das Hipóteses 8 e 9
+
+Sem significado para "facção" e "tirania", as Hipóteses 8 e 9 são "mere untestable assertions". Dahl tenta reformulá-las.
+
+- **Uma reformulação:** minimizar as privações de liberdade, entendida como a oportunidade de alcançar os próprios fins sem restrições externas, dando a todo grupo de tamanho "significativo" o poder de vetar ameaças à sua liberdade. Poucos aceitariam dar veto a todo grupo, nem aos criminosos, e quem decide as exceções reabre o labirinto. Ainda assim, algo parecido opera no sistema americano (cap. 5).
+- **Hipótese 8, testada:** deixando de lado a passividade política habitual da maioria, ela é válida apenas em interpretação estrita, quando a maioria precisa exceder a minoria em apenas um voto.
+  - Com maioria qualificada (dois terços, três quartos), uma minoria de tamanho adequado pode vetar qualquer política.
+  - Se a liberdade da maioria já está restringida de modo que só a ação governamental a restauraria, a minoria com veto mantém a privação e "can tyrannize over it".
+  - **Exemplo:** trabalho infantil, salários baixos, habitação precária e ausência de sindicatos efetivos e de seguridade social são privações impostas por particulares. Se uma minoria de empregadores pode vetar toda ação governamental contra elas, o "princípio republicano" não protege a maioria, e a Hipótese 8 é falsa.
+  - A nota 35 lembra que Madison, em 1830, rejeitou a anulação por minoria como subversão do "first principle of free government". O veto minoritário e as "maiorias concorrentes" são de Calhoun, mas defendidos em linguagem madisoniana.
+- **Hipótese 9, testada:** pelos próprios argumentos de Madison, ela deve ser lida como uma limitação da eficácia de *qualquer* maioria, faccional ou não, num eleitorado numeroso, extenso e diverso. Ninguém mostrou que essas restrições atingem só as maiorias "más" e não as "boas". Logo, as maiorias, instáveis e transitórias numa sociedade grande e pluralista, são politicamente ineficazes, e aí reside a proteção básica das minorias. Isso é "scarcely compatible with the preoccupation with majority tyranny that is the hallmark of the Madisonian style of thought".
+
+### O madisonianismo como ideologia
+
+Sem significado específico para os conceitos centrais, o madisonianismo é uma teoria "tortuous", explicável geneticamente, e não logicamente.
+
+- **Racionalização de minorias.** Tem servido de racionalização conveniente para toda minoria que, temendo privações por uma maioria, exigiu poder de veto (nota 37 sobre Calhoun e a "slavocracy" sulista).
+- **Origem e persistência.** Na Constituinte, protegia as minorias de riqueza, status e poder contra artesãos e agricultores, a "popular majority". Hoje, a maioria dos americanos politicamente ativos se vê como membro de uma ou mais minorias ameaçáveis. Por isso o madisonianismo deve continuar sendo o estilo de pensamento "americano" mais prevalente, e expor sua ilogicidade não diminuirá sua aceitação: as ideologias servem a necessidades "that transcend the need of pedants for scientific cogency".
+- **Como ciência política, é inadequado.** Suas deficiências vêm da incapacidade de reconciliar dois fins:
+  - direitos iguais para todos os cidadãos adultos, inclusive o de determinar a direção geral da política, que é o "princípio republicano";
+  - a garantia das liberdades de minorias cujas vantagens de status, poder e riqueza não seriam toleradas indefinidamente por uma maioria sem freios.
+
+**Duas saídas.**
+
+1. **Postular que os fins de um grupo são intrinsecamente bons** e maximizá-los contra a maioria. É o caminho de elites aristocráticas, aventureiros, fanáticos e totalitários, de Platão a Lênin. Levado ao limite, colocaria Madison entre os antidemocratas, mas ele recuou. Sistemas centrados em evitar o controle majoritário não podem ser chamados democráticos. "Madison … goes about as far as it is possible to go while still remaining within the rubric of democracy."
+2. **Maximizar a igualdade política**, isto é, dar igual valor aos fins de todo cidadão adulto. É a alternativa examinada no capítulo seguinte.
+
+O apêndice resume o argumento madisoniano em quatro definições, o axioma e as dez hipóteses.
+
+## Democracia populista (cap. 2)
+
+### A tradição majoritária
+
+A identificação da democracia com a igualdade política, a soberania popular e o governo da maioria atravessa a história das teorias democráticas. Dahl cita:
+
+- Aristóteles: a democracia mais pura é a da igualdade, "as the people are in the majority, and what they vote is law";
+- Locke: a comunidade age "only by the will and determination of the majority";
+- Rousseau: fora do contrato primitivo, "the vote of the majority always binds all the rest";
+- Jefferson: a vontade da maioria deve prevalecer, mas "to be rightful, must be reasonable", e a *lex majoris partis* é "the fundamental law";
+- Lincoln: rejeitada a maioria, resta "anarchy or despotism";
+- Tocqueville: "the absolute sovereignty of the majority".
+
+O termo "democracia populista" foi sugerido por Edward Shils (nota 1).
+
+**Na prática, esses autores também admitiam restrições à maioria.**
+
+- Locke é ambíguo.
+- Jefferson era "madisoniano" e apoiou o sistema constitucional.
+- Lincoln invocou o direito divino das maiorias contra a secessão e as maiorias "concorrentes" de Calhoun, sem contestar o sistema madisoniano.
+- Tocqueville falava justamente dos EUA, "the very home of Madisonianism".
+
+**Duas conclusões.**
+
+1. Tanto a "soberania absoluta da maioria" quanto os "direitos absolutos da minoria" enfrentam objeções formidáveis, e os ideólogos mantiveram ambas ao preço da consistência lógica. Nos EUA, a confusão é "almost incredible", e sua persistência sugere uma necessidade social, talvez a minimização de conflitos severos.
+2. Ninguém, exceto seus inimigos, definiu democracia como a maioria fazendo tudo o que deseja. Todo defensor inclui restrições à maioria. A questão é se elas são primariamente:
+   - internalizadas (consciência, doutrinação social);
+   - freios e contrapesos sociais;
+   - freios constitucionais prescritos.
+
+   As democracias ocidentais diferem entre as que confiam nos dois primeiros tipos e as que, como os EUA, também usam o terceiro.
+
+### O modelo formal
+
+Dahl explicita o argumento implícito do qual se deriva a soberania absoluta da maioria, sem atribuí-lo a nenhum teórico. A nota 2 cita Starosolskyj, Commager, Kendall e Ranney, Coker, Sabine (as tradições da "liberdade" e da "igualdade") e Arrow.
+
+- **Definição 1:** uma organização é democrática se e somente se o processo de definir a política governamental for compatível com a soberania popular e com a igualdade política.
+- **Definição 2:** a soberania popular é satisfeita se, havendo escolhas percebidas, a alternativa adotada for a mais preferida pelos membros.
+- **Definição 3:** a igualdade política é satisfeita se o controle sobre as decisões for partilhado de modo que a preferência de cada membro tenha igual valor.
+- **Proposição 1:** a única regra compatível com a democracia populista é o princípio da maioria. A prova está no apêndice.
+- **Definição 4 (a Regra):** entre alternativas, escolhe-se a preferida pelo maior número. Para que x seja política, é necessário e suficiente que o número dos que preferem x a qualquer alternativa seja maior que o dos que preferem qualquer alternativa a x.
+- **Proposição 2:** a democracia populista é desejável ao menos para decisões governamentais, ao menos como apelo final esgotados outros processos, e ao menos entre cidadãos adultos (a condição da "última palavra").
+
+A Regra é tratada como norma de comportamento: não importa se é regra constitucional ou se há acordo sobre ela, desde que as regras e o estado de acordo não levem a comportamentos incompatíveis com ela.
+
+### Objeções técnicas
+
+1. **Indiferença.** Muitos cidadãos são indiferentes ao resultado, mas isso não é objeção substancial: os indiferentes podem ser ignorados, pois somá-los não altera o resultado (nota 4). A nota 5 ressalva que a apatia real é inversamente proporcional à educação.
+2. **Empates.** O princípio não resolve empates, e a única solução formalmente compatível é o impasse ou a indiferença governamental.
+   - Psicologicamente, porém, a comunidade pode estar longe de indiferente. Entre 1850 e 1860, a polarização sobre a escravidão nos territórios produziu um impasse que só a eleição de Lincoln e a Guerra Civil romperam.
+   - Quando os cidadãos se dividem em grupos quase iguais e preferem suas alternativas à paz social, nenhuma solução compatível com a Regra é possível.
+   - A nota 7 calcula que, supondo todas as divisões igualmente prováveis, a chance de empate é de apenas 1/2(N+1), mas num Congresso as votações se concentram perto de 50–50.
+   - **Lições:** a Regra pressupõe condições empíricas não especificadas, como um alto consenso sobre a própria Regra. Sem elas, ela é irrelevante, e outra regra poderia aproximar melhor os fins. Impasse e violência não exigem grupos perfeitamente iguais (França). Quanto mais próxima a divisão do empate, menos válido parece o princípio, e aplicar a maioria de um voto em grandes grupos pode parecer "doctrinaire absurdity" ou mera conveniência.
+3. **O viés pró-inação.** Em caso de empate, o impasse favorece a política vigente. Se x é a não intervenção federal em linchamentos e y a intervenção, não agir é adotar x. O impasse favorece quem prefere a inação governamental, e qualquer alternativa seria igualmente arbitrária. A solução é autocontraditória. Generalizado a grupos iguais com mais alternativas, o problema aparece nos ciclos: três grupos iguais com preferências circulares sobre x, y e z, de modo que cada alternativa é vencida por alguma combinação (nota 9).
+   - **Transitividade.** A nota 9 discute Arrow. Exigir transitividade nas escolhas coletivas seria irracional numa democracia. Entre 101 pessoas, 1 prefere x>y>z, 50 preferem z>x>y e 50 preferem y>z>x. Então 51 preferem x a y e 51 preferem y a z, mas 100 preferem z a x. A transitividade imporia a preferência de um "singular eccentric" contra 100.
+   - Arrow mostra que, com mais de duas alternativas, todo método que garante transitividade é ditatorial ou imposto. Com preferências de "pico único", a regra da maioria gera decisões transitivas, nem impostas nem ditatoriais. É um argumento "brilliantly developed" e "totally ignored by political scientists".
+4. **Métodos de votação.** Mesmo existindo maioria, pode não haver método de votação que satisfaça a Regra com requisitos práticos. Com mais de duas alternativas, todos estes podem violar a preferência majoritária:
+   - voto único;
+   - voto único com segundo turno;
+   - voto duplo;
+   - método de Borda.
+
+   A exigência essencial é votar cada alternativa em pares, às vezes em todos os pares, o que quase nunca se faz. A nota 12 mostra como o voto estratégico de um grupo, sem votação de todos os pares, leva à escolha de uma alternativa que dois terços rejeitariam. A nota 11 observa que a representação proporcional não resolve nada, só transfere os problemas ao legislativo. Os custos de tempo e paciência podem superar os benefícios, embora a questão tenha sido pouco estudada.
+
+### Objeções éticas
+
+**Por que preferir a Regra a Madison?** Na teoria populista, a preferência da maioria é condição necessária *e suficiente* da política. Em Madison, é necessária mas não suficiente, porque freios externos podem barrá-la. A questão passa a ser por que a igualdade política e a soberania popular são desejáveis. Dahl apenas esboça as alternativas:
+
+- **Direitos naturais.** Historicamente, a defesa se deduzia deles, mas seus pressupostos se dissolveram. Sua lógica parece exigir uma visão transcendental ("God wills it"), indemonstrável para positivistas e céticos.
+- **Justificações instrumentais**, que adiam o problema último sem eliminá-lo:
+  - **hedonista:** se a desigualdade política gera ansiedade e a democracia populista a alivia, é racional preferi-la. Falta-lhe autoridade psicológica;
+  - **legitimidade:** se só a soberania popular e a igualdade política conferem legitimidade (em sentido psicológico, nota 13), e se a legitimidade é necessária para a estabilidade, a democracia populista seria necessária. Mas nos EUA prevalece o madisonianismo, e os americanos foram doutrinados nas duas visões sem reconciliá-las;
+  - **estratégica:** a probabilidade de maximizar os próprios fins seria maior na democracia populista. O compromisso seria "logicamente tentativo", mas comportamentalmente rígido, ancorado no inconsciente pela doutrinação. Decidir isso exige prever consequências, e as definições são relações puramente lógicas que nada predizem. É preciso recorrer à observação empírica.
+
+**Intensidade das preferências.** A democracia populista ignora a intensidade, ou seja, rejeita comparações interpessoais de utilidade. Se uma maioria prefere x levemente e uma minoria prefere y intensamente, a Regra impõe x mesmo por um voto. O medo de que "a diffident majority" invada um fim altamente valorizado leva até ardentes democratas americanos a preferir Madison.
+
+- **A "última palavra".** O governo é a organização crucial, porque seus controles tendem a prevalecer, e a história política é "a record of bitter and often sanguinary struggles to control the controls we call governmental". Dentro do governo, burocracias, preços e barganha continuam. A exigência populista vale para os processos em que se tem a "última palavra", entre adultos.
+- **A Regra da Minoria Qualificada.** Ninguém defenderia a Regra em todas as situações. A questão é se a defende na última palavra. Negá-la exige uma regra contrária: em certos casos, a preferência minoritária mais intensa deve prevalecer.
+  - Se a maioria decide quando aplicá-la, o que parece contraditório mas é frequente, maiorias com leve preferência cedem a minorias intensas, considerando a ação política provável destas. Isso é compatível com a Regra.
+  - Se se exige mais, é preciso designar uma minoria confiável para agir só nesses casos, e isso é difícil de construir (cap. 4): "Philosopher kings are hard to come by."
+
+**Dois fins apenas.** A teoria postula só dois fins a maximizar, e ninguém, exceto um fanático, quer maximizar dois fins à custa de todos os outros. "Most of us are marginalists": a utilidade marginal decrescente vale também aqui. É preciso perguntar quanto lazer, privacidade, consenso, estabilidade, renda, segurança, progresso e status se sacrificaria por mais igualdade política. A teoria não indica os custos e por isso é incompleta demais.
+
+### Uma teoria sem conteúdo empírico
+
+"The theory of populistic democracy is not an empirical system. It consists only of logical relations among ethical postulates." Ela diz apenas que a realização perfeita desses fins exigiria a Regra, mas nunca é essa a forma dos problemas éticos em política. Os fatos variam no tempo e entre organizações, e não há razão a priori para supor que a democracia populista maximize os fins em toda cultura. A pergunta relevante seria: uma proposta concreta (eliminar a revisão judicial, unificar partidos, mudar mandatos, adotar o parlamentarismo) aproximaria mais esses fins nos EUA de hoje, sem custos excessivos a outros valores? Responder exige a ciência política empírica.
+
+### Três problemas empíricos
+
+**1. Quem incluir no sistema?** A teoria não diz quais indivíduos devem compor a unidade em que vale a Regra. Ninguém propôs uma democracia populista mundial. A democracia moderna nasceu com o nacionalismo, Rousseau pensava em cantões e Jefferson no nível estadual.
+
+- **Critérios autocontraditórios.** "Incluir só quem aceita a Regra" é inviável. "Incluir grupos em que a maioria aceita a Regra" é autocontraditório: na "Greater Wysteria", a maioria aceita a Regra, mas a minoria contrária é maioria na "South Wysteria", e o critério manda ao mesmo tempo incluí-la e excluí-la.
+- **Fronteiras rígidas.** As fronteiras políticas são "among the most rigid of political phenomena", como mostram as dificuldades de consolidação urbana, e raramente estão abertas à mudança racional.
+- **Escolha racional.** Para quem tem muitos valores, seria racional escolher uma sociedade com fins parecidos aos seus, ainda que com uma maioria madisoniana. O Compromisso de Connecticut (representação igual dos estados no Senado) pode ser o melhor negócio possível mesmo para quem valoriza a igualdade política.
+
+**2. A objeção de Mosca.** Toda sociedade desenvolve uma classe dominante, e o controle popular amplo é impossível. A sensibilidade da classe dominante aos desejos populares depende do sistema constitucional, da ideologia e da doutrinação.
+
+- Doutrinas de soberania popular absoluta oferecem os freios mais fracos: como a maioria nunca governa, elas dão poder ilimitado à minoria que diz representá-la. "Nowhere is tyranny more likely" do que onde se legitima o poder ilimitado da maioria.
+- A objeção não conforta os madisonianos, pois supõe que a tirania da maioria é "preposterous": só minorias governam e tiranizam.
+- Dahl não decide sua validade aqui (remissão ao cap. 5), mas ela levanta questões empíricas que a teoria populista não responde.
+
+**3. Maiorias que destroem o sistema.** Uma maioria poderia destruir a própria democracia, o que justificaria um veto minoritário. Nos EUA, o veto minoritário é exercido pela Suprema Corte, pela composição do Senado, pelo sistema de comissões, pelo *filibuster* e às vezes pela presidência.
+
+- **Veto minoritário e oligarquia.** A nota 16 formaliza a diferença. Sob veto minoritário, a preferência da maioria vira política só se a minoria concordar. Sob oligarquia, a preferência da minoria vira política mesmo contra a maioria. Quando a minoria com veto prefere a política vigente e a maioria quer mudá-la, a diferença desaparece: veto minoritário e oligarquia se identificam.
+- **O fator tempo.** Seja x* uma condição essencial da democracia (a liberdade de expressão) e y uma alternativa que a destruiria. Ninguém exige tradução instantânea da preferência majoritária, porque a escolha deve ser refletida. Mas a teoria é estática e não diz quanto atraso é aceitável: um mês, um ano, dez? A Fig. 1 distingue três trajetórias da opinião a favor de y:
+  - **declinante ou volátil:** o veto produz oligarquia no curto prazo, mas não no longo. Se a maioria, refletindo, passa a preferir x*, continua sob veto minoritário, que não é oligarquia;
+  - **crescente:** toda solução leva à oligarquia. A democracia populista escolheria y (oligarquia de fato), e o veto também é oligarquia. No primeiro caso, porém, a oligarquia seria geral; no segundo, restrita ao caso particular.
+- **A Suprema Corte.** Avaliar a objeção exige prever a probabilidade dos eventos e verificar se a minoria com veto não o usaria para impor oligarquia sempre que o *status quo* fosse desafiado. Os americanos veem a Corte como o "deus ex machina" que salva a democracia de si mesma, mas os fatos não sustentam isso:
+  - a Corte declarou leis do Congresso inconstitucionais 77 vezes;
+  - apenas 12 casos envolviam liberdades civis não econômicas;
+  - 6 deles barraram a extensão de direitos aos negros;
+  - só 4, todos sobre direitos dos negros, tocavam os pré-requisitos essenciais (voto e liberdades de expressão, reunião e imprensa). Nesses 4, a Corte impediu o Congresso de *ampliar*, e não de destruir, direitos básicos;
+  - **não há um único caso** em que a Corte tenha derrubado legislação nacional que restringisse esses pré-requisitos (nota 21, com Commager e Frank).
+
+**Conclusão do capítulo.** A preferência pela igualdade política não basta para decidir o que fazer sem um conjunto de previsões sobre o mundo real, assim como preferir uma sociedade sem homicídios não indica como reduzi-los. A igualdade política não é um fim estúpido: se o compromisso madisoniano é insatisfatório, não é preciso recuar a uma teoria axiomática quase inútil como guia, porque "there is nothing inherent in the concept of political equality that makes it devoid of meaning in the real world".
+
+O apêndice prova que a Regra decorre das Definições 1–3. A igualdade política exige votos de peso igual e contagem com as propriedades dos números reais, ignorando intensidades. A preferência dos membros equivale então à da maioria numérica, e uma maioria simples basta: N/2 + 1 se N é par, (N + 1)/2 se é ímpar.
+
+## Democracia poliárquica (cap. 3)
+
+### Dois métodos de teorizar
+
+1. **Método da maximização:** especificar fins a maximizar e definir a democracia pelos processos necessários para isso. Madison e o populismo são desse tipo.
+2. **Método descritivo:** tomar como classe os Estados e organizações comumente chamados democráticos, descobrir suas características comuns e as condições necessárias e suficientes para elas.
+
+Os métodos não se excluem. Começando pelo primeiro, logo se precisa do segundo.
+
+### Da Regra às condições observáveis
+
+A pergunta passa a ser: quais as condições necessárias e suficientes para maximizar a democracia **no mundo real**? Essas palavras "fundamentally alter the problem". A democracia é tratada como um limite, e as ações que se aproximam dele são maximizadoras.
+
+**Das três características do modelo populista, só duas são observáveis.** A soberania popular, com intensidades, cai num "morass of obstacles". Ignorando as intensidades, restam a igualdade de peso e a Regra.
+
+**A permutabilidade.** A Regra não basta: um ditador pode estar sempre na maioria, e se estivesse na minoria a minoria venceria. A igualdade política exige "interchangeability": trocar um número igual de indivíduos de lado não deve alterar o resultado. Isso só se infere de muitos casos. Tomando uma ação como índice válido de preferência, o único teste operacional da igualdade política é o grau em que a Regra é seguida numa série de decisões. Nunca se pode chamar uma decisão isolada de democrática, só uma série, embora uma decisão isolada possa ser declarada não democrática.
+
+**Que atos valem como expressão de preferência?** Num extremo está o ato manifesto, o voto, muitas vezes ingênuo. No outro, a sondagem psicológica, impossível em escala. Na prática, julga-se pelo ambiente. É crucial especificar a *etapa* do processo decisório.
+
+- Nos EUA, a Regra só é aproximada de perto na contagem de votos em eleições e legislativos.
+- Na etapa anterior ao voto, a riqueza e o controle dos recursos organizacionais exageram tanto o poder de poucos que o processo é "highly inegalitarian and undemocratic, although less so than in a dictatorship".
+- A nota 2 diz desconhecer o inverso, uma ditadura com etapas pré-voto democráticas, e critica o retrato da URSS pelos Webbs.
+
+**As etapas.** A questão se desdobra em duas: que atos valem como expressão de preferência, e que eventos indicam o uso da Regra. Distinguem-se:
+
+- a **etapa eleitoral**, com os períodos pré-voto, voto e pós-voto;
+- a **etapa interleitoral**.
+
+### As oito condições
+
+**Período de votação.**
+
+1. Todo membro realiza os atos que expressam preferência entre as alternativas previstas, como o voto. A nota 4 observa que basta que os votantes sejam representativos de todos os membros, mas para saber disso é preciso algum ato prévio equivalente.
+2. Na apuração, o peso atribuído à escolha de cada um é idêntico.
+3. A alternativa com mais votos é declarada vencedora.
+
+Essas três condições bastam para a Regra se a expressão de preferência for dada, mas um plebiscito totalitário pode cumpri-las melhor do que eleições ocidentais.
+
+**O problema da preferência genuína.** O camponês soviético que vota na ditadura escolhe, entre as alternativas que vê (votar ou ir para a Sibéria), a preferida. A máquina urbana corrupta oferece "a few dollars if you vote our slate". "In a rough sense, the essence of all competitive politics is bribery of the electorate by politicians." Como distinguir esses casos do agricultor que vota por preços mínimos ou do empresário que vota por impostos baixos?
+
+- É preciso excluir os primeiros, senão a distinção entre totalitarismo e democracia é "fatuous". Mas não os segundos, senão não haveria democracia em lugar algum: "We can hardly afford to read the human race out of democratic politics."
+- A distinção não está na magnitude das recompensas ou privações. O ganho do "stumble-bum" é ínfimo perto do acionista, e o eleitor ocidental diante da escolha entre guerra nuclear e paz fria não está longe do camponês. A nota 5 também rejeita o critério do público contra o egoísta.
+- O que se recusa é que o eleitor soviético não possa escolher entre todas as alternativas potencialmente disponíveis. Se pudesse incluir z ("votar contra sem punição"), aceitaríamos seu resultado mesmo que preferisse x.
+
+**Período pré-voto.**
+
+4. Qualquer membro que perceba uma alternativa preferível às previstas pode incluí-la entre as alternativas a votar.
+5. Todos os indivíduos possuem informação idêntica sobre as alternativas. Se A monopoliza a informação e convence os demais de que x não está disponível, as quatro condições se cumprem, mas a escolha é manipulada.
+
+Sobre o caráter utópico das condições 4 e 5:
+
+- trata-se de limites para medir a realidade;
+- a condição 5 não garante "cosmic rationality", só a ausência de manipulação informacional;
+- as condições 4 e 5 são menos observáveis e exigirão índices grosseiros.
+
+**Período pós-voto.**
+
+6. As alternativas (líderes ou políticas) com mais votos substituem as que tiveram menos.
+7. As ordens dos eleitos são executadas.
+
+**Etapa interleitoral.**
+
+8.1. Todas as decisões entre eleições são subordinadas às decisões eleitorais ou executoras delas, isto é, as eleições são controladoras;
+8.2. ou as novas decisões interleitorais são regidas pelas sete condições anteriores, em outras circunstâncias institucionais;
+8.3. ou ambas.
+
+### Nenhuma organização atinge as oito condições
+
+"No human organization — certainly none with more than a handful of people — has ever met or is ever likely to meet these eight conditions."
+
+- **Condições 2, 3 e 6:** são cumpridas com precisão em algumas organizações, embora a corrupção as anule às vezes nos EUA.
+- **Condição 1:** a participação varia com o envolvimento, a habilidade, o acesso, o status socioeconômico, a educação, a residência, a idade, a etnia, a religião e a personalidade.
+  - Nos EUA, cerca de metade dos adultos vota e só um quarto faz algo além de votar.
+  - Em 1952, só 11% ajudaram financeiramente, frequentaram reuniões ou trabalharam por partidos, e 27% tentaram persuadir outros.
+  - As elites operam dentro de limites, em geral vagos e amplos, definidos por suas expectativas sobre os politicamente ativos. Nos sindicatos, as elites e os ativos são proporção ainda menor (Lipset e outros).
+- **Condição 4:** não existe em nenhuma organização conhecida. O controle sobre a comunicação é desigual: "Mr. Henry Luce has a thousand or ten thousand times greater control over the alternatives scheduled … than I do." Hipótese: os que controlam significativamente as alternativas são uma fração ínfima dos membros, mesmo nas organizações mais democráticas.
+- **Condição 5:** o hiato de informação entre as elites e os ativos, e mais ainda os inativos, é enorme, e foi ampliado pela complexidade técnica e pelas regras de segurança.
+- **Condição 7:** é fonte de sérias dificuldades burocráticas e difícil de medir.
+- **Condição 8:** se as eleições fossem contínuas como o mercado, seria dispensável. Chamar as pressões entre eleições de "uma espécie de eleição" é "a deceptive metaphor": se as eleições não maximizam esses fins, o processo interleitoral também não.
+
+### A poliarquia como escala
+
+Cada condição deve ser tratada como um extremo de um contínuo. Não há como ponderar as condições, mas, se as oito escalas pudessem ser medidas, seria possível estabelecer classes arbitrárias, embora não sem sentido, cuja faixa superior seriam as **poliarquias**. Isso é apenas um programa, nunca tentado.
+
+- **As organizações diferem muito** em sua aproximação das condições. As poliarquias incluem aspectos dos governos dos EUA, da Grã-Bretanha, dos Domínios ("South Africa possibly excepted"), da Escandinávia, do México, da Itália e da França. Incluem também estados e províncias, cidades, alguns sindicatos, associações de pais e mestres, a League of Women Voters, grupos religiosos e algumas sociedades primitivas.
+- **São numerosas:** "well over a hundred and probably well over a thousand". As poliarquias igualitárias são poucas ou nenhuma. Só um punhado foi estudado a fundo, justamente os mais difíceis, os Estados nacionais.
+- **Uma só classe.** Não há evidência suficiente para excluir da mesma classe Estados e sindicatos.
+
+O método da maximização funde-se assim ao método descritivo. As oito condições, primeiro limites inatingíveis, tornaram-se escalas, e a pergunta passa a ser quais condições do mundo real produzem essas oito condições ao menos no grau mínimo chamado poliarquia. Responder exige classificar e estudar muitas organizações: "Thus we close the circle between the method of maximization and the descriptive method."
+
+O apêndice B propõe medir cada condição por frequências (0 a 100) ou probabilidades (0 a 1).
+
+- A condição 1 é a mais fácil, pelos dados de comparecimento.
+- A condição 7 não tem tabelas de frequência, e as condições 4 e 5 são as mais difíceis: impor-lhes escala métrica seria "ludicrous".
+- **Exemplo do voto plural britânico:** até recentemente, cerca de 375 mil pessoas tinham voto extra (diploma universitário ou propriedade comercial em outro distrito). Isso violava a condição 2, mas pouco: 1,2% do eleitorado em 1945. Dahl sugere um índice que considere a proporção e o peso dos votos excessivos, igual a 1 quando todos os pesos são iguais, que daria cerca de 0,98 no caso britânico. A fórmula não está legível no PDF.
+
+O apêndice D propõe uma classificação:
+
+| Classe | Critério |
+|---|---|
+| **Poliarquias** | todas as condições ≥ 0,5 |
+| Poliarquias igualitárias | todas ≥ 0,75 |
+| Poliarquias não igualitárias | as demais poliarquias |
+| **Hierarquias** | todas as condições < 0,5 |
+| Oligarquias | hierarquias com alguma condição ≥ 0,25 |
+| Ditaduras | hierarquias com nenhuma condição ≥ 0,25 |
+| **Políticas mistas** | ao menos uma condição ≥ 0,5 e ao menos uma < 0,5 |
+
+### As condições sociais da poliarquia: hipóteses
+
+Cada condição pode ser formulada como norma, por exemplo "todo membro deve ter oportunidade de expressar suas preferências". Hipóteses, comuns na literatura mas nunca confirmadas empiricamente:
+
+1. Cada condição da poliarquia aumenta com o consenso sobre a norma correspondente.
+2. A poliarquia é função do consenso sobre as oito normas, *ceteris paribus*.
+
+O consenso tem três dimensões: o número de pessoas que concordam, a intensidade da crença e a conformidade da conduta. Há evidência indireta de menor acordo na Alemanha do que na Inglaterra, mas é arbitrário deixar hipóteses cruciais "in such a careless state".
+
+O consenso depende do **treinamento social**: família, escola, igrejas, clubes, literatura, jornais.
+
+3. O consenso sobre cada norma aumenta com o treinamento social nela.
+4. O consenso é função do treinamento social total.
+5. A poliarquia é função do treinamento social total.
+
+O treinamento pode ser reforçador, neutro ou negativo, e pouco se sabe a respeito (nota 13: Platão e Merriam).
+
+**O treinamento depende do consenso sobre políticas.** Quanto menor o acordo sobre as escolhas de política, mais difícil o treinamento: as regras beneficiam uns e restringem severamente outros, que resistirão a elas.
+
+6. O treinamento social nas oito normas aumenta com o consenso sobre as alternativas de política.
+7. Uma ou mais condições da poliarquia aumentam com o consenso sobre políticas.
+8. O treinamento numa norma também aumenta com o acordo sobre ela. É o problema do ovo e da galinha: o desacordo sobre as normas faz a família e a escola ensinarem normas conflitantes.
+
+### Diversidade, autonomia e Madison reconstruído
+
+**Diversidade.** É confuso dizer que "a democracia requer diversidade de opinião". A diversidade é um fato universal, que torna necessários meios de resolver conflitos. Pode-se argumentar que, como o conflito é inevitável, poliarquias são necessárias ao bem-estar, que a diversidade tem valores estéticos e intelectuais, e que, como queria Mill, ela é necessária para o cálculo racional. Mas tudo isso difere de afirmar que o desacordo é condição necessária da poliarquia. Se o argumento estiver correto, a poliarquia exige *acordo* relativamente alto. A nota 15 admite um sentido trivial: a sociedade humana é necessária à poliarquia, e o conflito é próprio da sociedade humana. "In the United States we have glorified a historic inevitability as a virtue."
+
+**Madison reconstruído.** Dahl distingue dois contínuos:
+
+- **acordo e desacordo sobre fins**, distinguindo fins políticos (perseguidos ou inibidos por meio do governo) e não políticos. Entre os políticos estão as oito normas e os fins de política. A poliarquia exige alto acordo em ambos;
+- **autonomia e controle**: um grupo é autônomo na medida em que suas políticas não são controladas por indivíduos de fora. A nota 16 define governo como o grupo com monopólio de controle suficiente para impor solução ordenada de disputas.
+
+Madison dizia que muita autonomia mais muito desacordo limita a capacidade de uma maioria de controlar o governo, o que não é resposta feliz para quem quer maximizar a Regra. Dahl reconstrói o argumento:
+
+- Dois grupos totalmente autônomos não têm relação governamental nem pertencem à mesma poliarquia. Não há questão política, nem guerra (nota 17).
+- Sem autonomia e com desacordo forte sobre questões estruturais, como a escravidão, o acordo e o treinamento nas normas caem: "disagreement plus no autonomy undermines polyarchy".
+- Se os grupos são autônomos quanto à escolha, ela deixa de ser política, como a tolerância religiosa, e escolhas diferentes são compatíveis com alto acordo nas normas.
+
+**Hipótese:** "Beyond some point, the sharper the disagreement over policies within a social organization, and the larger the proportion of individuals involved in the disagreement, the greater the amount of social autonomy required for polyarchy to exist at any given level."
+
+### Atividade política
+
+As condições 1, 4 e 5 medem também a atividade política dos membros: votar, participar de campanhas, buscar e difundir informação.
+
+9. A poliarquia é função da atividade política dos membros.
+
+**A atividade se distribui desigualmente.** Nos EUA, ela se associa positivamente à renda, ao status e à educação, e de forma complexa às crenças, expectativas e personalidades. As massas ignorantes e sem propriedade temidas por Madison são menos ativas: "By their propensity for political passivity the poor and uneducated disfranchise themselves." Elas também têm menos acesso aos recursos organizacionais, financeiros e de propaganda. O controle igual lhes é "triply barred": pela inatividade, pelo acesso limitado aos recursos e "by Madison's nicely contrived system of constitutional checks".
+
+**Acordo e atividade.** O apêndice E aponta uma tensão nas hipóteses.
+
+- Francis Wilson sustenta que a atividade varia inversamente com o acordo. Disso decorreria que a poliarquia diminui com o consenso, o que contradiz a Hipótese 7.
+- V. O. Key mostra que a evidência não sustenta Wilson. Não se pode dizer que o consenso é menor na Nova Zelândia, com 90% de comparecimento, do que nos EUA, com 50–60%.
+- **A curva em sino.** Numa organização, a atividade pode subir com o acordo até certo ponto e depois cair. Com consenso muito baixo vem a apatia; com consenso muito alto, ninguém sente necessidade de agir. No trecho descendente, a queda da atividade reduziria as condições 1, 4 e 5 enquanto a Hipótese 7 prevê aumento.
+- **Como resolver.** A contradição se resolveria especificando domínios, introduzindo o tempo (o acordo se reflete lentamente no treinamento e rapidamente na atividade) e verificando a irreversibilidade das relações.
+- **Classe e autoritarismo.** Nos EUA, quanto mais baixa a classe, mais autoritárias as predisposições e menor a atividade. Mais atividade pode trazer à arena os de mentalidade autoritária e reduzir o consenso sobre as normas, e com isso, após certa defasagem, a poliarquia. Não se pode supor que mais atividade sempre aumente a poliarquia.
+
+O apêndice C resume as funções hipotéticas: cada condição cresce com o consenso na norma, o consenso com o treinamento, o treinamento com o consenso sobre políticas e sobre as normas, e a poliarquia com a atividade e com outros fatores X.
+
+### Outras relações e conclusão
+
+Outras relações cruciais esperam pesquisa:
+
+- entre a igualdade política possível e a distribuição de renda, riqueza, status e controle de recursos organizacionais;
+- entre a poliarquia e a estrutura de personalidade dos membros, com os tipos autoritário e democrático. O conhecimento é fragmentário, mas a eficácia do treinamento nas normas depende das predisposições mais profundas.
+
+As hipóteses não são novas: estão "hinted at, suggested by, inferred from, and often enough openly stated" de Sócrates em diante. O que muda é o rigor e a ênfase.
+
+**Contra o madisonianismo.** A teoria da poliarquia enfoca os pré-requisitos **sociais**, e não os constitucionais. A diferença é de grau, pois Madison não era indiferente às condições sociais. Mas sua preocupação primária eram os controles constitucionais prescritos: "the Constitutional Convention had to design a constitution; it could not design a society." Os constituintes tomaram a natureza humana e a estrutura social como dadas e buscaram uma república que respeitasse os direitos naturais, "particularly the natural rights of the well-born and the few".
+
+- **A apoteose da Constituição prejudicou o pensamento realista.** Até a queda de Fort Sumter, a disputa entre Norte e Sul foi travada quase toda em linguagem de direito constitucional. "The tragedy of the Dred Scott decision was not so much its outcome as the state of mind it bespoke."
+- Confia-se pouco nos freios sociais e ignora-se a "separação social de poderes". Se a teoria estiver correta, sem certos pré-requisitos sociais nenhum arranjo constitucional produz uma república não tirânica, como mostram muitos Estados latino-americanos. Inversamente, reforçar um pré-requisito social pode importar mais do que qualquer desenho constitucional.
+- "Whether we are concerned with tyranny by a minority or tyranny by a majority, the theory of polyarchy suggests that the first and crucial variables to which political scientists must direct their attention are social and not constitutional."
+
+**Contra o populismo.** A teoria populista é formal e axiomática. Dizer que a igualdade política perfeita só é consistente com o princípio da maioria não é inútil, mas ajuda pouco. O que se quer saber é como maximizá-la numa situação concreta. A teoria da poliarquia, "an inadequate, incomplete, primitive ordering of the common store of knowledge about democracy", é formulada na convicção de que "somewhere between chaos and tautology we shall be able sometime to construct a satisfactory theory about political equality".
+
+## Observações conclusivas
+
+- **Um percurso em três tempos.** A arquitetura do argumento é dialética. Madison sacrifica a igualdade política à proteção das minorias e fracassa logicamente. O populismo maximiza a igualdade política, mas é uma tautologia sem conteúdo empírico. A poliarquia preserva o ideal populista como limite e o converte em escalas observáveis, abrindo um programa de pesquisa empírica.
+- **Critério metodológico.** O fio condutor é a exigência de significado operacional e testabilidade. "Tirania", "facção" e "direitos naturais" caem por não serem operacionalizáveis. A Regra é aceita como definição, mas criticada por nada predizer. As oito condições são o esforço de tornar a democracia observável e mensurável. É uma ciência política positivista e comportamentalista.
+- **Freios sociais contra freios constitucionais.** A tese de maior alcance é que a proteção contra a tirania, de maioria ou de minoria, vem do pluralismo social, do consenso sobre as normas, do treinamento social e das predisposições individuais, e não da engenharia constitucional. A separação de poderes não é necessária nem suficiente.
+- **Crítica às instituições americanas.** Dahl desmonta o mito madisoniano, mostra que os vetos minoritários podem equivaler à oligarquia, que a Suprema Corte nunca protegeu os pré-requisitos democráticos contra o Congresso (e só barrou sua extensão aos negros), e que os pobres estão "triply barred" do controle igual.
+- **Democracia como gradação.** Nenhuma organização é plenamente democrática. A democracia é uma questão de grau medida em contínuos, e a poliarquia é uma aproximação imperfeita. Mesmo as democracias reais são, nas etapas anteriores ao voto, "highly inegalitarian".
+- **Tensões reconhecidas.** O próprio autor aponta os limites: a dificuldade de medir as condições 4, 5 e 7, a ausência de pesos, a relação não linear entre consenso e atividade, a circularidade entre treinamento e consenso, e o caráter de "programa" da teoria.
+- **Falhas e remissões.** As remissões aos caps. 4 (intensidade e minorias qualificadas) e 5 (veto minoritário no sistema americano, maiorias que nunca governam, Mosca) foram registradas só como aparecem nos caps. 1–3. Os gráficos (Fig. 1 do cap. 2 e os diagramas do apêndice E) foram descritos a partir do texto. A fórmula do índice de ponderação do apêndice B e algumas fórmulas das notas do cap. 2 não estão legíveis no PDF.
