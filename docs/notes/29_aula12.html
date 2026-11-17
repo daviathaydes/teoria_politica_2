@@ -1,0 +1,1484 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>29&nbsp; Fichamento – Teoria Política II</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../notes/30_aula12.html" rel="next">
+<link href="../notes/28_aula11.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-df390071a1e9d1e7e001565039288e18.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-7c5657bb5445d623773e8d835397542d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-df390071a1e9d1e7e001565039288e18.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>
+body {
+  text-align: justify;
+}
+</style>
+
+
+</head>
+
+<body class="nav-sidebar floating fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/29_aula12.html">Aula 12</a></li><li class="breadcrumb-item"><a href="../notes/29_aula12.html"><span class="chapter-number">29</span>&nbsp; <span class="chapter-title">Fichamento</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Teoria Política II</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Prefácio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 1</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/01_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/02_aula1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 2</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/03_aula2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/04_aula2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 3</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/05_aula3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/06_aula3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 4</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/07_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/08_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/09_aula4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 5</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/10_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/11_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/12_aula5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 6</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/13_aula6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/14_aula6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 7</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/15_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/16_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/17_aula7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 8</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-8" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/18_aula8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/19_aula8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 9</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-9" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/20_aula9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/21_aula9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/22_aula9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 10</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-10" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/23_aula10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/24_aula10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/25_aula10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">25</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-11" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 11</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-11" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-11" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/26_aula11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">26</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/27_aula11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/28_aula11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">28</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-12" role="navigation" aria-expanded="true">
+ <span class="menu-text">Aula 12</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-12" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-12" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/29_aula12.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">29</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notes/30_aula12.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">30</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../revisao.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Revisão geral</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/29_aula12.html">Aula 12</a></li><li class="breadcrumb-item"><a href="../notes/29_aula12.html"><span class="chapter-number">29</span>&nbsp; <span class="chapter-title">Fichamento</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">29</span>&nbsp; <span class="chapter-title">Fichamento</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><strong>Referência:</strong> OLSON, Mancur (1965). <em>The Logic of Collective Action: Public Goods and the Theory of Groups</em>. Cambridge: Harvard University Press. Cap. I, “A Theory of Groups and Organizations” (pp.&nbsp;5–52); Cap. II, “Group Size and Group Behavior” (pp.&nbsp;53–65).</p>
+<section id="síntese" class="level2" data-number="29.1">
+<h2 data-number="29.1" class="anchored" data-anchor-id="síntese"><span class="header-section-number">29.1</span> Síntese</h2>
+<p>Os dois capítulos formam o núcleo teórico do livro. Olson ataca o pressuposto, difundido na ciência política e na sociologia, de que grupos de indivíduos com interesses comuns tendem a agir para promovê-los.</p>
+<p><strong>O ponto de partida.</strong> As organizações existem para promover os interesses <strong>comuns</strong> de seus membros. Alcançar um interesse comum equivale a prover um <strong>bem coletivo</strong> (ou público), definido pela impossibilidade prática de excluir do consumo quem não pagou. Daí o problema central: todos têm interesse em obter o bem, mas ninguém tem interesse em arcar com seu custo, já que o recebe de qualquer forma.</p>
+<p><strong>A analogia com o mercado.</strong> A empresa em concorrência perfeita não restringe a produção para elevar o preço da indústria. Pela mesma razão, o indivíduo racional num grupo grande não contribui para a organização que trabalha em seu favor. Nem o Estado, com todos os recursos emocionais do patriotismo, sobrevive de contribuições voluntárias.</p>
+<p><strong>A formalização.</strong> Um modelo simples mostra quando um bem coletivo será provido. Isso acontece se algum membro obtém uma fração do ganho total grande o bastante para que valha a pena pagar sozinho por ele (Fᵢ &gt; C/V_g). Mesmo nos grupos pequenos, a provisão é <strong>subótima</strong> e o ônus recai desproporcionalmente sobre o maior membro: há “exploração do grande pelo pequeno”.</p>
+<p><strong>A tipologia.</strong> Olson distingue bens coletivos <strong>exclusivos</strong> (de oferta fixa, típicos do mercado) e <strong>inclusivos</strong> (típicos de grupos fora do mercado). Os grupos se dividem em:</p>
+<ul>
+<li><strong>privilegiados</strong>, em que o bem provavelmente será provido;</li>
+<li><strong>intermediários</strong>, em que o resultado é indeterminado e exige coordenação;</li>
+<li><strong>latentes</strong>, em que o bem não será provido sem <strong>incentivos seletivos</strong>, negativos (coerção) ou positivos.</li>
+</ul>
+<p>Três fatores cumulativos impedem os grupos grandes de agir: a fração decrescente do benefício, a menor probabilidade de interação oligopolística e os custos crescentes de organização. Os grupos pequenos diferem dos grandes não só em grau, mas em natureza.</p>
+<p><strong>O cap. II</strong> reúne evidências empíricas e históricas da maior eficácia dos grupos pequenos: comitês, sociedades de pessoas, a separação entre propriedade e controle nas grandes corporações, a durabilidade histórica do pequeno grupo segundo Homans. Com isso, critica a teoria tradicional dos grupos: as associações voluntárias, o papel do consenso e a ideia de que se possa transpor resultados de pequenos grupos para grandes. Mostra ainda que os <strong>incentivos sociais</strong> são incentivos seletivos que operam basicamente nos grupos pequenos ou em federações deles. O argumento não depende do egoísmo, só da racionalidade.</p>
+</section>
+<section id="uma-teoria-dos-grupos-e-das-organizações-cap.-i" class="level2" data-number="29.2">
+<h2 data-number="29.2" class="anchored" data-anchor-id="uma-teoria-dos-grupos-e-das-organizações-cap.-i"><span class="header-section-number">29.2</span> Uma teoria dos grupos e das organizações (cap. I)</h2>
+<section id="o-propósito-das-organizações" class="level3" data-number="29.2.1">
+<h3 data-number="29.2.1" class="anchored" data-anchor-id="o-propósito-das-organizações"><span class="header-section-number">29.2.1</span> O propósito das organizações</h3>
+<p>Olson começa pelo propósito das organizações. Um propósito característico da maioria delas, e de quase todas as que têm dimensão econômica importante, é <strong>promover os interesses de seus membros</strong>.</p>
+<ul>
+<li>Algumas organizações falham nisso por ignorância ou servem só aos fins da liderança. A nota 2 cita Weber sobre a organização que sobrevive porque algum funcionário vive dela. Mas organizações que não servem aos membros tendem a perecer.</li>
+<li>A ideia é antiga: Aristóteles (“political association […] for the sake of the general advantages it brings”), Festinger (“attaining something by means of this membership”) e Laski (“associations exist to fulfill purposes which a group of men have in common”).</li>
+<li>Os exemplos: sindicatos buscam salários maiores; organizações agrícolas, legislação favorável; cartéis, preços mais altos; a corporação, os interesses dos acionistas; o Estado, os interesses comuns dos cidadãos, embora na era nacionalista ele tenha ambições próprias.</li>
+<li>A nota 6 exclui do foco as organizações filantrópicas e religiosas e se aproxima do “grupo associativo” de Weber, fundado em acordo racionalmente motivado, por oposição ao “grupo comunal” baseado em afeto, como a família. A nota 7 esclarece que os membros da corporação são os acionistas, não os empregados.</li>
+</ul>
+<p><strong>O que define o interesse comum.</strong> Os interesses que essas organizações promovem são, em geral, <strong>comuns</strong>. Interesses puramente individuais são promovidos com mais eficiência pela ação individual: “there would, for example, be no point in forming an organization simply to play solitaire”. A função característica das organizações é promover os interesses comuns de grupos, porque nesse caso a ação individual não consegue promovê-los, ou não o faz de modo adequado.</p>
+<ul>
+<li>MacIver: “every organization presupposes an interest which its members all share”.</li>
+<li>Na teoria dos “grupos de pressão”, grupo é “a number of individuals with a common interest”. Bentley: “there is no group without its interest”. Cattell: “every group has its interest”. É esse o sentido adotado.</li>
+<li>Os membros também têm interesses puramente individuais. Todo sindicalizado quer salários maiores, mas cada um tem interesse próprio em sua renda pessoal.</li>
+<li>A nota 11 diz que o pressuposto não ignora o conflito interno: as facções têm algum interesse comum (por que mais manteriam a organização?) e interesses comuns próprios, inclusive o de derrotar outras facções. Cada uma é analisada como unidade com interesse comum.</li>
+</ul>
+</section>
+<section id="bens-públicos-e-grupos-grandes" class="level3" data-number="29.2.2">
+<h3 data-number="29.2.2" class="anchored" data-anchor-id="bens-públicos-e-grupos-grandes"><span class="header-section-number">29.2.2</span> Bens públicos e grupos grandes</h3>
+<p><strong>A analogia com o mercado competitivo.</strong> As empresas de uma indústria em concorrência perfeita têm um interesse comum num preço mais alto, porque o preço é uniforme, e interesses antagônicos quanto à produção, porque cada uma quer vender o máximo.</p>
+<ul>
+<li>Suponha-se que o preço supere o custo marginal e que a demanda da indústria seja inelástica. Cada empresa expande a produção, o preço cai, e a receita total da indústria diminui. Cada uma maximizou seu lucro, e todas ficaram pior.</li>
+<li>A razão: em concorrência perfeita, cada empresa é tão pequena que ignora o efeito de sua produção sobre o preço. Se restringisse a produção prevendo a queda, perderia ainda mais, porque o preço cairia de qualquer modo e ela venderia menos. A empresa recebe apenas uma pequena parcela do benefício de sua própria restrição.</li>
+<li><strong>O ponto central:</strong> embora todas tenham interesse comum num preço mais alto, “it is in the interest of each firm that the other firms pay the cost”.</li>
+<li>Só a intervenção externa impede essa queda: preços mínimos, tarifas, acordos de cartel.</li>
+</ul>
+<p><strong>O paralelo com o lobby.</strong> Para obter ajuda governamental, os produtores precisam formar um grupo de pressão: campanha, dinheiro, relações públicas, organizadores profissionais de reuniões “espontâneas”, cartas a congressistas. Na nota 16, a National Association of Manufacturers gastou mais de 4,6 milhões de dólares em 1947, e a American Medical Association gastou o mesmo contra o seguro-saúde compulsório.</p>
+<ul>
+<li>“Just as it was not rational for a particular producer to restrict his output […] so it would not be rational for him to sacrifice his time and money to support a lobbying organization.”</li>
+<li>Uma organização que trabalhe para um grupo grande “would get no assistance from the rational, self-interested individuals in that industry”, mesmo que todos estejam convencidos de que o programa os beneficia.</li>
+<li>Os lobbies poderosos com apoio de massa existentes não obtêm esse apoio por suas conquistas legislativas, mas por outras razões, que o livro examinará adiante.</li>
+</ul>
+<p><strong>Primeira objeção: “se eu não contribuir, os outros também não”.</strong> O argumento seria igualmente válido para dizer que os preços em concorrência perfeita nunca cairiam abaixo do nível de monopólio, porque cada empresa preveria a reação das outras. Isso não acontece. Quando o número é grande, ninguém percebe o efeito de uma empresa, nem a saída de um contribuinte, e por isso ninguém muda seus planos.</p>
+<p><strong>Segunda objeção: organizações têm elementos emocionais e ideológicos.</strong> O teste é o <strong>Estado nacional</strong>. O patriotismo é o motivo não econômico mais forte de lealdade organizacional; há ideologias, religião, língua e cultura comuns; a lei e a ordem são pré-requisito de toda atividade econômica. Ainda assim, “no major state in modern history has been able to support itself through voluntary dues or contributions”. Os impostos, compulsórios por definição, são necessários e tão certos quanto a morte. Se o Estado não consegue financiar-se voluntariamente, as grandes organizações privadas também terão dificuldade.</p>
+<ul>
+<li>A nota 19 cita Weber: a massa dos homens não age por motivos puramente ideológicos em favor de outros, e “it is an induction from experience that they cannot do so and never will”. Parsons e Smelser vão além, postulando desempenho proporcional a recompensas e sanções.</li>
+</ul>
+<p><strong>Definição de bem coletivo.</strong> O Estado precisa de impostos porque seus serviços fundamentais, como defesa, polícia e ordem jurídica, são como o preço mais alto: “must be available to everyone if they are available to anyone”. Um bem coletivo, comum ou público é “any good such that, if any person Xᵢ in a group X₁, …, Xᵢ, …, Xₙ consumes it, it cannot feasibly be withheld from the others in that group”.</p>
+<p>A nota 21 detalha a definição:</p>
+<ul>
+<li>O bem coletivo só se define em relação a um grupo específico. O mesmo bem pode ser coletivo para uns e privado para outros: um desfile é coletivo para os moradores de prédios no trajeto e privado para quem compra ingresso na arquibancada.</li>
+<li>O critério é a <strong>inviabilidade de exclusão</strong>. Não é preciso impossibilidade técnica: basta inviabilidade econômica (Head, Musgrave).</li>
+<li>A <strong>conjunção de oferta</strong> (<em>jointness</em>), cujo caso polar é o bem público puro de Samuelson, em que o consumo de um não reduz o dos outros, não é atributo necessário. Ao menos um tipo de bem coletivo examinado não tem conjunção alguma, mas a maioria tem bastante.</li>
+</ul>
+<p><strong>A tese generalizadora.</strong> Os estudiosos de finanças públicas negligenciaram que “the achievement of any common goal or the satisfaction of any common interest means that a public or collective good has been provided for that group”. Se a meta é comum, ninguém do grupo é excluído de seu benefício.</p>
+<ul>
+<li>“It is of the essence of an organization that it provides an inseparable, generalized benefit.” Prover bens coletivos é “the fundamental function of organizations generally”.</li>
+<li>A nota 22 observa que um bem público para um grupo pode ser um “mal público” para outro, como uma tarifa.</li>
+<li>Assim como o Estado, as grandes organizações não se sustentam sem alguma <strong>sanção</strong> ou atrativo distinto do bem coletivo. O membro típico está na posição da empresa em concorrência perfeita ou do contribuinte: seu esforço não tem efeito perceptível, e ele desfruta das melhorias de qualquer modo.</li>
+<li>As organizações também provêm bens não coletivos (o Estado vende energia elétrica, por exemplo), e as grandes organizações sem filiação compulsória precisam prover bens não coletivos para atrair membros. Mas os bens coletivos são os bens organizacionais característicos, porque só eles tornam indispensável a ação organizada.</li>
+</ul>
+</section>
+<section id="a-teoria-tradicional-dos-grupos" class="level3" data-number="29.2.3">
+<h3 data-number="29.2.3" class="anchored" data-anchor-id="a-teoria-tradicional-dos-grupos"><span class="header-section-number">29.2.3</span> A teoria tradicional dos grupos</h3>
+<p>Uma teoria tradicional, cara a cientistas políticos, sociólogos e psicólogos sociais, supõe implicitamente que grupos privados funcionam por princípios inteiramente diferentes dos que regem empresas no mercado ou contribuintes diante do Estado. Ela tem duas variantes.</p>
+<p><strong>A variante casual.</strong> Os grupos são ubíquos por uma propensão humana fundamental a associar-se.</p>
+<ul>
+<li>Mosca fala de um “instinto” de “herding together and fighting with other herds”.</li>
+<li>Aristóteles chama o homem de animal político.</li>
+<li>Simmel e Bentley enfatizam a inevitabilidade da filiação grupal.</li>
+<li>Essa tendência teria atingido o auge nos EUA (Tocqueville, Bryce, os Beard, Bell).</li>
+</ul>
+<p><strong>A variante formal.</strong> Explica as associações modernas pela evolução das sociedades primitivas às industriais.</p>
+<ul>
+<li>Nas sociedades primitivas predominam os <strong>grupos primários</strong>, face a face, como família e parentesco. Parsons: o parentesco “domina” a estrutura social. MacIver: os interesses se expressavam por castas, grupos de idade, de parentesco e de vizinhança.</li>
+<li>Com a <strong>diferenciação estrutural</strong>, novas associações assumem funções antes da família, e os grupos secundários, como os sindicatos, atingem taxas de interação comparáveis às dos primários (Truman). A família sofre “perda de função” (Parsons).</li>
+<li>Se a diferença estrutural entre sociedade primitiva e civilizada é a raridade ou a multiplicidade de associações (MacIver), a grande associação moderna seria o equivalente do pequeno grupo primitivo, e ambos se explicariam pela mesma causa.</li>
+</ul>
+<p><strong>Qual é essa causa comum?</strong> Os teóricos a deixam implícita.</p>
+<ul>
+<li>Poderia ser o “instinto”. Mas atribuir a filiação a um instinto “merely adds a word, not an explanation”.</li>
+<li>Mais provavelmente, pensam em termos <strong>funcionais</strong>: o pequeno grupo prevalecia porque servia às funções das sociedades primitivas, e a grande associação prevalece porque só ela atende a certas necessidades modernas. A demanda ou interesse forneceria o incentivo para formar e manter a associação.</li>
+<li>A nota 37 cita Garceau: o grupo voluntário supriu as lacunas da política quando o Estado passou a intervir na economia.</li>
+</ul>
+<p><strong>O traço comum às duas variantes.</strong> Ambas supõem que a participação em associações voluntárias é virtualmente universal e que grupos pequenos e grandes atraem membros pelas mesmas razões. A variante formal distingue as funções próprias de cada escala, mas supõe que, quando há necessidade de uma grande associação, ela tende a surgir. Grupos pequenos e grandes difeririam em grau, não em natureza.</p>
+<p><strong>A objeção.</strong> A pesquisa empírica mostra que a pessoa média não pertence a grandes associações voluntárias e que o americano “joiner” é em grande parte um mito (Hausknecht, Komarovsky, Dotson, Scott). É preciso perguntar se há relação entre o tamanho do grupo e sua coesão, eficácia e atrativo, e quais os incentivos individuais para contribuir. Simmel: “the bearing which the number of sociated individuals has upon the form of social life”.</p>
+<p>Uma dificuldade aparente para diferenciar grupos grandes e pequenos é que todo grupo busca um benefício coletivo: todos têm interesse comum em obtê-lo, mas nenhum interesse comum em pagar por ele. Ainda assim, intuitivamente, grupos suficientemente pequenos às vezes proveem a si mesmos bens públicos. Responder exige análise de custos e benefícios, com instrumental econômico.</p>
+</section>
+<section id="grupos-pequenos-o-modelo-formal" class="level3" data-number="29.2.4">
+<h3 data-number="29.2.4" class="anchored" data-anchor-id="grupos-pequenos-o-modelo-formal"><span class="header-section-number">29.2.4</span> Grupos pequenos: o modelo formal</h3>
+<p><strong>As variáveis.</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Símbolo</th>
+<th>Significado</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>T</td>
+<td>taxa ou nível de provisão do bem coletivo</td>
+</tr>
+<tr class="even">
+<td>C = f(T)</td>
+<td>custo total, crescente, com custos fixos ou iniciais significativos e curvas de custo médio em U</td>
+</tr>
+<tr class="odd">
+<td>S_g</td>
+<td>“tamanho” do grupo: número de membros ponderado pelo valor que cada um atribui ao bem</td>
+</tr>
+<tr class="even">
+<td>V_g = S_g·T</td>
+<td>ganho do grupo</td>
+</tr>
+<tr class="odd">
+<td>Vᵢ</td>
+<td>ganho do indivíduo</td>
+</tr>
+<tr class="even">
+<td>Fᵢ = Vᵢ/V_g</td>
+<td>fração do ganho do grupo que cabe ao indivíduo</td>
+</tr>
+<tr class="odd">
+<td>Aᵢ = Vᵢ − C</td>
+<td>vantagem líquida do indivíduo</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Por que os custos têm essa forma.</strong> Os custos iniciais são altos, seja porque às vezes é preciso criar uma organização formal, seja pela indivisibilidade técnica dos bens. Além de certo ponto, demandas “excessivas” encontram resistência crescente.</li>
+<li><strong>Exemplo:</strong> proprietários fazendo lobby por um desconto no imposto predial. S_g é o valor venal total das propriedades do grupo, e T é o desconto por dólar de valor venal.</li>
+</ul>
+<p><strong>O ótimo individual.</strong> Maximizando Aᵢ, com Fᵢ e S_g constantes:</p>
+<ul>
+<li>dAᵢ/dT = Fᵢ·S_g − dC/dT = 0, ou seja, <strong>Fᵢ(dV_g/dT) = dC/dT</strong>;</li>
+<li>a quantidade ótima para o indivíduo, se ele comprar alguma, é aquela em que a taxa de ganho do grupo, multiplicada por sua fração, iguala a taxa de aumento do custo total;</li>
+<li>a nota 40 indica a condição de segunda ordem; a nota 41 trata do caso em que Fᵢ e S_g variam.</li>
+</ul>
+<p><strong>A condição de provisão.</strong> O que mais importa não é quanto será provido, mas se algo será provido. No ótimo individual, há presunção de provisão se <strong>Fᵢ &gt; C/V_g</strong>, isto é, se Vᵢ &gt; C: o ganho do indivíduo supera o custo total. Em outras palavras, o ganho do grupo deve exceder o custo total por uma margem maior do que aquela pela qual excede o ganho do indivíduo (V_g/C &gt; V_g/Vᵢ).</p>
+<p><strong>A aplicação ao mercado: Cournot.</strong> Seja T o preço, S_g o volume de vendas da indústria, Sᵢ o da empresa, custos marginais nulos e elasticidade E = −(T/S_g)(dS_g/dT). A empresa que age independentemente só restringe sua produção quando <strong>Fᵢ = E</strong>.</p>
+<ul>
+<li>Com elasticidade de 1/4, uma redução de 1% na produção eleva o preço em 4%. A empresa com um quarto da produção deveria parar de expandir.</li>
+<li>Com mil empresas iguais, a elasticidade teria de ser 1/1000 ou menor. Por isso não há lucros de equilíbrio em indústrias com muitas empresas.</li>
+<li>É a análise de Cournot, que se revela <strong>caso especial</strong> de uma teoria geral da relação entre os interesses do membro e os do grupo: a empresa só sustenta o preço quando o custo disso não excede sua parcela do ganho da indústria.</li>
+</ul>
+<p><strong>Duas perguntas para o indivíduo e duas para o grupo.</strong> Fora do mercado, a primeira unidade do bem é mais cara. O indivíduo precisa perguntar se o benefício total supera o custo total, o que depende dos totais, e quanto prover, o que depende dos valores marginais. Para o grupo, é preciso saber se ele se proverá do bem e se a quantidade será <strong>Pareto-ótima</strong>, o que exigiria dV_g/dT = dC/dT.</p>
+<p><strong>Subotimalidade.</strong> À primeira vista, como ΣFᵢ = 1, a soma das provisões individuais daria o ótimo do grupo, com o custo repartido na proporção dos benefícios. <strong>Não é assim.</strong> O que um indivíduo obtém para si vai automaticamente para os outros. Uma vez disponível a quantidade que o membro de maior Fᵢ compraria, ninguém mais tem incentivo para prover.</p>
+<ul>
+<li>“Just as there is a tendency for large groups to fail to provide themselves with any collective good at all, so there is a tendency in small groups toward a suboptimal provision.”</li>
+<li>A subotimalidade é tanto mais grave quanto menor o Fᵢ do maior membro. Logo, quanto mais membros, mais grave ela é: “groups with larger numbers of members will generally perform less efficiently”.</li>
+</ul>
+<p><strong>O papel da desigualdade.</strong> Fᵢ depende também do “tamanho” do membro: o dono de vastas propriedades economiza mais com o desconto no imposto do que o dono de um chalé. Grupos com membros desiguais tendem menos à subotimalidade e têm mais chance de se prover do bem. A nota 45 acrescenta que, no mercado, a presença de poucas grandes empresas entre muitas pequenas pode causar má alocação séria de recursos.</p>
+<p><strong>A “exploração do grande pelo pequeno”.</strong> O ônus não é repartido na proporção dos benefícios: o membro de maior Fᵢ arca com parcela desproporcional. “There is a systematic tendency for ‘exploitation’ of the great by the small!”</p>
+<ul>
+<li>A nota 47 lamenta as conotações morais da palavra, mas a mantém pelo uso corrente.</li>
+<li>A nota 46 ressalva que, com bens não monetários, seriam necessárias curvas de indiferença. Os efeitos-renda (lembrança de Zeckhauser) impediriam o maior membro de arcar com todo o ônus.</li>
+<li>A nota 48 trata da barganha. Num grupo pequeno, a ameaça do grande (“se você não prover mais, eu provejo menos”) é pouco crível, porque ele perde mais ao restringir. Além disso, o máximo que se extrai do pequeno é menor. A barganha tende aos mesmos resultados.</li>
+</ul>
+<p><strong>A condição de otimalidade.</strong> A provisão voluntária ótima exige que o <strong>custo marginal seja repartido exatamente na mesma proporção dos benefícios adicionais</strong>. Qualquer outra repartição gera subprovisão, e não sobreprovisão, porque quem paga mais do que sua parcela de benefício marginal para de contribuir antes do ótimo.</p>
+<ul>
+<li><strong>Arrendamento parcial na agricultura (nota 50).</strong> O arrendatário provê trabalho e insumos, o proprietário provê as benfeitorias, e ambos dividem a colheita. Cada um provê quantidade subótima de seus fatores, a menos que os custos sejam repartidos na proporção da produção. Isso talvez explique por que a reforma agrária aumenta a eficiência.</li>
+<li><strong>“Public squalor” em meio a “private splendor” (nota 51).</strong> A subprovisão de bens públicos pode ter explicação semelhante quando os beneficiários de gastos Pareto-ótimos formam um grupo menor que o dos tributados (Margolis, Head, Johansen).</li>
+<li><strong>Lindahl (nota 49).</strong> A teoria da “troca pública voluntária” de Lindahl poderia ser emendada com essa análise.</li>
+</ul>
+<p><strong>Gráfico.</strong> Uma figura mostra a faixa entre os níveis V e W em que o ganho individual supera o custo total. Qualquer quantidade nessa faixa seria provida, ainda que não seja a ótima para o indivíduo.</p>
+</section>
+<section id="resumo-não-técnico-da-seção-d" class="level3" data-number="29.2.5">
+<h3 data-number="29.2.5" class="anchored" data-anchor-id="resumo-não-técnico-da-seção-d"><span class="header-section-number">29.2.5</span> Resumo não técnico da seção D</h3>
+<ul>
+<li><strong>Grupos pequenos podem prover-se de bens coletivos sem coerção nem incentivos externos,</strong> porque algum membro obtém do bem um ganho pessoal maior que seu custo total. Isso é mais provável em grupos muito pequenos, em que cada membro recebe parcela substancial, e sobretudo em grupos <strong>desiguais</strong>, em que o membro de maior interesse tem mais chance de achar vantajoso pagar tudo sozinho.</li>
+<li><strong>Mesmo assim, a provisão é subótima,</strong> porque o indivíduo só recebe parte do benefício de cada gasto e para antes do ótimo; o que recebe de graça dos outros reduz ainda mais seu incentivo. Quanto maior o grupo, maior a distância do ótimo.</li>
+<li><strong>O maior membro arca com ônus desproporcional.</strong> O menor, ao receber de graça do maior mais do que compraria sozinho, não tem incentivo para contribuir.</li>
+<li><strong>Aplicações.</strong> A lógica não vale em todo arranjo institucional possível, mas ajuda a explicar:
+<ul>
+<li>por que <strong>países grandes arcam com parcelas desproporcionais</strong> das organizações multinacionais (ONU, OTAN), a popularidade do neutralismo entre os pequenos e as queixas de recursos insuficientes (nota 54, Olson e Zeckhauser);</li>
+<li>por que <strong>governos locais vizinhos</strong> proveem pouco de bens que transbordam entre jurisdições, como estradas e educação, com a cidade central pagando mais (nota 55);</li>
+<li>a liderança de preços e as desvantagens de ser a maior empresa.</li>
+</ul></li>
+<li><strong>Hume (nota 53).</strong> Hume já percebera que dois vizinhos drenam juntos um prado, mas mil pessoas não conseguem, “while each seeks a pretext to free himself of the trouble and expense”, e que a sociedade política remedeia isso. A lembrança foi de John Rawls.</li>
+<li><strong>Conclusão da seção:</strong> “the larger the group, the less it will further its common interests”.</li>
+</ul>
+</section>
+<section id="grupos-exclusivos-e-inclusivos" class="level3" data-number="29.2.6">
+<h3 data-number="29.2.6" class="anchored" data-anchor-id="grupos-exclusivos-e-inclusivos"><span class="header-section-number">29.2.6</span> Grupos “exclusivos” e “inclusivos”</h3>
+<p><strong>Atitude diante da entrada e da saída.</strong> Grupos de mercado e grupos fora do mercado diferem fundamentalmente aqui.</p>
+<ul>
+<li>A empresa quer impedir a entrada de novas empresas e quer que as existentes saiam. Seu ideal é o monopólio, e as empresas são rivais.</li>
+<li>Grupos fora do mercado que buscam bens coletivos geralmente querem o maior número possível de membros, porque o aumento não traz concorrência e pode reduzir custos. Associações quase sempre acolhem novos membros e às vezes tentam tornar a filiação compulsória.</li>
+</ul>
+<p><strong>A explicação.</strong> No mercado, o “bem coletivo” (o preço mais alto) tem <strong>oferta fixa</strong>: se uma empresa vende mais a esse preço, as outras vendem menos. Fora do mercado, o benefício não é fixo: qualquer número de pessoas pode aderir a um lobby sem reduzir os benefícios dos demais. Se uma empresa prospera, torna-se rival mais temível; se um membro de grupo fora do mercado prospera, pode passar a pagar parcela maior.</p>
+<ul>
+<li><strong>Bem coletivo exclusivo:</strong> de oferta fixa, leva o grupo a tentar reduzir seu tamanho.</li>
+<li><strong>Bem coletivo inclusivo:</strong> sua oferta se expande com o grupo.</li>
+</ul>
+<p>As notas 56 a 58 detalham a distinção:</p>
+<ul>
+<li>O clube social que dá status por ser “exclusivo” provê um bem como o preço supracompetitivo: se os “400” virassem “4000”, os ganhos dos novos seriam anulados pelas perdas dos antigos.</li>
+<li>Tratar o preço supracompetitivo como bem coletivo é uma técnica expositiva para mostrar paralelos e contrastes.</li>
+<li>Nos termos de Head, ambos os bens têm exclusão inviável. O exclusivo não tem conjunção de oferta; o inclusivo tem conjunção considerável.</li>
+<li>A “teoria econômica dos clubes” de Buchanan, desenvolvida independentemente, pergunta como o número de usuários afeta os membros.</li>
+</ul>
+<p><strong>A natureza depende do objetivo, não dos membros.</strong> As mesmas empresas formam grupo exclusivo quando restringem a produção e grupo inclusivo quando buscam tarifas ou impostos menores. Organizações que atuam nos dois planos têm <strong>atitudes ambivalentes</strong> diante de novos membros: sindicatos pregam a “solidariedade da classe operária” e a <em>closed shop</em>, mas criam regras de aprendizado que limitam a entrada em mercados específicos.</p>
+<ul>
+<li>A nota 59 explica por que sindicatos como os United Mine Workers elevaram salários mesmo reduzindo o emprego: buscam também bens inclusivos do governo, e salários altos aumentam o prestígio dos líderes e a atração em outros setores (John L. Lewis, CIO, District 50).</li>
+</ul>
+<p><strong>Participação e barganha.</strong></p>
+<ul>
+<li><strong>No grupo inclusivo,</strong> tenta-se incluir o maior número possível na ação organizada, mas não é essencial que todos participem, salvo em casos marginais, porque o não participante não retira o benefício dos que cooperam. A nota 61 ressalva que, se o bem não for público puro, os membros não aceitarão novos que não paguem cotas adequadas, mas o grupo continua inclusivo enquanto houver conjunção significativa.</li>
+<li><strong>No grupo exclusivo</strong> que busca colusão, ainda que tácita, paradoxalmente é quase sempre essencial <strong>100% de participação</strong>. Um único não participante pode expandir a produção ao preço mais alto até capturar todo o benefício, pois o que ele ganha os outros perdem. A nota 62 ressalva custos marginais muito íngremes.</li>
+<li><strong>Consequência:</strong> a exigência de participação integral equivale a uma <strong>regra de unanimidade</strong> num sistema de votação. Todo <em>holdout</em> tem poder de barganha extraordinário, todos tentam sê-lo, e a ação grupal torna-se menos provável e muito mais cheia de barganha (nota 63, Buchanan e Tullock).</li>
+<li><strong>Oligopólio.</strong> Nos grupos exclusivos pequenos, cada empresa é ao mesmo tempo rival e colaboradora indispensável, teme “price wars” e tenta prever as reações das outras. Daí a intensidade da interação oligopolística, conhecida dos economistas.</li>
+<li><strong>Nos grupos inclusivos, mesmo pequenos,</strong> a barganha e a interação estratégica são muito menos comuns, porque ninguém quer eliminar ninguém e a unanimidade não é exigida. A hipótese de comportamento independente os descreve razoavelmente bem.</li>
+<li>A nota 60 rejeita a aplicação da teoria das coalizões mínimas vencedoras de Riker, válida só em situações de soma zero, que não é o caso nem dos bens inclusivos nem dos exclusivos.</li>
+</ul>
+</section>
+<section id="uma-taxonomia-dos-grupos" class="level3" data-number="29.2.7">
+<h3 data-number="29.2.7" class="anchored" data-anchor-id="uma-taxonomia-dos-grupos"><span class="header-section-number">29.2.7</span> Uma taxonomia dos grupos</h3>
+<p><strong>A faixa de indeterminação.</strong> Há uma faixa de tamanho em que a interação estratégica é importante: o grupo não é tão pequeno que alguém compre o bem sozinho, mas é pequeno o bastante para que a contribuição ou omissão de cada um afete perceptivelmente os demais. Se alguém deixa de pagar, o custo dos outros sobe visivelmente; eles podem parar de contribuir, e o bem deixa de ser provido. Antevendo isso, o primeiro pode continuar pagando, ou não. Como no oligopólio, “the result is indeterminate”, e não há solução geral determinada nesse nível de abstração.</p>
+<ul>
+<li><strong>Logrolling (nota 64).</strong> O oligopólio se assemelha à troca de votos legislativa. Cada legislador de interesse especial quer o apoio dos outros dando o mínimo em troca; todos ganhariam com o acordo, mas a competição de estratégias pode impedi-lo.</li>
+</ul>
+<p><strong>As três faixas.</strong></p>
+<ul>
+<li><strong>Grupo pequeno</strong> em que um membro ganharia mais pagando tudo do que ficando sem o bem: há presunção de provisão.</li>
+<li><strong>Grupo</strong> em que ninguém pagaria sozinho, mas cada contribuição tem efeito perceptível: o resultado é indeterminado (nota 65: Fᵢ &lt; C/V_g em todos os pontos).</li>
+<li><strong>Grupo grande</strong> em que nenhuma contribuição faz diferença perceptível: “it is certain that a collective good will not be provided unless there is coercion or some outside inducements”.
+<ul>
+<li>A nota 66 refuta a proposta de um plebiscito com a condição de que o bem só será provido com adesão unânime. O indivíduo só teria incentivo se sua adesão fosse decisiva, e então qualquer um poderia ser <em>holdout</em> e pedir suborno.</li>
+</ul></li>
+</ul>
+<p><strong>O critério é a perceptibilidade.</strong> A distinção entre o grupo que definitivamente não se proverá e o de tamanho oligopolístico depende de haver <strong>interdependência perceptível</strong> entre dois ou mais membros. Isso depende sobretudo, mas não só, do número. Grupos com interesses muito desiguais e bens muito valiosos em relação ao custo têm mais chance. O critério é o mesmo para grupos de mercado e de fora dele.</p>
+<ul>
+<li>A nota 67 define a “perceptibilidade” pelo conhecimento e pelos arranjos efetivamente existentes. Um grupo organizado poderia divulgar as contribuições de cada um, mas Olson não conhece grupo que tenha feito muito nesse sentido além de melhorar a informação. Ele não dá à “perceptibilidade artificial” o peso que Rothenberg lhe dá.</li>
+</ul>
+<p><strong>Quando a organização é necessária.</strong></p>
+<ul>
+<li><strong>No menor tipo de grupo,</strong> a ação unilateral basta. Um acordo pode repartir custos ou aumentar a provisão, mas não é indispensável.</li>
+<li><strong>Em qualquer grupo maior,</strong> nenhum bem coletivo é obtido sem acordo, coordenação ou organização. No grupo oligopolístico, ao menos coordenação tácita.</li>
+<li><strong>Quanto maior o grupo,</strong> mais acordo e organização são necessários. Pode bastar um subconjunto, mas localizá-lo e organizá-lo é mais difícil, e seus membros tendem a barganhar com os outros para dividir o ônus. <strong>Os custos de organização são função crescente do número de membros</strong>, embora o custo por pessoa possa não subir, por economias de escala.</li>
+<li><strong>Grupos já organizados</strong> para outro fim já arcam com esses custos, e sua capacidade se explica em parte pelo que os permitiu organizar-se.</li>
+</ul>
+<p><strong>Os custos de organização.</strong> Distinguem-se dos custos diretos do bem: são custos de comunicação, de barganha e de criação, pessoal e manutenção da organização formal. Não se obtém uma quantidade infinitesimal de organização, e há um custo mínimo inicial, maior quanto maior o grupo. Somado aos custos iniciais técnicos, ele torna a primeira unidade do bem muito cara, por mais imensos que sejam os benefícios.</p>
+<p><strong>Três fatores cumulativos impedem os grupos grandes de promover seus interesses.</strong></p>
+<ol type="1">
+<li>Quanto maior o grupo, menor a fração do benefício total que cabe a quem age no interesse do grupo, e maior a distância do ótimo.</li>
+<li>Quanto maior o grupo, menor a probabilidade de um indivíduo ou pequeno subconjunto ganhar o suficiente para arcar com o bem, isto é, menor a probabilidade de interação oligopolística.</li>
+<li>Quanto maior o grupo, maiores os custos de organização, e mais alto o obstáculo a vencer antes de obter qualquer quantidade do bem.</li>
+</ol>
+<p>Por isso, “very large groups normally will not, in the absence of coercion or separate, outside incentives, provide themselves with even minimal amounts of a collective good”.</p>
+<ul>
+<li><strong>A exceção da nota 68.</strong> É logicamente concebível, mas empiricamente trivial, que um bem muito barato, provido por um membro de grupo pequeno, continue provido quando milhões entram no grupo, com provisão incrivelmente subótima. Olson recusa a saída de definir como “pequeno” todo grupo que se provê, porque isso tornaria a teoria <strong>tautológica e irrefutável</strong>. Prefere a hipótese empírica de que os bens dos grandes grupos custam mais do que a pequena fração do benefício de cada um.</li>
+</ul>
+<p><strong>A classificação.</strong> No mercado, Olson e McFarland distinguiram monopólio puro, oligopólio (homogêneo ou diferenciado) e “competição atomística” (pura ou monopolística). Fora do mercado:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Mercado</th>
+<th>Fora do mercado</th>
+<th>Característica</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Monopólio puro</td>
+<td>Indivíduo buscando um bem não coletivo</td>
+<td>sem externalidades</td>
+</tr>
+<tr class="even">
+<td>Oligopólio</td>
+<td><strong>Grupo privilegiado</strong></td>
+<td>algum membro tem incentivo para prover o bem mesmo arcando com tudo; presunção de provisão, possivelmente sem organização alguma</td>
+</tr>
+<tr class="odd">
+<td>Oligopólio</td>
+<td><strong>Grupo intermediário</strong></td>
+<td>ninguém provê sozinho, mas a contribuição de cada um é percebida; o bem pode ou não ser obtido, e nunca sem coordenação</td>
+</tr>
+<tr class="even">
+<td>Competição atomística</td>
+<td><strong>Grupo latente</strong></td>
+<td>ninguém é afetado significativamente pela contribuição de outro; não há incentivo para contribuir</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>A nota 70 admite que um grupo privilegiado poderia falhar por barganha mal-sucedida, cada um esperando que os outros paguem, mas é improvável que o erro persista. A nota 71 cita Simmel sobre o caráter misto das estruturas intermediárias.</li>
+</ul>
+<p><strong>Os incentivos seletivos.</strong> No grupo latente, “only a separate and ‘selective’ incentive will stimulate a rational individual […] to act in a group-oriented way”. O incentivo deve operar não indiscriminadamente, como o bem coletivo, mas seletivamente, tratando de modo diferente quem contribui e quem não contribui. Pode ser:</p>
+<ul>
+<li><strong>negativo:</strong> coerção, punindo quem não arca com sua parcela;</li>
+<li><strong>positivo:</strong> recompensa a quem age no interesse do grupo.</li>
+</ul>
+<p>Um grupo latente levado a agir é um <strong>grupo latente “mobilizado”</strong>. Os grandes grupos são “latentes” porque têm um poder latente que só se realiza com incentivos seletivos.</p>
+<ul>
+<li>A nota 72 define rigorosamente: a coerção deixa o indivíduo numa curva de indiferença inferior àquela em que estaria se tivesse pago sua parcela; o incentivo positivo deixa quem paga e recebe a recompensa numa curva superior àquela em que estaria sem pagar e sem a recompensa. Incentivos de valor menor que a parcela de custo não mobilizam.</li>
+<li>A nota 73 distingue seu uso de “mobilização” do de Deutsch.</li>
+</ul>
+<p><strong>Conclusão do capítulo.</strong> O tamanho é um dos fatores determinantes. “Small groups will further their common interests better than large groups.” Os grupos pequenos diferem dos grandes não só quantitativa mas <strong>qualitativamente</strong>, e a existência das grandes associações não se explica pelos mesmos fatores que explicam a dos grupos pequenos.</p>
+</section>
+</section>
+<section id="tamanho-e-comportamento-do-grupo-cap.-ii" class="level2" data-number="29.3">
+<h2 data-number="29.3" class="anchored" data-anchor-id="tamanho-e-comportamento-do-grupo-cap.-ii"><span class="header-section-number">29.3</span> Tamanho e comportamento do grupo (cap. II)</h2>
+<section id="coerência-e-eficácia-dos-grupos-pequenos" class="level3" data-number="29.3.1">
+<h3 data-number="29.3.1" class="anchored" data-anchor-id="coerência-e-eficácia-dos-grupos-pequenos"><span class="header-section-number">29.3.1</span> Coerência e eficácia dos grupos pequenos</h3>
+<p>A maior eficácia dos grupos relativamente pequenos, privilegiados e intermediários, aparece na observação e na experiência.</p>
+<ul>
+<li><strong>Reuniões numerosas.</strong> Não decidem com rapidez nem cuidado. O participante sabe que seu esforço pouco muda o resultado e que será afetado da mesma forma de qualquer jeito, então não estuda as questões. As decisões da reunião são bens públicos aos participantes. Por isso as organizações recorrem a comitês, subcomitês e pequenos grupos de liderança, que passam a ter papel crucial.</li>
+<li><strong>John James.</strong> Grupos e subgrupos que “tomam ação” são muito menores que os que não tomam: em média 6,5 contra 14 membros num grande banco, cujo secretário escreveu que comitês devem ser pequenos quando se espera ação e grandes quando se buscam pontos de vista. Subcomitês do Senado americano tinham 5,4 membros, os da Câmara 7,8, os do governo do Oregon 4,7 e os da prefeitura de Eugene 5,3. O poder no Congresso e nos legislativos estaduais reside “to a remarkable, and what is to many an alarming degree” nas comissões (nota 2, Gross e Griffith; nota 3, a lei de Parkinson sobre o comitê ideal de cinco membros).</li>
+<li><strong>A. Paul Hare.</strong> Em experimentos controlados, grupos de cinco meninos tiveram desempenho geralmente superior aos de doze.</li>
+<li><strong>Simmel:</strong> “small, centripetally organized groups usually call on and use all their energies, while in large groups, forces remain much oftener potential”. Na nota 5, Simmel observa que sociedades socialistas só deram certo em grupos muito pequenos.</li>
+<li><strong>A sociedade de pessoas.</strong> Funciona com poucos sócios e fracassa com muitos. O lucro, repartido em percentuais prefixados, é bem coletivo dos sócios, e o incentivo de cada um diminui com o número. A nota 6 ressalva os sócios capitalistas e a responsabilidade ilimitada.</li>
+<li><strong>A grande corporação.</strong> A autonomia da administração diante de milhares de acionistas, em contraste com a subordinação dela na empresa de poucos acionistas, ilustra o problema.
+<ul>
+<li>Os acionistas têm poder legal e interesse coletivo em destituir uma administração que sirva a si mesma, mas o acionista típico provavelmente fracassaria, e o êxito beneficiaria sobretudo os outros. A renda da corporação é bem coletivo, e ele, como membro de grupo latente, não tem incentivo para contestar a administração, “however inept or corrupt it might be”.</li>
+<li>A exceção é quem quer o cargo e as vantagens para si, porque não busca um bem coletivo. Por isso a maioria das tentativas de derrubar administrações parte de quem quer assumi-las.</li>
+<li>Corporações de poucos acionistas são controladas de jure e de fato (nota 7: Berle e Means, Livingston, Florence).</li>
+</ul></li>
+<li><strong>Evidência histórica: Homans.</strong> Em <em>The Human Group</em>, o pequeno grupo, cujos membros se conhecem diretamente, sempre conseguiu coesão. As civilizações (Egito, Mesopotâmia, Índia, China, Greco-Roma) entraram em colapso, perderam organizações formais e técnicas por falta de cooperação em larga escala e regrediram a uma “Dark Age” em que “the mutual hostility of small groups is the condition of the internal cohesion of each one”. “At the level of the tribe or group, society has always found itself able to cohere.”</li>
+</ul>
+<p><strong>A divergência com Homans.</strong> A durabilidade dos pequenos grupos confirma a teoria, mas a conclusão de Homans não segue. Ele infere que a civilização deve conservar “some of the features of the small group itself”, supondo que os <em>métodos</em> do pequeno grupo são mais eficazes. Para Olson, o pequeno grupo está numa <strong>posição estruturalmente vantajosa</strong> desde o início, porque alguns de seus membros têm incentivo para que ele não fracasse. O grande grupo não encontra os incentivos do grupo refletidos nos indivíduos e <strong>não pode evitar o fracasso copiando os métodos do pequeno</strong>. A nota 11 acrescenta que a diferença entre grupos latentes e pequenos é só um dos fatores da instabilidade dos antigos impérios.</p>
+</section>
+<section id="problemas-das-teorias-tradicionais" class="level3" data-number="29.3.2">
+<h3 data-number="29.3.2" class="anchored" data-anchor-id="problemas-das-teorias-tradicionais"><span class="header-section-number">29.3.2</span> Problemas das teorias tradicionais</h3>
+<p><strong>A transposição de resultados.</strong> A crença de Homans tem muito em comum com o pressuposto de parte da pesquisa sobre pequenos grupos: a de que seus resultados, experimentalmente convenientes, se aplicam aos grandes grupos multiplicando-os por um fator de escala (Lewin, Kelley e Thibaut, Hare, Verba). Se as distinções entre grupos privilegiados, intermediários e latentes têm sentido, esse pressuposto é injustificado quando há interesse coletivo:</p>
+<ul>
+<li>o grupo privilegiado provavelmente terá suas necessidades coletivas atendidas;</li>
+<li>o intermediário tem chance razoável;</li>
+<li>o latente não age conforme seus interesses comuns enquanto seus membros forem livres para buscar seus interesses individuais.</li>
+</ul>
+<p><strong>As associações voluntárias.</strong> A teoria tradicional explica a participação nelas pela “diferenciação estrutural”: as funções dos pequenos grupos primários passam a grandes associações. Mas, rejeitado o “joiner instinct”, como se recrutam os membros?</p>
+<ul>
+<li>Por mais benéficas que sejam as funções, “there is no incentive for any individual in a latent group to join such an association”. Não há presunção de que um grupo latente se organize para cumprir uma função, por mais importante que seja.</li>
+<li>A teoria erra ao supor que grupos latentes agem por propósitos funcionais como os pequenos. A existência das grandes organizações deve ser explicada por <strong>fatores diferentes</strong>.</li>
+<li>A teoria também contraria a evidência empírica de baixa participação em grandes organizações (nota 14).</li>
+<li>A nota 13 esclarece que o argumento não exige interesses monetários ou materiais.</li>
+</ul>
+<p><strong>O consenso.</strong> Supõe-se muitas vezes que o determinante crucial da coesão e da ação grupal é o grau de consenso. A falta de consenso prejudica a ação, mas o consenso perfeito, tanto sobre o desejo do bem quanto sobre os meios, não garante a ação.</p>
+<ul>
+<li>Num grande grupo latente não haverá tendência à organização voluntária “even if there is perfect consensus”.</li>
+<li>O livro <strong>supõe consenso perfeito</strong>. É uma hipótese irrealista, mas que torna os resultados mais fortes: se a ação racional voluntária não organiza um grupo latente nem com consenso perfeito, <em>a fortiori</em> não o fará no mundo real, onde o consenso é incompleto.</li>
+<li>É essencial distinguir os obstáculos devidos à falta de consenso daqueles devidos à <strong>falta de incentivos individuais</strong>.</li>
+</ul>
+</section>
+<section id="incentivos-sociais-e-comportamento-racional" class="level3" data-number="29.3.3">
+<h3 data-number="29.3.3" class="anchored" data-anchor-id="incentivos-sociais-e-comportamento-racional"><span class="header-section-number">29.3.3</span> Incentivos sociais e comportamento racional</h3>
+<p><strong>Incentivos sociais são seletivos.</strong> Os incentivos econômicos não são os únicos: há desejo de prestígio, respeito, amizade e outros objetivos sociais e psicológicos. Num pequeno grupo de amigos ou membros de um clube, quem deixasse o ônus aos outros poderia perder socialmente mais do que ganha economicamente, com pressão social ou exclusão.</p>
+<p>Isso <strong>não contradiz a análise; reforça-a</strong>. Status e aceitação social são bens <strong>individuais, não coletivos</strong>. Sanções e recompensas sociais são <strong>incentivos seletivos</strong>, porque distinguem entre indivíduos: o recalcitrante pode ser ostracizado, e o cooperativo, convidado ao “charmed circle”. Barnard, Clark e Wilson e Simon analisam os incentivos sociais como os monetários (nota 16).</p>
+<p><strong>Incentivos morais (nota 17).</strong> Também há incentivos eróticos, psicológicos e morais, mas eles só mobilizam um grupo latente na medida em que funcionem como incentivos seletivos. A culpa ou a perda de autoestima de quem viola seu código moral só ajuda se atingir quem não contribuiu e não quem contribuiu. A análise mostra a necessidade de tal código ou de outro incentivo seletivo.</p>
+<p>Olson não usará explicações morais no livro, por três razões:</p>
+<ol type="1">
+<li>é impossível provar empiricamente a motivação, e isso tornaria a teoria não testável;</li>
+<li>elas são desnecessárias, porque há explicações suficientes por outros fatores;</li>
+<li>a maioria dos grupos de pressão trabalha explicitamente em benefício próprio.</li>
+</ol>
+<p>Grupos “afetivos”, como família e amizade, seriam melhor estudados por outras teorias.</p>
+<p><strong>Pressão social só funciona em grupos pequenos.</strong> A pressão social opera em geral só onde há contato face a face.</p>
+<ul>
+<li>Num oligopólio, há ressentimento contra o “chiseler” que corta preços. Em concorrência perfeita, quem mais vende é admirado: o fazendeiro mais produtivo, que mais contribui para baixar o preço, tem o status mais alto.</li>
+<li><strong>Primeira razão:</strong> no grupo latente, a ação de cada um não importa, e seria inútil hostilizar o recalcitrante.</li>
+<li><strong>Segunda razão:</strong> no grupo grande ninguém conhece todos, e ele não é um grupo de amizade. O fazendeiro não mede seu status pelo grupo com quem compartilha o interesse coletivo.</li>
+</ul>
+<p><strong>A exceção: o grupo “federal”.</strong> Um grande grupo dividido em pequenos grupos, cada um com razão para se unir aos outros numa federação, pode usar incentivos sociais. Se a organização central presta algum serviço às pequenas, estas podem usar seus incentivos sociais para levar seus membros a contribuir. Organizações que usam incentivos sociais seletivos para mobilizar grupos latentes <strong>devem ser federações de grupos menores</strong>.</p>
+<p>Os grupos privilegiados e intermediários são, portanto, “twice blessed”: têm incentivos econômicos e talvez sociais. O grande grupo latente sempre tem mais gente do que se pode conhecer e, salvo em federações, não desenvolve pressões sociais. A história das indústrias competitivas americanas confirma isso, e o resultado enfraquece ainda mais a teoria tradicional.</p>
+<p><strong>Pressão pela mídia de massa (nota 18).</strong> Uma propaganda contínua poderia gerar pressões semelhantes às face a face, mas o grupo precisa estar organizado para financiá-la, e pode não se organizar sem ela. Dificilmente ela é fonte independente de ação: seria improvável persuadir fazendeiros a restringir a produção sem fundos cativos. E o próprio Estado não se sustenta sem compulsão.</p>
+</section>
+<section id="o-argumento-não-depende-do-egoísmo" class="level3" data-number="29.3.4">
+<h3 data-number="29.3.4" class="anchored" data-anchor-id="o-argumento-não-depende-do-egoísmo"><span class="header-section-number">29.3.4</span> O argumento não depende do egoísmo</h3>
+<p><strong>A objeção.</strong> Mesmo sem pressão social, as pessoas poderiam agir de forma desprendida. A objeção é irrelevante, porque o conceito de grupo latente <strong>não pressupõe egoísmo</strong>, apenas <strong>racionalidade</strong>.</p>
+<ul>
+<li>Mesmo quem negligenciasse inteiramente seus interesses não contribuiria racionalmente para um bem coletivo num grande grupo, porque sua contribuição seria imperceptível.</li>
+<li>O fazendeiro altruísta que pusesse os interesses dos outros acima dos seus não restringiria a produção, sabendo que seu sacrifício não traria benefício perceptível a ninguém. Destinaria sua filantropia a algo com efeito perceptível.</li>
+<li>“A man who tried to hold back a flood with a pail would probably be considered more of a crank than a saint.” É possível baixar infinitesimalmente o nível do rio com um balde, assim como um fazendeiro pode elevar infinitesimalmente o preço, mas o efeito é imperceptível, e quem se sacrifica assim pode nem receber o elogio devido ao altruísmo.</li>
+</ul>
+<p>A única exigência é que o comportamento seja <strong>racional</strong>: que os objetivos, egoístas ou não, sejam perseguidos por meios eficientes e eficazes. A nota 19 acrescenta que organizações econômicas como sindicatos e grupos de pressão declaram servir a seus próprios grupos, não a outros, e dificilmente atrairiam membros inteiramente desprendidos. O comportamento autointeressado pode, de fato, ser comum nelas (Buchanan e Tullock, Downs).</p>
+<p><strong>Conclusão do capítulo.</strong> Os argumentos justificam tratar separadamente grupos grandes e pequenos. Não são ataques às interpretações anteriores, mas exigem elaborar as explicações das grandes associações. Para aceitar o argumento central, basta conceder que <strong>grandes grupos latentes não se organizam para a ação coordenada só porque, como grupo, têm razão para isso</strong>, embora isso possa valer para grupos menores. O restante do livro mostrará que a maioria das grandes organizações econômicas americanas teve de desenvolver <strong>instituições especiais</strong> para resolver o problema da filiação imposto pela escala de seus objetivos.</p>
+</section>
+</section>
+<section id="observações-conclusivas" class="level2" data-number="29.4">
+<h2 data-number="29.4" class="anchored" data-anchor-id="observações-conclusivas"><span class="header-section-number">29.4</span> Observações conclusivas</h2>
+<ul>
+<li><strong>A inversão da teoria dos grupos.</strong> A contribuição central é romper a inferência, implícita em Bentley, Truman e na teoria pluralista, de que interesses comuns geram ação comum. Para Olson, o interesse comum é justamente a fonte do problema: o caráter coletivo do benefício elimina o incentivo individual para contribuir. Membros racionais de grandes grupos não agirão em seu interesse comum.</li>
+<li><strong>A generalidade da noção de bem coletivo.</strong> Ao identificar o cumprimento de <em>qualquer</em> interesse comum com a provisão de um bem público, Olson unifica mercado, Estado, sindicatos, lobbies, corporações e alianças militares num mesmo esquema. A teoria de Cournot torna-se caso particular dela, e a analogia entre o grupo latente e a concorrência perfeita é estrutural.</li>
+<li><strong>O tamanho como variável qualitativa.</strong> O resultado mais forte é que grupos pequenos e grandes diferem em natureza. O que decide é a perceptibilidade da contribuição individual, combinada com a desigualdade de interesses e os custos de organização. A tipologia privilegiado, intermediário e latente decorre daí, e sustenta a crítica tanto à teoria tradicional quanto à transposição de resultados de pequenos grupos.</li>
+<li><strong>Incentivos seletivos como chave explicativa.</strong> Grupos latentes só agem quando “mobilizados” por coerção ou benefícios privados. Isso prepara a tese do restante do livro: as grandes organizações existentes se sustentam por subprodutos e compulsão, não pelo bem coletivo que perseguem. Os incentivos sociais e morais são incorporados como seletivos, não como refutações.</li>
+<li><strong>Resultados contraintuitivos.</strong> A “exploração do grande pelo pequeno”, a subprovisão mesmo nos grupos pequenos, a exigência de unanimidade nos grupos exclusivos e a irrelevância do consenso perfeito e do altruísmo para os grupos latentes mostram o alcance da lógica, com aplicações à OTAN, aos governos locais, ao arrendamento agrícola e à governança corporativa.</li>
+<li><strong>Rigor metodológico.</strong> Olson recusa definições tautológicas, sustentando a refutabilidade da teoria pela hipótese empírica sobre os custos. Exclui explicações morais por serem não testáveis, e trabalha sob consenso perfeito para fortalecer <em>a fortiori</em> suas conclusões.</li>
+<li><strong>Lacunas do material.</strong> O PDF começa diretamente na seção A do cap. I, sem eventual matéria introdutória anterior. As remissões a capítulos posteriores (os “special institutions” das grandes organizações, as pp.&nbsp;159–162 e a nota 94 citadas) foram registradas só como aparecem. O gráfico da seção D foi descrito a partir do texto, e algumas fórmulas foram reconstituídas do OCR.</li>
+</ul>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../notes/28_aula11.html" class="pagination-link" aria-label="Fichamento">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">28</span>&nbsp; <span class="chapter-title">Fichamento</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../notes/30_aula12.html" class="pagination-link" aria-label="Fichamento">
+        <span class="nav-page-text"><span class="chapter-number">30</span>&nbsp; <span class="chapter-title">Fichamento</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

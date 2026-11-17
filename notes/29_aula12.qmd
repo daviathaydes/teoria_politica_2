@@ -1,0 +1,353 @@
+# Fichamento
+
+**Referência:** OLSON, Mancur (1965). *The Logic of Collective Action: Public Goods and the Theory of Groups*. Cambridge: Harvard University Press. Cap. I, "A Theory of Groups and Organizations" (pp. 5–52); Cap. II, "Group Size and Group Behavior" (pp. 53–65).
+
+## Síntese
+
+Os dois capítulos formam o núcleo teórico do livro. Olson ataca o pressuposto, difundido na ciência política e na sociologia, de que grupos de indivíduos com interesses comuns tendem a agir para promovê-los.
+
+**O ponto de partida.** As organizações existem para promover os interesses **comuns** de seus membros. Alcançar um interesse comum equivale a prover um **bem coletivo** (ou público), definido pela impossibilidade prática de excluir do consumo quem não pagou. Daí o problema central: todos têm interesse em obter o bem, mas ninguém tem interesse em arcar com seu custo, já que o recebe de qualquer forma.
+
+**A analogia com o mercado.** A empresa em concorrência perfeita não restringe a produção para elevar o preço da indústria. Pela mesma razão, o indivíduo racional num grupo grande não contribui para a organização que trabalha em seu favor. Nem o Estado, com todos os recursos emocionais do patriotismo, sobrevive de contribuições voluntárias.
+
+**A formalização.** Um modelo simples mostra quando um bem coletivo será provido. Isso acontece se algum membro obtém uma fração do ganho total grande o bastante para que valha a pena pagar sozinho por ele (Fᵢ > C/V_g). Mesmo nos grupos pequenos, a provisão é **subótima** e o ônus recai desproporcionalmente sobre o maior membro: há "exploração do grande pelo pequeno".
+
+**A tipologia.** Olson distingue bens coletivos **exclusivos** (de oferta fixa, típicos do mercado) e **inclusivos** (típicos de grupos fora do mercado). Os grupos se dividem em:
+
+- **privilegiados**, em que o bem provavelmente será provido;
+- **intermediários**, em que o resultado é indeterminado e exige coordenação;
+- **latentes**, em que o bem não será provido sem **incentivos seletivos**, negativos (coerção) ou positivos.
+
+Três fatores cumulativos impedem os grupos grandes de agir: a fração decrescente do benefício, a menor probabilidade de interação oligopolística e os custos crescentes de organização. Os grupos pequenos diferem dos grandes não só em grau, mas em natureza.
+
+**O cap. II** reúne evidências empíricas e históricas da maior eficácia dos grupos pequenos: comitês, sociedades de pessoas, a separação entre propriedade e controle nas grandes corporações, a durabilidade histórica do pequeno grupo segundo Homans. Com isso, critica a teoria tradicional dos grupos: as associações voluntárias, o papel do consenso e a ideia de que se possa transpor resultados de pequenos grupos para grandes. Mostra ainda que os **incentivos sociais** são incentivos seletivos que operam basicamente nos grupos pequenos ou em federações deles. O argumento não depende do egoísmo, só da racionalidade.
+
+## Uma teoria dos grupos e das organizações (cap. I)
+
+### O propósito das organizações
+
+Olson começa pelo propósito das organizações. Um propósito característico da maioria delas, e de quase todas as que têm dimensão econômica importante, é **promover os interesses de seus membros**.
+
+- Algumas organizações falham nisso por ignorância ou servem só aos fins da liderança. A nota 2 cita Weber sobre a organização que sobrevive porque algum funcionário vive dela. Mas organizações que não servem aos membros tendem a perecer.
+- A ideia é antiga: Aristóteles ("political association [...] for the sake of the general advantages it brings"), Festinger ("attaining something by means of this membership") e Laski ("associations exist to fulfill purposes which a group of men have in common").
+- Os exemplos: sindicatos buscam salários maiores; organizações agrícolas, legislação favorável; cartéis, preços mais altos; a corporação, os interesses dos acionistas; o Estado, os interesses comuns dos cidadãos, embora na era nacionalista ele tenha ambições próprias.
+- A nota 6 exclui do foco as organizações filantrópicas e religiosas e se aproxima do "grupo associativo" de Weber, fundado em acordo racionalmente motivado, por oposição ao "grupo comunal" baseado em afeto, como a família. A nota 7 esclarece que os membros da corporação são os acionistas, não os empregados.
+
+**O que define o interesse comum.** Os interesses que essas organizações promovem são, em geral, **comuns**. Interesses puramente individuais são promovidos com mais eficiência pela ação individual: "there would, for example, be no point in forming an organization simply to play solitaire". A função característica das organizações é promover os interesses comuns de grupos, porque nesse caso a ação individual não consegue promovê-los, ou não o faz de modo adequado.
+
+- MacIver: "every organization presupposes an interest which its members all share".
+- Na teoria dos "grupos de pressão", grupo é "a number of individuals with a common interest". Bentley: "there is no group without its interest". Cattell: "every group has its interest". É esse o sentido adotado.
+- Os membros também têm interesses puramente individuais. Todo sindicalizado quer salários maiores, mas cada um tem interesse próprio em sua renda pessoal.
+- A nota 11 diz que o pressuposto não ignora o conflito interno: as facções têm algum interesse comum (por que mais manteriam a organização?) e interesses comuns próprios, inclusive o de derrotar outras facções. Cada uma é analisada como unidade com interesse comum.
+
+### Bens públicos e grupos grandes
+
+**A analogia com o mercado competitivo.** As empresas de uma indústria em concorrência perfeita têm um interesse comum num preço mais alto, porque o preço é uniforme, e interesses antagônicos quanto à produção, porque cada uma quer vender o máximo.
+
+- Suponha-se que o preço supere o custo marginal e que a demanda da indústria seja inelástica. Cada empresa expande a produção, o preço cai, e a receita total da indústria diminui. Cada uma maximizou seu lucro, e todas ficaram pior.
+- A razão: em concorrência perfeita, cada empresa é tão pequena que ignora o efeito de sua produção sobre o preço. Se restringisse a produção prevendo a queda, perderia ainda mais, porque o preço cairia de qualquer modo e ela venderia menos. A empresa recebe apenas uma pequena parcela do benefício de sua própria restrição.
+- **O ponto central:** embora todas tenham interesse comum num preço mais alto, "it is in the interest of each firm that the other firms pay the cost".
+- Só a intervenção externa impede essa queda: preços mínimos, tarifas, acordos de cartel.
+
+**O paralelo com o lobby.** Para obter ajuda governamental, os produtores precisam formar um grupo de pressão: campanha, dinheiro, relações públicas, organizadores profissionais de reuniões "espontâneas", cartas a congressistas. Na nota 16, a National Association of Manufacturers gastou mais de 4,6 milhões de dólares em 1947, e a American Medical Association gastou o mesmo contra o seguro-saúde compulsório.
+
+- "Just as it was not rational for a particular producer to restrict his output [...] so it would not be rational for him to sacrifice his time and money to support a lobbying organization."
+- Uma organização que trabalhe para um grupo grande "would get no assistance from the rational, self-interested individuals in that industry", mesmo que todos estejam convencidos de que o programa os beneficia.
+- Os lobbies poderosos com apoio de massa existentes não obtêm esse apoio por suas conquistas legislativas, mas por outras razões, que o livro examinará adiante.
+
+**Primeira objeção: "se eu não contribuir, os outros também não".** O argumento seria igualmente válido para dizer que os preços em concorrência perfeita nunca cairiam abaixo do nível de monopólio, porque cada empresa preveria a reação das outras. Isso não acontece. Quando o número é grande, ninguém percebe o efeito de uma empresa, nem a saída de um contribuinte, e por isso ninguém muda seus planos.
+
+**Segunda objeção: organizações têm elementos emocionais e ideológicos.** O teste é o **Estado nacional**. O patriotismo é o motivo não econômico mais forte de lealdade organizacional; há ideologias, religião, língua e cultura comuns; a lei e a ordem são pré-requisito de toda atividade econômica. Ainda assim, "no major state in modern history has been able to support itself through voluntary dues or contributions". Os impostos, compulsórios por definição, são necessários e tão certos quanto a morte. Se o Estado não consegue financiar-se voluntariamente, as grandes organizações privadas também terão dificuldade.
+
+- A nota 19 cita Weber: a massa dos homens não age por motivos puramente ideológicos em favor de outros, e "it is an induction from experience that they cannot do so and never will". Parsons e Smelser vão além, postulando desempenho proporcional a recompensas e sanções.
+
+**Definição de bem coletivo.** O Estado precisa de impostos porque seus serviços fundamentais, como defesa, polícia e ordem jurídica, são como o preço mais alto: "must be available to everyone if they are available to anyone". Um bem coletivo, comum ou público é "any good such that, if any person Xᵢ in a group X₁, …, Xᵢ, …, Xₙ consumes it, it cannot feasibly be withheld from the others in that group".
+
+A nota 21 detalha a definição:
+
+- O bem coletivo só se define em relação a um grupo específico. O mesmo bem pode ser coletivo para uns e privado para outros: um desfile é coletivo para os moradores de prédios no trajeto e privado para quem compra ingresso na arquibancada.
+- O critério é a **inviabilidade de exclusão**. Não é preciso impossibilidade técnica: basta inviabilidade econômica (Head, Musgrave).
+- A **conjunção de oferta** (*jointness*), cujo caso polar é o bem público puro de Samuelson, em que o consumo de um não reduz o dos outros, não é atributo necessário. Ao menos um tipo de bem coletivo examinado não tem conjunção alguma, mas a maioria tem bastante.
+
+**A tese generalizadora.** Os estudiosos de finanças públicas negligenciaram que "the achievement of any common goal or the satisfaction of any common interest means that a public or collective good has been provided for that group". Se a meta é comum, ninguém do grupo é excluído de seu benefício.
+
+- "It is of the essence of an organization that it provides an inseparable, generalized benefit." Prover bens coletivos é "the fundamental function of organizations generally".
+- A nota 22 observa que um bem público para um grupo pode ser um "mal público" para outro, como uma tarifa.
+- Assim como o Estado, as grandes organizações não se sustentam sem alguma **sanção** ou atrativo distinto do bem coletivo. O membro típico está na posição da empresa em concorrência perfeita ou do contribuinte: seu esforço não tem efeito perceptível, e ele desfruta das melhorias de qualquer modo.
+- As organizações também provêm bens não coletivos (o Estado vende energia elétrica, por exemplo), e as grandes organizações sem filiação compulsória precisam prover bens não coletivos para atrair membros. Mas os bens coletivos são os bens organizacionais característicos, porque só eles tornam indispensável a ação organizada.
+
+### A teoria tradicional dos grupos
+
+Uma teoria tradicional, cara a cientistas políticos, sociólogos e psicólogos sociais, supõe implicitamente que grupos privados funcionam por princípios inteiramente diferentes dos que regem empresas no mercado ou contribuintes diante do Estado. Ela tem duas variantes.
+
+**A variante casual.** Os grupos são ubíquos por uma propensão humana fundamental a associar-se.
+
+- Mosca fala de um "instinto" de "herding together and fighting with other herds".
+- Aristóteles chama o homem de animal político.
+- Simmel e Bentley enfatizam a inevitabilidade da filiação grupal.
+- Essa tendência teria atingido o auge nos EUA (Tocqueville, Bryce, os Beard, Bell).
+
+**A variante formal.** Explica as associações modernas pela evolução das sociedades primitivas às industriais.
+
+- Nas sociedades primitivas predominam os **grupos primários**, face a face, como família e parentesco. Parsons: o parentesco "domina" a estrutura social. MacIver: os interesses se expressavam por castas, grupos de idade, de parentesco e de vizinhança.
+- Com a **diferenciação estrutural**, novas associações assumem funções antes da família, e os grupos secundários, como os sindicatos, atingem taxas de interação comparáveis às dos primários (Truman). A família sofre "perda de função" (Parsons).
+- Se a diferença estrutural entre sociedade primitiva e civilizada é a raridade ou a multiplicidade de associações (MacIver), a grande associação moderna seria o equivalente do pequeno grupo primitivo, e ambos se explicariam pela mesma causa.
+
+**Qual é essa causa comum?** Os teóricos a deixam implícita.
+
+- Poderia ser o "instinto". Mas atribuir a filiação a um instinto "merely adds a word, not an explanation".
+- Mais provavelmente, pensam em termos **funcionais**: o pequeno grupo prevalecia porque servia às funções das sociedades primitivas, e a grande associação prevalece porque só ela atende a certas necessidades modernas. A demanda ou interesse forneceria o incentivo para formar e manter a associação.
+- A nota 37 cita Garceau: o grupo voluntário supriu as lacunas da política quando o Estado passou a intervir na economia.
+
+**O traço comum às duas variantes.** Ambas supõem que a participação em associações voluntárias é virtualmente universal e que grupos pequenos e grandes atraem membros pelas mesmas razões. A variante formal distingue as funções próprias de cada escala, mas supõe que, quando há necessidade de uma grande associação, ela tende a surgir. Grupos pequenos e grandes difeririam em grau, não em natureza.
+
+**A objeção.** A pesquisa empírica mostra que a pessoa média não pertence a grandes associações voluntárias e que o americano "joiner" é em grande parte um mito (Hausknecht, Komarovsky, Dotson, Scott). É preciso perguntar se há relação entre o tamanho do grupo e sua coesão, eficácia e atrativo, e quais os incentivos individuais para contribuir. Simmel: "the bearing which the number of sociated individuals has upon the form of social life".
+
+Uma dificuldade aparente para diferenciar grupos grandes e pequenos é que todo grupo busca um benefício coletivo: todos têm interesse comum em obtê-lo, mas nenhum interesse comum em pagar por ele. Ainda assim, intuitivamente, grupos suficientemente pequenos às vezes proveem a si mesmos bens públicos. Responder exige análise de custos e benefícios, com instrumental econômico.
+
+### Grupos pequenos: o modelo formal
+
+**As variáveis.**
+
+| Símbolo | Significado |
+|---|---|
+| T | taxa ou nível de provisão do bem coletivo |
+| C = f(T) | custo total, crescente, com custos fixos ou iniciais significativos e curvas de custo médio em U |
+| S_g | "tamanho" do grupo: número de membros ponderado pelo valor que cada um atribui ao bem |
+| V_g = S_g·T | ganho do grupo |
+| Vᵢ | ganho do indivíduo |
+| Fᵢ = Vᵢ/V_g | fração do ganho do grupo que cabe ao indivíduo |
+| Aᵢ = Vᵢ − C | vantagem líquida do indivíduo |
+
+- **Por que os custos têm essa forma.** Os custos iniciais são altos, seja porque às vezes é preciso criar uma organização formal, seja pela indivisibilidade técnica dos bens. Além de certo ponto, demandas "excessivas" encontram resistência crescente.
+- **Exemplo:** proprietários fazendo lobby por um desconto no imposto predial. S_g é o valor venal total das propriedades do grupo, e T é o desconto por dólar de valor venal.
+
+**O ótimo individual.** Maximizando Aᵢ, com Fᵢ e S_g constantes:
+
+- dAᵢ/dT = Fᵢ·S_g − dC/dT = 0, ou seja, **Fᵢ(dV_g/dT) = dC/dT**;
+- a quantidade ótima para o indivíduo, se ele comprar alguma, é aquela em que a taxa de ganho do grupo, multiplicada por sua fração, iguala a taxa de aumento do custo total;
+- a nota 40 indica a condição de segunda ordem; a nota 41 trata do caso em que Fᵢ e S_g variam.
+
+**A condição de provisão.** O que mais importa não é quanto será provido, mas se algo será provido. No ótimo individual, há presunção de provisão se **Fᵢ > C/V_g**, isto é, se Vᵢ > C: o ganho do indivíduo supera o custo total. Em outras palavras, o ganho do grupo deve exceder o custo total por uma margem maior do que aquela pela qual excede o ganho do indivíduo (V_g/C > V_g/Vᵢ).
+
+**A aplicação ao mercado: Cournot.** Seja T o preço, S_g o volume de vendas da indústria, Sᵢ o da empresa, custos marginais nulos e elasticidade E = −(T/S_g)(dS_g/dT). A empresa que age independentemente só restringe sua produção quando **Fᵢ = E**.
+
+- Com elasticidade de 1/4, uma redução de 1% na produção eleva o preço em 4%. A empresa com um quarto da produção deveria parar de expandir.
+- Com mil empresas iguais, a elasticidade teria de ser 1/1000 ou menor. Por isso não há lucros de equilíbrio em indústrias com muitas empresas.
+- É a análise de Cournot, que se revela **caso especial** de uma teoria geral da relação entre os interesses do membro e os do grupo: a empresa só sustenta o preço quando o custo disso não excede sua parcela do ganho da indústria.
+
+**Duas perguntas para o indivíduo e duas para o grupo.** Fora do mercado, a primeira unidade do bem é mais cara. O indivíduo precisa perguntar se o benefício total supera o custo total, o que depende dos totais, e quanto prover, o que depende dos valores marginais. Para o grupo, é preciso saber se ele se proverá do bem e se a quantidade será **Pareto-ótima**, o que exigiria dV_g/dT = dC/dT.
+
+**Subotimalidade.** À primeira vista, como ΣFᵢ = 1, a soma das provisões individuais daria o ótimo do grupo, com o custo repartido na proporção dos benefícios. **Não é assim.** O que um indivíduo obtém para si vai automaticamente para os outros. Uma vez disponível a quantidade que o membro de maior Fᵢ compraria, ninguém mais tem incentivo para prover.
+
+- "Just as there is a tendency for large groups to fail to provide themselves with any collective good at all, so there is a tendency in small groups toward a suboptimal provision."
+- A subotimalidade é tanto mais grave quanto menor o Fᵢ do maior membro. Logo, quanto mais membros, mais grave ela é: "groups with larger numbers of members will generally perform less efficiently".
+
+**O papel da desigualdade.** Fᵢ depende também do "tamanho" do membro: o dono de vastas propriedades economiza mais com o desconto no imposto do que o dono de um chalé. Grupos com membros desiguais tendem menos à subotimalidade e têm mais chance de se prover do bem. A nota 45 acrescenta que, no mercado, a presença de poucas grandes empresas entre muitas pequenas pode causar má alocação séria de recursos.
+
+**A "exploração do grande pelo pequeno".** O ônus não é repartido na proporção dos benefícios: o membro de maior Fᵢ arca com parcela desproporcional. "There is a systematic tendency for 'exploitation' of the great by the small!"
+
+- A nota 47 lamenta as conotações morais da palavra, mas a mantém pelo uso corrente.
+- A nota 46 ressalva que, com bens não monetários, seriam necessárias curvas de indiferença. Os efeitos-renda (lembrança de Zeckhauser) impediriam o maior membro de arcar com todo o ônus.
+- A nota 48 trata da barganha. Num grupo pequeno, a ameaça do grande ("se você não prover mais, eu provejo menos") é pouco crível, porque ele perde mais ao restringir. Além disso, o máximo que se extrai do pequeno é menor. A barganha tende aos mesmos resultados.
+
+**A condição de otimalidade.** A provisão voluntária ótima exige que o **custo marginal seja repartido exatamente na mesma proporção dos benefícios adicionais**. Qualquer outra repartição gera subprovisão, e não sobreprovisão, porque quem paga mais do que sua parcela de benefício marginal para de contribuir antes do ótimo.
+
+- **Arrendamento parcial na agricultura (nota 50).** O arrendatário provê trabalho e insumos, o proprietário provê as benfeitorias, e ambos dividem a colheita. Cada um provê quantidade subótima de seus fatores, a menos que os custos sejam repartidos na proporção da produção. Isso talvez explique por que a reforma agrária aumenta a eficiência.
+- **"Public squalor" em meio a "private splendor" (nota 51).** A subprovisão de bens públicos pode ter explicação semelhante quando os beneficiários de gastos Pareto-ótimos formam um grupo menor que o dos tributados (Margolis, Head, Johansen).
+- **Lindahl (nota 49).** A teoria da "troca pública voluntária" de Lindahl poderia ser emendada com essa análise.
+
+**Gráfico.** Uma figura mostra a faixa entre os níveis V e W em que o ganho individual supera o custo total. Qualquer quantidade nessa faixa seria provida, ainda que não seja a ótima para o indivíduo.
+
+### Resumo não técnico da seção D
+
+- **Grupos pequenos podem prover-se de bens coletivos sem coerção nem incentivos externos,** porque algum membro obtém do bem um ganho pessoal maior que seu custo total. Isso é mais provável em grupos muito pequenos, em que cada membro recebe parcela substancial, e sobretudo em grupos **desiguais**, em que o membro de maior interesse tem mais chance de achar vantajoso pagar tudo sozinho.
+- **Mesmo assim, a provisão é subótima,** porque o indivíduo só recebe parte do benefício de cada gasto e para antes do ótimo; o que recebe de graça dos outros reduz ainda mais seu incentivo. Quanto maior o grupo, maior a distância do ótimo.
+- **O maior membro arca com ônus desproporcional.** O menor, ao receber de graça do maior mais do que compraria sozinho, não tem incentivo para contribuir.
+- **Aplicações.** A lógica não vale em todo arranjo institucional possível, mas ajuda a explicar:
+  - por que **países grandes arcam com parcelas desproporcionais** das organizações multinacionais (ONU, OTAN), a popularidade do neutralismo entre os pequenos e as queixas de recursos insuficientes (nota 54, Olson e Zeckhauser);
+  - por que **governos locais vizinhos** proveem pouco de bens que transbordam entre jurisdições, como estradas e educação, com a cidade central pagando mais (nota 55);
+  - a liderança de preços e as desvantagens de ser a maior empresa.
+- **Hume (nota 53).** Hume já percebera que dois vizinhos drenam juntos um prado, mas mil pessoas não conseguem, "while each seeks a pretext to free himself of the trouble and expense", e que a sociedade política remedeia isso. A lembrança foi de John Rawls.
+- **Conclusão da seção:** "the larger the group, the less it will further its common interests".
+
+### Grupos "exclusivos" e "inclusivos"
+
+**Atitude diante da entrada e da saída.** Grupos de mercado e grupos fora do mercado diferem fundamentalmente aqui.
+
+- A empresa quer impedir a entrada de novas empresas e quer que as existentes saiam. Seu ideal é o monopólio, e as empresas são rivais.
+- Grupos fora do mercado que buscam bens coletivos geralmente querem o maior número possível de membros, porque o aumento não traz concorrência e pode reduzir custos. Associações quase sempre acolhem novos membros e às vezes tentam tornar a filiação compulsória.
+
+**A explicação.** No mercado, o "bem coletivo" (o preço mais alto) tem **oferta fixa**: se uma empresa vende mais a esse preço, as outras vendem menos. Fora do mercado, o benefício não é fixo: qualquer número de pessoas pode aderir a um lobby sem reduzir os benefícios dos demais. Se uma empresa prospera, torna-se rival mais temível; se um membro de grupo fora do mercado prospera, pode passar a pagar parcela maior.
+
+- **Bem coletivo exclusivo:** de oferta fixa, leva o grupo a tentar reduzir seu tamanho.
+- **Bem coletivo inclusivo:** sua oferta se expande com o grupo.
+
+As notas 56 a 58 detalham a distinção:
+
+- O clube social que dá status por ser "exclusivo" provê um bem como o preço supracompetitivo: se os "400" virassem "4000", os ganhos dos novos seriam anulados pelas perdas dos antigos.
+- Tratar o preço supracompetitivo como bem coletivo é uma técnica expositiva para mostrar paralelos e contrastes.
+- Nos termos de Head, ambos os bens têm exclusão inviável. O exclusivo não tem conjunção de oferta; o inclusivo tem conjunção considerável.
+- A "teoria econômica dos clubes" de Buchanan, desenvolvida independentemente, pergunta como o número de usuários afeta os membros.
+
+**A natureza depende do objetivo, não dos membros.** As mesmas empresas formam grupo exclusivo quando restringem a produção e grupo inclusivo quando buscam tarifas ou impostos menores. Organizações que atuam nos dois planos têm **atitudes ambivalentes** diante de novos membros: sindicatos pregam a "solidariedade da classe operária" e a *closed shop*, mas criam regras de aprendizado que limitam a entrada em mercados específicos.
+
+- A nota 59 explica por que sindicatos como os United Mine Workers elevaram salários mesmo reduzindo o emprego: buscam também bens inclusivos do governo, e salários altos aumentam o prestígio dos líderes e a atração em outros setores (John L. Lewis, CIO, District 50).
+
+**Participação e barganha.**
+
+- **No grupo inclusivo,** tenta-se incluir o maior número possível na ação organizada, mas não é essencial que todos participem, salvo em casos marginais, porque o não participante não retira o benefício dos que cooperam. A nota 61 ressalva que, se o bem não for público puro, os membros não aceitarão novos que não paguem cotas adequadas, mas o grupo continua inclusivo enquanto houver conjunção significativa.
+- **No grupo exclusivo** que busca colusão, ainda que tácita, paradoxalmente é quase sempre essencial **100% de participação**. Um único não participante pode expandir a produção ao preço mais alto até capturar todo o benefício, pois o que ele ganha os outros perdem. A nota 62 ressalva custos marginais muito íngremes.
+- **Consequência:** a exigência de participação integral equivale a uma **regra de unanimidade** num sistema de votação. Todo *holdout* tem poder de barganha extraordinário, todos tentam sê-lo, e a ação grupal torna-se menos provável e muito mais cheia de barganha (nota 63, Buchanan e Tullock).
+- **Oligopólio.** Nos grupos exclusivos pequenos, cada empresa é ao mesmo tempo rival e colaboradora indispensável, teme "price wars" e tenta prever as reações das outras. Daí a intensidade da interação oligopolística, conhecida dos economistas.
+- **Nos grupos inclusivos, mesmo pequenos,** a barganha e a interação estratégica são muito menos comuns, porque ninguém quer eliminar ninguém e a unanimidade não é exigida. A hipótese de comportamento independente os descreve razoavelmente bem.
+- A nota 60 rejeita a aplicação da teoria das coalizões mínimas vencedoras de Riker, válida só em situações de soma zero, que não é o caso nem dos bens inclusivos nem dos exclusivos.
+
+### Uma taxonomia dos grupos
+
+**A faixa de indeterminação.** Há uma faixa de tamanho em que a interação estratégica é importante: o grupo não é tão pequeno que alguém compre o bem sozinho, mas é pequeno o bastante para que a contribuição ou omissão de cada um afete perceptivelmente os demais. Se alguém deixa de pagar, o custo dos outros sobe visivelmente; eles podem parar de contribuir, e o bem deixa de ser provido. Antevendo isso, o primeiro pode continuar pagando, ou não. Como no oligopólio, "the result is indeterminate", e não há solução geral determinada nesse nível de abstração.
+
+- **Logrolling (nota 64).** O oligopólio se assemelha à troca de votos legislativa. Cada legislador de interesse especial quer o apoio dos outros dando o mínimo em troca; todos ganhariam com o acordo, mas a competição de estratégias pode impedi-lo.
+
+**As três faixas.**
+
+- **Grupo pequeno** em que um membro ganharia mais pagando tudo do que ficando sem o bem: há presunção de provisão.
+- **Grupo** em que ninguém pagaria sozinho, mas cada contribuição tem efeito perceptível: o resultado é indeterminado (nota 65: Fᵢ < C/V_g em todos os pontos).
+- **Grupo grande** em que nenhuma contribuição faz diferença perceptível: "it is certain that a collective good will not be provided unless there is coercion or some outside inducements".
+  - A nota 66 refuta a proposta de um plebiscito com a condição de que o bem só será provido com adesão unânime. O indivíduo só teria incentivo se sua adesão fosse decisiva, e então qualquer um poderia ser *holdout* e pedir suborno.
+
+**O critério é a perceptibilidade.** A distinção entre o grupo que definitivamente não se proverá e o de tamanho oligopolístico depende de haver **interdependência perceptível** entre dois ou mais membros. Isso depende sobretudo, mas não só, do número. Grupos com interesses muito desiguais e bens muito valiosos em relação ao custo têm mais chance. O critério é o mesmo para grupos de mercado e de fora dele.
+
+- A nota 67 define a "perceptibilidade" pelo conhecimento e pelos arranjos efetivamente existentes. Um grupo organizado poderia divulgar as contribuições de cada um, mas Olson não conhece grupo que tenha feito muito nesse sentido além de melhorar a informação. Ele não dá à "perceptibilidade artificial" o peso que Rothenberg lhe dá.
+
+**Quando a organização é necessária.**
+
+- **No menor tipo de grupo,** a ação unilateral basta. Um acordo pode repartir custos ou aumentar a provisão, mas não é indispensável.
+- **Em qualquer grupo maior,** nenhum bem coletivo é obtido sem acordo, coordenação ou organização. No grupo oligopolístico, ao menos coordenação tácita.
+- **Quanto maior o grupo,** mais acordo e organização são necessários. Pode bastar um subconjunto, mas localizá-lo e organizá-lo é mais difícil, e seus membros tendem a barganhar com os outros para dividir o ônus. **Os custos de organização são função crescente do número de membros**, embora o custo por pessoa possa não subir, por economias de escala.
+- **Grupos já organizados** para outro fim já arcam com esses custos, e sua capacidade se explica em parte pelo que os permitiu organizar-se.
+
+**Os custos de organização.** Distinguem-se dos custos diretos do bem: são custos de comunicação, de barganha e de criação, pessoal e manutenção da organização formal. Não se obtém uma quantidade infinitesimal de organização, e há um custo mínimo inicial, maior quanto maior o grupo. Somado aos custos iniciais técnicos, ele torna a primeira unidade do bem muito cara, por mais imensos que sejam os benefícios.
+
+**Três fatores cumulativos impedem os grupos grandes de promover seus interesses.**
+
+1. Quanto maior o grupo, menor a fração do benefício total que cabe a quem age no interesse do grupo, e maior a distância do ótimo.
+2. Quanto maior o grupo, menor a probabilidade de um indivíduo ou pequeno subconjunto ganhar o suficiente para arcar com o bem, isto é, menor a probabilidade de interação oligopolística.
+3. Quanto maior o grupo, maiores os custos de organização, e mais alto o obstáculo a vencer antes de obter qualquer quantidade do bem.
+
+Por isso, "very large groups normally will not, in the absence of coercion or separate, outside incentives, provide themselves with even minimal amounts of a collective good".
+
+- **A exceção da nota 68.** É logicamente concebível, mas empiricamente trivial, que um bem muito barato, provido por um membro de grupo pequeno, continue provido quando milhões entram no grupo, com provisão incrivelmente subótima. Olson recusa a saída de definir como "pequeno" todo grupo que se provê, porque isso tornaria a teoria **tautológica e irrefutável**. Prefere a hipótese empírica de que os bens dos grandes grupos custam mais do que a pequena fração do benefício de cada um.
+
+**A classificação.** No mercado, Olson e McFarland distinguiram monopólio puro, oligopólio (homogêneo ou diferenciado) e "competição atomística" (pura ou monopolística). Fora do mercado:
+
+| Mercado | Fora do mercado | Característica |
+|---|---|---|
+| Monopólio puro | Indivíduo buscando um bem não coletivo | sem externalidades |
+| Oligopólio | **Grupo privilegiado** | algum membro tem incentivo para prover o bem mesmo arcando com tudo; presunção de provisão, possivelmente sem organização alguma |
+| Oligopólio | **Grupo intermediário** | ninguém provê sozinho, mas a contribuição de cada um é percebida; o bem pode ou não ser obtido, e nunca sem coordenação |
+| Competição atomística | **Grupo latente** | ninguém é afetado significativamente pela contribuição de outro; não há incentivo para contribuir |
+
+- A nota 70 admite que um grupo privilegiado poderia falhar por barganha mal-sucedida, cada um esperando que os outros paguem, mas é improvável que o erro persista. A nota 71 cita Simmel sobre o caráter misto das estruturas intermediárias.
+
+**Os incentivos seletivos.** No grupo latente, "only a separate and 'selective' incentive will stimulate a rational individual [...] to act in a group-oriented way". O incentivo deve operar não indiscriminadamente, como o bem coletivo, mas seletivamente, tratando de modo diferente quem contribui e quem não contribui. Pode ser:
+
+- **negativo:** coerção, punindo quem não arca com sua parcela;
+- **positivo:** recompensa a quem age no interesse do grupo.
+
+Um grupo latente levado a agir é um **grupo latente "mobilizado"**. Os grandes grupos são "latentes" porque têm um poder latente que só se realiza com incentivos seletivos.
+
+- A nota 72 define rigorosamente: a coerção deixa o indivíduo numa curva de indiferença inferior àquela em que estaria se tivesse pago sua parcela; o incentivo positivo deixa quem paga e recebe a recompensa numa curva superior àquela em que estaria sem pagar e sem a recompensa. Incentivos de valor menor que a parcela de custo não mobilizam.
+- A nota 73 distingue seu uso de "mobilização" do de Deutsch.
+
+**Conclusão do capítulo.** O tamanho é um dos fatores determinantes. "Small groups will further their common interests better than large groups." Os grupos pequenos diferem dos grandes não só quantitativa mas **qualitativamente**, e a existência das grandes associações não se explica pelos mesmos fatores que explicam a dos grupos pequenos.
+
+## Tamanho e comportamento do grupo (cap. II)
+
+### Coerência e eficácia dos grupos pequenos
+
+A maior eficácia dos grupos relativamente pequenos, privilegiados e intermediários, aparece na observação e na experiência.
+
+- **Reuniões numerosas.** Não decidem com rapidez nem cuidado. O participante sabe que seu esforço pouco muda o resultado e que será afetado da mesma forma de qualquer jeito, então não estuda as questões. As decisões da reunião são bens públicos aos participantes. Por isso as organizações recorrem a comitês, subcomitês e pequenos grupos de liderança, que passam a ter papel crucial.
+- **John James.** Grupos e subgrupos que "tomam ação" são muito menores que os que não tomam: em média 6,5 contra 14 membros num grande banco, cujo secretário escreveu que comitês devem ser pequenos quando se espera ação e grandes quando se buscam pontos de vista. Subcomitês do Senado americano tinham 5,4 membros, os da Câmara 7,8, os do governo do Oregon 4,7 e os da prefeitura de Eugene 5,3. O poder no Congresso e nos legislativos estaduais reside "to a remarkable, and what is to many an alarming degree" nas comissões (nota 2, Gross e Griffith; nota 3, a lei de Parkinson sobre o comitê ideal de cinco membros).
+- **A. Paul Hare.** Em experimentos controlados, grupos de cinco meninos tiveram desempenho geralmente superior aos de doze.
+- **Simmel:** "small, centripetally organized groups usually call on and use all their energies, while in large groups, forces remain much oftener potential". Na nota 5, Simmel observa que sociedades socialistas só deram certo em grupos muito pequenos.
+- **A sociedade de pessoas.** Funciona com poucos sócios e fracassa com muitos. O lucro, repartido em percentuais prefixados, é bem coletivo dos sócios, e o incentivo de cada um diminui com o número. A nota 6 ressalva os sócios capitalistas e a responsabilidade ilimitada.
+- **A grande corporação.** A autonomia da administração diante de milhares de acionistas, em contraste com a subordinação dela na empresa de poucos acionistas, ilustra o problema.
+  - Os acionistas têm poder legal e interesse coletivo em destituir uma administração que sirva a si mesma, mas o acionista típico provavelmente fracassaria, e o êxito beneficiaria sobretudo os outros. A renda da corporação é bem coletivo, e ele, como membro de grupo latente, não tem incentivo para contestar a administração, "however inept or corrupt it might be".
+  - A exceção é quem quer o cargo e as vantagens para si, porque não busca um bem coletivo. Por isso a maioria das tentativas de derrubar administrações parte de quem quer assumi-las.
+  - Corporações de poucos acionistas são controladas de jure e de fato (nota 7: Berle e Means, Livingston, Florence).
+- **Evidência histórica: Homans.** Em *The Human Group*, o pequeno grupo, cujos membros se conhecem diretamente, sempre conseguiu coesão. As civilizações (Egito, Mesopotâmia, Índia, China, Greco-Roma) entraram em colapso, perderam organizações formais e técnicas por falta de cooperação em larga escala e regrediram a uma "Dark Age" em que "the mutual hostility of small groups is the condition of the internal cohesion of each one". "At the level of the tribe or group, society has always found itself able to cohere."
+
+**A divergência com Homans.** A durabilidade dos pequenos grupos confirma a teoria, mas a conclusão de Homans não segue. Ele infere que a civilização deve conservar "some of the features of the small group itself", supondo que os *métodos* do pequeno grupo são mais eficazes. Para Olson, o pequeno grupo está numa **posição estruturalmente vantajosa** desde o início, porque alguns de seus membros têm incentivo para que ele não fracasse. O grande grupo não encontra os incentivos do grupo refletidos nos indivíduos e **não pode evitar o fracasso copiando os métodos do pequeno**. A nota 11 acrescenta que a diferença entre grupos latentes e pequenos é só um dos fatores da instabilidade dos antigos impérios.
+
+### Problemas das teorias tradicionais
+
+**A transposição de resultados.** A crença de Homans tem muito em comum com o pressuposto de parte da pesquisa sobre pequenos grupos: a de que seus resultados, experimentalmente convenientes, se aplicam aos grandes grupos multiplicando-os por um fator de escala (Lewin, Kelley e Thibaut, Hare, Verba). Se as distinções entre grupos privilegiados, intermediários e latentes têm sentido, esse pressuposto é injustificado quando há interesse coletivo:
+
+- o grupo privilegiado provavelmente terá suas necessidades coletivas atendidas;
+- o intermediário tem chance razoável;
+- o latente não age conforme seus interesses comuns enquanto seus membros forem livres para buscar seus interesses individuais.
+
+**As associações voluntárias.** A teoria tradicional explica a participação nelas pela "diferenciação estrutural": as funções dos pequenos grupos primários passam a grandes associações. Mas, rejeitado o "joiner instinct", como se recrutam os membros?
+
+- Por mais benéficas que sejam as funções, "there is no incentive for any individual in a latent group to join such an association". Não há presunção de que um grupo latente se organize para cumprir uma função, por mais importante que seja.
+- A teoria erra ao supor que grupos latentes agem por propósitos funcionais como os pequenos. A existência das grandes organizações deve ser explicada por **fatores diferentes**.
+- A teoria também contraria a evidência empírica de baixa participação em grandes organizações (nota 14).
+- A nota 13 esclarece que o argumento não exige interesses monetários ou materiais.
+
+**O consenso.** Supõe-se muitas vezes que o determinante crucial da coesão e da ação grupal é o grau de consenso. A falta de consenso prejudica a ação, mas o consenso perfeito, tanto sobre o desejo do bem quanto sobre os meios, não garante a ação.
+
+- Num grande grupo latente não haverá tendência à organização voluntária "even if there is perfect consensus".
+- O livro **supõe consenso perfeito**. É uma hipótese irrealista, mas que torna os resultados mais fortes: se a ação racional voluntária não organiza um grupo latente nem com consenso perfeito, *a fortiori* não o fará no mundo real, onde o consenso é incompleto.
+- É essencial distinguir os obstáculos devidos à falta de consenso daqueles devidos à **falta de incentivos individuais**.
+
+### Incentivos sociais e comportamento racional
+
+**Incentivos sociais são seletivos.** Os incentivos econômicos não são os únicos: há desejo de prestígio, respeito, amizade e outros objetivos sociais e psicológicos. Num pequeno grupo de amigos ou membros de um clube, quem deixasse o ônus aos outros poderia perder socialmente mais do que ganha economicamente, com pressão social ou exclusão.
+
+Isso **não contradiz a análise; reforça-a**. Status e aceitação social são bens **individuais, não coletivos**. Sanções e recompensas sociais são **incentivos seletivos**, porque distinguem entre indivíduos: o recalcitrante pode ser ostracizado, e o cooperativo, convidado ao "charmed circle". Barnard, Clark e Wilson e Simon analisam os incentivos sociais como os monetários (nota 16).
+
+**Incentivos morais (nota 17).** Também há incentivos eróticos, psicológicos e morais, mas eles só mobilizam um grupo latente na medida em que funcionem como incentivos seletivos. A culpa ou a perda de autoestima de quem viola seu código moral só ajuda se atingir quem não contribuiu e não quem contribuiu. A análise mostra a necessidade de tal código ou de outro incentivo seletivo.
+
+Olson não usará explicações morais no livro, por três razões:
+
+1. é impossível provar empiricamente a motivação, e isso tornaria a teoria não testável;
+2. elas são desnecessárias, porque há explicações suficientes por outros fatores;
+3. a maioria dos grupos de pressão trabalha explicitamente em benefício próprio.
+
+Grupos "afetivos", como família e amizade, seriam melhor estudados por outras teorias.
+
+**Pressão social só funciona em grupos pequenos.** A pressão social opera em geral só onde há contato face a face.
+
+- Num oligopólio, há ressentimento contra o "chiseler" que corta preços. Em concorrência perfeita, quem mais vende é admirado: o fazendeiro mais produtivo, que mais contribui para baixar o preço, tem o status mais alto.
+- **Primeira razão:** no grupo latente, a ação de cada um não importa, e seria inútil hostilizar o recalcitrante.
+- **Segunda razão:** no grupo grande ninguém conhece todos, e ele não é um grupo de amizade. O fazendeiro não mede seu status pelo grupo com quem compartilha o interesse coletivo.
+
+**A exceção: o grupo "federal".** Um grande grupo dividido em pequenos grupos, cada um com razão para se unir aos outros numa federação, pode usar incentivos sociais. Se a organização central presta algum serviço às pequenas, estas podem usar seus incentivos sociais para levar seus membros a contribuir. Organizações que usam incentivos sociais seletivos para mobilizar grupos latentes **devem ser federações de grupos menores**.
+
+Os grupos privilegiados e intermediários são, portanto, "twice blessed": têm incentivos econômicos e talvez sociais. O grande grupo latente sempre tem mais gente do que se pode conhecer e, salvo em federações, não desenvolve pressões sociais. A história das indústrias competitivas americanas confirma isso, e o resultado enfraquece ainda mais a teoria tradicional.
+
+**Pressão pela mídia de massa (nota 18).** Uma propaganda contínua poderia gerar pressões semelhantes às face a face, mas o grupo precisa estar organizado para financiá-la, e pode não se organizar sem ela. Dificilmente ela é fonte independente de ação: seria improvável persuadir fazendeiros a restringir a produção sem fundos cativos. E o próprio Estado não se sustenta sem compulsão.
+
+### O argumento não depende do egoísmo
+
+**A objeção.** Mesmo sem pressão social, as pessoas poderiam agir de forma desprendida. A objeção é irrelevante, porque o conceito de grupo latente **não pressupõe egoísmo**, apenas **racionalidade**.
+
+- Mesmo quem negligenciasse inteiramente seus interesses não contribuiria racionalmente para um bem coletivo num grande grupo, porque sua contribuição seria imperceptível.
+- O fazendeiro altruísta que pusesse os interesses dos outros acima dos seus não restringiria a produção, sabendo que seu sacrifício não traria benefício perceptível a ninguém. Destinaria sua filantropia a algo com efeito perceptível.
+- "A man who tried to hold back a flood with a pail would probably be considered more of a crank than a saint." É possível baixar infinitesimalmente o nível do rio com um balde, assim como um fazendeiro pode elevar infinitesimalmente o preço, mas o efeito é imperceptível, e quem se sacrifica assim pode nem receber o elogio devido ao altruísmo.
+
+A única exigência é que o comportamento seja **racional**: que os objetivos, egoístas ou não, sejam perseguidos por meios eficientes e eficazes. A nota 19 acrescenta que organizações econômicas como sindicatos e grupos de pressão declaram servir a seus próprios grupos, não a outros, e dificilmente atrairiam membros inteiramente desprendidos. O comportamento autointeressado pode, de fato, ser comum nelas (Buchanan e Tullock, Downs).
+
+**Conclusão do capítulo.** Os argumentos justificam tratar separadamente grupos grandes e pequenos. Não são ataques às interpretações anteriores, mas exigem elaborar as explicações das grandes associações. Para aceitar o argumento central, basta conceder que **grandes grupos latentes não se organizam para a ação coordenada só porque, como grupo, têm razão para isso**, embora isso possa valer para grupos menores. O restante do livro mostrará que a maioria das grandes organizações econômicas americanas teve de desenvolver **instituições especiais** para resolver o problema da filiação imposto pela escala de seus objetivos.
+
+## Observações conclusivas
+
+- **A inversão da teoria dos grupos.** A contribuição central é romper a inferência, implícita em Bentley, Truman e na teoria pluralista, de que interesses comuns geram ação comum. Para Olson, o interesse comum é justamente a fonte do problema: o caráter coletivo do benefício elimina o incentivo individual para contribuir. Membros racionais de grandes grupos não agirão em seu interesse comum.
+- **A generalidade da noção de bem coletivo.** Ao identificar o cumprimento de *qualquer* interesse comum com a provisão de um bem público, Olson unifica mercado, Estado, sindicatos, lobbies, corporações e alianças militares num mesmo esquema. A teoria de Cournot torna-se caso particular dela, e a analogia entre o grupo latente e a concorrência perfeita é estrutural.
+- **O tamanho como variável qualitativa.** O resultado mais forte é que grupos pequenos e grandes diferem em natureza. O que decide é a perceptibilidade da contribuição individual, combinada com a desigualdade de interesses e os custos de organização. A tipologia privilegiado, intermediário e latente decorre daí, e sustenta a crítica tanto à teoria tradicional quanto à transposição de resultados de pequenos grupos.
+- **Incentivos seletivos como chave explicativa.** Grupos latentes só agem quando "mobilizados" por coerção ou benefícios privados. Isso prepara a tese do restante do livro: as grandes organizações existentes se sustentam por subprodutos e compulsão, não pelo bem coletivo que perseguem. Os incentivos sociais e morais são incorporados como seletivos, não como refutações.
+- **Resultados contraintuitivos.** A "exploração do grande pelo pequeno", a subprovisão mesmo nos grupos pequenos, a exigência de unanimidade nos grupos exclusivos e a irrelevância do consenso perfeito e do altruísmo para os grupos latentes mostram o alcance da lógica, com aplicações à OTAN, aos governos locais, ao arrendamento agrícola e à governança corporativa.
+- **Rigor metodológico.** Olson recusa definições tautológicas, sustentando a refutabilidade da teoria pela hipótese empírica sobre os custos. Exclui explicações morais por serem não testáveis, e trabalha sob consenso perfeito para fortalecer *a fortiori* suas conclusões.
+- **Lacunas do material.** O PDF começa diretamente na seção A do cap. I, sem eventual matéria introdutória anterior. As remissões a capítulos posteriores (os "special institutions" das grandes organizações, as pp. 159–162 e a nota 94 citadas) foram registradas só como aparecem. O gráfico da seção D foi descrito a partir do texto, e algumas fórmulas foram reconstituídas do OCR.

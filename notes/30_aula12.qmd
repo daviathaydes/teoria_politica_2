@@ -1,0 +1,410 @@
+# Fichamento
+
+**Referência:** OLSON, Mancur (1982). *The Rise and Decline of Nations: Economic Growth, Stagflation, and Social Rigidities*. New Haven: Yale University Press. Cap. 1, "The Questions, and the Standards a Satisfactory Answer Must Meet" (pp. 1–16); Cap. 2, "The Logic" (pp. 17–35); Cap. 3, "The Implications" (pp. 36–74).
+
+## Síntese
+
+Os três capítulos formam a fundação teórica do livro: as perguntas e os critérios de avaliação, a lógica da ação coletiva e nove implicações dessa lógica para a economia e a sociedade.
+
+**Cap. 1: as perguntas e os critérios.** Olson reúne um conjunto de enigmas:
+
+- os "milagres" alemão e japonês;
+- o declínio relativo britânico;
+- o declínio do Nordeste e do Meio-Oeste dos EUA;
+- o crescimento da França apesar da instabilidade, e o dos Seis do Mercado Comum;
+- a ascensão dos EUA, da Alemanha e do Japão no século XIX e a ascensão do Ocidente;
+- o desemprego involuntário e a estagflação;
+- a "ingovernabilidade";
+- as sociedades "top-heavy";
+- a rigidez de classe, incluindo o sistema de castas indiano.
+
+Olson rejeita as explicações *ad hoc*, comparadas ao argumento "Big Ben/chucrute", e exige que uma teoria satisfatória tenha **poder**, **parcimônia** e **consiliência** e não dependa de casos selecionados. Também adverte que sua explicação não é monocausal.
+
+**Cap. 2: a lógica.** Retoma *The Logic of Collective Action*.
+
+- Os serviços de associações, sindicatos, lobbies e cartéis são **bens coletivos**. Os grupos grandes, compostos de indivíduos racionais, não agem em seu interesse comum sem **incentivos seletivos**, negativos (coerção) ou positivos.
+- Os grupos pequenos podem agir por cálculo ou barganha, e contam também com **incentivos sociais**.
+- A informação sobre bens coletivos é ela mesma um bem coletivo, o que gera a **ignorância racional** dos cidadãos e explica a eficácia dos lobbies.
+- Consumidores, contribuintes, pobres e desempregados não se organizam em parte alguma.
+
+**Cap. 3: as nove implicações.** Combinando essa lógica com a microeconomia e com Schumpeter, Olson deriva nove implicações:
+
+1. nenhum país chega à organização simétrica de todos os grupos;
+2. sociedades estáveis acumulam organizações de interesse ao longo do tempo;
+3. os grupos pequenos têm poder organizacional desproporcional;
+4. as coalizões distributivas reduzem a eficiência e tornam a política mais divisiva;
+5. as organizações abrangentes têm incentivo a considerar a prosperidade social;
+6. as coalizões decidem lentamente e fixam preços em vez de quantidades;
+7. elas retardam a adoção de tecnologias e a realocação de recursos, e assim reduzem o crescimento;
+8. elas são exclusivas e buscam homogeneidade;
+9. elas aumentam a complexidade regulatória, o papel do governo e a complexidade dos entendimentos, e desviam a evolução social.
+
+## As perguntas e os critérios (cap. 1)
+
+### Enigmas históricos de ascensão e declínio
+
+**Os exemplos antigos.** Muitos se intrigaram com o declínio misterioso de grandes impérios e a ascensão de povos periféricos.
+
+- **Declínios:** Roma derrotada por tribos dispersas; os impérios chineses presa dos mongóis ou de camponeses; os impérios do Oriente Médio, da Mesoamérica, dos Andes e de Angkor.
+- **Ascensões:** os jônios em vez do Egito; os romanos, antes um "people of little note"; a cristandade ocidental, que veio de uma Europa medieval incapaz de se defender de muçulmanos, magiares e vikings; as províncias do norte dos Países Baixos no século XVII; a Inglaterra, e não a França, na Revolução Industrial; a Alemanha e os EUA, e não o Império Britânico em seu apogeu, no fim do século XIX.
+- **Heródoto:** "the cities that were formerly great, have most of them become insignificant [...] human happiness never continues long in one stay."
+
+**Recusa da história universal.** Olson não tentará explicar as civilizações antigas à maneira de Spengler ou Toynbee, cuja experiência foi "disappointing", nem tirar lições indutivas de registros escassos. As referências apressadas mostram quão pouco se entende. Se as quedas tivessem explicação direta, não haveria decadência "misteriosa". A história universal serve como motivação, não como conclusão. Se outras evidências, quantitativas recentes ou teóricas, "ressoarem" com essas narrativas, valerá examiná-las sistematicamente depois.
+
+### Enigmas do século XX
+
+- **Alemanha e Japão.** Devastados em 1945, tiveram "milagres econômicos" e cresceram ainda mais depois de superar os níveis pré-guerra. A estagflação foi menos grave neles.
+- **Grã-Bretanha.** Desde a guerra tem uma das menores taxas de crescimento entre as democracias desenvolvidas, e já ficava para trás desde as duas últimas décadas do século XIX. Sua renda per capita é inferior à da maior parte da Europa Ocidental, e inflação e desemprego subiram mais lá: é a "British disease".
+- **Os EUA por dentro.** O Nordeste e o Meio-Oeste antigos, e suas grandes cidades (Nova York e Cleveland quase faliram), declinaram, enquanto o Oeste e o Sul cresceram.
+
+**A literatura das "fontes do crescimento" não basta.** Denison, Jorgenson e outros estimam as contribuições do capital e do progresso técnico, mas não explicam as causas últimas: os incentivos à poupança, ao investimento e à inovação. "They trace the water in the river to the streams and lakes from which it comes, but they do not explain the rain." Também não explicam o assoreamento dos canais do progresso, que Olson chama de **"retardants" do crescimento**.
+
+**O enigma francês.** A instabilidade política e as invasões reduzem o investimento produtivo, com fuga de capitais e entesouramento em ouro. A França foi derrotada e ocupada, passou por revoluções profundas, trocou de constituição "almost as though they were periodical literature" e foi ocupada quatro vezes. Ainda assim, em 1970 tinha renda per capita acima da britânica, igual à alemã e só um quarto abaixo da americana.
+
+### Outros enigmas de crescimento
+
+**Os Seis do Mercado Comum.** França, Alemanha Ocidental, Itália e Benelux cresceram mais rápido que Austrália, Nova Zelândia, Reino Unido e EUA, poupados da guerra. Alguns cresceram mais nos anos 1960, com o Mercado Comum, do que nos 1950, já recuperados. A **Tabela 1.1** traz as taxas médias anuais de crescimento do PIB per capita:
+
+| País | 1950–60 | 1960–70 | 1970–78 |
+|---|---|---|---|
+| Japão | 6,8 | 9,4 | 3,8 |
+| Alemanha Ocidental | 6,6 | 3,5 | 2,4 |
+| Áustria | 5,7 | 3,9 | 3,8 |
+| Itália | 4,9 | 4,6 | 2,1 |
+| França | 3,5 | 4,6 | 3,0 |
+| Reino Unido | 2,3 | 2,3 | 2,0 |
+| Estados Unidos | 1,2 | 3,0 | 2,0 |
+| Suíça | 2,9 | 2,8 | −0,1 |
+
+A tabela completa inclui também Austrália, Bélgica, Canadá, Dinamarca, Finlândia, Irlanda, Países Baixos, Nova Zelândia, Noruega e Suécia.
+
+**O século XIX.** Os EUA tornaram-se em pouco mais de um século a maior economia, com a maior renda per capita. A Alemanha, pobre no início do século, cresceu com o Zollverein e o Reich até ultrapassar a Grã-Bretanha em 1914. O Japão, humilhável pelos navios ocidentais, tornou-se em pouco mais de meio século após a Restauração Meiji a única potência industrial fora do Ocidente. Por que esses três?
+
+**A ascensão do Ocidente.** A revolução comercial e a Revolução Industrial ocorreram nos Países Baixos recém-independentes, e na Grã-Bretanha e na França depois que monarcas centralizadores tomaram o poder das baronias, senhorios e cidades autônomas e eliminaram pedágios e restrições locais. A pergunta não é monocausal: "What has been left out [...] that is so crucial that we cannot get a convincing and satisfying account without it?"
+
+### Desemprego, estagflação, ingovernabilidade, classes
+
+- **Desemprego involuntário.** Keynes ofereceu uma explicação brilhante, mas sua macroeconomia supõe comportamentos não plenamente consistentes com os interesses dos agentes, isto é, não tem base microeconômica adequada. As teorias monetaristas e de expectativas racionais supõem racionalidade, mas implicam, implausivelmente, que todo desemprego é voluntário. O livro pretende mostrar "for the first time" como o desemprego involuntário e as depressões profundas podem ocorrer com cada agente agindo em seu melhor interesse, e com isso como inflação e desemprego podem coexistir.
+- **Ingovernabilidade.** O termo surgiu na Grã-Bretanha com a queda do governo Heath diante dos mineiros e nos EUA com a quase falência de Nova York e os fracassos legislativos de presidentes com maioria no Congresso, como Carter. Também aparece nas queixas sobre política de "issue único" e partidos fracos. Por que algumas sociedades modernas parecem menos governáveis que antes?
+- **Sociedades "top-heavy".** São marcadas pela influência das maiores firmas e famílias das grandes cidades, típicas de instabilidade política e subdesenvolvimento, com grande desigualdade.
+- **Rigidez de classe.** O que torna a estrutura de classe mais rígida ou exclusiva num país ou período do que em outro? Trata-se de barreiras à entrada que limitam oportunidades e contrariam tendências meritocráticas. O caso extremo é o sistema de castas indiano, que a mesma teoria explica "quite by accident".
+
+### Contra as explicações *ad hoc*
+
+**As explicações folclóricas.** O crescimento alemão e japonês é atribuído à reconstrução com tecnologia nova e à laboriosidade dos povos. O declínio britânico é atribuído ao gosto pelo lazer, à força ou estreiteza dos sindicatos, à resistência dos trabalhadores, ao socialismo, à falta de espírito empresarial, a atitudes anticomerciais do *establishment* e a gastos de prestígio "tipo Concorde". O denominador comum é algum traço distintivo de uma classe ou da rigidez do sistema de classes. Olson não as trata como espantalho: parte delas é verdadeira, e ele pretende dar-lhes fundamento. Mas explicações *ad hoc* são insuficientes por quatro razões.
+
+1. **Não são testáveis em dados amplos.** Cada país é único em muitos aspectos, e um traço distintivo não prova causalidade. "Only the British have Big Ben and only the Germans eat a lot of sauerkraut", e seria absurdo responsabilizar um pela lentidão britânica e o outro pela rapidez alemã. Uma explicação baseada num atributo único é estatisticamente uma amostra de tamanho um, como concluir de um único lance de "olhos de cobra" que os dados sempre dão dois uns.
+2. **Com os resultados conhecidos e informação ilimitada, é sempre possível construir uma "explicação" irrefutável**, porque quaisquer dois casos diferem de muitas maneiras. Por isso a explicação deve ajustar-se a dados além daqueles dos quais foi derivada.
+3. **O exemplo das fotografias.** Numa revista de infância, Olson e os amigos tentavam identificar criminosos entre fotos. Erravam (o mais vilanesco era um escritor ilustre), mas depois de ver as respostas "descobriam" os olhos sorrateiros. Com biografias à mão, explicariam cada crime pelo pai severo, ou ausente, ou pela mãe excessiva, e o mesmo pai severo explicaria o empresário bem-sucedido. Ninguém prevê os desviantes de antemão.
+4. **A reescrita periódica das histórias.** Sem limite de extensão nem regras de seleção dos resultados a explicar, há infinitas histórias plausíveis, a escolha é questão de gosto, e não há acumulação de conhecimento causal.
+
+### Poder, parcimônia, consiliência
+
+**Os critérios.**
+
+- **Poder e parcimônia.** Confia-se numa explicação quando ela explica muito ("power") com pouco ("parsimoniously"). A navalha de Ockham se justifica pelo custo de informação, mas a razão alta entre poder e parcimônia também torna improvável que o autor tenha recorrido a traços únicos ou que o sucesso seja obra do acaso. Darwin: "It can hardly be supposed that a false theory could explain, in so satisfactory a manner [...] the several large classes of facts".
+- **Consiliência.** Importa também a diversidade dos fatos explicados. A teoria de Darwin vale para baleias e bactérias, não só para mosquitos. Whewell chamou isso de "consilience" e disse não conhecer caso em que ela tenha apoiado uma hipótese depois descoberta falsa.
+- **Contra o viés de seleção.** O ideal é considerar todos os casos de uma categoria preestabelecida e também casos fora dela.
+
+**A postura exigida do leitor.** O leitor não deve aceitar o argumento por ser plausível, mas só se ele explicar muitos fatos de categorias diferentes com tão poucas premissas que o autor não poderia tê-las acrescentado caso a caso. Olson afirma que não conhecia alguns dos fatos ao desenvolver a teoria, mas, por princípio científico, quem não o conhece não deve levar isso em conta. As explicações rivais devem ser julgadas pelos mesmos critérios: em conjunto, são tudo menos parcimoniosas, apelam a traços culturais ou raciais, não explicam a origem do atributo causal e pouco orientam políticas.
+
+### Multicausalidade e testabilidade
+
+- **Não monocausal.** Uma teoria pode ser válida e explicar só parte da variação. A velocidade de um avião depende do vento, mas depende muito mais de o avião estar em potência máxima ou ser a jato. Olson recusa que sua explicação seja monocausal ou completa. A aspiração máxima é o "cachorro que não latiu" de Sherlock Holmes: uma pista que faltava.
+- **Refutação.** O critério da refutação por um único experimento não se aplica a concepções multicausais sem experimentos perfeitos, impossíveis em história. Mesmo nas ciências naturais, as teorias caem por séries de anomalias e pela emergência de alternativas. O que se deve exigir é clareza sobre que observações aumentam ou diminuem a probabilidade de a teoria ser falsa.
+- **Coincidência.** Com multicausalidade, é concebível que os fatos corroborantes se devam a outras causas por coincidência, mas isso é improvável dada a consiliência, o poder e a parcimônia da teoria.
+- **Testes fracos que convergem.** Cada teste isolado pode ser fraco, mas todos apontam na mesma direção. Uma ou duas manchas brancas pela manhã são ambíguas, mas "if every twig and piece of ground is freshly white, we know it snowed last night".
+
+## A lógica (cap. 2)
+
+### O paradoxo
+
+Supunha-se que grupos com interesse comum tenderiam a promovê-lo:
+
+- os pluralistas americanos viam a política como o vetor de pressões de grupos concorrentes;
+- Galbraith esperava "poder compensatório" de sindicatos e organizações agrícolas;
+- o marxismo esperava que a classe operária, sem "falsa consciência", fizesse a revolução.
+
+O pressuposto é "fundamentally and indisputably faulty". O consumidor ou trabalhador que contribui para um boicote, sindicato ou lobby sacrifica tempo e dinheiro, avança a causa de modo quase imperceptível e recebe uma parcela ínfima do ganho, que vai a todos, inclusive aos que não contribuíram. "It pays to 'let George do it', but George has little or no incentive to do anything in the group interest either." **O paradoxo:** grandes grupos de indivíduos racionais não agem em seu interesse de grupo, salvo arranjos especiais. A demonstração completa está em *The Logic of Collective Action*, que os leitores mais sérios deveriam ter lido.
+
+### Bens coletivos e incentivos seletivos
+
+**Os serviços das associações são bens coletivos.** Os serviços de sindicatos, associações profissionais, organizações agrícolas, cartéis e lobbies, mesmo colusões informais, são como os bens públicos do Estado: vão a todos de uma categoria.
+
+- A tarifa obtida eleva o preço para todos os produtores.
+- O salário sindical vale para todos os empregados da categoria.
+- Todo lobby que muda uma lei ou regulamento provê um bem coletivo, e todo "cartel" que restringe a oferta eleva o preço para todos os vendedores.
+
+Logo, com comportamento apenas voluntário e racional, nem governos nem lobbies e cartéis existiriam, salvo por razões distintas dos bens coletivos que proveem.
+
+**Racional não implica autointeressado (nota).**
+
+- O **altruísta orientado a resultados**, cujas preferências incluem o bem coletivo dos outros, não contribui substancialmente para grandes grupos. Sua contribuição faz diferença imperceptível, cada dólar reduz seu consumo e sua caridade privada, e as taxas marginais de substituição decrescentes tornam o sacrifício progressivamente mais oneroso.
+- O **altruísmo "participativo" ou "kantiano"**, que tira satisfação do próprio sacrifício, pode gerar contribuições mesmo em grandes grupos. Provavelmente não é o tipo usual, mas ajuda a explicar algumas contribuições (Howard Margolis).
+- O argumento não se aplica necessariamente a grupos pequenos.
+
+**Governos e organizações.** Os governos se sustentam por impostos compulsórios, compulsão às vezes aceita porque muitos entendem intuitivamente que bens públicos não se vendem no mercado. As organizações que representam grandes grupos se sustentam por terem encontrado **incentivos seletivos**: incentivos aplicados seletivamente conforme o indivíduo contribua ou não.
+
+- **Negativos:**
+  - os impostos, com multas para quem não paga;
+  - nos sindicatos, a *union shop*, a *closed shop* e a *agency shop*, que tornam a cotização compulsória;
+  - os arranjos informais, como o "visual education", ou "dues picketing", do sindicato dos metalúrgicos americanos: membros escolhidos "more for their size than their tact" esperavam no portão com cabos de picareta e tacos de beisebol (David McDonald);
+  - os piquetes de greve. A fase inicial da sindicalização envolve muita violência de ambos os lados.
+- **O teste da Taft-Hartley.** A lei previu eleições para verificar se os trabalhadores queriam os sindicatos. Os mesmos trabalhadores que precisavam ser coagidos a pagar votaram, por margens esmagadoras, por sindicatos com cotização compulsória, e a exigência foi abandonada como inútil. São como contribuintes que votam por impostos altos e tentam evitá-los.
+- **Outros casos de coerção.** Associações profissionais (a "closed bar") e contribuições de executivos a políticos.
+- **Nota sobre sindicalização consensual.** Empregadores que precisam de cooperação estimulam o espírito de equipe (reuniões, boletins, times esportivos, festas), e essas redes podem evoluir para colusões informais ou sindicatos. Há mais organização do trabalho do que as estatísticas indicam.
+- **Positivos:**
+  - as organizações agrícolas americanas, cujas cotas são descontadas dos dividendos de cooperativas ou dos prêmios de seguradoras mútuas associadas;
+  - seguros, publicações e tarifas aéreas de grupo;
+  - os procedimentos de queixa dos sindicatos, que favorecem os membros ativos;
+  - a simbiose entre o poder político de um lobby e seus negócios associados, que gera vantagens fiscais e confiança e financia o recrutamento para o lobby.
+
+### Incentivos sociais, heterogeneidade e consenso
+
+**Incentivos sociais.** Os grupos pequenos, ou grandes grupos "federais" de pequenos grupos interativos, dispõem de incentivos sociais.
+
+- A maioria valoriza a companhia e o respeito dos outros; o confinamento solitário é a pena mais dura depois da de morte. A censura e o ostracismo, como "send them to Coventry" dos sindicalistas britânicos, e a honra a quem se sacrifica funcionam como incentivos seletivos, muitas vezes sem custo.
+- Eles têm pouca aplicação a grandes grupos, salvo federações, porque ninguém mantém um número enorme de amigos.
+
+**Heterogeneidade social.** Os grupos interativos tendem a ser homogêneos, e muitos resistem a interagir com quem julgam de status inferior ou de gostos muito diferentes. Isso limita os incentivos sociais mesmo em grupos pequenos.
+
+**Consenso.** Todos os argumentos valem mesmo com consenso perfeito. A heterogeneidade reduz o consenso e torna a ação ainda menos provável, ou mais custosa pelos compromissos necessários. Em grupos muito pequenos, a divergência pode até incentivar a adesão, para influenciar a política, mas não em grupos grandes.
+
+- O consenso é especialmente difícil com bens coletivos, porque todos recebem o mesmo nível e tipo. Um país só tem uma política externa e de defesa. Salvo num raro "equilíbrio de Lindahl", não há acordo sobre quanto gastar (equivalência fiscal, segregação ótima, federalismo fiscal).
+- **Consequência:** os empreendedores políticos terão mais êxito com grupos homogêneos, e os gestores usarão doutrinação e recrutamento seletivo para aumentar a homogeneidade.
+
+### Ignorância racional
+
+**A informação como bem coletivo.** A informação e o cálculo sobre um bem coletivo são eles mesmos bens coletivos. O membro de uma grande organização que estuda suas políticas recebe só pequena parte do ganho de uma liderança melhor. O eleitor numa eleição nacional ganha, ao estudar candidatos, a diferença de valor entre o resultado "certo" e o "errado" multiplicada pela probabilidade ínfima de seu voto decidir. O cidadão típico é **"rationally ignorant"**. A exceção mais importante é a informação pública que diverte ou entretém. Políticos, lobistas, jornalistas e cientistas sociais ganham bens privados com esse conhecimento.
+
+**Consequências.**
+
+- **A eficácia dos lobbies.** Com cidadãos perfeitamente informados, não haveria persuasão por propaganda, e o representante infiel seria derrotado.
+- **O critério "man bites dog" da notícia.** Como as notícias são em grande parte diversão, ganham destaque as excentricidades, o suspense e os escândalos sexuais, e a política econômica fica em segundo plano. Funcionários públicos caem por um erro chamativo. Declarações extravagantes, protestos pitorescos, manifestações desordeiras e até terrorismo "insensato" servem para capturar a atenção de um público racionalmente ignorante.
+- **Inconsistências democráticas.** A progressividade das alíquotas do imposto de renda é saliente e conhecida, e por isso reflete considerações majoritárias, mas as brechas favorecem minorias prósperas organizadas. O Medicare e o Medicaid, inspirados na preocupação com custos médicos de renda baixa e média, foram implementados de modo a enriquecer médicos e prestadores organizados.
+- **Contribuições de custo ínfimo.** Quando o custo é trivial, não vale a pena calcular se o ganho é ainda menor. **Previsão testável:** contribuições voluntárias para grandes grupos sem incentivos seletivos ocorrem quando o custo é desprezível (assinar petições, opinar, votar), e o resultado é indeterminado. Elas não ocorrem quando o custo é considerável e repetido.
+
+### Grupos pequenos
+
+**Dois casos.** Mesmo com contribuições custosas, a ação coletiva sem incentivos seletivos pode ocorrer em grupos pequenos.
+
+- Com duas empresas iguais, cada uma recebe metade do benefício de restringir a produção ou fazer lobby, e a relação custo-benefício pode compensar.
+- Com poucos membros, há também interação estratégica e barganha. Com custos de barganha desprezíveis, eles barganhariam até o ótimo de Pareto do grupo, por exemplo dividindo os custos meio a meio. Mas cada um quer a maior fatia e pode ameaçar ser *holdout*, e a barganha pode fracassar. Nos "grupos privilegiados" há presunção de alguma provisão, mas mesmo na melhor das hipóteses o resultado é indeterminado.
+
+**A relação essencial.** Mesmo sem acordo, cada uma de duas empresas recebe metade dos ganhos de sua ação unilateral; a externalidade do grupo é de 50%. Com três, de dois terços; com cem, de 99%; com milhares ou milhões, o incentivo torna-se imperceptível. **Ceteris paribus, quanto maior o número de beneficiários, menor a parcela dos ganhos de quem age**, qualquer que seja a desigualdade de tamanhos. A nota reproduz a formalização de *The Logic*: o ótimo individual é Fᵢ(dV_g/dT) = dC/dT, e Fᵢ diminui com a entrada de novos membros. As diferenças de tamanho explicam a "exploração do grande pelo pequeno", mas não são essenciais aqui. Os custos de barganha crescem com o grupo, e os incentivos sociais só existem em grupos pequenos ou federações.
+
+**Três ilustrações.**
+
+1. **Mesmo ganho, tamanhos diferentes.** Um milhão de indivíduos ganharia mil dólares cada, um bilhão no total, com custo de cem milhões, e não se organizaria sem incentivos seletivos. Se fossem cinco grandes corporações ou municípios, cada um ganhando duzentos milhões, a ação seria muito provável: cada um ganharia cem milhões mesmo pagando tudo, e a barganha entre cinco é barata.
+2. **Jurisdições de escalas diferentes.** Numa cidade pequena, uma vintena de peticionários ou mil dólares de lobby influenciam o prefeito, e poucas firmas formam um cartel. Se o milhão de indivíduos estivesse distribuído por cem mil cidades, dez em cada uma, com os mesmos custos e benefícios proporcionais, muitos grupos de dez poderiam juntar mil dólares. **Jurisdições pequenas terão mais ação coletiva per capita.**
+3. **Intensidade de preferências.** Vinte e cinco indivíduos que valorizam o bem em mil dólares cada agem mais provavelmente do que cinco mil que o valorizam em cinco dólares, com a mesma demanda agregada. Daí a importância histórica dos pequenos grupos de fanáticos.
+
+### Evidências
+
+A teoria prevê que os grupos com acesso a incentivos seletivos e os grupos menores agirão mais. *The Logic* confirmou isso para os EUA, e o panorama de outros países também se ajusta.
+
+- **Os desorganizados:** em nenhum grande país estão organizados os consumidores, os contribuintes, os de renda baixa ou os desempregados, todos dispersos demais para coerção e sem fontes de incentivos positivos.
+- **O exemplo ambiental (nota).** Dezenas de milhões de americanos querem mais proteção ambiental, e o ambientalismo esteve na moda, com postagem subsidiada e mala direta barata por computador. Mesmo assim, as grandes organizações ambientais têm dezenas ou centenas de milhares de membros, e as maiores devem muito a incentivos seletivos, como os produtos para observadores de pássaros da Audubon Society. Menos de um em cem dos mais de 50 milhões interessados paga cotas, proporção incomparavelmente menor que a de médicos na AMA, metalúrgicos no UAW ou fazendeiros no Farm Bureau.
+- **Os organizados:** profissões liberais, pelo prestígio, pelo pequeno número em cada comunidade e pela aceitação pública de que a organização, com apoio estatal, controle quem é "qualificado", o que é um incentivo seletivo decisivo; pequenos grupos de grandes empresas em associações comerciais e colusões; pequenos comerciantes locais.
+
+Mesmo que os grupos inorganizáveis não estejam organizados em lugar algum, há grandes diferenças entre sociedades e períodos no grau de organização dos grupos organizáveis. Essa é "a matter of surpassing importance".
+
+## As implicações (cap. 3)
+
+### Premissas adicionais
+
+Às conclusões do cap. 2 somam-se:
+
+- a microeconomia amplamente aceita, por economistas de esquerda e de direita, keynesianos e monetaristas;
+- a visão "schumpeteriana" de inovação e empreendedorismo;
+- uma extensão do autor sobre a entrada de firmas em indústrias lucrativas.
+
+Olson promete que, se o argumento estiver correto, ele é "indisputably of great practical importance".
+
+### Implicação 1: não há organização simétrica
+
+Grupos pequenos podem barganhar até o ótimo. Poderiam sociedades inteiras alcançar eficiência e equidade pela barganha abrangente entre líderes de todos os grupos? Não:
+
+- consumidores, contribuintes, desempregados e pobres, sem incentivos seletivos nem pequeno número, ficariam de fora;
+- os grupos organizados escolheriam políticas ineficientes para a sociedade, mas vantajosas para eles, com custos sobre os não organizados. Na linguagem dos jogos, não se atingiria o "core" nem uma alocação Pareto-eficiente;
+- não haveria apelo de justiça, e os custos de barganha e decisão lenta tornariam a sociedade ineficiente de qualquer modo.
+
+> **1.** Não haverá países que atinjam a organização simétrica de todos os grupos com interesse comum e, assim, resultados ótimos por barganha abrangente.
+
+Se tais países surgissem, o argumento do livro provavelmente estaria errado.
+
+### Implicação 2: acumulação no tempo
+
+**A organização leva tempo.** A ação coletiva é difícil, e há custos de partida e resistência ao novo. Maquiavel: "There is nothing more difficult to arrange [...] than to initiate a new order of things." Mesmo grupos pequenos têm *holdouts* que atrasam acordos. Em grupos grandes, cada tipo de incentivo seletivo exige tempo e circunstâncias favoráveis:
+
+- **a coerção** exige força organizada, liderança forte e circunstâncias propícias. Jimmy Hoffa, jovem trabalhador de um armazém de Detroit, convenceu os colegas a parar num dia quente em que chegara uma carga de morangos perecíveis, e o patrão cedeu. Circunstâncias e líderes assim são raros;
+- **os incentivos sociais** exigem redes de interação, que levam tempo para ser criadas; a Grange conseguiu isso com famílias rurais isoladas;
+- **os incentivos materiais positivos** exigem gerar excedentes, o que é incerto, e achar complementaridades entre o lobby e um negócio.
+
+**Evidências do atraso.**
+
+- O primeiro sindicato moderno sustentável, a Amalgamated Society of Engineers, só surgiu em 1851, quase um século após o início da Revolução Industrial. A sindicalização só se generalizou na Grã-Bretanha nas décadas anteriores a 1914, e a repressão legal não explica isso.
+- Nos EUA, o maior crescimento sindical foi de 1937 a 1945, muito depois da industrialização.
+- Na França há "a lag between the initial appearance of an industry and the time its workers acquire an organizational capacity for collective action".
+- As organizações agrícolas americanas só se tornaram grandes e estáveis com o Farm Bureau, criado pelo Serviço de Extensão Agrícola financiado pelo governo, após a Primeira Guerra, embora os agricultores tivessem interesses comuns desde a fundação da república.
+
+**A sobrevivência.** Organizações com incentivos seletivos sobrevivem mesmo quando o bem coletivo deixa de ser necessário (Weber): a associação de condutores de carroças passa a representar caminhoneiros, e a de veteranos de uma guerra representa os da seguinte. Em geral, sobrevivem até alguma convulsão social, violência ou instabilidade.
+
+> **2.** Sociedades estáveis com fronteiras inalteradas tendem a acumular mais colusões e organizações para ação coletiva ao longo do tempo.
+
+O sentido de "fronteiras inalteradas" será explicado em capítulo posterior.
+
+### Implicação 3: poder desproporcional dos pequenos
+
+Como grupos pequenos se organizam mais facilmente e mais cedo, têm mais poder de lobby e de cartel per capita, ou por dólar de renda. A desproporção é maior em sociedades de estabilidade recente e menor nas estáveis há muito.
+
+> **3.** Membros de grupos "pequenos" têm poder organizacional desproporcional para a ação coletiva, e essa desproporção diminui, mas não desaparece, ao longo do tempo em sociedades estáveis.
+
+### Implicação 4: coalizões distributivas reduzem a eficiência
+
+**Duas maneiras de servir aos membros.** Uma organização pode servir a seus membros aumentando a "torta" social ou obtendo fatias maiores dela.
+
+- **Aumentar a torta é um bem público para a sociedade.** Uma organização que represente 1% da capacidade de geração de renda do país arca com todo o custo de, por exemplo, combater brechas fiscais ou monopólios, mas recebe só cerca de 1% do ganho. Só compensaria se o ganho social fosse cem vezes o custo; em geral, a razão benefício-custo deve ser ao menos 1/Fᵢ. Ela está na posição do indivíduo no grupo grande.
+- **Obter uma fatia maior.** Os recursos desviados reduzem a produção, e a redistribuição muda os incentivos de modo a poder reduzi-la muito. Os membros arcam com parte da perda, mas a redistribuição compensa salvo se a redução da produção for cem ou mais vezes o montante obtido. Em termos práticos, não há limite ao custo social que convém impor. A imagem da fatia de torta é inadequada: "it is perhaps better to think of wrestlers struggling over the contents of a china shop."
+
+**As coalizões distributivas.** As organizações estreitas são, portanto, esmagadoramente orientadas à distribuição, e não à produção: são **"distributional coalitions"**, praticantes do *rent seeking*. Olson usará "special-interest group" como sinônimo, e "cartel" para qualquer combinação colusiva no mercado (associação profissional, sindicato, associação comercial, oligopólio colusivo).
+
+**Os mecanismos.**
+
+- **Legislação que eleva preços ou reduz impostos de certas rendas.** Atrai recursos para a área favorecida até igualar os retornos privados, e esses recursos produzem menos que antes. Com livre entrada, o ganho da coalizão é pequeno, limitado aos ganhos de capital sobre ativos específicos e aos lucros de transição, em relação ao custo social. Isso vale menos onde fatores constitucionais limitam os lobbies, como parece ser o caso da Suíça.
+- **Cartelização.** Reduz a produção para elevar o preço, gerando uma composição ineficiente de bens. Exige barreiras à entrada, que impõem outros custos sociais.
+- **A magnitude das perdas.** Contra Harberger e outros, que estimam pequenas as perdas com monopólio e tarifas, Olson mostrará que podem ser "colossal". Bhagwati: nada nas leis da economia exige que uma sociedade ineficiente o seja pouco.
+
+**Limites às perdas.** Às vezes coalizões neutralizam umas às outras: um lobby agrícola revoga a tarifa sobre máquinas, montadoras limitam a proteção ao aço. Nesses casos a coalizão aumenta a eficiência e recebe parcela substancial do ganho. Há também casos em que ela provê bens que elevam a produtividade de seus membros ou obtém bens públicos que mais beneficiam seus clientes. São minoria; a maior parte é de organizações cujos clientes sofrem com ineficiências obtidas por outras. Se a implicação 1 for verdadeira, a grande maioria das coalizões redistribui renda em vez de criá-la.
+
+**Divisividade.** O foco distributivo aumenta o peso das questões distributivas e diminui o dos interesses comuns, como repelir agressões. Nas lutas distributivas ninguém ganha sem que outros percam tanto ou mais, o que gera ressentimento. Dennis Mueller, partindo de Arrow, mostrou que a ênfase distributiva aumenta a probabilidade de escolhas democráticas intransitivas e cíclicas, de repudiar decisões anteriores com as mesmas preferências. Isso pode tornar as sociedades **ingovernáveis**.
+
+> **4.** Em suma, organizações e colusões de interesse especial reduzem a eficiência e a renda agregada das sociedades em que operam e tornam a vida política mais divisiva.
+
+### Implicação 5: organizações abrangentes
+
+**Incentivos diferentes.** Uma organização que represente um terço da capacidade de renda recebe cerca de um terço do benefício de qualquer aumento de produtividade e arca com um terço das perdas que provoca. Ela tem incentivo a fazer sacrifícios por políticas socialmente rentáveis, está na posição de um sócio numa firma de poucos sócios, só redistribuiria se a perda social fosse menor que três vezes o montante e, se tiver liderança racional, buscará minimizar o ônus excedente. Mesmo representando um décimo da capacidade, já tem incentivo a considerar a eficiência e a barganhar com outras grandes organizações no interesse de uma sociedade mais produtiva.
+
+**Abrangência relativa à firma.**
+
+- **Sindicato de empresa ou de indústria.** Pequeno em relação à sociedade, é abrangente em relação à firma ou à indústria, já que cerca de dois terços do valor adicionado vão para salários. Tem razão para querer que a firma prospere: firmas prósperas podem pagar acima do mercado, e as qualificações específicas valorizam-se com a expansão.
+- **Sindicato de ofício** que controla uma qualificação mas uma fração mínima dos empregados não tem esse incentivo. Previsão, confirmada anedoticamente: sindicatos de empresa e de indústria aceitam práticas de trabalho mais eficientes que os de ofício.
+
+**Ressalvas.**
+
+- **Nem toda abrangência maior é desejável.** Passar de sindicato de empresa a sindicato de indústria aumenta o poder de monopólio, ao facilitar o cartel das firmas e eliminar o limite da concorrência entre elas, sem ganho de preocupação social. A expansão é mais construtiva quando a organização já abrange muitas indústrias.
+- **As associações de cúpula** (*peak associations*) tendem a ter perspectiva menos paroquial, embora muitas vezes falte unidade. Gudmund Hernes encontra apoio a isso nas associações de cúpula norueguesas.
+
+**Além dos grupos de interesse.**
+
+- **Partidos fortes.** Explica-se a recomendação de cientistas políticos de partidos mais fortes nos EUA. Os congressistas respondem a distritos e lobbies, e a liderança do partido no controle se preocupa com as consequências nacionais. O sistema de vencedor único favorece dois partidos, cada um tentando representar a maioria e, portanto, abrangente.
+- **Pork barrel.** Um distrito com 1/435 do país ganha com qualquer projeto federal cujo custo não seja 435 vezes o benefício. O presidente se reelege melhor com projetos de boa relação custo-benefício. Daí presidentes de ambos os partidos tentando limitar o pork barrel e congressistas tentando promovê-lo.
+- **Outros países.** Partidos pequenos negligenciam o interesse nacional, e governos de coalizão têm políticas desconexas. Partidos trabalhistas nascidos de sindicatos têm líderes menos paroquiais, e partidos conservadores às vezes negam favores a seus lobbies.
+- **Poder relativo.** O poder dos grupos de interesse deve ser medido em relação ao de estruturas abrangentes; governos frágeis o ampliam.
+
+**Cautela.** Não se deve preferir sempre instituições mais abrangentes. Com ignorância racional, líderes podem não seguir os constituintes, e um sistema só de organizações abrangentes tem menos diversidade e menos freios a ideias erradas. Elas podem funcionar muito mal em alguns períodos e muito bem em outros. A implicação diz respeito a incentivos, não a escolhas em cada caso.
+
+> **5.** Organizações abrangentes têm algum incentivo a tornar mais próspera a sociedade em que operam, e incentivo a redistribuir renda a seus membros com o menor ônus excedente possível, e a cessar tal redistribuição a menos que o montante redistribuído seja substancial em relação ao custo social.
+
+### Implicação 6: decisões lentas e preços fixos
+
+**Duas fontes de lentidão.** As coalizões decidem mais devagar que seus membros, um traço crucial para entender o ciclo econômico e a adoção de tecnologias. As duas razões são:
+
+- **barganha consensual:** grupos pequenos sem incentivos seletivos precisam de unanimidade para o ótimo, e cartéis no mercado exigem consenso porque quem fica de fora vende mais e derruba o preço. Há conflito direto sobre a divisão dos custos, e ameaças de *holdout* só são críveis se às vezes cumpridas, o que consome tempo;
+- **procedimentos constitucionais:** regras e estatutos em grupos grandes, e às vezes em pequenos, para poupar custos de barganha. Decisões esperam que todos falem, a próxima reunião ou a troca de dirigentes. Há ciclos de votação (Arrow), atenuados por regras que favorecem o *status quo*, o que, por sua vez, torna a adaptação mais lenta. Salvaguardas contra decisões arbitrárias, como a exigência de votação da base para greves ou contratos, atrasam ainda mais.
+
+**Agendas lotadas.** A combinação de decisões lentas e numerosas gera agendas e mesas de barganha lotadas, e daí os comitês e subcomitês.
+
+- Bjarke Fog encontrou na Dinamarca um preço fixado em acordo legal que ficou inalterado por uma década, apesar de custos crescentes e lucros desaparecendo.
+- Segundo Scherer, a IATA, com unanimidade obrigatória para tarifas, só conseguia decidir questões periféricas, como sobretaxas de jato, taxas de filmes e "the definition of a sandwich".
+
+**Fórmulas imparciais.** Para dividir custos, buscam-se terceiros imparciais, fórmulas simples ou regras de antiguidade.
+
+- A OPEP fixava o preço e deixava a competição entre as petrolíferas determinar a quota de cada país.
+- Os sindicatos deixam que a antiguidade ou o empregador decidam quem fica com o emprego ao salário mais alto, o que também reflete a influência dos veteranos e a falta de voto dos potenciais entrantes.
+
+**Fixar preços, não quantidades.** Por isso a maioria dos cartéis e lobbies fixa preços ou salários, e não quantidades: deixa-se ao mercado a alocação dos custos. Também importa a maior facilidade de detectar trapaças sobre preços. Mecanismos imparciais são abandonados se ferem interesses dominantes, por exemplo com demissões em massa por antiguidade. Às vezes a restrição de entrada é mais viável que a fixação de preço, como na exigência de qualificações médicas. Cartéis e lobbies ainda precisam negociar com parceiros e antagonistas. **Resultado:** preços e salários rígidos nos setores organizados, com as quantidades variando entre decisões.
+
+> **6.** Coalizões distributivas tomam decisões mais lentamente que os indivíduos e firmas que as compõem, tendem a ter agendas e mesas de barganha lotadas e, com mais frequência, fixam preços em vez de quantidades.
+
+### Mercados sem restrições e inovação
+
+**Um ambiente em mudança.** Num ambiente imutável, a lentidão não importaria. Mas a economia muda constantemente, com o avanço científico, as inovações estrangeiras, os gostos, as descobertas de recursos e até o clima, e também pelos incentivos à inovação das firmas, sobretudo nos setores sem cartéis ou lobbies.
+
+**Os pressupostos.** Olson não supõe concorrência perfeita. Na maioria dos mercados, as firmas escolhem preços e têm algum poder de monopólio, o que é compatível com a publicidade. Também não supõe que o mercado seja Pareto-eficiente nem estático. O pressuposto central é que, sem cartelização nem intervenção, **não há barreira à entrada nem à imitação**. É um pressuposto "staggeringly powerful": lucros acima do normal atraem entrada até desaparecerem, nenhuma firma tem abrigo da luta darwiniana pela sobrevivência, e surgem substitutos próximos que limitam o monopólio e a ineficiência.
+
+- **Capital como barreira?** Grandes firmas, por lucro ou "imperial aspirations" de gerentes, podem entrar em qualquer indústria; daí os conglomerados. Em países menores, a falta de entrantes deve-se a tarifas e restrições a estrangeiros obtidas por organizações.
+- **Monopólios naturais.** São exceção e também "contestáveis" (Baumol). Uma nota acrescenta que a ameaça de entrada restringe as firmas estabelecidas, embora quem diga que nunca há lucros anormais nesse caso exagere: a firma pode construir uma planta dimensionada para dissuadir a entrada.
+
+**A fonte da inovação.** Mesmo com livre entrada há lucros supranormais temporários, às vezes colossais, porque perceber a oportunidade, aprender e construir capital leva tempo. Eles se devem a inovações (tecnologias, demandas insatisfeitas, métodos mais baratos), e quanto maior a demora da imitação, maior a recompensa às inovações que explicam o crescimento. Uma nota distingue isso de Schumpeter: a recompensa é o **desequilíbrio**, não necessariamente o monopólio. O fazendeiro inovador em mercado competitivo não tem poder de preço, mas tem lucros supranormais até ser imitado. O crescimento assim gerado pode ser tão rápido que cause disrupção social, tema tratado em outros trabalhos.
+
+### Implicação 7: menor crescimento
+
+**Nível de renda e taxa de crescimento.** A implicação 4 mostra que as coalizões reduzem o nível de renda, mas não necessariamente a taxa de crescimento: uma economia mantida sempre uma porcentagem constante abaixo do potencial pode crescer igualmente rápido. A acumulação da implicação 2 reduziria o crescimento, mas isso é outra questão.
+
+**Mas as coalizões também reduzem o crescimento.** Elas interferem na adaptação e na inovação:
+
+- sindicatos reprimem inovações poupadoras de mão de obra e exigem *featherbedding* e *overmanning*;
+- firmas colusivas bloqueiam inovações que os concorrentes não podem copiar; uma grande inovação muda a política ótima e as forças relativas dos membros e exige novas e difíceis rodadas de barganha que o cartel pode não sobreviver, o que o torna cauteloso;
+- em indústrias nacionalizadas ou reguladas, os lobbies vetam mudanças ou exigem consultas. As ferrovias americanas atrasaram adaptações por gerações.
+
+**Lentidão decisória.** Com barganha instantânea, uma inovação que aumenta o excedente seria adotada e partilhada. Mas há muitas mudanças em cada período, e as decisões lentas, as agendas lotadas e a ignorância racional dos membros impedem a adaptação rápida. Isso vale também para lobbies e cartéis de firmas, como os monopólios regulados em transporte rodoviário, ferrovias e aviação.
+
+**Realocação de recursos.**
+
+- **Socorro a firmas falidas**, que atrasa a transferência de recursos para usos mais produtivos.
+- **Setores em expansão controlados por cartéis.** Um aumento de demanda por trabalho num setor controlado por sindicato ou associação profissional eleva o salário monopolista e reduz a contratação. Os membros podem não querer suprir a mão de obra extra, porque a renda maior também compra lazer, e não admitem novos membros, que baixariam seu produto marginal. A entrada fica limitada ao que os antigos querem ofertar.
+  - Uma nota responde à objeção de que o cartel lucraria contratando externos ao salário de mercado e revendendo-os pelo preço de monopólio: custos e atrasos decisórios tornam isso raro. Os preços de monopólio nas áreas em expansão não são compensados por preços menores nas áreas em declínio.
+- **Hicks.** Em resposta a uma versão anterior do argumento, Hicks provou rigorosamente que barreiras à realocação reduzem também a taxa de crescimento. Aumentos de produtividade mudam preços relativos e rendas, e, salvo coincidência, exigem realocação. A redução do crescimento varia com o desvio do novo padrão de gastos em relação ao antigo e com o tamanho das indústrias afetadas.
+
+As barreiras à entrada e a adoção lenta de tecnologias podem subtrair do produto muitas vezes o que a coalizão obtém, sobretudo no longo prazo.
+
+> **7.** Coalizões distributivas reduzem a capacidade de uma sociedade de adotar novas tecnologias e de realocar recursos em resposta a mudanças, e assim reduzem a taxa de crescimento econômico.
+
+### Implicação 8: exclusividade e homogeneidade
+
+**Por que as coalizões excluem.**
+
+- **Cartéis.** O cartel precisa, ao ser criado, incluir todos os vendedores, mas depois tem forte incentivo a excluir entrantes, cuja venda reduz o preço ou a quota dos demais. Os membros até esperam que alguns morram ou saiam.
+- **Médicos.** As associações limitam a entrada na profissão, e as altas rendas mostram o êxito. Os exames e credenciais são justificados pela proteção ao paciente, mas quase sempre são impostos só aos entrantes; se fosse pelo paciente, os veteranos também fariam exames periódicos. Entre advogados há limites semelhantes, mas onde é fácil litigar, mais advogados aumentam a demanda pelos colegas, e o controle de entrada importa menos.
+- **Coalizões políticas ou militares.** Querem ser **coalizões mínimas vencedoras**: cada membro desnecessário reduz o butim. Sob incerteza, há um *trade-off* entre o ganho por membro e a probabilidade de êxito, mas sempre há um ponto a partir do qual excluir convém. Nos termos de *The Logic*, as coalizões distributivas são grupos **exclusivos**, não inclusivos.
+
+**Aristocracias e endogamia.** Uma nobreza ou oligarquia dominante quer distribuir mais produto a seus membros e, salvo para cooptar rivais perigosos, é exclusiva, com insígnias e emblemas que a separam do resto. Quando transmite o poder aos descendentes, surge o problema: se filhos e filhas se casam com estranhos e todos permanecem no grupo, ele tende a dobrar a cada geração, e a parte de cada um cai à metade.
+
+- **Soluções.** Admitir só descendentes de um sexo, o que talvez explique certas regras discriminatórias contra mulheres, mas famílias com muitas filhas se oporiam. Ou impor **endogamia**: nobres casam com nobres, e daí a condenação dos casamentos de realeza e nobreza com plebeus.
+- **Ressalvas.** Outros fatores favorecem a endogamia, e não se deve forçar o argumento. Mas a dificuldade de convivência entre origens diferentes não explica por que *terceiros* condenam tais casamentos como violação de princípio. A mãe que aconselha a filha a casar dentro do grupo não quer que ela discrimine milionários, e famílias nobres sem dinheiro casam com filhas de mercadores ricos. As regras legais e sociais se explicam, ao menos em parte, pelo interesse do grupo.
+
+**Homogeneidade.** A ação coletiva é mais fácil em grupos socialmente interativos, com incentivos sociais. Como todos recebem o mesmo bem coletivo e as mesmas políticas, grupos de renda e valores semelhantes concordam mais.
+
+> **8.** Coalizões distributivas, uma vez grandes o bastante para ter êxito, são exclusivas e buscam limitar a diversidade de rendas e valores de seus membros.
+
+### Implicação 9: complexidade e evolução social
+
+**Mais lobbying, mais complexidade.** Lobbies e cartéis aumentam a complexidade regulatória, o escopo do governo, a barganha e os entendimentos complexos, deslocam recursos da produção para a política e o cartel, e com isso influenciam atitudes e cultura.
+
+- **Exceções e disposições especiais.** Uma redução de imposto para certa renda alonga o código tributário, e uma tarifa para um produto complica a regulação do comércio em relação a uma tarifa uniforme ou à ausência de tarifa. A ignorância racional faz os lobbies vencerem mais em matérias detalhadas e complexas, o que aumenta ainda mais a complexidade.
+- **O processo de Schultze.** Advogados engenhosos acham brechas, os reguladores as fecham com regras mais complexas, que geram novas brechas, num processo interminável de custo crescente.
+- **Especialistas com interesse na complexidade.** Advogados, contadores e consultores podem fazer lobby contra a simplificação, como os advogados de tribunal americanos que barraram o seguro automobilístico "no-fault". Fiorina e Noll mostram que os legisladores preferem legislação burocrática e manipulável, porque os serviços a eleitores lhes dão crédito; a taxa de reeleição de incumbentes aumentou. Olson relata, de sua experiência no Departamento de Saúde, Educação e Bem-Estar, que uma moratória de Lyndon Johnson sobre obras favorecidas pelo Congresso agradou a congressistas, que ganhavam crédito com as exceções obtidas.
+- **Burocracia e gasto.** Mais regulação exige mais burocracia, e os lobbies obtêm gastos e programas. Olson não atribui a maior parte do crescimento do governo a eles: a depressão, a guerra, as mudanças ideológicas, a guerra fria e a poluição também contam.
+
+**Entendimentos complexos.** A cartelização exige barganha exigente ou política associativa, e negociações entre organizações, por exemplo de empregadores e sindicatos. Acordos lentos de obter não são mudados sem razão forte, e emergem regras de trabalho, quotas de mercado costumeiras e "established ways of doing things", cada vez mais elaborados: codificados em contratos nos EUA ou em redes de costumes e entendimentos nas relações industriais britânicas e nos oligopólios. Empregadores podem mudar-se para lugares com sindicatos igualmente fortes só para escapar de entendimentos antigos e obsoletos.
+
+**A direção da evolução social.** O incentivo a produzir diminui, o de capturar fatias aumenta, e cresce a recompensa por explorar regulações, política, burocracia e barganha.
+
+- **Não favorece os fracos.** Seria errado pensar que isso favorece os menos talentosos, os fracos e os pobres. Em todo ambiente prosperam os mais aptos *para aquele ambiente*: "There is evolution in the zoo as there is in the jungle."
+- **Evolução lamarckiana.** Pela evolução cultural, o comportamento aprendido se transmite. Uma sociedade que recompensa a produção e a troca livre desenvolve traços produtivos; a acumulação de coalizões favorece outros. A inteligência ou aptidão educacional continua favorecida, porque os articulados e educados têm vantagem comparativa em regulação, política e entendimentos complexos, o que talvez limite a oposição dos intelectuais a eles.
+- **A competição não fica mais branda.** "The gang fight is fully as rough as the individual duel." Ela é menos individualista, reduz a recompensa ao esforço individual e torna o lazer mais atraente. Os fracos continuam sofrendo: pobres e desempregados não se organizam, e pequenos grupos de grandes firmas ou ricos se organizam facilmente. "Thus life is not any gentler because of special-interest groups, but it is less productive, especially in the long run."
+
+> **9.** A acumulação de coalizões distributivas aumenta a complexidade da regulação, o papel do governo e a complexidade dos entendimentos, e muda a direção da evolução social.
+
+O capítulo termina com a lista das nove implicações para referência posterior.
+
+## Observações conclusivas
+
+- **Da micro à macro-história.** O livro transpõe a lógica de *The Logic of Collective Action*, sobre como indivíduos se organizam, para o nível das sociedades: como a acumulação de organizações afeta crescimento, emprego, governabilidade e estrutura social. A ponte é a figura da **coalizão distributiva**, cuja estreiteza a leva a disputar fatias em vez de ampliar a torta, como lutadores numa loja de porcelana.
+- **Variáveis decisivas: tempo e estabilidade.** A implicação 2 é o eixo dinâmico. Sociedades estáveis acumulam coalizões e se esclerosam, e convulsões, guerras e ocupações destroem as coalizões. Isso já sugere a resposta aos enigmas do cap. 1 (Alemanha, Japão e França em contraste com a Grã-Bretanha; o Nordeste dos EUA em contraste com o Sul e o Oeste), que, segundo o autor, será desenvolvida nos capítulos seguintes.
+- **Rigor metodológico explícito.** O cap. 1 é uma epistemologia: critérios de poder, parcimônia e consiliência, crítica às explicações *ad hoc* e ao viés de seleção, aceitação da multicausalidade e de testes individualmente fracos mas convergentes. O próprio autor se submete a esses critérios e convida o leitor ao ceticismo.
+- **O contrapeso das organizações abrangentes.** A implicação 5 introduz uma nuance importante. A abrangência de uma organização, seja associação de cúpula, partido majoritário ou presidente, alinha parcialmente seus interesses aos da sociedade. Isso explica diferenças entre países (Escandinávia, sistemas bipartidários) e o conflito entre presidentes e Congresso sobre o pork barrel, mas não é panaceia.
+- **Integração de economia e ciência política.** O argumento costura a ignorância racional de Downs, os ciclos de Arrow e Mueller, o *rent seeking*, a contestabilidade de Baumol, Hicks sobre realocação e Schumpeter sobre inovação, e aplica tudo à política americana (pork barrel, partidos fracos, complexidade regulatória, Medicare, progressividade tributária e brechas fiscais).
+- **Explicações inesperadas.** A mesma lógica explica a endogamia aristocrática, o critério "man bites dog" da imprensa, os exames só para médicos entrantes e a preferência por fixar preços: exemplos da consiliência que o autor reivindica.
+- **Lacunas do material.** O PDF traz só os caps. 1–3. As remissões a capítulos posteriores (o sentido de "fronteiras inalteradas", as aplicações empíricas, o desemprego, a estagflação e as castas) foram registradas apenas como o autor as anuncia. No texto escaneado, o número da seção V do cap. 1 e algumas fórmulas tiveram de ser reconstituídos.
