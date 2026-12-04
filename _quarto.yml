@@ -62,6 +62,7 @@ book:
         - notes/29_aula12.qmd
         - notes/30_aula12.qmd
     - revisao.qmd
+    - questoes.qmd
 format:
   html:
     theme: 
