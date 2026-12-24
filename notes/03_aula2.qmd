@@ -1,4 +1,4 @@
-# Fichamento
+# Black — *The Theory of Committees and Elections*
 
 **Referência:** BLACK, Duncan. *The Theory of Committees and Elections*. Dordrecht: Kluwer Academic Publishers, 1986 [1958]. Cap. IV: "A Committee using a Simple Majority: Single-peaked Preference Curves", pp. 14–24.
 

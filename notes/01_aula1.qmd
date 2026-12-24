@@ -1,8 +1,8 @@
-# Fichamento
+# Condorcet — *Mathématique et société*
 
 **Referência:** CONDORCET, Marquis de (1974). *Mathématique et société*. Collection Savoir. Paris: Hermann (cap. VI, parte II – *La théorie mathématique des élections*).
 **Tradução:** Ulysses Ferraz (IESP-UERJ)
-**Disciplina:** Teoria Política II — Prof. Fabiano Santos (IESP-UERJ, 2023.2)
+**Disciplina:** Teoria Política II — Prof. Fabiano Santos (IESP-UERJ, 2026.2)
 
 ---
 
