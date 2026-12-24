@@ -58,7 +58,7 @@ Além dos fichamentos:
 
 ## Como renderizar
 
-É preciso ter o [Quarto](https://quarto.org/docs/get-started/) instalado.
+É preciso ter o [Quarto](https://quarto.org/docs/get-started/) instalado. O RStudio já vem com uma cópia dele (no Linux, em `/usr/lib/rstudio/resources/app/bin/quarto/bin/quarto`), e o botão **Render** do RStudio usa essa cópia.
 
 ```bash
 quarto render

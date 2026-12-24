@@ -2,23 +2,17 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.5.57">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>6&nbsp; Fichamento – Teoria Política II</title>
+<title>6&nbsp; Lupia e McCubbins — The Democratic Dilemma – Teoria Política II</title>
 <style>
-/* Default styles provided by pandoc.
-** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
-*/
+code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: 1.5em;}
-div.column{flex: auto;}
-@media screen {
-div.columns{gap: min(4vw, 1.5em);}
-div.column{overflow-x: auto;}
-}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -38,20 +32,17 @@ ul.task-list li input[type="checkbox"] {
 <meta name="quarto:offset" content="../">
 <link href="../notes/07_aula4.html" rel="next">
 <link href="../notes/05_aula3.html" rel="prev">
-<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
-<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/quarto.js"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark.css" rel="prefetch" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-df390071a1e9d1e7e001565039288e18.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-7c5657bb5445d623773e8d835397542d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-df390071a1e9d1e7e001565039288e18.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap.min.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark.min.css" rel="prefetch" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -86,7 +77,7 @@ body {
 </style>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -99,7 +90,7 @@ const typesetMath = (el) => {
     var macros = [];
     for (var i = 0; i < mathElements.length; i++) {
       var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+      if (mathElements[i].tagName == "SPAN") {
         window.katex.render(texText.data, mathElements[i], {
           displayMode: mathElements[i].classList.contains('display'),
           throwOnError: false,
@@ -117,169 +108,7 @@ window.Quarto = {
 
 </head>
 
-<body class="nav-sidebar floating fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
-    const toggleBodyColorMode = (bsSheetEl) => {
-      const mode = bsSheetEl.getAttribute("data-mode");
-      const bodyEl = window.document.querySelector("body");
-      if (mode === "dark") {
-        bodyEl.classList.add("quarto-dark");
-        bodyEl.classList.remove("quarto-light");
-      } else {
-        bodyEl.classList.add("quarto-light");
-        bodyEl.classList.remove("quarto-dark");
-      }
-    }
-    const toggleBodyColorPrimary = () => {
-      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
-      if (bsSheetEl) {
-        toggleBodyColorMode(bsSheetEl);
-      }
-    }
-    const setColorSchemeToggle = (alternate) => {
-      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
-      for (let i=0; i < toggles.length; i++) {
-        const toggle = toggles[i];
-        if (toggle) {
-          if (alternate) {
-            toggle.classList.add("alternate");
-          } else {
-            toggle.classList.remove("alternate");
-          }
-        }
-      }
-    };
-    const toggleColorMode = (alternate) => {
-      // Switch the stylesheets
-      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
-      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
-      manageTransitions('#quarto-margin-sidebar .nav-link', false);
-      if (alternate) {
-        // note: dark is layered on light, we don't disable primary!
-        enableStylesheet(alternateStylesheets);
-        for (const sheetNode of alternateStylesheets) {
-          if (sheetNode.id === "quarto-bootstrap") {
-            toggleBodyColorMode(sheetNode);
-          }
-        }
-      } else {
-        disableStylesheet(alternateStylesheets);
-        enableStylesheet(primaryStylesheets)
-        toggleBodyColorPrimary();
-      }
-      manageTransitions('#quarto-margin-sidebar .nav-link', true);
-      // Switch the toggles
-      setColorSchemeToggle(alternate)
-      // Hack to workaround the fact that safari doesn't
-      // properly recolor the scrollbar when toggling (#1455)
-      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
-        manageTransitions("body", false);
-        window.scrollTo(0, 1);
-        setTimeout(() => {
-          window.scrollTo(0, 0);
-          manageTransitions("body", true);
-        }, 40);
-      }
-    }
-    const disableStylesheet = (stylesheets) => {
-      for (let i=0; i < stylesheets.length; i++) {
-        const stylesheet = stylesheets[i];
-        stylesheet.rel = 'disabled-stylesheet';
-      }
-    }
-    const enableStylesheet = (stylesheets) => {
-      for (let i=0; i < stylesheets.length; i++) {
-        const stylesheet = stylesheets[i];
-        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
-          stylesheet.rel = 'stylesheet';
-        }
-      }
-    }
-    const manageTransitions = (selector, allowTransitions) => {
-      const els = window.document.querySelectorAll(selector);
-      for (let i=0; i < els.length; i++) {
-        const el = els[i];
-        if (allowTransitions) {
-          el.classList.remove('notransition');
-        } else {
-          el.classList.add('notransition');
-        }
-      }
-    }
-    const isFileUrl = () => {
-      return window.location.protocol === 'file:';
-    }
-    const hasAlternateSentinel = () => {
-      let styleSentinel = getColorSchemeSentinel();
-      if (styleSentinel !== null) {
-        return styleSentinel === "alternate";
-      } else {
-        return false;
-      }
-    }
-    const setStyleSentinel = (alternate) => {
-      const value = alternate ? "alternate" : "default";
-      if (!isFileUrl()) {
-        window.localStorage.setItem("quarto-color-scheme", value);
-      } else {
-        localAlternateSentinel = value;
-      }
-    }
-    const getColorSchemeSentinel = () => {
-      if (!isFileUrl()) {
-        const storageValue = window.localStorage.getItem("quarto-color-scheme");
-        return storageValue != null ? storageValue : localAlternateSentinel;
-      } else {
-        return localAlternateSentinel;
-      }
-    }
-    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
-      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
-      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
-      let newTheme = '';
-      if(authorPrefersDark) {
-        newTheme = isAlternate ? baseTheme : alternateTheme;
-      } else {
-        newTheme = isAlternate ? alternateTheme : baseTheme;
-      }
-      const changeGiscusTheme = () => {
-        // From: https://github.com/giscus/giscus/issues/336
-        const sendMessage = (message) => {
-          const iframe = document.querySelector('iframe.giscus-frame');
-          if (!iframe) return;
-          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
-        }
-        sendMessage({
-          setConfig: {
-            theme: newTheme
-          }
-        });
-      }
-      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
-      if (isGiscussLoaded) {
-        changeGiscusTheme();
-      }
-    };
-    const authorPrefersDark = false;
-    const darkModeDefault = authorPrefersDark;
-      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
-      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
-    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
-    // Dark / light mode switch
-    window.quartoToggleColorScheme = () => {
-      // Read the current dark / light value
-      let toAlternate = !hasAlternateSentinel();
-      toggleColorMode(toAlternate);
-      setStyleSentinel(toAlternate);
-      toggleGiscusIfUsed(toAlternate, darkModeDefault);
-      window.dispatchEvent(new Event('resize'));
-    };
-    // Switch to dark mode if need be
-    if (hasAlternateSentinel()) {
-      toggleColorMode(true);
-    } else {
-      toggleColorMode(false);
-    }
-  </script>
+<body class="nav-sidebar floating fullcontent">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -288,7 +117,7 @@ window.Quarto = {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/05_aula3.html">Aula 3</a></li><li class="breadcrumb-item"><a href="../notes/06_aula3.html"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Fichamento</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/05_aula3.html">Aula 3</a></li><li class="breadcrumb-item"><a href="../notes/06_aula3.html"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Lupia e McCubbins — <em>The Democratic Dilemma</em></span></a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -334,13 +163,13 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../notes/01_aula1.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Condorcet — <em>Mathématique et société</em></span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../notes/02_aula1.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Grofman e Feld — Rousseau’s General Will</span></span></a>
   </div>
 </li>
       </ul>
@@ -357,13 +186,13 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../notes/03_aula2.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Black — <em>The Theory of Committees and Elections</em></span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../notes/04_aula2.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Riker — <em>Liberalism Against Populism</em></span></span></a>
   </div>
 </li>
       </ul>
@@ -380,13 +209,13 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../notes/05_aula3.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Madison e Hamilton — <em>O Federalista</em> (n.&nbsp;10, 51 e 78)</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../notes/06_aula3.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Lupia e McCubbins — <em>The Democratic Dilemma</em></span></span></a>
   </div>
 </li>
       </ul>
@@ -403,19 +232,19 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../notes/07_aula4.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Paine — <em>Rights of Man</em></span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../notes/08_aula4.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Burke — <em>Reflections on the Revolution in France</em></span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../notes/09_aula4.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Paine — <em>Agrarian Justice</em></span></span></a>
   </div>
 </li>
       </ul>
@@ -432,19 +261,19 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../notes/10_aula5.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Hardin — <em>David Hume: Moral and Political Theorist</em></span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../notes/11_aula5.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Hume — <em>An Enquiry Concerning the Principles of Morals</em></span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../notes/12_aula5.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Pareto — <em>Manual of Political Economy</em></span></span></a>
   </div>
 </li>
       </ul>
@@ -461,13 +290,13 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../notes/13_aula6.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Marx — <em>O 18 de Brumário de Luís Bonaparte</em></span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../notes/14_aula6.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Kautsky — <em>The Class Struggle</em></span></span></a>
   </div>
 </li>
       </ul>
@@ -484,19 +313,19 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../notes/15_aula7.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Bernstein — <em>The Preconditions of Socialism</em></span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../notes/16_aula7.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">J. S. Mill — <em>Chapters on Socialism</em></span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../notes/17_aula7.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Przeworski — <em>Capitalism and Social Democracy</em></span></span></a>
   </div>
 </li>
       </ul>
@@ -513,13 +342,13 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../notes/18_aula8.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Bagehot — <em>The English Constitution</em></span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../notes/19_aula8.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Cox — <em>The Efficient Secret</em></span></span></a>
   </div>
 </li>
       </ul>
@@ -536,19 +365,19 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../notes/20_aula9.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Landemore — <em>Democratic Reason</em></span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../notes/21_aula9.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">J. S. Mill — <em>On Liberty</em></span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../notes/22_aula9.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">J. S. Mill — <em>Considerations on Representative Government</em></span></span></a>
   </div>
 </li>
       </ul>
@@ -565,19 +394,19 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../notes/23_aula10.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+ <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">Michels — <em>Political Parties</em></span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../notes/24_aula10.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Mosca — <em>The Ruling Class</em></span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../notes/25_aula10.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">25</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+ <span class="menu-text"><span class="chapter-number">25</span>&nbsp; <span class="chapter-title">Schumpeter — <em>Capitalism, Socialism and Democracy</em></span></span></a>
   </div>
 </li>
       </ul>
@@ -594,19 +423,19 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../notes/26_aula11.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">26</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+ <span class="menu-text"><span class="chapter-number">26</span>&nbsp; <span class="chapter-title">Downs — <em>An Economic Theory of Democracy</em></span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../notes/27_aula11.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+ <span class="menu-text"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">Dahl — <em>A Preface to Democratic Theory</em></span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../notes/28_aula11.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">28</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+ <span class="menu-text"><span class="chapter-number">28</span>&nbsp; <span class="chapter-title">Dahl — <em>Polyarchy</em></span></span></a>
   </div>
 </li>
       </ul>
@@ -623,13 +452,13 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../notes/29_aula12.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">29</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+ <span class="menu-text"><span class="chapter-number">29</span>&nbsp; <span class="chapter-title">Olson — <em>The Logic of Collective Action</em></span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../notes/30_aula12.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">30</span>&nbsp; <span class="chapter-title">Fichamento</span></span></a>
+ <span class="menu-text"><span class="chapter-number">30</span>&nbsp; <span class="chapter-title">Olson — <em>The Rise and Decline of Nations</em></span></span></a>
   </div>
 </li>
       </ul>
@@ -655,10 +484,9 @@ window.Quarto = {
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
-
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/05_aula3.html">Aula 3</a></li><li class="breadcrumb-item"><a href="../notes/06_aula3.html"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Fichamento</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notes/05_aula3.html">Aula 3</a></li><li class="breadcrumb-item"><a href="../notes/06_aula3.html"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Lupia e McCubbins — <em>The Democratic Dilemma</em></span></a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Fichamento</span></h1>
+<h1 class="title"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Lupia e McCubbins — <em>The Democratic Dilemma</em></span></h1>
 </div>
 
 
@@ -677,10 +505,10 @@ window.Quarto = {
 
 <p><strong>Arthur Lupia e Mathew D. McCubbins (1998)</strong> <strong>Capítulos 1 a 5</strong></p>
 <hr>
-<section id="knowledge-and-the-foundation-of-democracy" class="level1" data-number="7">
-<h1 data-number="7"><span class="header-section-number">7</span> Knowledge and the Foundation of Democracy</h1>
-<section id="o-problema-central-conhecimento-e-democracia" class="level2" data-number="7.1">
-<h2 data-number="7.1" class="anchored" data-anchor-id="o-problema-central-conhecimento-e-democracia"><span class="header-section-number">7.1</span> O problema central: conhecimento e democracia</h2>
+<section id="knowledge-and-the-foundation-of-democracy" class="level2" data-number="6.1">
+<h2 data-number="6.1" class="anchored" data-anchor-id="knowledge-and-the-foundation-of-democracy"><span class="header-section-number">6.1</span> Knowledge and the Foundation of Democracy</h2>
+<section id="o-problema-central-conhecimento-e-democracia" class="level3" data-number="6.1.1">
+<h3 data-number="6.1.1" class="anchored" data-anchor-id="o-problema-central-conhecimento-e-democracia"><span class="header-section-number">6.1.1</span> O problema central: conhecimento e democracia</h3>
 <p>O ponto de partida do livro é uma tensão fundamental: a democracia exige que cidadãos e representantes façam <strong>escolhas fundamentadas</strong>, mas estudos sobre comportamento político mostram que os indivíduos possuem níveis bastante limitados de informação política. O problema é particularmente relevante porque ele atinge diferentes atores da democracia: <strong>eleitores, legisladores e jurados</strong>.</p>
 <p>A partir dessa tensão, os autores formulam o que denominam <strong>“democratic dilemma”</strong>: as pessoas chamadas a realizar escolhas fundamentadas podem não possuir informação suficiente para fazê-lo. Se essa incompatibilidade for generalizada, o autogoverno democrático seria inviável.</p>
 <p>Os autores, entretanto, recusam a conclusão de que a ignorância política necessariamente destrói a democracia. Eles aceitam a premissa de que as pessoas possuem pouca informação, mas contestam a ideia de que isso implique incapacidade de escolha racional.</p>
@@ -698,8 +526,8 @@ window.Quarto = {
 <p>Assim, o problema não é simplesmente determinar <strong>quanto</strong> de informação as pessoas possuem, mas compreender <strong>quando a informação disponível é suficiente para produzir escolhas fundamentadas</strong>.</p>
 <hr>
 </section>
-<section id="democracia-como-delegação" class="level2" data-number="7.2">
-<h2 data-number="7.2" class="anchored" data-anchor-id="democracia-como-delegação"><span class="header-section-number">7.2</span> Democracia como delegação</h2>
+<section id="democracia-como-delegação" class="level3" data-number="6.1.2">
+<h3 data-number="6.1.2" class="anchored" data-anchor-id="democracia-como-delegação"><span class="header-section-number">6.1.2</span> Democracia como delegação</h3>
 <p>A democracia moderna depende da <strong>delegação</strong>. Cidadãos elegem ou nomeiam outras pessoas para agir em seu nome; assembleias legislativas, executivos, comissões, juízes e júris tomam decisões coletivas em nome dos cidadãos. A delegação constitui, portanto, uma das bases do funcionamento democrático.</p>
 <p>O problema surge porque aqueles que delegam frequentemente possuem menos informação ou conhecimento especializado do que aqueles que recebem autoridade.</p>
 <p>Os críticos da democracia explorados pelos autores sustentam que:</p>
@@ -714,8 +542,8 @@ window.Quarto = {
 <p>Lupia e McCubbins concordam que essa possibilidade é preocupante, mas rejeitam a conclusão de que exista necessariamente uma incompatibilidade entre as capacidades das pessoas e as exigências democráticas. O objetivo do livro é identificar <strong>as condições sob as quais essa incompatibilidade existe e aquelas sob as quais ela pode ser superada</strong>.</p>
 <hr>
 </section>
-<section id="a-alternativa-às-informações-enciclopédicas" class="level2" data-number="7.3">
-<h2 data-number="7.3" class="anchored" data-anchor-id="a-alternativa-às-informações-enciclopédicas"><span class="header-section-number">7.3</span> A alternativa às informações enciclopédicas</h2>
+<section id="a-alternativa-às-informações-enciclopédicas" class="level3" data-number="6.1.3">
+<h3 data-number="6.1.3" class="anchored" data-anchor-id="a-alternativa-às-informações-enciclopédicas"><span class="header-section-number">6.1.3</span> A alternativa às informações enciclopédicas</h3>
 <p>Os autores reconhecem uma tradição de pesquisas que demonstra que cidadãos utilizam <strong>atalhos informacionais</strong> (<em>cues</em>) para tomar decisões complexas. Esses atalhos incluem:</p>
 <ul>
 <li>líderes de opinião;</li>
@@ -742,8 +570,8 @@ window.Quarto = {
 <p>Para responder a essas questões, os autores desenvolvem teorias de <strong>atenção, persuasão e delegação</strong>.</p>
 <hr>
 </section>
-<section id="informação-conhecimento-e-escolha" class="level2" data-number="7.4">
-<h2 data-number="7.4" class="anchored" data-anchor-id="informação-conhecimento-e-escolha"><span class="header-section-number">7.4</span> Informação, conhecimento e escolha</h2>
+<section id="informação-conhecimento-e-escolha" class="level3" data-number="6.1.4">
+<h3 data-number="6.1.4" class="anchored" data-anchor-id="informação-conhecimento-e-escolha"><span class="header-section-number">6.1.4</span> Informação, conhecimento e escolha</h3>
 <p>O capítulo estabelece uma distinção fundamental entre <strong>informação</strong> e <strong>conhecimento</strong>.</p>
 <ul>
 <li><strong>Informação</strong> é o conjunto de dados disponíveis.</li>
@@ -755,8 +583,8 @@ window.Quarto = {
 <p>A implicação política é direta: <strong>a informação limitada só impede uma escolha fundamentada quando não existem substitutos eficientes para a informação que falta</strong>.</p>
 <hr>
 </section>
-<section id="aprender-com-outras-pessoas" class="level2" data-number="7.5">
-<h2 data-number="7.5" class="anchored" data-anchor-id="aprender-com-outras-pessoas"><span class="header-section-number">7.5</span> Aprender com outras pessoas</h2>
+<section id="aprender-com-outras-pessoas" class="level3" data-number="6.1.5">
+<h3 data-number="6.1.5" class="anchored" data-anchor-id="aprender-com-outras-pessoas"><span class="header-section-number">6.1.5</span> Aprender com outras pessoas</h3>
 <p>Há duas formas principais de adquirir conhecimento:</p>
 <ol type="1">
 <li>pela <strong>experiência pessoal</strong>;</li>
@@ -772,8 +600,8 @@ window.Quarto = {
 <p>O problema, portanto, não é apenas saber se as pessoas recebem informação, mas compreender <strong>quem conseguem persuadir, em que condições e com quais consequências</strong>.</p>
 <hr>
 </section>
-<section id="instituições-como-mecanismos-de-conhecimento" class="level2" data-number="7.6">
-<h2 data-number="7.6" class="anchored" data-anchor-id="instituições-como-mecanismos-de-conhecimento"><span class="header-section-number">7.6</span> Instituições como mecanismos de conhecimento</h2>
+<section id="instituições-como-mecanismos-de-conhecimento" class="level3" data-number="6.1.6">
+<h3 data-number="6.1.6" class="anchored" data-anchor-id="instituições-como-mecanismos-de-conhecimento"><span class="header-section-number">6.1.6</span> Instituições como mecanismos de conhecimento</h3>
 <p>As instituições políticas podem modificar os incentivos de quem fornece informação. Regras institucionais podem criar mecanismos de:</p>
 <ul>
 <li>verificação;</li>
@@ -786,17 +614,17 @@ window.Quarto = {
 <hr>
 </section>
 </section>
-<section id="how-people-learn" class="level1" data-number="8">
-<h1 data-number="8"><span class="header-section-number">8</span> How People Learn</h1>
-<section id="informação-limitada-não-significa-incapacidade" class="level2" data-number="8.1">
-<h2 data-number="8.1" class="anchored" data-anchor-id="informação-limitada-não-significa-incapacidade"><span class="header-section-number">8.1</span> Informação limitada não significa incapacidade</h2>
+<section id="how-people-learn" class="level2" data-number="6.2">
+<h2 data-number="6.2" class="anchored" data-anchor-id="how-people-learn"><span class="header-section-number">6.2</span> How People Learn</h2>
+<section id="informação-limitada-não-significa-incapacidade" class="level3" data-number="6.2.1">
+<h3 data-number="6.2.1" class="anchored" data-anchor-id="informação-limitada-não-significa-incapacidade"><span class="header-section-number">6.2.1</span> Informação limitada não significa incapacidade</h3>
 <p>O capítulo começa reconhecendo o fato de que cidadãos possuem pouca informação política. Pesquisas mostram dificuldades para recordar fatos políticos básicos, compreender abstrações ideológicas e reconhecer representantes eleitos. Legisladores também enfrentam severas limitações de tempo e atenção diante da quantidade de propostas que precisam analisar.</p>
 <p>Os autores rejeitam, porém, a inferência segundo a qual baixa informação necessariamente implica incapacidade de escolha fundamentada.</p>
 <p>Essa inferência pressupõe que uma pessoa só pode prever corretamente as consequências de uma escolha se possuir um conjunto detalhado de fatos sobre o problema. Para Lupia e McCubbins, essa premissa é equivocada.</p>
 <hr>
 </section>
-<section id="aprendizagem-como-processo-ativo" class="level2" data-number="8.2">
-<h2 data-number="8.2" class="anchored" data-anchor-id="aprendizagem-como-processo-ativo"><span class="header-section-number">8.2</span> Aprendizagem como processo ativo</h2>
+<section id="aprendizagem-como-processo-ativo" class="level3" data-number="6.2.2">
+<h3 data-number="6.2.2" class="anchored" data-anchor-id="aprendizagem-como-processo-ativo"><span class="header-section-number">6.2.2</span> Aprendizagem como processo ativo</h3>
 <p>A primeira premissa fundamental do capítulo é:</p>
 <blockquote class="blockquote">
 <p><strong>Learning is active.</strong></p>
@@ -805,16 +633,16 @@ window.Quarto = {
 <p>A atenção constitui um recurso limitado. Dar atenção a determinado estímulo implica deixar outros estímulos de lado. A capacidade de lidar com a complexidade depende, portanto, da capacidade de selecionar quais informações merecem atenção.</p>
 <hr>
 </section>
-<section id="a-finalidade-da-atenção" class="level2" data-number="8.3">
-<h2 data-number="8.3" class="anchored" data-anchor-id="a-finalidade-da-atenção"><span class="header-section-number">8.3</span> A finalidade da atenção</h2>
+<section id="a-finalidade-da-atenção" class="level3" data-number="6.2.3">
+<h3 data-number="6.2.3" class="anchored" data-anchor-id="a-finalidade-da-atenção"><span class="header-section-number">6.2.3</span> A finalidade da atenção</h3>
 <p>Os autores relacionam atenção, racionalidade e objetivos.</p>
 <p>A escassez é uma característica permanente da condição humana, e as pessoas experimentam dor e prazer. Como as interações com o ambiente produzem consequências desejáveis ou indesejáveis, existe um incentivo para aprender sobre o ambiente e utilizar esse conhecimento nas escolhas.</p>
 <p>A definição de racionalidade adotada é deliberadamente diferente de concepções que associam racionalidade à onisciência.</p>
 <p>Para os autores, comportamento racional é aquele orientado pela <strong>busca de prazer e pela evitação da dor</strong>. Assim, limitações cognitivas não eliminam a racionalidade. Ao contrário, tornam necessária uma alocação racional dos recursos cognitivos disponíveis.</p>
 <hr>
 </section>
-<section id="conhecimento-não-é-sinônimo-de-informação" class="level2" data-number="8.4">
-<h2 data-number="8.4" class="anchored" data-anchor-id="conhecimento-não-é-sinônimo-de-informação"><span class="header-section-number">8.4</span> Conhecimento não é sinônimo de informação</h2>
+<section id="conhecimento-não-é-sinônimo-de-informação" class="level3" data-number="6.2.4">
+<h3 data-number="6.2.4" class="anchored" data-anchor-id="conhecimento-não-é-sinônimo-de-informação"><span class="header-section-number">6.2.4</span> Conhecimento não é sinônimo de informação</h3>
 <p>O conceito central do capítulo é:</p>
 <blockquote class="blockquote">
 <p><strong>Conhecimento é a capacidade de fazer previsões corretas.</strong></p>
@@ -831,8 +659,8 @@ window.Quarto = {
 </ul>
 <hr>
 </section>
-<section id="o-cálculo-da-atenção" class="level2" data-number="8.5">
-<h2 data-number="8.5" class="anchored" data-anchor-id="o-cálculo-da-atenção"><span class="header-section-number">8.5</span> O cálculo da atenção</h2>
+<section id="o-cálculo-da-atenção" class="level3" data-number="6.2.5">
+<h3 data-number="6.2.5" class="anchored" data-anchor-id="o-cálculo-da-atenção"><span class="header-section-number">6.2.5</span> O cálculo da atenção</h3>
 <p>Os autores formalizam a decisão de prestar atenção por meio de um <strong>cálculo da atenção</strong>:</p>
 <p><span class="math display">\[
 E(Return)=E(Benefit)-E(Opportunity\ Costs)-E(Transactions\ Costs)
@@ -848,11 +676,11 @@ E(Return)=E(Benefit)-E(Opportunity\ Costs)-E(Transactions\ Costs)
 <p>O benefício da informação depende de sua capacidade de melhorar previsões e evitar erros custosos. Uma informação que não altera a decisão possui benefício instrumental nulo; uma informação que induz uma decisão pior pode possuir benefício negativo.</p>
 <hr>
 </section>
-<section id="mais-informação-não-é-necessariamente-melhor" class="level2" data-number="8.6">
-<h2 data-number="8.6" class="anchored" data-anchor-id="mais-informação-não-é-necessariamente-melhor"><span class="header-section-number">8.6</span> “Mais informação” não é necessariamente melhor</h2>
+<section id="mais-informação-não-é-necessariamente-melhor" class="level3" data-number="6.2.6">
+<h3 data-number="6.2.6" class="anchored" data-anchor-id="mais-informação-não-é-necessariamente-melhor"><span class="header-section-number">6.2.6</span> “Mais informação” não é necessariamente melhor</h3>
 <p>Essa é uma das principais conclusões teóricas do capítulo.</p>
-<section id="teorema-2.1" class="level3" data-number="8.6.1">
-<h3 data-number="8.6.1" class="anchored" data-anchor-id="teorema-2.1"><span class="header-section-number">8.6.1</span> Teorema 2.1</h3>
+<section id="teorema-2.1" class="level4" data-number="6.2.6.1">
+<h4 data-number="6.2.6.1" class="anchored" data-anchor-id="teorema-2.1"><span class="header-section-number">6.2.6.1</span> Teorema 2.1</h4>
 <ul>
 <li>O benefício de mais informação pode ser zero ou negativo.</li>
 <li>O retorno de mais informação pode ser zero ou negativo.</li>
@@ -863,8 +691,8 @@ E(Return)=E(Benefit)-E(Opportunity\ Costs)-E(Transactions\ Costs)
 <hr>
 </section>
 </section>
-<section id="o-incentivo-para-ignorar-informações" class="level2" data-number="8.7">
-<h2 data-number="8.7" class="anchored" data-anchor-id="o-incentivo-para-ignorar-informações"><span class="header-section-number">8.7</span> O incentivo para ignorar informações</h2>
+<section id="o-incentivo-para-ignorar-informações" class="level3" data-number="6.2.7">
+<h3 data-number="6.2.7" class="anchored" data-anchor-id="o-incentivo-para-ignorar-informações"><span class="header-section-number">6.2.7</span> O incentivo para ignorar informações</h3>
 <p>Quando existem milhares de estímulos possíveis, o custo de oportunidade da atenção aumenta. O <strong>Teorema 2.2</strong> estabelece que as pessoas possuem incentivos para ignorar muitos estímulos.</p>
 <p>Consequentemente, quando existem atalhos simples e eficazes, as pessoas tendem a utilizá-los em vez de buscar informações completas.</p>
 <p>Um atalho será especialmente atraente quando:</p>
@@ -875,16 +703,16 @@ E(Return)=E(Benefit)-E(Opportunity\ Costs)-E(Transactions\ Costs)
 </ul>
 <hr>
 </section>
-<section id="o-mercado-de-ações-cognitivo" class="level2" data-number="8.8">
-<h2 data-number="8.8" class="anchored" data-anchor-id="o-mercado-de-ações-cognitivo"><span class="header-section-number">8.8</span> O “mercado de ações cognitivo”</h2>
+<section id="o-mercado-de-ações-cognitivo" class="level3" data-number="6.2.8">
+<h3 data-number="6.2.8" class="anchored" data-anchor-id="o-mercado-de-ações-cognitivo"><span class="header-section-number">6.2.8</span> O “mercado de ações cognitivo”</h3>
 <p>Para explicar como as pessoas utilizam pequenas quantidades de informação, os autores introduzem a analogia do <strong>“cognitive stock market”</strong>.</p>
 <p>As pessoas armazenam conexões entre acontecimentos, ações e consequências. Essas conexões competem entre si. Aquelas que demonstram maior capacidade de produzir previsões úteis ganham maior “valor” e tornam-se mais propensas a ser utilizadas posteriormente.</p>
 <p>O processo é baseado no <strong>connectionism</strong>: o conhecimento é representado como uma rede de conexões, cuja força é modificada pela experiência. Conexões que produzem resultados bem-sucedidos são fortalecidas.</p>
 <p>Isso explica como indivíduos conseguem tomar decisões complexas utilizando um estoque relativamente pequeno de informações.</p>
 <hr>
 </section>
-<section id="atalhos-dependem-do-contexto" class="level2" data-number="8.9">
-<h2 data-number="8.9" class="anchored" data-anchor-id="atalhos-dependem-do-contexto"><span class="header-section-number">8.9</span> Atalhos dependem do contexto</h2>
+<section id="atalhos-dependem-do-contexto" class="level3" data-number="6.2.9">
+<h3 data-number="6.2.9" class="anchored" data-anchor-id="atalhos-dependem-do-contexto"><span class="header-section-number">6.2.9</span> Atalhos dependem do contexto</h3>
 <p>Os autores rejeitam a ideia de que um determinado atalho seja universalmente eficaz.</p>
 <p>A identificação partidária, por exemplo, pode ser um indicador útil em eleições presidenciais quando existe uma associação consistente entre partidos, candidatos e resultados políticos. Em eleições primárias ou disputas não partidárias, a mesma associação pode ser menos útil.</p>
 <p>Logo, a eficácia de um <em>cue</em> depende da existência de uma conexão confiável entre o sinal e as consequências relevantes.</p>
@@ -892,18 +720,18 @@ E(Return)=E(Benefit)-E(Opportunity\ Costs)-E(Transactions\ Costs)
 <hr>
 </section>
 </section>
-<section id="how-people-learn-from-others" class="level1" data-number="9">
-<h1 data-number="9"><span class="header-section-number">9</span> How People Learn from Others</h1>
-<section id="a-necessidade-de-aprender-com-terceiros" class="level2" data-number="9.1">
-<h2 data-number="9.1" class="anchored" data-anchor-id="a-necessidade-de-aprender-com-terceiros"><span class="header-section-number">9.1</span> A necessidade de aprender com terceiros</h2>
+<section id="how-people-learn-from-others" class="level2" data-number="6.3">
+<h2 data-number="6.3" class="anchored" data-anchor-id="how-people-learn-from-others"><span class="header-section-number">6.3</span> How People Learn from Others</h2>
+<section id="a-necessidade-de-aprender-com-terceiros" class="level3" data-number="6.3.1">
+<h3 data-number="6.3.1" class="anchored" data-anchor-id="a-necessidade-de-aprender-com-terceiros"><span class="header-section-number">6.3.1</span> A necessidade de aprender com terceiros</h3>
 <p>Quando a experiência pessoal não fornece conhecimento suficiente, o indivíduo precisa aprender com outras pessoas. Isso é particularmente importante na política, onde muitos problemas são novos, abstratos e não podem ser submetidos diretamente a tentativa e erro.</p>
 <p>O problema passa a ser: <strong>como escolher em quem acreditar?</strong></p>
 <p>Os autores denominam esse processo de <strong>persuasão</strong>.</p>
 <p>Persuasão é definida como uma tentativa bem-sucedida de uma pessoa de <strong>alterar as crenças de outra</strong>. Quando aprender com terceiros é necessário para uma escolha fundamentada, a persuasão torna-se condição necessária para essa escolha.</p>
 <hr>
 </section>
-<section id="crítica-à-concepção-aristotélica-da-persuasão" class="level2" data-number="9.2">
-<h2 data-number="9.2" class="anchored" data-anchor-id="crítica-à-concepção-aristotélica-da-persuasão"><span class="header-section-number">9.2</span> Crítica à concepção aristotélica da persuasão</h2>
+<section id="crítica-à-concepção-aristotélica-da-persuasão" class="level3" data-number="6.3.2">
+<h3 data-number="6.3.2" class="anchored" data-anchor-id="crítica-à-concepção-aristotélica-da-persuasão"><span class="header-section-number">6.3.2</span> Crítica à concepção aristotélica da persuasão</h3>
 <p>A tradição aristotélica enfatiza o <strong>caráter pessoal do orador</strong>. A confiança dependeria de atributos como:</p>
 <ul>
 <li>bom senso;</li>
@@ -916,8 +744,8 @@ E(Return)=E(Benefit)-E(Opportunity\ Costs)-E(Transactions\ Costs)
 <p>Mercados, normas sociais, instituições políticas e instituições jurídicas podem alterar os incentivos dos indivíduos e fornecer bases externas para a confiança. Essas forças podem funcionar como substitutos para o conhecimento direto do caráter pessoal.</p>
 <hr>
 </section>
-<section id="o-modelo-básico-de-persuasão" class="level2" data-number="9.3">
-<h2 data-number="9.3" class="anchored" data-anchor-id="o-modelo-básico-de-persuasão"><span class="header-section-number">9.3</span> O modelo básico de persuasão</h2>
+<section id="o-modelo-básico-de-persuasão" class="level3" data-number="6.3.3">
+<h3 data-number="6.3.3" class="anchored" data-anchor-id="o-modelo-básico-de-persuasão"><span class="header-section-number">6.3.3</span> O modelo básico de persuasão</h3>
 <p>O modelo envolve dois atores:</p>
 <ul>
 <li><strong>principal</strong>: precisa tomar uma decisão;</li>
@@ -933,15 +761,15 @@ E(Return)=E(Benefit)-E(Opportunity\ Costs)-E(Transactions\ Costs)
 <p>O resultado depende das crenças da principal sobre essas características.</p>
 <hr>
 </section>
-<section id="dois-equilíbrios-possíveis" class="level2" data-number="9.4">
-<h2 data-number="9.4" class="anchored" data-anchor-id="dois-equilíbrios-possíveis"><span class="header-section-number">9.4</span> Dois equilíbrios possíveis</h2>
+<section id="dois-equilíbrios-possíveis" class="level3" data-number="6.3.4">
+<h3 data-number="6.3.4" class="anchored" data-anchor-id="dois-equilíbrios-possíveis"><span class="header-section-number">6.3.4</span> Dois equilíbrios possíveis</h3>
 <p>O modelo produz dois conjuntos de comportamentos:</p>
-<section id="equilíbrio-persuasivo" class="level3" data-number="9.4.1">
-<h3 data-number="9.4.1" class="anchored" data-anchor-id="equilíbrio-persuasivo"><span class="header-section-number">9.4.1</span> Equilíbrio persuasivo</h3>
+<section id="equilíbrio-persuasivo" class="level4" data-number="6.3.4.1">
+<h4 data-number="6.3.4.1" class="anchored" data-anchor-id="equilíbrio-persuasivo"><span class="header-section-number">6.3.4.1</span> Equilíbrio persuasivo</h4>
 <p>A principal leva em consideração o que o <em>speaker</em> diz. O <em>speaker</em> diz a verdade quando acredita possuir interesses comuns com a principal; quando possui interesses conflitantes, pode mentir.</p>
 </section>
-<section id="equilíbrio-não-persuasivo" class="level3" data-number="9.4.2">
-<h3 data-number="9.4.2" class="anchored" data-anchor-id="equilíbrio-não-persuasivo"><span class="header-section-number">9.4.2</span> Equilíbrio não persuasivo</h3>
+<section id="equilíbrio-não-persuasivo" class="level4" data-number="6.3.4.2">
+<h4 data-number="6.3.4.2" class="anchored" data-anchor-id="equilíbrio-não-persuasivo"><span class="header-section-number">6.3.4.2</span> Equilíbrio não persuasivo</h4>
 <p>A principal simplesmente ignora o <em>speaker</em>.</p>
 <p>A passagem de um equilíbrio para outro depende das crenças da principal sobre:</p>
 <ul>
@@ -951,14 +779,14 @@ E(Return)=E(Benefit)-E(Opportunity\ Costs)-E(Transactions\ Costs)
 <hr>
 </section>
 </section>
-<section id="conhecimento-e-interesses-percebidos" class="level2" data-number="9.5">
-<h2 data-number="9.5" class="anchored" data-anchor-id="conhecimento-e-interesses-percebidos"><span class="header-section-number">9.5</span> Conhecimento e interesses percebidos</h2>
-<section id="teorema-3.1" class="level3" data-number="9.5.1">
-<h3 data-number="9.5.1" class="anchored" data-anchor-id="teorema-3.1"><span class="header-section-number">9.5.1</span> Teorema 3.1</h3>
+<section id="conhecimento-e-interesses-percebidos" class="level3" data-number="6.3.5">
+<h3 data-number="6.3.5" class="anchored" data-anchor-id="conhecimento-e-interesses-percebidos"><span class="header-section-number">6.3.5</span> Conhecimento e interesses percebidos</h3>
+<section id="teorema-3.1" class="level4" data-number="6.3.5.1">
+<h4 data-number="6.3.5.1" class="anchored" data-anchor-id="teorema-3.1"><span class="header-section-number">6.3.5.1</span> Teorema 3.1</h4>
 <p>Na ausência de forças externas, <strong>interesses comuns percebidos são necessários para a persuasão</strong>, embora não sejam suficientes.</p>
 </section>
-<section id="teorema-3.2" class="level3" data-number="9.5.2">
-<h3 data-number="9.5.2" class="anchored" data-anchor-id="teorema-3.2"><span class="header-section-number">9.5.2</span> Teorema 3.2</h3>
+<section id="teorema-3.2" class="level4" data-number="6.3.5.2">
+<h4 data-number="6.3.5.2" class="anchored" data-anchor-id="teorema-3.2"><span class="header-section-number">6.3.5.2</span> Teorema 3.2</h4>
 <p>Na ausência de forças externas, a <strong>percepção de que o <em>speaker</em> possui conhecimento é necessária para a persuasão</strong>, mas também não é suficiente.</p>
 <p>Portanto, o elemento decisivo não é o conhecimento ou os interesses <strong>reais</strong> do <em>speaker</em>, mas aquilo que a principal <strong>acredita</strong> sobre essas características.</p>
 <p>Os autores explicitam essa distinção:</p>
@@ -970,16 +798,16 @@ E(Return)=E(Benefit)-E(Opportunity\ Costs)-E(Transactions\ Costs)
 <hr>
 </section>
 </section>
-<section id="forças-externas" class="level2" data-number="9.6">
-<h2 data-number="9.6" class="anchored" data-anchor-id="forças-externas"><span class="header-section-number">9.6</span> Forças externas</h2>
+<section id="forças-externas" class="level3" data-number="6.3.6">
+<h3 data-number="6.3.6" class="anchored" data-anchor-id="forças-externas"><span class="header-section-number">6.3.6</span> Forças externas</h3>
 <p>Os autores introduzem três mecanismos capazes de alterar os incentivos do <em>speaker</em>:</p>
-<section id="verificação" class="level3" data-number="9.6.1">
-<h3 data-number="9.6.1" class="anchored" data-anchor-id="verificação"><span class="header-section-number">9.6.1</span> 1. Verificação</h3>
+<section id="verificação" class="level4" data-number="6.3.6.1">
+<h4 data-number="6.3.6.1" class="anchored" data-anchor-id="verificação"><span class="header-section-number">6.3.6.1</span> 1. Verificação</h4>
 <p>A principal pode descobrir se a informação é verdadeira antes de tomar sua decisão.</p>
 <p>A ameaça de verificação reduz o benefício esperado da mentira, tornando a comunicação potencialmente mais confiável.</p>
 </section>
-<section id="penalidades-por-mentir" class="level3" data-number="9.6.2">
-<h3 data-number="9.6.2" class="anchored" data-anchor-id="penalidades-por-mentir"><span class="header-section-number">9.6.2</span> 2. Penalidades por mentir</h3>
+<section id="penalidades-por-mentir" class="level4" data-number="6.3.6.2">
+<h4 data-number="6.3.6.2" class="anchored" data-anchor-id="penalidades-por-mentir"><span class="header-section-number">6.3.6.2</span> 2. Penalidades por mentir</h4>
 <p>O <em>speaker</em> paga um custo quando fornece uma informação falsa.</p>
 <p>A penalidade pode ser:</p>
 <ul>
@@ -987,15 +815,15 @@ E(Return)=E(Benefit)-E(Opportunity\ Costs)-E(Transactions\ Costs)
 <li>implícita, como perda de reputação.</li>
 </ul>
 </section>
-<section id="esforço-custoso-e-observável" class="level3" data-number="9.6.3">
-<h3 data-number="9.6.3" class="anchored" data-anchor-id="esforço-custoso-e-observável"><span class="header-section-number">9.6.3</span> 3. Esforço custoso e observável</h3>
+<section id="esforço-custoso-e-observável" class="level4" data-number="6.3.6.3">
+<h4 data-number="6.3.6.3" class="anchored" data-anchor-id="esforço-custoso-e-observável"><span class="header-section-number">6.3.6.3</span> 3. Esforço custoso e observável</h4>
 <p>O <em>speaker</em> precisa pagar um custo para transmitir a informação. Esse custo revela algo sobre o quanto determinado resultado importa para ele.</p>
 <p>A lógica é a de que <strong>ações custosas fornecem informações sobre incentivos</strong>.</p>
 <hr>
 </section>
 </section>
-<section id="teorema-3.3-condições-gerais-para-persuasão" class="level2" data-number="9.7">
-<h2 data-number="9.7" class="anchored" data-anchor-id="teorema-3.3-condições-gerais-para-persuasão"><span class="header-section-number">9.7</span> Teorema 3.3: condições gerais para persuasão</h2>
+<section id="teorema-3.3-condições-gerais-para-persuasão" class="level3" data-number="6.3.7">
+<h3 data-number="6.3.7" class="anchored" data-anchor-id="teorema-3.3-condições-gerais-para-persuasão"><span class="header-section-number">6.3.7</span> Teorema 3.3: condições gerais para persuasão</h3>
 <p>O <strong>Teorema 3.3</strong> sintetiza a teoria:</p>
 <p>A persuasão exige que a principal:</p>
 <ol type="1">
@@ -1006,8 +834,8 @@ E(Return)=E(Benefit)-E(Opportunity\ Costs)-E(Transactions\ Costs)
 <p>Assim, <strong>verificação, penalidades por mentira e esforço custoso podem funcionar como substitutos dos interesses comuns percebidos</strong>.</p>
 <hr>
 </section>
-<section id="heurísticas-são-condicionais" class="level2" data-number="9.8">
-<h2 data-number="9.8" class="anchored" data-anchor-id="heurísticas-são-condicionais"><span class="header-section-number">9.8</span> Heurísticas são condicionais</h2>
+<section id="heurísticas-são-condicionais" class="level3" data-number="6.3.8">
+<h3 data-number="6.3.8" class="anchored" data-anchor-id="heurísticas-são-condicionais"><span class="header-section-number">6.3.8</span> Heurísticas são condicionais</h3>
 <p>A teoria permite reinterpretar categorias como:</p>
 <ul>
 <li>ideologia;</li>
@@ -1027,8 +855,8 @@ E(Return)=E(Benefit)-E(Opportunity\ Costs)-E(Transactions\ Costs)
 <p>O que importa é se o indivíduo percebe a fonte como conhecedora e confiável.</p>
 <hr>
 </section>
-<section id="persuasão-como-função-de-percepção-contexto-e-escolha" class="level2" data-number="9.9">
-<h2 data-number="9.9" class="anchored" data-anchor-id="persuasão-como-função-de-percepção-contexto-e-escolha"><span class="header-section-number">9.9</span> Persuasão como função de percepção, contexto e escolha</h2>
+<section id="persuasão-como-função-de-percepção-contexto-e-escolha" class="level3" data-number="6.3.9">
+<h3 data-number="6.3.9" class="anchored" data-anchor-id="persuasão-como-função-de-percepção-contexto-e-escolha"><span class="header-section-number">6.3.9</span> Persuasão como função de percepção, contexto e escolha</h3>
 <p>A conclusão do capítulo é que a persuasão deve ser compreendida como uma função de:</p>
 <p><strong>percepção + contexto + escolha.</strong></p>
 <p>A mesma pessoa pode ser persuasiva em uma situação e não em outra. A mesma informação pode ser persuasiva em um contexto e não em outro. A eficácia de um <em>cue</em> depende de sua relação com os incentivos e o conhecimento percebidos.</p>
@@ -1036,10 +864,10 @@ E(Return)=E(Benefit)-E(Opportunity\ Costs)-E(Transactions\ Costs)
 <hr>
 </section>
 </section>
-<section id="what-people-learn-from-others" class="level1" data-number="10">
-<h1 data-number="10"><span class="header-section-number">10</span> What People Learn from Others</h1>
-<section id="persuasão-não-é-o-mesmo-que-aprendizado" class="level2" data-number="10.1">
-<h2 data-number="10.1" class="anchored" data-anchor-id="persuasão-não-é-o-mesmo-que-aprendizado"><span class="header-section-number">10.1</span> Persuasão não é o mesmo que aprendizado</h2>
+<section id="what-people-learn-from-others" class="level2" data-number="6.4">
+<h2 data-number="6.4" class="anchored" data-anchor-id="what-people-learn-from-others"><span class="header-section-number">6.4</span> What People Learn from Others</h2>
+<section id="persuasão-não-é-o-mesmo-que-aprendizado" class="level3" data-number="6.4.1">
+<h3 data-number="6.4.1" class="anchored" data-anchor-id="persuasão-não-é-o-mesmo-que-aprendizado"><span class="header-section-number">6.4.1</span> Persuasão não é o mesmo que aprendizado</h3>
 <p>O capítulo 4 dá o passo seguinte: depois de explicar <strong>quem consegue persuadir</strong>, os autores perguntam <strong>o que efetivamente é aprendido</strong>.</p>
 <p>Existem três resultados possíveis:</p>
 <ol type="1">
@@ -1047,20 +875,20 @@ E(Return)=E(Benefit)-E(Opportunity\ Costs)-E(Transactions\ Costs)
 <li><strong>deception</strong>;</li>
 <li><strong>nenhum aprendizado</strong>.</li>
 </ol>
-<section id="enlightenment" class="level3" data-number="10.1.1">
-<h3 data-number="10.1.1" class="anchored" data-anchor-id="enlightenment"><span class="header-section-number">10.1.1</span> Enlightenment</h3>
+<section id="enlightenment" class="level4" data-number="6.4.1.1">
+<h4 data-number="6.4.1.1" class="anchored" data-anchor-id="enlightenment"><span class="header-section-number">6.4.1.1</span> Enlightenment</h4>
 <p>Ocorre quando a comunicação aumenta a capacidade do indivíduo de fazer previsões corretas sobre as consequências de suas ações.</p>
 <p>Não é necessário que o indivíduo descubra “a verdade” em sentido absoluto. Basta que sua capacidade de previsão melhore.</p>
 </section>
-<section id="deception" class="level3" data-number="10.1.2">
-<h3 data-number="10.1.2" class="anchored" data-anchor-id="deception"><span class="header-section-number">10.1.2</span> Deception</h3>
+<section id="deception" class="level4" data-number="6.4.1.2">
+<h4 data-number="6.4.1.2" class="anchored" data-anchor-id="deception"><span class="header-section-number">6.4.1.2</span> Deception</h4>
 <p>Ocorre quando a comunicação reduz a capacidade do indivíduo de prever corretamente as consequências de suas ações.</p>
 <p>Portanto, persuasão pode produzir tanto conhecimento quanto erro.</p>
 <hr>
 </section>
 </section>
-<section id="teorema-4.1-condições-para-enlightenment" class="level2" data-number="10.2">
-<h2 data-number="10.2" class="anchored" data-anchor-id="teorema-4.1-condições-para-enlightenment"><span class="header-section-number">10.2</span> Teorema 4.1: condições para enlightenment</h2>
+<section id="teorema-4.1-condições-para-enlightenment" class="level3" data-number="6.4.2">
+<h3 data-number="6.4.2" class="anchored" data-anchor-id="teorema-4.1-condições-para-enlightenment"><span class="header-section-number">6.4.2</span> Teorema 4.1: condições para enlightenment</h3>
 <p>A comunicação produz <em>enlightenment</em> se, e somente se:</p>
 <ol type="1">
 <li>o <em>speaker</em> é persuasivo;</li>
@@ -1077,8 +905,8 @@ E(Return)=E(Benefit)-E(Opportunity\ Costs)-E(Transactions\ Costs)
 <p>Uma instituição pode criar incentivos para que alguém revele o que sabe, mas isso não basta se a principal não conseguir reconhecer corretamente esses incentivos.</p>
 <hr>
 </section>
-<section id="teorema-4.2-condições-para-deception" class="level2" data-number="10.3">
-<h2 data-number="10.3" class="anchored" data-anchor-id="teorema-4.2-condições-para-deception"><span class="header-section-number">10.3</span> Teorema 4.2: condições para deception</h2>
+<section id="teorema-4.2-condições-para-deception" class="level3" data-number="6.4.3">
+<h3 data-number="6.4.3" class="anchored" data-anchor-id="teorema-4.2-condições-para-deception"><span class="header-section-number">6.4.3</span> Teorema 4.2: condições para deception</h3>
 <p>A estrutura da <em>deception</em> é quase simétrica:</p>
 <ol type="1">
 <li>o <em>speaker</em> precisa ser persuasivo;</li>
@@ -1090,8 +918,8 @@ E(Return)=E(Benefit)-E(Opportunity\ Costs)-E(Transactions\ Costs)
 <p><strong>Persuasão + conhecimento + ausência de incentivos adequados → deception.</strong></p>
 <hr>
 </section>
-<section id="o-papel-da-percepção" class="level2" data-number="10.4">
-<h2 data-number="10.4" class="anchored" data-anchor-id="o-papel-da-percepção"><span class="header-section-number">10.4</span> O papel da percepção</h2>
+<section id="o-papel-da-percepção" class="level3" data-number="6.4.4">
+<h3 data-number="6.4.4" class="anchored" data-anchor-id="o-papel-da-percepção"><span class="header-section-number">6.4.4</span> O papel da percepção</h3>
 <p>O engano exige que a principal <strong>não antecipe nem descubra a intenção de enganar</strong>. Se ela souber que o <em>speaker</em> pretende mentir, terá incentivo para ignorá-lo.</p>
 <p>Consequentemente, a <em>deception</em> depende de uma combinação específica:</p>
 <ul>
@@ -1103,8 +931,8 @@ E(Return)=E(Benefit)-E(Opportunity\ Costs)-E(Transactions\ Costs)
 <p>O exemplo da <strong>Gulf of Tonkin Resolution</strong> é apresentado para mostrar como uma percepção equivocada sobre o conhecimento do governo poderia permitir a obtenção de poderes extraordinários.</p>
 <hr>
 </section>
-<section id="por-que-a-deception-não-é-inevitável" class="level2" data-number="10.5">
-<h2 data-number="10.5" class="anchored" data-anchor-id="por-que-a-deception-não-é-inevitável"><span class="header-section-number">10.5</span> Por que a deception não é inevitável</h2>
+<section id="por-que-a-deception-não-é-inevitável" class="level3" data-number="6.4.5">
+<h3 data-number="6.4.5" class="anchored" data-anchor-id="por-que-a-deception-não-é-inevitável"><span class="header-section-number">6.4.5</span> Por que a deception não é inevitável</h3>
 <p>Os autores recusam a ideia de que cidadãos sejam facilmente manipuláveis.</p>
 <p>Existem dois limites fundamentais:</p>
 <ol type="1">
@@ -1121,8 +949,8 @@ E(Return)=E(Benefit)-E(Opportunity\ Costs)-E(Transactions\ Costs)
 <p>tornam mais difícil o sucesso de um mentiroso.</p>
 <hr>
 </section>
-<section id="instituições-podem-produzir-enlightenment" class="level2" data-number="10.6">
-<h2 data-number="10.6" class="anchored" data-anchor-id="instituições-podem-produzir-enlightenment"><span class="header-section-number">10.6</span> Instituições podem produzir enlightenment</h2>
+<section id="instituições-podem-produzir-enlightenment" class="level3" data-number="6.4.6">
+<h3 data-number="6.4.6" class="anchored" data-anchor-id="instituições-podem-produzir-enlightenment"><span class="header-section-number">6.4.6</span> Instituições podem produzir enlightenment</h3>
 <p>O argumento institucional do capítulo é particularmente importante.</p>
 <p>Instituições podem ser desenhadas para:</p>
 <ul>
@@ -1136,8 +964,8 @@ E(Return)=E(Benefit)-E(Opportunity\ Costs)-E(Transactions\ Costs)
 <p>O tribunal é apresentado como exemplo particularmente claro. Jurados não podem retornar à cena de um crime e dependem de testemunhas, advogados e outros participantes que normalmente não conhecem. Entretanto, depoimentos podem ser submetidos a verificação e testemunhas estão sujeitas a penalidades por mentir.</p>
 <hr>
 </section>
-<section id="um-procedimento-para-avaliar-a-escolha-fundamentada" class="level2" data-number="10.7">
-<h2 data-number="10.7" class="anchored" data-anchor-id="um-procedimento-para-avaliar-a-escolha-fundamentada"><span class="header-section-number">10.7</span> Um procedimento para avaliar a escolha fundamentada</h2>
+<section id="um-procedimento-para-avaliar-a-escolha-fundamentada" class="level3" data-number="6.4.7">
+<h3 data-number="6.4.7" class="anchored" data-anchor-id="um-procedimento-para-avaliar-a-escolha-fundamentada"><span class="header-section-number">6.4.7</span> Um procedimento para avaliar a escolha fundamentada</h3>
 <p>Os autores propõem uma sequência de perguntas para avaliar se uma pessoa com informação limitada é capaz de realizar uma escolha fundamentada:</p>
 <ol type="1">
 <li>Qual escolha a pessoa precisa fazer?</li>
@@ -1155,10 +983,10 @@ E(Return)=E(Benefit)-E(Opportunity\ Costs)-E(Transactions\ Costs)
 <hr>
 </section>
 </section>
-<section id="delegation-and-democracy" class="level1" data-number="11">
-<h1 data-number="11"><span class="header-section-number">11</span> Delegation and Democracy</h1>
-<section id="a-delegação-como-núcleo-da-democracia" class="level2" data-number="11.1">
-<h2 data-number="11.1" class="anchored" data-anchor-id="a-delegação-como-núcleo-da-democracia"><span class="header-section-number">11.1</span> A delegação como núcleo da democracia</h2>
+<section id="delegation-and-democracy" class="level2" data-number="6.5">
+<h2 data-number="6.5" class="anchored" data-anchor-id="delegation-and-democracy"><span class="header-section-number">6.5</span> Delegation and Democracy</h2>
+<section id="a-delegação-como-núcleo-da-democracia" class="level3" data-number="6.5.1">
+<h3 data-number="6.5.1" class="anchored" data-anchor-id="a-delegação-como-núcleo-da-democracia"><span class="header-section-number">6.5.1</span> A delegação como núcleo da democracia</h3>
 <p>O capítulo 5 reúne os argumentos dos capítulos anteriores para responder à questão política mais ampla: <strong>quando a delegação democrática pode funcionar apesar da informação limitada?</strong></p>
 <p>A democracia exige sucessivas relações de principal e agente:</p>
 <ul>
@@ -1170,8 +998,8 @@ E(Return)=E(Benefit)-E(Opportunity\ Costs)-E(Transactions\ Costs)
 <p>Um mesmo ator pode ocupar os dois papéis em diferentes relações. Um representante é agente dos cidadãos, mas pode atuar como principal diante da burocracia.</p>
 <hr>
 </section>
-<section id="o-dilema-principal-agente" class="level2" data-number="11.2">
-<h2 data-number="11.2" class="anchored" data-anchor-id="o-dilema-principal-agente"><span class="header-section-number">11.2</span> O dilema principal-agente</h2>
+<section id="o-dilema-principal-agente" class="level3" data-number="6.5.2">
+<h3 data-number="6.5.2" class="anchored" data-anchor-id="o-dilema-principal-agente"><span class="header-section-number">6.5.2</span> O dilema principal-agente</h3>
 <p>Existem dois problemas fundamentais:</p>
 <ol type="1">
 <li><strong>conflito de interesses</strong> entre principal e agente;</li>
@@ -1181,29 +1009,29 @@ E(Return)=E(Benefit)-E(Opportunity\ Costs)-E(Transactions\ Costs)
 <p>Lupia e McCubbins discordam. A questão relevante é saber se o principal consegue <strong>adaptar-se à própria ignorância</strong>.</p>
 <hr>
 </section>
-<section id="três-fontes-de-informação" class="level2" data-number="11.3">
-<h2 data-number="11.3" class="anchored" data-anchor-id="três-fontes-de-informação"><span class="header-section-number">11.3</span> Três fontes de informação</h2>
+<section id="três-fontes-de-informação" class="level3" data-number="6.5.3">
+<h3 data-number="6.5.3" class="anchored" data-anchor-id="três-fontes-de-informação"><span class="header-section-number">6.5.3</span> Três fontes de informação</h3>
 <p>O principal possui três possibilidades para obter informações sobre as ações do agente:</p>
-<section id="monitoramento-direto" class="level3" data-number="11.3.1">
-<h3 data-number="11.3.1" class="anchored" data-anchor-id="monitoramento-direto"><span class="header-section-number">11.3.1</span> 1. Monitoramento direto</h3>
+<section id="monitoramento-direto" class="level4" data-number="6.5.3.1">
+<h4 data-number="6.5.3.1" class="anchored" data-anchor-id="monitoramento-direto"><span class="header-section-number">6.5.3.1</span> 1. Monitoramento direto</h4>
 <p>O principal observa pessoalmente as atividades do agente.</p>
 <p>O problema é o custo. Compreender completamente políticas complexas pode exigir tempo e esforço incompatíveis com as demais responsabilidades do principal.</p>
 </section>
-<section id="autorreporte-do-agente" class="level3" data-number="11.3.2">
-<h3 data-number="11.3.2" class="anchored" data-anchor-id="autorreporte-do-agente"><span class="header-section-number">11.3.2</span> 2. Autorreporte do agente</h3>
+<section id="autorreporte-do-agente" class="level4" data-number="6.5.3.2">
+<h4 data-number="6.5.3.2" class="anchored" data-anchor-id="autorreporte-do-agente"><span class="header-section-number">6.5.3.2</span> 2. Autorreporte do agente</h4>
 <p>O agente informa ao principal o que fez.</p>
 <p>O problema é que, quando existem conflitos de interesse, o agente pode não ter incentivos para revelar adequadamente seu conhecimento.</p>
 </section>
-<section id="testemunho-de-terceiros" class="level3" data-number="11.3.3">
-<h3 data-number="11.3.3" class="anchored" data-anchor-id="testemunho-de-terceiros"><span class="header-section-number">11.3.3</span> 3. Testemunho de terceiros</h3>
+<section id="testemunho-de-terceiros" class="level4" data-number="6.5.3.3">
+<h4 data-number="6.5.3.3" class="anchored" data-anchor-id="testemunho-de-terceiros"><span class="header-section-number">6.5.3.3</span> 3. Testemunho de terceiros</h4>
 <p>O principal utiliza outras pessoas como fontes de informação.</p>
 <p>Essa alternativa reduz o custo do monitoramento direto, mas cria outro problema: terceiros também podem possuir interesses conflitantes com o principal.</p>
 <p>Portanto, aprender com terceiros é, em si mesmo, uma forma de <strong>delegação</strong>.</p>
 <hr>
 </section>
 </section>
-<section id="o-modelo-de-delegação-com-comunicação" class="level2" data-number="11.4">
-<h2 data-number="11.4" class="anchored" data-anchor-id="o-modelo-de-delegação-com-comunicação"><span class="header-section-number">11.4</span> O modelo de delegação com comunicação</h2>
+<section id="o-modelo-de-delegação-com-comunicação" class="level3" data-number="6.5.4">
+<h3 data-number="6.5.4" class="anchored" data-anchor-id="o-modelo-de-delegação-com-comunicação"><span class="header-section-number">6.5.4</span> O modelo de delegação com comunicação</h3>
 <p>Os autores ampliam o modelo de delegação para incluir três atores:</p>
 <ul>
 <li><strong>principal</strong>;</li>
@@ -1222,8 +1050,8 @@ E(Return)=E(Benefit)-E(Opportunity\ Costs)-E(Transactions\ Costs)
 </ul>
 <hr>
 </section>
-<section id="a-condição-de-conhecimento" class="level2" data-number="11.5">
-<h2 data-number="11.5" class="anchored" data-anchor-id="a-condição-de-conhecimento"><span class="header-section-number">11.5</span> A condição de conhecimento</h2>
+<section id="a-condição-de-conhecimento" class="level3" data-number="6.5.5">
+<h3 data-number="6.5.5" class="anchored" data-anchor-id="a-condição-de-conhecimento"><span class="header-section-number">6.5.5</span> A condição de conhecimento</h3>
 <p>A primeira condição geral para uma delegação bem-sucedida é a <strong>knowledge condition</strong>.</p>
 <p>Ela existe quando o principal consegue determinar corretamente se a proposta do agente é:</p>
 <ul>
@@ -1239,8 +1067,8 @@ E(Return)=E(Benefit)-E(Opportunity\ Costs)-E(Transactions\ Costs)
 <p>A principal não precisa saber tudo que o agente sabe. Precisa apenas saber <strong>o suficiente para distinguir ações que aumentam seu bem-estar daquelas que o reduzem</strong>.</p>
 <hr>
 </section>
-<section id="a-condição-de-incentivos" class="level2" data-number="11.6">
-<h2 data-number="11.6" class="anchored" data-anchor-id="a-condição-de-incentivos"><span class="header-section-number">11.6</span> A condição de incentivos</h2>
+<section id="a-condição-de-incentivos" class="level3" data-number="6.5.6">
+<h3 data-number="6.5.6" class="anchored" data-anchor-id="a-condição-de-incentivos"><span class="header-section-number">6.5.6</span> A condição de incentivos</h3>
 <p>A segunda condição é a <strong>incentive condition</strong>.</p>
 <p>Ela exige que o agente tenha incentivo para apresentar uma proposta que seja melhor para o principal do que o <em>status quo</em>.</p>
 <p>Os autores identificam duas formas de satisfazê-la:</p>
@@ -1250,8 +1078,8 @@ E(Return)=E(Benefit)-E(Opportunity\ Costs)-E(Transactions\ Costs)
 </ol>
 <hr>
 </section>
-<section id="teorema-5.1" class="level2" data-number="11.7">
-<h2 data-number="11.7" class="anchored" data-anchor-id="teorema-5.1"><span class="header-section-number">11.7</span> Teorema 5.1</h2>
+<section id="teorema-5.1" class="level3" data-number="6.5.7">
+<h3 data-number="6.5.7" class="anchored" data-anchor-id="teorema-5.1"><span class="header-section-number">6.5.7</span> Teorema 5.1</h3>
 <p>O <strong>Teorema 5.1</strong> estabelece a relação central:</p>
 <ul>
 <li>se <strong>knowledge condition + incentive condition</strong> forem satisfeitas, a delegação é bem-sucedida;</li>
@@ -1261,8 +1089,8 @@ E(Return)=E(Benefit)-E(Opportunity\ Costs)-E(Transactions\ Costs)
 <p>Isso é importante porque mostra que <strong>informação limitada não implica automaticamente resultado pior que o status quo</strong>.</p>
 <hr>
 </section>
-<section id="conhecimento-pode-disciplinar-o-agente" class="level2" data-number="11.8">
-<h2 data-number="11.8" class="anchored" data-anchor-id="conhecimento-pode-disciplinar-o-agente"><span class="header-section-number">11.8</span> Conhecimento pode disciplinar o agente</h2>
+<section id="conhecimento-pode-disciplinar-o-agente" class="level3" data-number="6.5.8">
+<h3 data-number="6.5.8" class="anchored" data-anchor-id="conhecimento-pode-disciplinar-o-agente"><span class="header-section-number">6.5.8</span> Conhecimento pode disciplinar o agente</h3>
 <p>Quando o agente sabe que o principal consegue distinguir propostas boas de propostas ruins, ele tem menos incentivos para apresentar propostas prejudiciais.</p>
 <p>Se o agente sabe que uma proposta ruim será rejeitada, ele precisa buscar uma proposta que seja aceitável para a principal.</p>
 <p>Nesse sentido, o conhecimento do principal possui um efeito duplo:</p>
@@ -1273,8 +1101,8 @@ E(Return)=E(Benefit)-E(Opportunity\ Costs)-E(Transactions\ Costs)
 <p>O conhecimento, portanto, não serve apenas para <strong>avaliar</strong> a ação do agente; ele também pode <strong>modificar o comportamento do próprio agente</strong>.</p>
 <hr>
 </section>
-<section id="a-comunicação-pode-transformar-a-delegação" class="level2" data-number="11.9">
-<h2 data-number="11.9" class="anchored" data-anchor-id="a-comunicação-pode-transformar-a-delegação"><span class="header-section-number">11.9</span> A comunicação pode transformar a delegação</h2>
+<section id="a-comunicação-pode-transformar-a-delegação" class="level3" data-number="6.5.9">
+<h3 data-number="6.5.9" class="anchored" data-anchor-id="a-comunicação-pode-transformar-a-delegação"><span class="header-section-number">6.5.9</span> A comunicação pode transformar a delegação</h3>
 <p>O exemplo apresentado pelos autores mostra que, quando a principal inicialmente não consegue distinguir propostas boas de ruins, um <em>speaker</em> persuasivo e conhecedor pode fornecer essa capacidade.</p>
 <p>Quando a comunicação produz <em>enlightenment</em>, a principal aceita propostas que são efetivamente melhores para ela e rejeita as piores. O agente, antecipando esse comportamento, passa a ter incentivos para apresentar propostas melhores.</p>
 <p>O mecanismo causal é:</p>
@@ -1283,8 +1111,8 @@ E(Return)=E(Benefit)-E(Opportunity\ Costs)-E(Transactions\ Costs)
 <p><strong>persuasão + deception → crença equivocada da principal → aceitação de proposta prejudicial → fracasso da delegação.</strong></p>
 <hr>
 </section>
-<section id="múltiplos-caminhos-para-a-delegação-bem-sucedida" class="level2" data-number="11.10">
-<h2 data-number="11.10" class="anchored" data-anchor-id="múltiplos-caminhos-para-a-delegação-bem-sucedida"><span class="header-section-number">11.10</span> Múltiplos caminhos para a delegação bem-sucedida</h2>
+<section id="múltiplos-caminhos-para-a-delegação-bem-sucedida" class="level3" data-number="6.5.10">
+<h3 data-number="6.5.10" class="anchored" data-anchor-id="múltiplos-caminhos-para-a-delegação-bem-sucedida"><span class="header-section-number">6.5.10</span> Múltiplos caminhos para a delegação bem-sucedida</h3>
 <p>Os Teoremas 5.1, 5.2 e 5.3 indicam que não existe apenas uma forma de fazer a delegação funcionar.</p>
 <p>Ela pode ser bem-sucedida por diferentes caminhos:</p>
 <ul>
@@ -1301,19 +1129,19 @@ E(Return)=E(Benefit)-E(Opportunity\ Costs)-E(Transactions\ Costs)
 <p>O que importa é sua capacidade de obter ou produzir informação suficiente para distinguir resultados bons de resultados ruins.</p>
 <hr>
 </section>
-<section id="um-padrão-mais-exigente-de-sucesso" class="level2" data-number="11.11">
-<h2 data-number="11.11" class="anchored" data-anchor-id="um-padrão-mais-exigente-de-sucesso"><span class="header-section-number">11.11</span> Um padrão mais exigente de sucesso</h2>
+<section id="um-padrão-mais-exigente-de-sucesso" class="level3" data-number="6.5.11">
+<h3 data-number="6.5.11" class="anchored" data-anchor-id="um-padrão-mais-exigente-de-sucesso"><span class="header-section-number">6.5.11</span> Um padrão mais exigente de sucesso</h3>
 <p>Os autores consideram ainda uma definição mais rigorosa de delegação bem-sucedida.</p>
 <p>Delegar pode gerar custos de oportunidade e custos de transação. Portanto, não basta que a ação do agente aumente o bem-estar do principal em qualquer magnitude. O ganho deve superar o custo <strong>K</strong> associado à criação e manutenção da delegação.</p>
 <p>Mesmo sob esse padrão mais exigente, os autores mantêm a conclusão de que existem múltiplos caminhos para a delegação funcionar. O sucesso pode ser mais difícil quando <strong>K</strong> é elevado, mas não se torna necessariamente impossível.</p>
 <hr>
 </section>
 </section>
-<section id="síntese-geral-dos-capítulos-15" class="level1" data-number="12">
-<h1 data-number="12"><span class="header-section-number">12</span> Síntese geral dos capítulos 1–5</h1>
+<section id="síntese-geral-dos-capítulos-15" class="level2" data-number="6.6">
+<h2 data-number="6.6" class="anchored" data-anchor-id="síntese-geral-dos-capítulos-15"><span class="header-section-number">6.6</span> Síntese geral dos capítulos 1–5</h2>
 <p>Os cinco capítulos formam uma sequência teórica bastante integrada.</p>
-<section id="o-ponto-de-partida" class="level2" data-number="12.1">
-<h2 data-number="12.1" class="anchored" data-anchor-id="o-ponto-de-partida"><span class="header-section-number">12.1</span> 1. O ponto de partida</h2>
+<section id="o-ponto-de-partida" class="level3" data-number="6.6.1">
+<h3 data-number="6.6.1" class="anchored" data-anchor-id="o-ponto-de-partida"><span class="header-section-number">6.6.1</span> 1. O ponto de partida</h3>
 <p>A democracia parece enfrentar um problema porque <strong>cidadãos e representantes possuem informação limitada</strong>.</p>
 <p>Mas os autores recusam a conclusão de que:</p>
 <blockquote class="blockquote">
@@ -1322,15 +1150,15 @@ E(Return)=E(Benefit)-E(Opportunity\ Costs)-E(Transactions\ Costs)
 <p>O que importa é a capacidade de prever corretamente as consequências das escolhas.</p>
 <hr>
 </section>
-<section id="como-indivíduos-lidam-com-a-ignorância" class="level2" data-number="12.2">
-<h2 data-number="12.2" class="anchored" data-anchor-id="como-indivíduos-lidam-com-a-ignorância"><span class="header-section-number">12.2</span> 2. Como indivíduos lidam com a ignorância</h2>
+<section id="como-indivíduos-lidam-com-a-ignorância" class="level3" data-number="6.6.2">
+<h3 data-number="6.6.2" class="anchored" data-anchor-id="como-indivíduos-lidam-com-a-ignorância"><span class="header-section-number">6.6.2</span> 2. Como indivíduos lidam com a ignorância</h3>
 <p>No capítulo 2, os autores mostram que:</p>
 <p><strong>atenção é escassa → pessoas selecionam informações → utilizam conexões e atalhos → podem tomar decisões fundamentadas sem informação completa.</strong></p>
 <p>A escolha de quais informações ignorar não é necessariamente irracional. Pode ser precisamente a resposta racional à escassez de recursos cognitivos.</p>
 <hr>
 </section>
-<section id="como-indivíduos-aprendem-com-terceiros" class="level2" data-number="12.3">
-<h2 data-number="12.3" class="anchored" data-anchor-id="como-indivíduos-aprendem-com-terceiros"><span class="header-section-number">12.3</span> 3. Como indivíduos aprendem com terceiros</h2>
+<section id="como-indivíduos-aprendem-com-terceiros" class="level3" data-number="6.6.3">
+<h3 data-number="6.6.3" class="anchored" data-anchor-id="como-indivíduos-aprendem-com-terceiros"><span class="header-section-number">6.6.3</span> 3. Como indivíduos aprendem com terceiros</h3>
 <p>No capítulo 3, o problema passa da atenção para a <strong>persuasão</strong>.</p>
 <p>Quando a experiência pessoal é insuficiente, indivíduos precisam decidir <strong>em quem acreditar</strong>.</p>
 <p>A persuasão depende fundamentalmente de duas percepções:</p>
@@ -1341,8 +1169,8 @@ E(Return)=E(Benefit)-E(Opportunity\ Costs)-E(Transactions\ Costs)
 <p>Essas percepções podem resultar tanto de características pessoais quanto de <strong>forças externas que alteram os incentivos</strong>.</p>
 <hr>
 </section>
-<section id="o-que-acontece-quando-alguém-acredita-em-um-terceiro" class="level2" data-number="12.4">
-<h2 data-number="12.4" class="anchored" data-anchor-id="o-que-acontece-quando-alguém-acredita-em-um-terceiro"><span class="header-section-number">12.4</span> 4. O que acontece quando alguém acredita em um terceiro</h2>
+<section id="o-que-acontece-quando-alguém-acredita-em-um-terceiro" class="level3" data-number="6.6.4">
+<h3 data-number="6.6.4" class="anchored" data-anchor-id="o-que-acontece-quando-alguém-acredita-em-um-terceiro"><span class="header-section-number">6.6.4</span> 4. O que acontece quando alguém acredita em um terceiro</h3>
 <p>O capítulo 4 introduz a distinção entre:</p>
 <ul>
 <li><strong>enlightenment</strong>;</li>
@@ -1359,8 +1187,8 @@ E(Return)=E(Benefit)-E(Opportunity\ Costs)-E(Transactions\ Costs)
 </ul>
 <hr>
 </section>
-<section id="como-tudo-isso-afeta-a-democracia" class="level2" data-number="12.5">
-<h2 data-number="12.5" class="anchored" data-anchor-id="como-tudo-isso-afeta-a-democracia"><span class="header-section-number">12.5</span> 5. Como tudo isso afeta a democracia</h2>
+<section id="como-tudo-isso-afeta-a-democracia" class="level3" data-number="6.6.5">
+<h3 data-number="6.6.5" class="anchored" data-anchor-id="como-tudo-isso-afeta-a-democracia"><span class="header-section-number">6.6.5</span> 5. Como tudo isso afeta a democracia</h3>
 <p>No capítulo 5, os autores aplicam o argumento à <strong>delegação</strong>.</p>
 <p>Uma delegação pode funcionar mesmo quando:</p>
 <ul>
@@ -1375,8 +1203,8 @@ E(Return)=E(Benefit)-E(Opportunity\ Costs)-E(Transactions\ Costs)
 <hr>
 </section>
 </section>
-<section id="argumento-central-do-livro-nos-capítulos-15" class="level1" data-number="13">
-<h1 data-number="13"><span class="header-section-number">13</span> Argumento central do livro nos capítulos 1–5</h1>
+<section id="argumento-central-do-livro-nos-capítulos-15" class="level2" data-number="6.7">
+<h2 data-number="6.7" class="anchored" data-anchor-id="argumento-central-do-livro-nos-capítulos-15"><span class="header-section-number">6.7</span> Argumento central do livro nos capítulos 1–5</h2>
 <p>A contribuição fundamental desses capítulos pode ser condensada no seguinte encadeamento:</p>
 <pre class="text"><code>INFORMAÇÃO LIMITADA
         ↓
@@ -1418,256 +1246,383 @@ DELEGAÇÃO DEMOCRÁTICA BEM-SUCEDIDA</code></pre>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
-  window.document.addEventListener("DOMContentLoaded", function (event) {
-    // Ensure there is a toggle, if there isn't float one in the top right
-    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
-      const a = window.document.createElement('a');
-      a.classList.add('top-right');
-      a.classList.add('quarto-color-scheme-toggle');
-      a.href = "";
-      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
-      const i = window.document.createElement("i");
-      i.classList.add('bi');
-      a.appendChild(i);
-      window.document.body.appendChild(a);
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
     }
-    setColorSchemeToggle(hasAlternateSentinel())
-    const icon = "";
-    const anchorJS = new window.AnchorJS();
-    anchorJS.options = {
-      placement: 'right',
-      icon: icon
-    };
-    anchorJS.add('.anchored');
-    const isCodeAnnotation = (el) => {
-      for (const clz of el.classList) {
-        if (clz.startsWith('code-annotation-')) {                     
-          return true;
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const disableStylesheet = (stylesheets) => {
+    for (let i=0; i < stylesheets.length; i++) {
+      const stylesheet = stylesheets[i];
+      stylesheet.rel = 'prefetch';
+    }
+  }
+  const enableStylesheet = (stylesheets) => {
+    for (let i=0; i < stylesheets.length; i++) {
+      const stylesheet = stylesheets[i];
+      stylesheet.rel = 'stylesheet';
+    }
+  }
+  const manageTransitions = (selector, allowTransitions) => {
+    const els = window.document.querySelectorAll(selector);
+    for (let i=0; i < els.length; i++) {
+      const el = els[i];
+      if (allowTransitions) {
+        el.classList.remove('notransition');
+      } else {
+        el.classList.add('notransition');
+      }
+    }
+  }
+  const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+    const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+    const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+    let newTheme = '';
+    if(darkModeDefault) {
+      newTheme = isAlternate ? baseTheme : alternateTheme;
+    } else {
+      newTheme = isAlternate ? alternateTheme : baseTheme;
+    }
+    const changeGiscusTheme = () => {
+      // From: https://github.com/giscus/giscus/issues/336
+      const sendMessage = (message) => {
+        const iframe = document.querySelector('iframe.giscus-frame');
+        if (!iframe) return;
+        iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+      }
+      sendMessage({
+        setConfig: {
+          theme: newTheme
+        }
+      });
+    }
+    const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+    if (isGiscussLoaded) {
+      changeGiscusTheme();
+    }
+  }
+  const toggleColorMode = (alternate) => {
+    // Switch the stylesheets
+    const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+    manageTransitions('#quarto-margin-sidebar .nav-link', false);
+    if (alternate) {
+      enableStylesheet(alternateStylesheets);
+      for (const sheetNode of alternateStylesheets) {
+        if (sheetNode.id === "quarto-bootstrap") {
+          toggleBodyColorMode(sheetNode);
         }
       }
+    } else {
+      disableStylesheet(alternateStylesheets);
+      toggleBodyColorPrimary();
+    }
+    manageTransitions('#quarto-margin-sidebar .nav-link', true);
+    // Switch the toggles
+    const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+    for (let i=0; i < toggles.length; i++) {
+      const toggle = toggles[i];
+      if (toggle) {
+        if (alternate) {
+          toggle.classList.add("alternate");     
+        } else {
+          toggle.classList.remove("alternate");
+        }
+      }
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455)
+    if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+      manageTransitions("body", false);
+      window.scrollTo(0, 1);
+      setTimeout(() => {
+        window.scrollTo(0, 0);
+        manageTransitions("body", true);
+      }, 40);  
+    }
+  }
+  const isFileUrl = () => { 
+    return window.location.protocol === 'file:';
+  }
+  const hasAlternateSentinel = () => {  
+    let styleSentinel = getColorSchemeSentinel();
+    if (styleSentinel !== null) {
+      return styleSentinel === "alternate";
+    } else {
       return false;
     }
-    const onCopySuccess = function(e) {
-      // button target
-      const button = e.trigger;
-      // don't keep focus
-      button.blur();
-      // flash "checked"
-      button.classList.add('code-copy-button-checked');
-      var currentTitle = button.getAttribute("title");
-      button.setAttribute("title", "Copied!");
-      let tooltip;
-      if (window.bootstrap) {
-        button.setAttribute("data-bs-toggle", "tooltip");
-        button.setAttribute("data-bs-placement", "left");
-        button.setAttribute("data-bs-title", "Copied!");
-        tooltip = new bootstrap.Tooltip(button, 
-          { trigger: "manual", 
-            customClass: "code-copy-button-tooltip",
-            offset: [0, -8]});
-        tooltip.show();    
-      }
-      setTimeout(function() {
-        if (tooltip) {
-          tooltip.hide();
-          button.removeAttribute("data-bs-title");
-          button.removeAttribute("data-bs-toggle");
-          button.removeAttribute("data-bs-placement");
-        }
-        button.setAttribute("title", currentTitle);
-        button.classList.remove('code-copy-button-checked');
-      }, 1000);
-      // clear code selection
-      e.clearSelection();
+  }
+  const setStyleSentinel = (alternate) => {
+    const value = alternate ? "alternate" : "default";
+    if (!isFileUrl()) {
+      window.localStorage.setItem("quarto-color-scheme", value);
+    } else {
+      localAlternateSentinel = value;
     }
-    const getTextToCopy = function(trigger) {
-      const outerScaffold = trigger.parentElement.cloneNode(true);
-      const codeEl = outerScaffold.querySelector('code');
+  }
+  const getColorSchemeSentinel = () => {
+    if (!isFileUrl()) {
+      const storageValue = window.localStorage.getItem("quarto-color-scheme");
+      return storageValue != null ? storageValue : localAlternateSentinel;
+    } else {
+      return localAlternateSentinel;
+    }
+  }
+  const darkModeDefault = false;
+  let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+  // Dark / light mode switch
+  window.quartoToggleColorScheme = () => {
+    // Read the current dark / light value 
+    let toAlternate = !hasAlternateSentinel();
+    toggleColorMode(toAlternate);
+    setStyleSentinel(toAlternate);
+    toggleGiscusIfUsed(toAlternate, darkModeDefault);
+  };
+  // Ensure there is a toggle, if there isn't float one in the top right
+  if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+    const a = window.document.createElement('a');
+    a.classList.add('top-right');
+    a.classList.add('quarto-color-scheme-toggle');
+    a.href = "";
+    a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+    const i = window.document.createElement("i");
+    i.classList.add('bi');
+    a.appendChild(i);
+    window.document.body.appendChild(a);
+  }
+  // Switch to dark mode if need be
+  if (hasAlternateSentinel()) {
+    toggleColorMode(true);
+  } else {
+    toggleColorMode(false);
+  }
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
       for (const childEl of codeEl.children) {
         if (isCodeAnnotation(childEl)) {
           childEl.remove();
         }
       }
       return codeEl.innerText;
-    }
-    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
-      text: getTextToCopy
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    // For code content inside modals, clipBoardJS needs to be initialized with a container option
+    // TODO: Check when it could be a function (https://github.com/zenorocha/clipboard.js/issues/860)
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
     });
-    clipboard.on('success', onCopySuccess);
-    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
-      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
-        text: getTextToCopy,
-        container: window.document.getElementById('quarto-embedded-source-code-modal')
-      });
-      clipboardModal.on('success', onCopySuccess);
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
     }
-      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
-      var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
-      var isInternal = (href) => {
-          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
-      }
-      // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
-      for (var i=0; i<links.length; i++) {
-        const link = links[i];
-        if (!isInternal(link.href)) {
-          // undo the damage that might have been done by quarto-nav.js in the case of
-          // links that we want to consider external
-          if (link.dataset.originalHref !== undefined) {
-            link.href = link.dataset.originalHref;
-          }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
         }
       }
-    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
-      const config = {
-        allowHTML: true,
-        maxWidth: 500,
-        delay: 100,
-        arrow: false,
-        appendTo: function(el) {
-            return el.parentElement;
-        },
-        interactive: true,
-        interactiveBorder: 10,
-        theme: 'quarto',
-        placement: 'bottom-start',
-      };
-      if (contentFn) {
-        config.content = contentFn;
-      }
-      if (onTriggerFn) {
-        config.onTrigger = onTriggerFn;
-      }
-      if (onUntriggerFn) {
-        config.onUntrigger = onUntriggerFn;
-      }
-      window.tippy(el, config); 
     }
-    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
-    for (var i=0; i<noterefs.length; i++) {
-      const ref = noterefs[i];
-      tippyHover(ref, function() {
-        // use id or data attribute instead here
-        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
-        try { href = new URL(href).hash; } catch {}
-        const id = href.replace(/^#\/?/, "");
-        const note = window.document.getElementById(id);
-        if (note) {
-          return note.innerHTML;
-        } else {
-          return "";
-        }
-      });
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
     }
-    const xrefs = window.document.querySelectorAll('a.quarto-xref');
-    const processXRef = (id, note) => {
-      // Strip column container classes
-      const stripColumnClz = (el) => {
-        el.classList.remove("page-full", "page-columns");
-        if (el.children) {
-          for (const child of el.children) {
-            stripColumnClz(child);
-          }
-        }
-      }
-      stripColumnClz(note)
-      if (id === null || id.startsWith('sec-')) {
-        // Special case sections, only their first couple elements
-        const container = document.createElement("div");
-        if (note.children && note.children.length > 2) {
-          container.appendChild(note.children[0].cloneNode(true));
-          for (let i = 1; i < note.children.length; i++) {
-            const child = note.children[i];
-            if (child.tagName === "P" && child.innerText === "") {
-              continue;
-            } else {
-              container.appendChild(child.cloneNode(true));
-              break;
-            }
-          }
-          if (window.Quarto?.typesetMath) {
-            window.Quarto.typesetMath(container);
-          }
-          return container.innerHTML
-        } else {
-          if (window.Quarto?.typesetMath) {
-            window.Quarto.typesetMath(note);
-          }
-          return note.innerHTML;
-        }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
       } else {
-        // Remove any anchor links if they are present
-        const anchorLink = note.querySelector('a.anchorjs-link');
-        if (anchorLink) {
-          anchorLink.remove();
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
         }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
         if (window.Quarto?.typesetMath) {
           window.Quarto.typesetMath(note);
         }
-        if (note.classList.contains("callout")) {
-          return note.outerHTML;
-        } else {
-          return note.innerHTML;
-        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      // TODO in 1.5, we should make sure this works without a callout special case
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
       }
     }
-    for (var i=0; i<xrefs.length; i++) {
-      const xref = xrefs[i];
-      tippyHover(xref, undefined, function(instance) {
-        instance.disable();
-        let url = xref.getAttribute('href');
-        let hash = undefined; 
-        if (url.startsWith('#')) {
-          hash = url;
-        } else {
-          try { hash = new URL(url).hash; } catch {}
-        }
-        if (hash) {
-          const id = hash.replace(/^#\/?/, "");
-          const note = window.document.getElementById(id);
-          if (note !== null) {
-            try {
-              const html = processXRef(id, note.cloneNode(true));
-              instance.setContent(html);
-            } finally {
-              instance.enable();
-              instance.show();
-            }
-          } else {
-            // See if we can fetch this
-            fetch(url.split('#')[0])
-            .then(res => res.text())
-            .then(html => {
-              const parser = new DOMParser();
-              const htmlDoc = parser.parseFromString(html, "text/html");
-              const note = htmlDoc.getElementById(id);
-              if (note !== null) {
-                const html = processXRef(id, note);
-                instance.setContent(html);
-              } 
-            }).finally(() => {
-              instance.enable();
-              instance.show();
-            });
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
           }
         } else {
-          // See if we can fetch a full url (with no hash to target)
-          // This is a special case and we should probably do some content thinning / targeting
-          fetch(url)
+          // See if we can fetch this
+          fetch(url.split('#')[0])
           .then(res => res.text())
           .then(html => {
             const parser = new DOMParser();
             const htmlDoc = parser.parseFromString(html, "text/html");
-            const note = htmlDoc.querySelector('main.content');
+            const note = htmlDoc.getElementById(id);
             if (note !== null) {
-              // This should only happen for chapter cross references
-              // (since there is no id in the URL)
-              // remove the first header
-              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
-                note.children[0].remove();
-              }
-              const html = processXRef(null, note);
+              const html = processXRef(id, note);
               instance.setContent(html);
             } 
           }).finally(() => {
@@ -1675,170 +1630,194 @@ DELEGAÇÃO DEMOCRÁTICA BEM-SUCEDIDA</code></pre>
             instance.show();
           });
         }
-      }, function(instance) {
-      });
-    }
-        let selectedAnnoteEl;
-        const selectorForAnnotation = ( cell, annotation) => {
-          let cellAttr = 'data-code-cell="' + cell + '"';
-          let lineAttr = 'data-code-annotation="' +  annotation + '"';
-          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
-          return selector;
-        }
-        const selectCodeLines = (annoteEl) => {
-          const doc = window.document;
-          const targetCell = annoteEl.getAttribute("data-target-cell");
-          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
-          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
-          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
-          const lineIds = lines.map((line) => {
-            return targetCell + "-" + line;
-          })
-          let top = null;
-          let height = null;
-          let parent = null;
-          if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
-            }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
-            }
-            selectedAnnoteEl = annoteEl;
-          }
-        };
-        const unselectCodeLines = () => {
-          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
-          elementsIds.forEach((elId) => {
-            const div = window.document.getElementById(elId);
-            if (div) {
-              div.remove();
-            }
-          });
-          selectedAnnoteEl = undefined;
-        };
-          // Handle positioning of the toggle
-      window.addEventListener(
-        "resize",
-        throttle(() => {
-          elRect = undefined;
-          if (selectedAnnoteEl) {
-            selectCodeLines(selectedAnnoteEl);
-          }
-        }, 10)
-      );
-      function throttle(fn, ms) {
-      let throttle = false;
-      let timer;
-        return (...args) => {
-          if(!throttle) { // first call gets through
-              fn.apply(this, args);
-              throttle = true;
-          } else { // all the others get throttled
-              if(timer) clearTimeout(timer); // cancel #2
-              timer = setTimeout(() => {
-                fn.apply(this, args);
-                timer = throttle = false;
-              }, ms);
-          }
-        };
-      }
-        // Attach click handler to the DT
-        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
-        for (const annoteDlNode of annoteDls) {
-          annoteDlNode.addEventListener('click', (event) => {
-            const clickedEl = event.target;
-            if (clickedEl !== selectedAnnoteEl) {
-              unselectCodeLines();
-              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
-              if (activeEl) {
-                activeEl.classList.remove('code-annotation-active');
-              }
-              selectCodeLines(clickedEl);
-              clickedEl.classList.add('code-annotation-active');
-            } else {
-              // Unselect the line
-              unselectCodeLines();
-              clickedEl.classList.remove('code-annotation-active');
-            }
-          });
-        }
-    const findCites = (el) => {
-      const parentEl = el.parentElement;
-      if (parentEl) {
-        const cites = parentEl.dataset.cites;
-        if (cites) {
-          return {
-            el,
-            cites: cites.split(' ')
-          };
-        } else {
-          return findCites(el.parentElement)
-        }
       } else {
-        return undefined;
-      }
-    };
-    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
-    for (var i=0; i<bibliorefs.length; i++) {
-      const ref = bibliorefs[i];
-      const citeInfo = findCites(ref);
-      if (citeInfo) {
-        tippyHover(citeInfo.el, function() {
-          var popup = window.document.createElement('div');
-          citeInfo.cites.forEach(function(cite) {
-            var citeDiv = window.document.createElement('div');
-            citeDiv.classList.add('hanging-indent');
-            citeDiv.classList.add('csl-entry');
-            var biblioDiv = window.document.getElementById('ref-' + cite);
-            if (biblioDiv) {
-              citeDiv.innerHTML = biblioDiv.innerHTML;
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
             }
-            popup.appendChild(citeDiv);
-          });
-          return popup.innerHTML;
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
         });
       }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
     }
-  });
-  </script>
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
-      <a href="../notes/05_aula3.html" class="pagination-link" aria-label="Fichamento">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Fichamento</span></span>
+      <a href="../notes/05_aula3.html" class="pagination-link" aria-label="Madison e Hamilton — *O Federalista* (n. 10, 51 e 78)">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Madison e Hamilton — <em>O Federalista</em> (n.&nbsp;10, 51 e 78)</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../notes/07_aula4.html" class="pagination-link" aria-label="Fichamento">
-        <span class="nav-page-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Fichamento</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../notes/07_aula4.html" class="pagination-link" aria-label="Paine — *Rights of Man*">
+        <span class="nav-page-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Paine — <em>Rights of Man</em></span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
