@@ -4,8 +4,6 @@ Fichamentos das leituras da disciplina **Teoria Política 2** do Instituto de Es
 
 O material está organizado como um livro em [Quarto](https://quarto.org/): um fichamento por texto da bibliografia, seguido de uma **revisão geral** do curso e de um conjunto de **questões de revisão** com respostas.
 
-> 📖 **Versão navegável:** https://daviathaydes.github.io/teoria_politica_2/ <!-- ative o GitHub Pages (branch main, pasta /docs) para este link funcionar -->
-
 ## Sobre a disciplina
 
 Segundo a ementa, o curso mostra como o objeto da ciência política hoje canônica, institucionalista e empírica, foi se constituindo na interseção entre as revoluções da virada do século XVIII para o XIX e a filosofia política anterior, de Maquiavel e Hobbes em diante. A revolução industrial e a democracia representativa, vista como modelo de governo capaz de estabilizar a ordem, recebem atenção especial.
@@ -53,7 +51,7 @@ Além dos fichamentos:
 ├── revisao.qmd        # revisão geral
 ├── questoes.qmd       # questões de revisão
 ├── theme-dark.scss    # ajustes do tema escuro
-└── docs/              # site renderizado (HTML), servido pelo GitHub Pages
+└── docs/              # site renderizado (HTML); abra docs/index.html no navegador
 ```
 
 ## Como renderizar
